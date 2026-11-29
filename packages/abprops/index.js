@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056472871
+// WhatsApp Version: 2.3000.1056508271
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
