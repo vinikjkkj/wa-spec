@@ -25844,7 +25844,7 @@
       }
     },
     "useMAIBAAsyncNotification": {
-      "docId": "27051973397803804",
+      "docId": "29822215690748664",
       "operationKind": "mutation",
       "originalName": "useMAIBAAsyncNotificationMutation",
       "response": {
@@ -25852,14 +25852,19 @@
           "conversation": {
             "__typename": "string",
             "id": "string"
-          }
+          },
+          "support_completion_outcome": "enum:DISABLED|UNREAD_NOT_SAVED|UNREAD_SAVED"
         }
       },
       "variables": [
-        "external_conversation_id"
+        "external_conversation_id",
+        "include_support_completion_result",
+        "support_completion_surface"
       ],
       "variablesShape": {
-        "external_conversation_id": "string"
+        "external_conversation_id": "string",
+        "include_support_completion_result": "boolean",
+        "support_completion_surface": "unknown"
       }
     },
     "useMAIBABudgetInsightV2": {
@@ -27336,5 +27341,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1056508271"
+  "waVersion": "2.3000.1056554060"
 }

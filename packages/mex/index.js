@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056508271
+// WhatsApp Version: 2.3000.1056554060
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -485,7 +485,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     useGenerateAdsTableActions: Object.freeze({ docId: '39674688318784944', clientDocId: '39674688318784944' }),
     useIsMessengerPlatformBot: Object.freeze({ docId: '26663378016650457', clientDocId: '26663378016650457' }),
     useMAIBAAnomalyInsight: Object.freeze({ docId: '34740384785609747', clientDocId: '34740384785609747' }),
-    useMAIBAAsyncNotification: Object.freeze({ docId: '27051973397803804', clientDocId: '27051973397803804' }),
+    useMAIBAAsyncNotification: Object.freeze({ docId: '29822215690748664', clientDocId: '29822215690748664' }),
     useMAIBABudgetInsightV2: Object.freeze({ docId: '26961851343421030', clientDocId: '26961851343421030' }),
     useMAIBABusinessSetupIGConnect: Object.freeze({ docId: '28182339118019400', clientDocId: '28182339118019400' }),
     useMAIBABusinessSetupPageCategoryCheck: Object.freeze({ docId: '29007767055506610', clientDocId: '29007767055506610' }),
@@ -1028,7 +1028,7 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     useGenerateAdsTableActions: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['clientContext', 'prompt', 'searchSettingsContext']) }),
     useIsMessengerPlatformBot: Object.freeze({ operationKind: 'query', variables: Object.freeze(['page_id']) }),
     useMAIBAAnomalyInsight: Object.freeze({ operationKind: 'query', variables: Object.freeze(['adAccountId', 'input']) }),
-    useMAIBAAsyncNotification: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['external_conversation_id']) }),
+    useMAIBAAsyncNotification: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['external_conversation_id', 'include_support_completion_result', 'support_completion_surface']) }),
     useMAIBABudgetInsightV2: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     useMAIBABusinessSetupIGConnect: Object.freeze({ operationKind: 'query', variables: Object.freeze(['ig_oidc_id_token']) }),
     useMAIBABusinessSetupPageCategoryCheck: Object.freeze({ operationKind: 'query', variables: Object.freeze(['categoryIDs']) }),

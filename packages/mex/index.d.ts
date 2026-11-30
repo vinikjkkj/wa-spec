@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056508271
+// WhatsApp Version: 2.3000.1056554060
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -1040,7 +1040,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useGenerateAdsTableActions: WaMexOperationSchema<'mutation', readonly ['clientContext', 'prompt', 'searchSettingsContext']>
     readonly useIsMessengerPlatformBot: WaMexOperationSchema<'query', readonly ['page_id']>
     readonly useMAIBAAnomalyInsight: WaMexOperationSchema<'query', readonly ['adAccountId', 'input']>
-    readonly useMAIBAAsyncNotification: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
+    readonly useMAIBAAsyncNotification: WaMexOperationSchema<'mutation', readonly ['external_conversation_id', 'include_support_completion_result', 'support_completion_surface']>
     readonly useMAIBABudgetInsightV2: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useMAIBABusinessSetupIGConnect: WaMexOperationSchema<'query', readonly ['ig_oidc_id_token']>
     readonly useMAIBABusinessSetupPageCategoryCheck: WaMexOperationSchema<'query', readonly ['categoryIDs']>
@@ -3920,6 +3920,8 @@ export type WaMexuseMAIBAAnomalyInsightVariables = {
 
 export type WaMexuseMAIBAAsyncNotificationVariables = {
     readonly external_conversation_id?: string
+    readonly include_support_completion_result?: boolean
+    readonly support_completion_surface?: unknown
 }
 
 export type WaMexuseMAIBABudgetInsightV2Variables = {
@@ -21972,6 +21974,7 @@ export type WaMexuseMAIBAAsyncNotificationResponse = {
             readonly __typename?: string
             readonly id?: string
         }
+        readonly support_completion_outcome?: 'DISABLED' | 'UNREAD_NOT_SAVED' | 'UNREAD_SAVED'
     }
 }
 
