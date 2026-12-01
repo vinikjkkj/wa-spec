@@ -17521,7 +17521,8 @@
       "request": null,
       "responses": [
         {
-          "entryName": "parseNewsletterQuestionResponseMixin",
+          "entryName": "parseNewsletterRequest",
+          "incoming": true,
           "local": true,
           "module": "WASmaxMessageDeliverNewsletterRPC",
           "node": {
@@ -17692,10 +17693,16 @@
                 "type": "int"
               },
               "type": {
+                "arg": "u",
                 "direction": "both",
                 "enumValues": [
-                  "text",
-                  "native_flow"
+                  "event",
+                  "media",
+                  "medianotify",
+                  "pay",
+                  "poll",
+                  "reaction",
+                  "text"
                 ],
                 "type": "enum"
               },
@@ -18634,93 +18641,6 @@
             "content": null,
             "tag": "message"
           },
-          "variant": "QuestionResponseMixin"
-        },
-        {
-          "entryName": "parseNewsletterQuestionResponseRevokeFanoutMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverNewsletterRPC",
-          "node": {
-            "attrs": {
-              "edit": {
-                "type": "literal",
-                "value": "7"
-              },
-              "type": {
-                "direction": "both",
-                "optional": true,
-                "type": "literal",
-                "value": "text"
-              }
-            },
-            "children": [],
-            "content": null,
-            "tag": "message"
-          },
-          "variant": "QuestionResponseRevokeFanoutMixin"
-        },
-        {
-          "entryName": "parseQuestionTypeResponseMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverNewsletterRPC",
-          "node": {
-            "attrs": {},
-            "children": [
-              {
-                "attrs": {
-                  "questiontype": {
-                    "type": "literal",
-                    "value": "response"
-                  }
-                },
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "meta"
-              }
-            ],
-            "content": null,
-            "tag": "message"
-          },
-          "variant": "QuestionTypeResponseMixin"
-        },
-        {
-          "entryName": "parseResponseServerIDMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverNewsletterRPC",
-          "node": {
-            "attrs": {},
-            "children": [
-              {
-                "attrs": {
-                  "response_server_id": {
-                    "type": "string"
-                  }
-                },
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "meta"
-              }
-            ],
-            "content": null,
-            "tag": "message"
-          },
-          "variant": "ServerIDMixin"
-        },
-        {
-          "entryName": "parseNewsletterRequest",
-          "incoming": true,
-          "local": true,
-          "module": "WASmaxMessageDeliverNewsletterRPC",
-          "node": {
-            "attrs": {},
-            "children": [],
-            "content": null,
-            "tag": "message"
-          },
           "variant": "Request"
         }
       ],
@@ -18844,7 +18764,6 @@
                 "type": "int"
               },
               "type": {
-                "direction": "both",
                 "optional": true,
                 "type": "literal",
                 "value": "text"
@@ -19203,438 +19122,6 @@
       ],
       "request": null,
       "responses": [
-        {
-          "entryName": "parseBizAutoResponseMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverRegularRPC",
-          "node": {
-            "attrs": {},
-            "children": [
-              {
-                "attrs": {
-                  "auto_response": {
-                    "enumRef": "o(\"WASmaxInMessageDeliverEnums\").ENUM_COUNTRY_ES_REACT_SYSMSGVERSION_TOS3_TRUE",
-                    "type": "enum"
-                  }
-                },
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "biz"
-              }
-            ],
-            "content": null,
-            "tag": "message"
-          },
-          "variant": "BizAutoResponseMixin"
-        },
-        {
-          "entryFnId": "mn",
-          "entryName": "parseRetryOrIndividualRegularOrBotResponseMessageMixinGroup",
-          "error": "entry-function-not-parsed",
-          "exports": [
-            "receiveRegularRPC",
-            "parseRegularRequest",
-            "makeRegularResponseMissingPlaceholder",
-            "makeRegularResponseSuccess",
-            "parseBaseMixin",
-            "parseBizMixin",
-            "parseBizPricingDataMixin",
-            "parseBizROIMetricsGatingFlagsMixin",
-            "parseBizRolesMixin",
-            "parseBusinessBotGatingMixin",
-            "parseCollectionContentTypeMixin",
-            "parseContentTypeMixin",
-            "parseConversionRecipientStatusMixin",
-            "parseCtwaAttributionCtwaAttribution",
-            "parseCtwaAttributionMixin",
-            "parseCtwaConversionCtwa",
-            "parseCtwaConversionMixin",
-            "parseDHashMixin",
-            "parseDeliveryContextMixin",
-            "parseFolderMixin",
-            "parseFrankingMixin",
-            "parseHsmMixin",
-            "parseInternalTestMixin",
-            "parseLIDSessionDeprecationMixin",
-            "parseMessageDeliverTypes",
-            "parseMetaHideDecryptionPlaceholderMixin",
-            "parseMulticastMixin",
-            "parseOriginalEnvelopeMixin",
-            "parsePreFilledNumberMixin",
-            "parsePreFilledTextMixin",
-            "parsePushNameMixin",
-            "parseQualityTokenMixin",
-            "parseServerFrankingTagMixin",
-            "parseSharedSenderOrgIDsMetaSharedSenderOrgsOrg",
-            "parseSharedSenderOrgIDsMixin",
-            "parseStatusMixin",
-            "parseStatusPushEligibleMixin",
-            "parseStatusSettingMixin",
-            "parseTriggerBlockMixin",
-            "parseTriggerMessageCSATMixin",
-            "parseWebDriverConfigMixin",
-            "mergeAckMixin",
-            "parseAuthMixin",
-            "parseAutomatedMixin",
-            "parseBizAutoResponseMixin",
-            "parseBizCampaignMixin",
-            "parseBizEngagementDataMixin",
-            "parseBizMessageType",
-            "parseBizOriginalEnvelopeMixin",
-            "parseBroadcastMixin",
-            "parseButtonsMixin",
-            "parseClickToWhatsAppAttributionMixin",
-            "parseClickToWhatsAppTypeSourceUrl",
-            "parseClickToWhatsAppTypeMixin",
-            "parseClientFrankingTagMixin",
-            "parseFolderIDMixin",
-            "parseGroupMixin",
-            "parseGroupStatusMentionMessageMixin",
-            "parseGroupWorkMetaAttributeMixin",
-            "parseHSMReviewMetadataMixin",
-            "parseIndividualMixin",
-            "parseInteractiveMixin",
-            "parseLidChatOriginMixin",
-            "parseMemberTagsMessageMetaAttributeMixin",
-            "parseMessageEditOrMessagePinOrRevokeMixinGroup",
-            "parseMessageEditOrRevokeMixinGroup",
-            "parseMessageEditOrRevokeOrBroadcastEphemeralMixinGroup",
-            "parseMessageReadMetaAttributeMixin",
-            "parseMessageSessionScopeMixin",
-            "parseMetaIsGroupStatusMixin",
-            "parseNativeFlowMessageTypeMixin",
-            "parseNativeFlowMixin",
-            "parseParticipantLIDMixin",
-            "parseParticipantPNMixin",
-            "parseParticipantUsernameMixin",
-            "parseRecipientDisplayNameOrPeerRecipientUsernameMixinGroup",
-            "parseRecipientLIDOrPNMixinGroup",
-            "parseRecipientMixin",
-            "parseRecipientPNMixin",
-            "parseSMBBroadcastSourceWithCampaignMixin",
-            "parseSenderAccountKindMixin",
-            "parseSenderLIDMixin",
-            "parseSenderPNMixin",
-            "parseSenderUsernameMixin",
-            "parseStatusDualOrSingleEncMixinGroup",
-            "parseStatusMentionMessageMixin",
-            "parseStatusMentionSourceMetaMentionSourceTo",
-            "parseStatusMentionSourceMixin",
-            "parseStatusMentionedMixin",
-            "parseStatusMentionedUsersMetaMentionedUsersTo",
-            "parseStatusMentionedUsersMixin",
-            "parseStatusMessageMetaAttributeMixin",
-            "parseStatusSingleEncMixin",
-            "parseThreadMsgMixin",
-            "parseThreadTypeTagMixin",
-            "parseTriggerMessageCSATAttributesMixin",
-            "parseArmadilloOriginalMessageTimestampMixin",
-            "parseAvailableOrUnavailableIndividualMixinGroup",
-            "parseBotLocaleMixin",
-            "parseBotOrCoExV2ProactiveOrBotProactiveMessageMixinGroup",
-            "parseBotPlatformMixin",
-            "parseBotProactiveMessageMixin",
-            "parseBotThreadIDMixin",
-            "parseBroadcastDualEncOrBroadcastSingleEncOrUnavailableBroadcastMixinGroup",
-            "parseBroadcastSingleEncMixin",
-            "parseCoExV2ProactiveMessageMixin",
-            "parseCoExV2ProactiveMetaMixin",
-            "parseContentTypeTextOrMediaSingleMixinGroup",
-            "parseContextSourceMixin",
-            "parseDeliverLinkedDeviceScheduleMessageMixin",
-            "parseDisplayNameMixin",
-            "parseEmptyBizDeprecatedMixin",
-            "parseExtensionsMetadataExtensionsMetadataCapabilitiesCapability",
-            "parseExtensionsMetadataExtensionsMetadataCapabilities",
-            "parseExtensionsMetadataMixin",
-            "parseFanoutCountMixin",
-            "parseGroupAddressingModeMixin",
-            "parseGroupCAPIMetaAttributeMixin",
-            "parseGroupCAPIShardRoutingStrategyMetaAttributeMixin",
-            "parseGroupEditMixins",
-            "parseGroupEncTypes",
-            "parseGroupEphemeralMixin",
-            "parseGroupInviteTargetMixin",
-            "parseGroupSingleEncMixin",
-            "parseMessageEditMixin",
-            "parseMessagePinMixin",
-            "parseMetaScheduledMessageMixin",
-            "parseMixedMetadataMixin",
-            "parseRecipientDisplayNameMixin",
-            "parseRecipientLIDMixin",
-            "parseRetryOrBroadcastRegularMixinGroup",
-            "parseSMBBroadcastSourceMixin",
-            "parseStatusDeliverContentTypeMixins",
-            "parseStatusDualEncMixin",
-            "parseStatusDualEncStatusDualEncNonMediaOrStatusDualEncMediaMediaMixinGroup",
-            "parseThreadTypeTagEnumOrLegacyMixinGroup",
-            "parseThreadTypeTagLegacyMixin",
-            "parseUnavailableBroadcastMixin",
-            "parseUnavailableGroupMixin",
-            "parseUnavailableIndividualMixin",
-            "parseUnavailableMixin",
-            "parseAvailableMixin",
-            "parseBotClientMultiThreadIDMixin",
-            "parseBotMessageMixin",
-            "parseBroadcastDualEncMixin",
-            "parseBroadcastRegularMixin",
-            "parseBusinessBotMessageFeedbackRequestedMixin",
-            "parseBusinessBotMessageMixin",
-            "parseContentAvailableMixins",
-            "parseContentGroupUnavailableMixins",
-            "parseContentSingleMixins",
-            "parseContentTypeListDeprecatedMixin",
-            "parseContentTypeListMixin",
-            "parseContentTypeLiveLocationSingleMixin",
-            "parseContentTypeMediaSingleRcat",
-            "parseContentTypeMediaSingleMixin",
-            "parseContentTypeProductListMixin",
-            "parseContentUnavailableMixins",
-            "parseEncLiveLocationEncLiveLocationOrEncLiveLocationDeprecatedMixinGroup",
-            "parseEncTypeIndividualOrSenderKeyMixinGroup",
-            "parseGroupDualEncMixin",
-            "parseGroupMessageTypes",
-            "parseGroupRegularMixin",
-            "parseGroupRetryMixin",
-            "parseLiveLocationS516575FixMixin",
-            "parseRetryOrIndividualRegularOrBotResponseMessageMixinGroup",
-            "parseSingleSelectListOrProductListDeprecatedOrProductListMixinGroup",
-            "parseSingleSelectOrProductListMixinGroup",
-            "parseStatusDualEncMediaEnc",
-            "parseStatusDualEncMediaRcat",
-            "parseStatusDualEncMediaMixin",
-            "parseStatusDualEncNonMediaEnc",
-            "parseStatusDualEncNonMediaMixin",
-            "parseThreadTypeTagEnumMixin",
-            "parseACPMetaAttributeMixin",
-            "parseBotResponseMessageMixin",
-            "parseBotResponseMixin",
-            "parseBroadcastDualEncBroadcastDualEncMediaOrBroadcastDualEncNonMediaMediaMixinGroup",
-            "parseBroadcastDualEncMediaEnc",
-            "parseBroadcastDualEncMediaRcat",
-            "parseBroadcastDualEncMediaMixin",
-            "parseBroadcastDualEncNonMediaEnc",
-            "parseBroadcastDualEncNonMediaMixin",
-            "parseBroadcastParticipantsParticipantsTo",
-            "parseBroadcastParticipantsMixin",
-            "parseBypassedMixin",
-            "parseContentTypePayIndividualMixin",
-            "parseContentTypeTextOrReactionOrPollCreationOrPollVoteMixinGroup",
-            "parseEmptyBizMixin",
-            "parseEncLiveLocationDeprecatedMixin",
-            "parseEncSenderType",
-            "parseEncTypeMessageSecretMessageMixin",
-            "parseEncTypeSenderKeyAndBroadcastMediaOrIndividualMixinGroup",
-            "parseEncTypeSenderKeyAndStatusMediaOrIndividualMixinGroup",
-            "parseEncVersionBot",
-            "parseGroupDualEncGroupDualEncMediaOrGroupDualEncNonMediaMediaMixinGroup",
-            "parseGroupDualEncMediaEnc",
-            "parseGroupDualEncMediaRcat",
-            "parseGroupDualEncMediaMixin",
-            "parseGroupDualEncNonMediaEnc",
-            "parseGroupDualEncNonMediaMixin",
-            "parseGroupHistoryBundleReportingDualEncReceiveEnc",
-            "parseGroupHistoryBundleReportingDualEncReceiveMixin",
-            "parseGroupHistoryBundleReportingReceiveMixin",
-            "parseIndividualDeliverPayNodeOrPayTransactionMessageMixinGroup",
-            "parseLiveLocationModeMixin",
-            "parseMessageTargetMixin",
-            "parsePeerRecipientLIDOrPNMixinGroup",
-            "parsePeerRecipientPNMixin",
-            "parseProductListDeprecatedMixin",
-            "parseProductListMixin",
-            "parseRecipientLatestLIDMixin",
-            "parseSingleSelectListMixin",
-            "parseToUserMixin",
-            "parseBroadcastEphemeralMixin",
-            "parseContentDualMixins",
-            "parseContentTypeEventMixin",
-            "parseContentTypeMediaOrMedianotifyMixinGroup",
-            "parseContentTypeMedianotifyMixin",
-            "parseContentTypePayGroupMixin",
-            "parseContentTypePayMixin",
-            "parseContentTypePollAddOptionMixin",
-            "parseContentTypePollEditMixin",
-            "parseDeprecatedPayTypeEnc",
-            "parseDeprecatedPayTypeMixin",
-            "parseEncGroupHistoryMixin",
-            "parseEncMediaTypeDeprecatedMixin",
-            "parseEncSenderIndividualTypes",
-            "parseEncTypeSenderKeyAndBroadcastMediaMixin",
-            "parseEncTypeSenderKeyAndGroupMediaMixin",
-            "parseEncTypeSenderKeyAndStatusMediaMixin",
-            "parseEncTypeSenderKeyOrOneTimeSenderKeyOrIndividualMixinGroup",
-            "parseEncTypeSenderKeyWithoutMediatypeMixin",
-            "parseGroupDeliverPayNodeOrPayTransactionMessageMixinGroup",
-            "parseGroupHistoryBundleReportingMessagesReceiveReportingMessage",
-            "parseGroupHistoryBundleReportingMessagesReceiveMixin",
-            "parseIndividualDeliverPayNodeMessageMixin",
-            "parseIndividualDeliverPayNodeMixin",
-            "parsePayTransactionMessageMixin",
-            "parsePeerRecipientLIDMixin",
-            "parseBRMessageDeliverSendOrUPIMessageDeliverSendPayOrXBMessageDeliverSendNodeMixinGroup",
-            "parseEncLiveLocationOrListOrMediaTypeOrMediaTypeFutureproofMixinGroup",
-            "parseEncMediaTypeEncMediaTypeOrEncMediaTypeFutureproofMixinGroup",
-            "parseEncMediaTypeFutureproofMixin",
-            "parseEncTypeEncTypeSenderKeyOrEncTypeOneTimeSenderKeySenderKeyMixinGroup",
-            "parseEncTypeOneTimeSenderKeyMixin",
-            "parseEncTypeSenderKeyMixin",
-            "parseGroupDeliverPayNodeMessageMixin",
-            "parseGroupDeliverPayNodeMixin",
-            "parseGroupDeliverSendOrRequestPayNodeMixinGroup",
-            "parseGroupDeliverSendPayNodeAmount",
-            "parseGroupDeliverSendPayNodeMixin",
-            "parseGroupRequestPayNodeMixin",
-            "parseIndividualRequestPayNodeMixin",
-            "parseLegacyAmountMixin",
-            "parsePayTransactionAnyMixin",
-            "parsePayTransactions",
-            "parseUPIPartialTransactionMandate",
-            "parseUPIPartialTransactionComplaint",
-            "parseUPIPartialTransactionInternationalTransactionDetail",
-            "parseUPIPartialTransactionMixin",
-            "parseUPITransactionMixin",
-            "parseUPITransactionProtocolComplaint",
-            "parseUPITransactionProtocolInternationalTransactionDetail",
-            "parseUPITransactionProtocolMixin",
-            "parseUPITransactionProtocolP2POffer",
-            "parseUPITransactionProtocolP2PExternalPaymentMethod",
-            "parseUPITransactionProtocolP2POfferAmount",
-            "parseUPITransactionProtocolP2PAmountModifiersFee",
-            "parseUPITransactionProtocolP2PAmountModifiersGst",
-            "parseUPITransactionProtocolP2PAmountModifiers",
-            "parseUPITransactionProtocolP2PBillMetadata",
-            "parseUPITransactionProtocolP2PPaymentLink",
-            "parseUPITransactionProtocolP2PMixin",
-            "parseUPITransactionWithMandateMixin",
-            "parseXBMessageDeliverSendNodeSenderAmount",
-            "parseXBMessageDeliverSendNodeReceiverAmount",
-            "parseXBMessageDeliverSendNodeMixin",
-            "parseXBTransactionSenderAmount",
-            "parseXBTransactionReceiverAmount",
-            "parseXBTransactionMixin",
-            "parseBRMessageDeliverSendOrUPIMessageDeliverSendPayNodeMixinGroup",
-            "parseBRTransactionMixin",
-            "parseBillMetadataMixin",
-            "parseCAPITransactionMixin",
-            "parseEncLiveLocationMixin",
-            "parseEncSenderKeyBucketMixin",
-            "parseFailedTransactionOfferClaim",
-            "parseFailedTransactionAmount",
-            "parseFailedTransactionComplaint",
-            "parseFailedTransactionMandate",
-            "parseFailedTransactionInternationalTransactionDetail",
-            "parseFailedTransactionMixin",
-            "parseIDTransactionMixin",
-            "parseIDTransactionProtocolMixin",
-            "parseMXTransactionMixin",
-            "parseMXTransactionProtocolMixin",
-            "parseP2MHybridExternalPaymentMethodMixin",
-            "parseP2MTransactionProtocolMixin",
-            "parseTransactionNUXReceiverMixin",
-            "parseUPIComplaintMixin",
-            "parseUPIInternationalTransactionDetailMixin",
-            "parseUPIMandateBaseTransaction",
-            "parseUPIMandateBaseOriginalAmount",
-            "parseUPIMandateBasePauseResumeStatusDetails",
-            "parseUPIMandateBaseMixin",
-            "parseUPIMandateWithUpdateMixin",
-            "parseUPIMessageDeliverSendPayNodeUpiUpiLiteDetails",
-            "parseUPIMessageDeliverSendPayNodeUpi",
-            "parseUPIMessageDeliverSendPayNodeMixin",
-            "parseUPIPartialMandateBaseTransaction",
-            "parseUPIPartialMandateBasePauseResumeStatusDetails",
-            "parseUPIPartialMandateBaseMandateUpdate",
-            "parseUPIPartialMandateBaseMixin",
-            "parseUPIPartialMandateUpdateBaseMixin",
-            "parseBRMessageDeliverSendNodeMixin",
-            "parseBRP2MHPPTransactionMixin",
-            "parseBasePayNodeMixin",
-            "parseFrequencyRuleMixin",
-            "parseFullTransactionBaseOfferClaim",
-            "parseFullTransactionBaseAmount",
-            "parseFullTransactionBaseMixin",
-            "parseIDTransactionGoPayOrOttoCashOrOvoMixinGroup",
-            "parseIDTransactionOttoCashMixin",
-            "parseIDTransactionOvoMixin",
-            "parseIncentiveOfferClaimMixin",
-            "parseInstallmentInstallmentDueAmount",
-            "parseInstallmentInstallmentInterest",
-            "parseInstallmentMixin",
-            "parseOrderInPaymentOrderBeneficiaries",
-            "parseOrderInPaymentMixin",
-            "parseOrderMetadataMixin",
-            "parsePayNodeTypeMixin",
-            "parsePaymentInitiatorMixin",
-            "parseRecurrenceRuleMixin",
-            "parseTransactionErrorMixin",
-            "parseTransactionSyncStatusMixin",
-            "parseTransactionTypeMixin",
-            "parseUPIInternationalFxDetailMixin",
-            "parseUPILiteDetailsMixin",
-            "parseUPIMandateUpdateBaseAmount",
-            "parseUPIMandateUpdateBaseMixin",
-            "parseBeneficiariesBeneficiary",
-            "parseBeneficiariesMixin",
-            "parseBeneficiaryMixin",
-            "parseIDTransactionGoPayMixin",
-            "parseMoneyMixin"
-          ],
-          "local": true,
-          "module": "WASmaxMessageDeliverRegularRPC",
-          "variant": "RetryOrIndividualRegularOrBotResponseMessageMixinGroup"
-        },
-        {
-          "entryName": "parseBotResponseMessageMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverRegularRPC",
-          "node": {
-            "attrs": {},
-            "children": [],
-            "content": null,
-            "tag": "message"
-          },
-          "variant": "BotResponseMessageMixin"
-        },
-        {
-          "entryName": "parseBotResponseMixin",
-          "local": true,
-          "module": "WASmaxMessageDeliverRegularRPC",
-          "node": {
-            "attrs": {
-              "edit": {
-                "enumRef": "o(\"WASmaxInMessageDeliverEnums\").ENUM_FIRST_FULL_INNER_LAST",
-                "enumValues": [
-                  "first",
-                  "full",
-                  "inner",
-                  "last"
-                ],
-                "optional": true,
-                "type": "enum"
-              },
-              "edit_target_id": {
-                "optional": true,
-                "type": "string"
-              },
-              "sender_timestamp_ms": {
-                "optional": true,
-                "type": "int"
-              },
-              "type": {
-                "optional": true,
-                "type": "literal",
-                "value": "voice"
-              }
-            },
-            "children": [],
-            "content": null,
-            "tag": "bot"
-          },
-          "variant": "BotResponseMixin"
-        },
         {
           "entryName": "parseRegularRequest",
           "incoming": true,
@@ -25059,15 +24546,13 @@
         "argShape": {
           "e": true
         },
-        "module": "WASmaxOutPreKeysAddRequest",
+        "local": true,
+        "module": "WASmaxPreKeysAddRPC",
         "node": {
           "appliedMixin": [
             "WASmaxOutPreKeysClientRequestMixin",
             "WASmaxMixins",
-            "WASmaxOutPreKeysPreKeyListMixin?",
-            "WASmaxMixins",
-            "WASmaxOutPreKeysPQPreKeyListMixin?",
-            "WASmaxOutPreKeysSetOpAddMixin"
+            "WASmaxMixins"
           ],
           "attrs": {
             "id": {
@@ -25089,13 +24574,6 @@
           },
           "children": [
             {
-              "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "id"
-            },
-            {
               "attrs": {
                 "mode": {
                   "type": "literal",
@@ -25106,54 +24584,6 @@
               "max": 1,
               "min": 1,
               "tag": "op"
-            },
-            {
-              "attrs": {},
-              "children": [
-                {
-                  "__helper": "REPEATED_CHILD",
-                  "attrs": {},
-                  "children": [
-                    {
-                      "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-                      "attrs": {},
-                      "children": [],
-                      "presence": true,
-                      "tag": "id"
-                    },
-                    {
-                      "attrs": {},
-                      "children": [],
-                      "content": {
-                        "type": "bytes"
-                      },
-                      "max": 1,
-                      "min": 1,
-                      "tag": "signature"
-                    },
-                    {
-                      "appliedMixin": "WASmaxOutPreKeysPQKeyDataMixin",
-                      "attrs": {},
-                      "children": [],
-                      "presence": true,
-                      "tag": "value"
-                    }
-                  ],
-                  "max": 5000,
-                  "min": 0,
-                  "tag": "key"
-                }
-              ],
-              "max": 1,
-              "min": 1,
-              "tag": "pq_list"
-            },
-            {
-              "appliedMixin": "WASmaxOutPreKeysKeyDataMixin",
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "value"
             }
           ],
           "tag": "iq"
@@ -25162,7 +24592,8 @@
       "responses": [
         {
           "entryName": "parseAddResponseRequestError",
-          "module": "WASmaxInPreKeysAddResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysAddRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25223,7 +24654,8 @@
         },
         {
           "entryName": "parseAddResponseServerError",
-          "module": "WASmaxInPreKeysAddResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysAddRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25268,7 +24700,8 @@
         },
         {
           "entryName": "parseAddResponseSuccess",
-          "module": "WASmaxInPreKeysAddResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysAddRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25325,14 +24758,12 @@
       "opName": "Delete",
       "request": {
         "argShape": {
-          "t": true
+          "e": true
         },
-        "module": "WASmaxOutPreKeysDeleteRequest",
+        "local": true,
+        "module": "WASmaxPreKeysDeleteRPC",
         "node": {
-          "appliedMixin": [
-            "WASmaxOutPreKeysClientRequestMixin",
-            "WASmaxOutPreKeysSetOpDeleteMixin"
-          ],
+          "appliedMixin": "WASmaxOutPreKeysClientRequestMixin",
           "attrs": {
             "id": {
               "generated": true,
@@ -25389,7 +24820,8 @@
       "responses": [
         {
           "entryName": "parseDeleteResponseRequestError",
-          "module": "WASmaxInPreKeysDeleteResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysDeleteRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25450,7 +24882,8 @@
         },
         {
           "entryName": "parseDeleteResponseServerError",
-          "module": "WASmaxInPreKeysDeleteResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysDeleteRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25495,7 +24928,8 @@
         },
         {
           "entryName": "parseDeleteResponseSuccess",
-          "module": "WASmaxInPreKeysDeleteResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysDeleteRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25525,7 +24959,8 @@
       "opName": "FetchDigest",
       "request": {
         "argShape": {},
-        "module": "WASmaxOutPreKeysFetchDigestRequest",
+        "local": true,
+        "module": "WASmaxPreKeysFetchDigestRPC",
         "node": {
           "appliedMixin": "WASmaxOutPreKeysClientRequestMixin",
           "attrs": {
@@ -25560,7 +24995,8 @@
       "responses": [
         {
           "entryName": "parseFetchDigestResponseRequestError",
-          "module": "WASmaxInPreKeysFetchDigestResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchDigestRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25574,47 +25010,7 @@
                 "value": "error"
               }
             },
-            "children": [
-              {
-                "__variants": [
-                  "IQErrorNotAcceptable",
-                  "IQErrorItemNotFound",
-                  "IQErrorFallbackClient"
-                ],
-                "attrs": {
-                  "code": {
-                    "optional": true,
-                    "type": "int"
-                  },
-                  "text": {
-                    "optional": true,
-                    "type": "literal",
-                    "value": "not-acceptable"
-                  }
-                },
-                "children": [
-                  {
-                    "attrs": {
-                      "name": {
-                        "type": "string"
-                      },
-                      "reason": {
-                        "type": "string"
-                      }
-                    },
-                    "children": [],
-                    "content": null,
-                    "max": 1,
-                    "min": 0,
-                    "tag": "field"
-                  }
-                ],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "error"
-              }
-            ],
+            "children": [],
             "content": null,
             "tag": "iq"
           },
@@ -25622,7 +25018,8 @@
         },
         {
           "entryName": "parseFetchDigestResponseServerError",
-          "module": "WASmaxInPreKeysFetchDigestResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchDigestRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25667,7 +25064,8 @@
         },
         {
           "entryName": "parseFetchDigestResponseSuccess",
-          "module": "WASmaxInPreKeysFetchDigestResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysFetchDigestRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25683,174 +25081,13 @@
             },
             "children": [
               {
-                "__variants": [
-                  "KeysHashLegacyOnly",
-                  "KeysHashPQSupport"
-                ],
                 "attrs": {
                   "identity_type": {
                     "optional": true,
                     "type": "string"
                   }
                 },
-                "children": [
-                  {
-                    "attrs": {},
-                    "children": [],
-                    "content": {
-                      "max": 20,
-                      "min": 20,
-                      "type": "bytes"
-                    },
-                    "max": 1,
-                    "min": 1,
-                    "tag": "hash"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [],
-                    "content": {
-                      "max": 32,
-                      "min": 32,
-                      "type": "bytes"
-                    },
-                    "max": 1,
-                    "min": 1,
-                    "tag": "identity"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 3,
-                          "min": 3,
-                          "type": "bytes"
-                        },
-                        "max": 20000,
-                        "min": 0,
-                        "tag": "id"
-                      }
-                    ],
-                    "content": null,
-                    "max": 1,
-                    "min": 1,
-                    "tag": "list"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 3,
-                          "min": 3,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "id"
-                      }
-                    ],
-                    "content": null,
-                    "max": 1,
-                    "min": 1,
-                    "tag": "pq_last_resort_key"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 3,
-                          "min": 3,
-                          "type": "bytes"
-                        },
-                        "max": 5000,
-                        "min": 0,
-                        "tag": "id"
-                      }
-                    ],
-                    "content": null,
-                    "max": 1,
-                    "min": 1,
-                    "tag": "pq_list"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [],
-                    "content": {
-                      "max": 4,
-                      "min": 4,
-                      "type": "bytes"
-                    },
-                    "max": 1,
-                    "min": 1,
-                    "tag": "registration"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 3,
-                          "min": 3,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "id"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 64,
-                          "min": 64,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "signature"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 32,
-                          "min": 32,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "value"
-                      }
-                    ],
-                    "content": null,
-                    "max": 1,
-                    "min": 1,
-                    "tag": "skey"
-                  },
-                  {
-                    "attrs": {},
-                    "children": [],
-                    "content": {
-                      "max": 1,
-                      "min": 1,
-                      "type": "bytes"
-                    },
-                    "max": 1,
-                    "min": 1,
-                    "tag": "type"
-                  }
-                ],
+                "children": [],
                 "content": null,
                 "max": 1,
                 "min": 1,
@@ -25872,9 +25109,10 @@
       "opName": "FetchKeyBundles",
       "request": {
         "argShape": {
-          "t": true
+          "e": true
         },
-        "module": "WASmaxOutPreKeysFetchKeyBundlesRequest",
+        "local": true,
+        "module": "WASmaxPreKeysFetchKeyBundlesRPC",
         "node": {
           "appliedMixin": "WASmaxOutPreKeysClientRequestMixin",
           "attrs": {
@@ -25899,7 +25137,7 @@
             {
               "attrs": {
                 "context_jid": {
-                  "arg": "a",
+                  "arg": "r",
                   "optional": true,
                   "type": "jid"
                 },
@@ -25940,7 +25178,8 @@
       "responses": [
         {
           "entryName": "parseFetchKeyBundlesResponseRequestError",
-          "module": "WASmaxInPreKeysFetchKeyBundlesResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchKeyBundlesRPC",
           "node": {
             "attrs": {
               "from": {
@@ -25986,7 +25225,8 @@
         },
         {
           "entryName": "parseFetchKeyBundlesResponseServerError",
-          "module": "WASmaxInPreKeysFetchKeyBundlesResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchKeyBundlesRPC",
           "node": {
             "attrs": {
               "from": {
@@ -26031,7 +25271,8 @@
         },
         {
           "entryName": "parseFetchKeyBundlesResponseSuccess",
-          "module": "WASmaxInPreKeysFetchKeyBundlesResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysFetchKeyBundlesRPC",
           "node": {
             "attrs": {
               "from": {
@@ -26050,314 +25291,12 @@
                 "attrs": {},
                 "children": [
                   {
-                    "__variants": [
-                      "UserSuccess",
-                      "UserError",
-                      "UserErrorFallback"
-                    ],
                     "attrs": {
-                      "is_cloud_api": {
-                        "optional": true,
-                        "type": "literal",
-                        "value": "true"
-                      },
                       "jid": {
                         "type": "jid"
-                      },
-                      "t": {
-                        "optional": true,
-                        "type": "int"
                       }
                     },
-                    "children": [
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "device-identity"
-                      },
-                      {
-                        "attrs": {
-                          "code": {
-                            "type": "int"
-                          },
-                          "text": {
-                            "enumValues": [
-                              "INCORRECT_NONCE",
-                              "TOO_MANY_ATTEMPTS",
-                              "already-exists",
-                              "bad-request",
-                              "conflict",
-                              "feature-not-implemented",
-                              "forbidden",
-                              "gone",
-                              "internal-server-error",
-                              "item-not-found",
-                              "not-acceptable",
-                              "rate-overlimit",
-                              "service-unavailable"
-                            ],
-                            "type": "enum"
-                          }
-                        },
-                        "children": [],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "error"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 32,
-                          "min": 32,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "identity"
-                      },
-                      {
-                        "attrs": {
-                          "version": {
-                            "max": 100,
-                            "min": 1,
-                            "type": "int"
-                          }
-                        },
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "type": "bytes"
-                                },
-                                "max": 2,
-                                "min": 1,
-                                "tag": "cert"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "certs"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 64,
-                              "min": 64,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "signature"
-                          }
-                        ],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "identity_auth"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 3,
-                              "min": 3,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "id"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 32,
-                              "min": 32,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "value"
-                          }
-                        ],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "key"
-                      },
-                      {
-                        "attrs": {
-                          "account_type": {
-                            "enumRef": "o(\"WASmaxInPreKeysEnums\").ENUM_HYBRIDE2EE_NONE2EE",
-                            "enumValues": [
-                              "hybrid_e2ee",
-                              "non_e2ee"
-                            ],
-                            "type": "enum"
-                          }
-                        },
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 64,
-                              "min": 64,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "signature"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 32,
-                              "min": 1,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "value"
-                          }
-                        ],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "non_e2ee_attestation"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 3,
-                              "min": 3,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "id"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 64,
-                              "min": 64,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "signature"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 1568,
-                              "min": 1568,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "value"
-                          }
-                        ],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "pqkey"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 4,
-                          "min": 4,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "registration"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 3,
-                              "min": 3,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "id"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 64,
-                              "min": 64,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "signature"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 32,
-                              "min": 32,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "value"
-                          }
-                        ],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "skey"
-                      },
-                      {
-                        "attrs": {},
-                        "children": [],
-                        "content": {
-                          "max": 1,
-                          "min": 1,
-                          "type": "bytes"
-                        },
-                        "max": 1,
-                        "min": 1,
-                        "tag": "type"
-                      }
-                    ],
+                    "children": [],
                     "content": null,
                     "max": 100000,
                     "min": 0,
@@ -26399,7 +25338,8 @@
         "argShape": {
           "e": true
         },
-        "module": "WASmaxOutPreKeysFetchMissingPreKeysRequest",
+        "local": true,
+        "module": "WASmaxPreKeysFetchMissingPreKeysRPC",
         "node": {
           "appliedMixin": "WASmaxOutPreKeysClientRequestMixin",
           "attrs": {
@@ -26439,7 +25379,7 @@
                   "__helper": "REPEATED_CHILD",
                   "attrs": {
                     "jid": {
-                      "arg": "r",
+                      "arg": "n",
                       "type": "jid"
                     },
                     "reason": {
@@ -26491,7 +25431,8 @@
       "responses": [
         {
           "entryName": "parseFetchMissingPreKeysResponseRequestError",
-          "module": "WASmaxInPreKeysFetchMissingPreKeysResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchMissingPreKeysRPC",
           "node": {
             "attrs": {
               "from": {
@@ -26537,7 +25478,8 @@
         },
         {
           "entryName": "parseFetchMissingPreKeysResponseServerError",
-          "module": "WASmaxInPreKeysFetchMissingPreKeysResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysFetchMissingPreKeysRPC",
           "node": {
             "attrs": {
               "from": {
@@ -26582,7 +25524,8 @@
         },
         {
           "entryName": "parseFetchMissingPreKeysResponseSuccess",
-          "module": "WASmaxInPreKeysFetchMissingPreKeysResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysFetchMissingPreKeysRPC",
           "node": {
             "attrs": {
               "from": {
@@ -26601,365 +25544,12 @@
                 "attrs": {},
                 "children": [
                   {
-                    "__variants": [
-                      "UserSuccess",
-                      "UserError",
-                      "UserErrorFallback"
-                    ],
                     "attrs": {
                       "jid": {
                         "type": "jid"
                       }
                     },
-                    "children": [
-                      {
-                        "__variants": [
-                          "DeviceSuccess",
-                          "DeviceError"
-                        ],
-                        "attrs": {
-                          "id": {
-                            "max": 99,
-                            "min": 0,
-                            "type": "int"
-                          },
-                          "is_cloud_api": {
-                            "optional": true,
-                            "type": "literal",
-                            "value": "true"
-                          },
-                          "t": {
-                            "optional": true,
-                            "type": "int"
-                          }
-                        },
-                        "children": [
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "device-identity"
-                          },
-                          {
-                            "attrs": {
-                              "code": {
-                                "max": 599,
-                                "min": 500,
-                                "type": "int"
-                              },
-                              "text": {
-                                "enumValues": [
-                                  "INCORRECT_NONCE",
-                                  "TOO_MANY_ATTEMPTS",
-                                  "already-exists",
-                                  "bad-request",
-                                  "conflict",
-                                  "feature-not-implemented",
-                                  "forbidden",
-                                  "gone",
-                                  "internal-server-error",
-                                  "item-not-found",
-                                  "not-acceptable",
-                                  "rate-overlimit",
-                                  "service-unavailable"
-                                ],
-                                "type": "enum"
-                              }
-                            },
-                            "children": [],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "error"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 32,
-                              "min": 32,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "identity"
-                          },
-                          {
-                            "attrs": {
-                              "version": {
-                                "max": 100,
-                                "min": 1,
-                                "type": "int"
-                              }
-                            },
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [
-                                  {
-                                    "attrs": {},
-                                    "children": [],
-                                    "content": {
-                                      "type": "bytes"
-                                    },
-                                    "max": 2,
-                                    "min": 1,
-                                    "tag": "cert"
-                                  }
-                                ],
-                                "content": null,
-                                "max": 1,
-                                "min": 1,
-                                "tag": "certs"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 64,
-                                  "min": 64,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "signature"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "identity_auth"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 3,
-                                  "min": 3,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "id"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 32,
-                                  "min": 32,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "value"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "key"
-                          },
-                          {
-                            "attrs": {
-                              "account_type": {
-                                "enumRef": "o(\"WASmaxInPreKeysEnums\").ENUM_HYBRIDE2EE_NONE2EE",
-                                "enumValues": [
-                                  "hybrid_e2ee",
-                                  "non_e2ee"
-                                ],
-                                "type": "enum"
-                              }
-                            },
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 64,
-                                  "min": 64,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "signature"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 32,
-                                  "min": 1,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "value"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "non_e2ee_attestation"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 3,
-                                  "min": 3,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "id"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 64,
-                                  "min": 64,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "signature"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 1568,
-                                  "min": 1568,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "value"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "pqkey"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 4,
-                              "min": 4,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "registration"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 3,
-                                  "min": 3,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "id"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 64,
-                                  "min": 64,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "signature"
-                              },
-                              {
-                                "attrs": {},
-                                "children": [],
-                                "content": {
-                                  "max": 32,
-                                  "min": 32,
-                                  "type": "bytes"
-                                },
-                                "max": 1,
-                                "min": 1,
-                                "tag": "value"
-                              }
-                            ],
-                            "content": null,
-                            "max": 1,
-                            "min": 1,
-                            "tag": "skey"
-                          },
-                          {
-                            "attrs": {},
-                            "children": [],
-                            "content": {
-                              "max": 1,
-                              "min": 1,
-                              "type": "bytes"
-                            },
-                            "max": 1,
-                            "min": 1,
-                            "tag": "type"
-                          }
-                        ],
-                        "content": null,
-                        "max": 100,
-                        "min": 1,
-                        "tag": "device"
-                      },
-                      {
-                        "attrs": {
-                          "code": {
-                            "type": "int"
-                          },
-                          "text": {
-                            "enumValues": [
-                              "INCORRECT_NONCE",
-                              "TOO_MANY_ATTEMPTS",
-                              "already-exists",
-                              "bad-request",
-                              "conflict",
-                              "feature-not-implemented",
-                              "forbidden",
-                              "gone",
-                              "internal-server-error",
-                              "item-not-found",
-                              "not-acceptable",
-                              "rate-overlimit",
-                              "service-unavailable"
-                            ],
-                            "type": "enum"
-                          }
-                        },
-                        "children": [],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "error"
-                      }
-                    ],
+                    "children": [],
                     "content": null,
                     "max": 100000,
                     "min": 0,
@@ -27002,7 +25592,8 @@
           "argShape": {
             "e": true
           },
-          "module": "WASmaxOutPreKeysNotificationContactIDChangedResponseAck",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationContactIDChangedRPC",
           "node": {
             "appliedMixin": "WASmaxOutPreKeysNotificationClientAckMixin",
             "attrs": {
@@ -27035,26 +25626,15 @@
         {
           "entryName": "parseNotificationContactIDChangedRequest",
           "incoming": true,
-          "module": "WASmaxInPreKeysNotificationContactIDChangedRequest",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationContactIDChangedRPC",
           "node": {
-            "__variants": [
-              "LIDAttr",
-              "DisplayName"
-            ],
             "attrs": {
-              "display_name": {
-                "optional": true,
-                "type": "string"
-              },
               "from": {
                 "type": "deviceJid"
               },
               "id": {
                 "type": "stanzaId"
-              },
-              "lid": {
-                "optional": true,
-                "type": "deviceJid"
               },
               "offline": {
                 "optional": true,
@@ -27070,29 +25650,7 @@
                 "value": "encrypt"
               }
             },
-            "children": [
-              {
-                "attrs": {},
-                "children": [
-                  {
-                    "attrs": {
-                      "jid": {
-                        "type": "groupJid"
-                      }
-                    },
-                    "children": [],
-                    "content": null,
-                    "max": 10000,
-                    "min": 1,
-                    "tag": "group"
-                  }
-                ],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "groups"
-              }
-            ],
+            "children": [],
             "content": null,
             "tag": "notification"
           },
@@ -27111,7 +25669,8 @@
           "argShape": {
             "e": true
           },
-          "module": "WASmaxOutPreKeysNotificationDigestResponseAck",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationDigestRPC",
           "node": {
             "appliedMixin": "WASmaxOutPreKeysNotificationClientAckMixin",
             "attrs": {
@@ -27144,7 +25703,8 @@
         {
           "entryName": "parseNotificationDigestRequest",
           "incoming": true,
-          "module": "WASmaxInPreKeysNotificationDigestRequest",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationDigestRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27187,7 +25747,8 @@
           "argShape": {
             "e": true
           },
-          "module": "WASmaxOutPreKeysNotificationLowCountResponseAck",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationLowCountRPC",
           "node": {
             "appliedMixin": "WASmaxOutPreKeysNotificationClientAckMixin",
             "attrs": {
@@ -27220,13 +25781,9 @@
         {
           "entryName": "parseNotificationLowCountRequest",
           "incoming": true,
-          "module": "WASmaxInPreKeysNotificationLowCountRequest",
+          "local": true,
+          "module": "WASmaxPreKeysNotificationLowCountRPC",
           "node": {
-            "__variants": [
-              "LowCountBoth",
-              "LowCountLegacyOnly",
-              "LowCountPQOnly"
-            ],
             "attrs": {
               "from": {
                 "type": "literal",
@@ -27249,34 +25806,7 @@
                 "value": "encrypt"
               }
             },
-            "children": [
-              {
-                "attrs": {
-                  "value": {
-                    "optional": true,
-                    "type": "int"
-                  }
-                },
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "count"
-              },
-              {
-                "attrs": {
-                  "value": {
-                    "optional": true,
-                    "type": "int"
-                  }
-                },
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "pq_count"
-              }
-            ],
+            "children": [],
             "content": null,
             "tag": "notification"
           },
@@ -27294,12 +25824,12 @@
         "argShape": {
           "e": true
         },
-        "module": "WASmaxOutPreKeysRotateSignedRequest",
+        "local": true,
+        "module": "WASmaxPreKeysRotateSignedRPC",
         "node": {
           "appliedMixin": [
             "WASmaxOutPreKeysClientRequestMixin",
-            "WASmaxMixins",
-            "WASmaxOutPreKeysSetOpRotateMixin?"
+            "WASmaxMixins"
           ],
           "attrs": {
             "id": {
@@ -27320,18 +25850,6 @@
             }
           },
           "children": [
-            {
-              "attrs": {
-                "mode": {
-                  "type": "literal",
-                  "value": "rotate"
-                }
-              },
-              "children": [],
-              "max": 1,
-              "min": 1,
-              "tag": "op"
-            },
             {
               "appliedMixin": [
                 "WASmaxOutPreKeysSignedPreKeyMixin",
@@ -27441,7 +25959,8 @@
       "responses": [
         {
           "entryName": "parseRotateSignedResponseRequestError",
-          "module": "WASmaxInPreKeysRotateSignedResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysRotateSignedRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27502,7 +26021,8 @@
         },
         {
           "entryName": "parseRotateSignedResponseServerError",
-          "module": "WASmaxInPreKeysRotateSignedResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysRotateSignedRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27547,7 +26067,8 @@
         },
         {
           "entryName": "parseRotateSignedResponseSuccess",
-          "module": "WASmaxInPreKeysRotateSignedResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysRotateSignedRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27569,7 +26090,8 @@
         },
         {
           "entryName": "parseRotateSignedResponseValidationError",
-          "module": "WASmaxInPreKeysRotateSignedResponseValidationError",
+          "local": true,
+          "module": "WASmaxPreKeysRotateSignedRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27647,13 +26169,12 @@
         "argShape": {
           "e": true
         },
-        "module": "WASmaxOutPreKeysSetRequest",
+        "local": true,
+        "module": "WASmaxPreKeysSetRPC",
         "node": {
           "appliedMixin": [
             "WASmaxOutPreKeysClientRequestMixin",
-            "WASmaxMixins",
-            "WASmaxOutPreKeysSetOpDefaultMixin?",
-            "WASmaxOutPreKeysIdentityKeyOrPQKeyBundleMixinGroup"
+            "WASmaxMixins"
           ],
           "attrs": {
             "id": {
@@ -27673,217 +26194,15 @@
               "value": "encrypt"
             }
           },
-          "children": [
-            {
-              "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "id"
-            },
-            {
-              "appliedMixin": "WASmaxOutPreKeysKeyDataMixin",
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "identity"
-            },
-            {
-              "attrs": {
-                "account_type": {
-                  "arg": "n",
-                  "type": "string"
-                }
-              },
-              "children": [
-                {
-                  "attrs": {},
-                  "children": [],
-                  "content": {
-                    "type": "bytes"
-                  },
-                  "max": 1,
-                  "min": 1,
-                  "tag": "signature"
-                },
-                {
-                  "attrs": {},
-                  "children": [],
-                  "presence": true,
-                  "tag": "value"
-                }
-              ],
-              "max": 1,
-              "min": 1,
-              "tag": "non_e2ee_attestation"
-            },
-            {
-              "attrs": {},
-              "children": [],
-              "content": {
-                "type": "bytes"
-              },
-              "max": 1,
-              "min": 1,
-              "tag": "padding"
-            },
-            {
-              "appliedMixin": "WASmaxOutPreKeysPQPreKeyContentsMixin",
-              "attrs": {},
-              "children": [
-                {
-                  "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-                  "attrs": {},
-                  "children": [],
-                  "presence": true,
-                  "tag": "id"
-                },
-                {
-                  "attrs": {},
-                  "children": [],
-                  "content": {
-                    "type": "bytes"
-                  },
-                  "max": 1,
-                  "min": 1,
-                  "tag": "signature"
-                },
-                {
-                  "appliedMixin": "WASmaxOutPreKeysPQKeyDataMixin",
-                  "attrs": {},
-                  "children": [],
-                  "presence": true,
-                  "tag": "value"
-                }
-              ],
-              "max": 1,
-              "min": 1,
-              "tag": "pq_last_resort_key"
-            },
-            {
-              "attrs": {},
-              "children": [
-                {
-                  "__helper": "REPEATED_CHILD",
-                  "attrs": {},
-                  "children": [
-                    {
-                      "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-                      "attrs": {},
-                      "children": [],
-                      "presence": true,
-                      "tag": "id"
-                    },
-                    {
-                      "attrs": {},
-                      "children": [],
-                      "content": {
-                        "type": "bytes"
-                      },
-                      "max": 1,
-                      "min": 1,
-                      "tag": "signature"
-                    },
-                    {
-                      "appliedMixin": "WASmaxOutPreKeysPQKeyDataMixin",
-                      "attrs": {},
-                      "children": [],
-                      "presence": true,
-                      "tag": "value"
-                    }
-                  ],
-                  "max": 5000,
-                  "min": 0,
-                  "tag": "key"
-                }
-              ],
-              "max": 1,
-              "min": 1,
-              "tag": "pq_list"
-            },
-            {
-              "attrs": {},
-              "children": [],
-              "content": {
-                "type": "bytes"
-              },
-              "max": 1,
-              "min": 1,
-              "tag": "registration"
-            },
-            {
-              "attrs": {},
-              "children": [],
-              "content": {
-                "type": "bytes"
-              },
-              "max": 1,
-              "min": 1,
-              "tag": "signature"
-            },
-            {
-              "attrs": {},
-              "children": [
-                {
-                  "appliedMixin": "WASmaxOutPreKeysKeyIDMixin",
-                  "attrs": {},
-                  "children": [],
-                  "presence": true,
-                  "tag": "id"
-                },
-                {
-                  "attrs": {},
-                  "children": [],
-                  "content": {
-                    "type": "bytes"
-                  },
-                  "max": 1,
-                  "min": 1,
-                  "tag": "signature"
-                },
-                {
-                  "appliedMixin": "WASmaxOutPreKeysKeyDataMixin",
-                  "attrs": {},
-                  "children": [],
-                  "presence": true,
-                  "tag": "value"
-                }
-              ],
-              "max": 1,
-              "min": 1,
-              "tag": "skey"
-            },
-            {
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "type"
-            },
-            {
-              "appliedMixin": "WASmaxOutPreKeysPQKeyDataMixin",
-              "attrs": {},
-              "children": [],
-              "presence": true,
-              "tag": "value"
-            },
-            {
-              "attrs": {},
-              "children": [],
-              "content": {
-                "type": "bytes"
-              },
-              "max": 1,
-              "min": 1,
-              "tag": "verified_name"
-            }
-          ],
+          "children": [],
           "tag": "iq"
         }
       },
       "responses": [
         {
           "entryName": "parseSetResponsePreKeySuccessVnameFailure",
-          "module": "WASmaxInPreKeysSetResponsePreKeySuccessVnameFailure",
+          "local": true,
+          "module": "WASmaxPreKeysSetRPC",
           "node": {
             "attrs": {
               "from": {
@@ -27924,46 +26243,14 @@
                 },
                 "children": [
                   {
-                    "__variants": [
-                      "VnameFailureNotAcceptable",
-                      "VnameFailureBadRequest",
-                      "VnameFailureInternalServerError",
-                      "VnameFailureFallback"
-                    ],
                     "attrs": {
                       "code": {
                         "max": 599,
                         "min": 400,
                         "type": "int"
-                      },
-                      "text": {
-                        "optional": true,
-                        "type": "literal",
-                        "value": "not-acceptable"
                       }
                     },
-                    "children": [
-                      {
-                        "attrs": {
-                          "length": {
-                            "optional": true,
-                            "type": "int"
-                          },
-                          "max": {
-                            "optional": true,
-                            "type": "int"
-                          },
-                          "reason": {
-                            "type": "string"
-                          }
-                        },
-                        "children": [],
-                        "content": null,
-                        "max": 1,
-                        "min": 1,
-                        "tag": "violation"
-                      }
-                    ],
+                    "children": [],
                     "content": null,
                     "max": 1,
                     "min": 1,
@@ -27983,7 +26270,8 @@
         },
         {
           "entryName": "parseSetResponseRequestError",
-          "module": "WASmaxInPreKeysSetResponseRequestError",
+          "local": true,
+          "module": "WASmaxPreKeysSetRPC",
           "node": {
             "attrs": {
               "from": {
@@ -28044,7 +26332,8 @@
         },
         {
           "entryName": "parseSetResponseServerError",
-          "module": "WASmaxInPreKeysSetResponseServerError",
+          "local": true,
+          "module": "WASmaxPreKeysSetRPC",
           "node": {
             "attrs": {
               "from": {
@@ -28089,7 +26378,8 @@
         },
         {
           "entryName": "parseSetResponseSuccess",
-          "module": "WASmaxInPreKeysSetResponseSuccess",
+          "local": true,
+          "module": "WASmaxPreKeysSetRPC",
           "node": {
             "attrs": {
               "from": {
@@ -39294,10 +37584,16 @@
             "type": "int"
           },
           "type": {
+            "arg": "u",
             "direction": "both",
             "enumValues": [
-              "text",
-              "native_flow"
+              "event",
+              "media",
+              "medianotify",
+              "pay",
+              "poll",
+              "reaction",
+              "text"
             ],
             "type": "enum"
           },
@@ -40363,7 +38659,7 @@
                 ],
                 "content": null,
                 "max": 1,
-                "min": 0,
+                "min": 1,
                 "tag": "devices"
               },
               {
@@ -40407,24 +38703,6 @@
                 "max": 1,
                 "min": 1,
                 "tag": "notice"
-              },
-              {
-                "attrs": {},
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 0,
-                "presence": true,
-                "tag": "picture"
-              },
-              {
-                "attrs": {},
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 0,
-                "presence": true,
-                "tag": "privacy"
               },
               {
                 "attrs": {
@@ -40553,56 +38831,6 @@
                 "children": [
                   {
                     "attrs": {
-                      "enabled": {
-                        "type": "bool"
-                      },
-                      "limit": {
-                        "optional": true,
-                        "type": "int"
-                      },
-                      "name": {
-                        "enumValues": [
-                          "ADS_CREDIT",
-                          "BUSINESS_BROADCAST",
-                          "BUSINESS_SEARCH",
-                          "CHAT_ASSIGNMENT",
-                          "CUSTOM_APP_ICON",
-                          "CUSTOM_APP_THEME",
-                          "CUSTOM_RINGTONES",
-                          "CUSTOM_URL",
-                          "ENHANCED_LISTS",
-                          "IMAGE_GEN",
-                          "IMAGINE_IMAGE",
-                          "IMAGINE_VIDEO",
-                          "MD_EXTENSION",
-                          "NEW_CHATS_LIMIT",
-                          "NEXT_GEN_WA_BENEFIT",
-                          "PIN_MORE_CHATS",
-                          "PREMIUM_MESSAGE_STICKERS",
-                          "PROTECTED_BUSINESS_ACCOUNT",
-                          "THINK_HARD",
-                          "VERIFIED_CHANNEL"
-                        ],
-                        "type": "enum"
-                      }
-                    },
-                    "children": [],
-                    "content": null,
-                    "max": null,
-                    "min": 0,
-                    "tag": "feature_flag"
-                  }
-                ],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "feature_flags"
-              },
-              {
-                "attrs": {},
-                "children": [
-                  {
-                    "attrs": {
                       "id": {
                         "type": "string"
                       }
@@ -40711,56 +38939,6 @@
                 "max": 1,
                 "min": 1,
                 "tag": "remove"
-              },
-              {
-                "attrs": {},
-                "children": [
-                  {
-                    "attrs": {
-                      "id": {
-                        "type": "string"
-                      },
-                      "source": {
-                        "enumValues": [
-                          "AURA",
-                          "BLUE",
-                          "META_NOVA",
-                          "PREMIUM"
-                        ],
-                        "optional": true,
-                        "type": "enum"
-                      },
-                      "status": {
-                        "type": "string"
-                      },
-                      "subscription_creation_time": {
-                        "optional": true,
-                        "type": "int"
-                      },
-                      "subscription_end_time": {
-                        "optional": true,
-                        "type": "int"
-                      },
-                      "subscription_start_time": {
-                        "optional": true,
-                        "type": "int"
-                      },
-                      "subscription_tier": {
-                        "optional": true,
-                        "type": "int"
-                      }
-                    },
-                    "children": [],
-                    "content": null,
-                    "max": null,
-                    "min": 0,
-                    "tag": "subscription"
-                  }
-                ],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "tag": "subscriptions"
               },
               {
                 "attrs": {
@@ -41247,43 +39425,25 @@
             },
             "children": [
               {
-                "attrs": {
-                  "value": {
-                    "optional": true,
-                    "type": "int"
-                  }
-                },
+                "attrs": {},
                 "children": [],
                 "content": null,
                 "max": 1,
-                "min": 1,
+                "min": 0,
+                "presence": true,
                 "tag": "count"
               },
               {
-                "attrs": {
-                  "value": {
-                    "optional": true,
-                    "type": "int"
-                  }
-                },
+                "attrs": {},
                 "children": [],
                 "content": null,
                 "max": 1,
-                "min": 1,
+                "min": 0,
+                "presence": true,
                 "tag": "pq_count"
               }
             ],
             "content": null,
-            "graftedFromRPCs": [
-              {
-                "child": "count",
-                "module": "WASmaxPreKeysNotificationLowCountRPC"
-              },
-              {
-                "child": "pq_count",
-                "module": "WASmaxPreKeysNotificationLowCountRPC"
-              }
-            ],
             "tag": "notification"
           },
           "parserName": "lowKeyParser"
@@ -44461,5 +42621,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1056554060"
+  "waVersion": "2.3000.1056776232"
 }

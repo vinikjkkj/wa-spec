@@ -154,6 +154,41 @@
       "variables": [],
       "variablesShape": {}
     },
+    "AdAccountDpaEligibleProductCatalogListStoreSource": {
+      "docId": "29431700313120324",
+      "operationKind": "query",
+      "originalName": "AdAccountDpaEligibleProductCatalogListStoreSourceQuery",
+      "response": {
+        "ad_account": {
+          "dpa_eligible_product_catalogs": [
+            {
+              "id": "string"
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "filters",
+        "include_product_count_issues",
+        "is_additional_cms_fields_enabled",
+        "is_optimisation_enabled",
+        "legacy_account_id",
+        "limit",
+        "skip_unused_catalog_fields",
+        "skip_user_tasks"
+      ],
+      "variablesShape": {
+        "filters": {},
+        "include_product_count_issues": "boolean",
+        "is_additional_cms_fields_enabled": "boolean",
+        "is_optimisation_enabled": "boolean",
+        "legacy_account_id": "string",
+        "limit": "number",
+        "skip_unused_catalog_fields": "boolean",
+        "skip_user_tasks": "boolean"
+      }
+    },
     "AdAccountReviewBaseCard": {
       "docId": "27435010199439786",
       "operationKind": "query",
@@ -288,6 +323,173 @@
         "input": {}
       }
     },
+    "AdsAccountHasCapabilityQueryPlugin_": {
+      "docId": "9943304682401366",
+      "operationKind": "query",
+      "originalName": "AdsAccountHasCapabilityQueryPlugin_Query",
+      "response": {
+        "ad_account": {
+          "has_capability": "boolean",
+          "id": "string"
+        }
+      },
+      "variables": [
+        "accountID",
+        "capability"
+      ],
+      "variablesShape": {
+        "accountID": "string",
+        "capability": "unknown"
+      }
+    },
+    "AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus": {
+      "docId": "29084879577868473",
+      "operationKind": "mutation",
+      "originalName": "AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusMutation",
+      "response": {
+        "set_aplus_cfeature_sticky_status_ads_ad_account_settings": {
+          "ads_ad_account_settings": {
+            "feature_sticky_entries": [
+              {
+                "feature_name": "string",
+                "status": "string",
+                "timestamp": "string"
+              }
+            ],
+            "id": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "AdsAdAccountSettingsStoreSetL1AESourceStickyStatus": {
+      "docId": "28191055560552476",
+      "operationKind": "mutation",
+      "originalName": "AdsAdAccountSettingsStoreSetL1AESourceStickyStatusMutation",
+      "response": {
+        "set_l1_ae_source_sticky_status_ads_ad_account_settings": {
+          "ads_ad_account_settings": {
+            "id": "string",
+            "l1ae_source_sticky_entries": [
+              {
+                "container": "unknown",
+                "source": "string",
+                "status": "string",
+                "timestamp": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "AdsAdAccountSettingsStoreSetMultiMediaStickyStatus": {
+      "docId": "28849732088050420",
+      "operationKind": "mutation",
+      "originalName": "AdsAdAccountSettingsStoreSetMultiMediaStickyStatusMutation",
+      "response": {
+        "set_multi_media_sticky_status_ads_ad_account_settings": {
+          "ads_ad_account_settings": {
+            "id": "string",
+            "multi_media_sticky_entries": [
+              {
+                "feature": "unknown",
+                "status": "string",
+                "timestamp": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus": {
+      "docId": "38096061813371664",
+      "operationKind": "mutation",
+      "originalName": "AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusMutation",
+      "response": {
+        "set_video_optimization_sticky_status_ads_ad_account_settings": {
+          "ads_ad_account_settings": {
+            "id": "string",
+            "video_optimization_sticky_entries": [
+              {
+                "optimization": "unknown",
+                "status": "string",
+                "timestamp": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "AdsAdAccountSettingsStoreSourceServer": {
+      "docId": "28816475441338387",
+      "operationKind": "query",
+      "originalName": "AdsAdAccountSettingsStoreSourceServerQuery",
+      "response": {
+        "ads_ad_account_settings_from_ad_account": {
+          "feature_sticky_entries": [
+            {
+              "feature_name": "string",
+              "status": "string",
+              "timestamp": "string"
+            }
+          ],
+          "id": "string",
+          "is_genai_adoption_survey_exhausted": "boolean",
+          "is_video_gen_survey_exhausted": "boolean",
+          "l1ae_source_sticky_entries": [
+            {
+              "container": "unknown",
+              "source": "string",
+              "status": "string",
+              "timestamp": "string"
+            }
+          ],
+          "multi_media_sticky_entries": [
+            {
+              "feature": "unknown",
+              "status": "string",
+              "timestamp": "string"
+            }
+          ],
+          "video_optimization_sticky_entries": [
+            {
+              "optimization": "unknown",
+              "status": "string",
+              "timestamp": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "ad_account_id"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string"
+      }
+    },
     "AdsAutoSuggestedAdgroupNameSearchSource": {
       "docId": "27057323580534101",
       "operationKind": "query",
@@ -386,7 +588,7 @@
           "can_manage_agency_fee": "boolean",
           "can_see_agency_fee": "boolean",
           "id": "string",
-          "tax_country": "unknown"
+          "tax_country": "string"
         }
       },
       "variables": [
@@ -410,7 +612,7 @@
           "can_manage_agency_fee": "boolean",
           "can_see_agency_fee": "boolean",
           "id": "string",
-          "tax_country": "unknown"
+          "tax_country": "string"
         }
       },
       "variables": [
@@ -444,6 +646,148 @@
         "contextKey": "unknown"
       }
     },
+    "AdsBusinessConstraintsAdAccountDataStoreLoader": {
+      "docId": "27131253609812397",
+      "operationKind": "query",
+      "originalName": "AdsBusinessConstraintsAdAccountDataStoreLoaderQuery",
+      "response": {
+        "ad_account": {
+          "advertiser_profile_editable_attributes": [
+            {
+              "__typename": "string",
+              "id": "string",
+              "value": {
+                "__typename": "string",
+                "as_ad_target_geo_locations": {},
+                "as_integer": "number",
+                "as_multi_string": "unknown"
+              }
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "adAccountID"
+      ],
+      "variablesShape": {
+        "adAccountID": "string"
+      }
+    },
+    "AdsBusinessInstagramAccountStoreSourceServer": {
+      "docId": "27305628145698149",
+      "operationKind": "query",
+      "originalName": "AdsBusinessInstagramAccountStoreSourceServerQuery",
+      "response": {
+        "ad_account": {
+          "id": "string",
+          "instagram_accounts": [
+            {
+              "eimu_id": "string",
+              "has_create_ads_access": "boolean",
+              "has_profile_pic": "boolean",
+              "id": "string",
+              "instagram_account_type": "enum:BUSINESS",
+              "instagram_backed_threads_user": {
+                "threads_user_id": "string",
+                "threads_user_profile_pic": "unknown"
+              },
+              "instagram_connected_threads_user": {
+                "threads_user_id": "string",
+                "threads_user_profile_pic": "unknown"
+              },
+              "is_authorized_for_political": "boolean",
+              "is_connected_to_ad_account": "boolean",
+              "is_ctd_leads_targeting_eligible": "boolean",
+              "is_ctd_purchase_targeting_eligible": "boolean",
+              "is_private": "boolean",
+              "is_professional_account": "boolean",
+              "is_published": "boolean",
+              "is_shopless_ig_account": "boolean",
+              "is_shopping_onsite_checkout_enabled": "boolean",
+              "legacy_instagram_user_id": "string",
+              "profile_picture_url": "string",
+              "shopping_review_status": "string",
+              "username": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "business_id",
+        "legacy_account_id",
+        "skip_ibta"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "legacy_account_id": "string",
+        "skip_ibta": "boolean"
+      }
+    },
+    "AdsBusinessWhatsAppBusinessAccountProviderPluginBSP": {
+      "docId": "26672012252433699",
+      "operationKind": "query",
+      "originalName": "AdsBusinessWhatsAppBusinessAccountProviderPluginBSPQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "bsp_partner_business": {
+              "id": "string",
+              "name": "string",
+              "profile_picture_url": "string"
+            },
+            "id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "wabaIds"
+      ],
+      "variablesShape": {
+        "wabaIds": [
+          "string"
+        ]
+      }
+    },
+    "AdsConnectedInstagramAccountsWithIABPStoreSourceServer": {
+      "docId": "29471517139158782",
+      "operationKind": "query",
+      "originalName": "AdsConnectedInstagramAccountsWithIABPStoreSourceServerQuery",
+      "response": {
+        "ad_account": {
+          "connected_instagram_accounts_with_iabp": [
+            {
+              "iabp_id": "string",
+              "ig_user": {
+                "eimu_id": "string",
+                "has_create_ads_access": "boolean",
+                "has_profile_pic": "boolean",
+                "id": "string",
+                "is_authorized_for_political": "boolean",
+                "is_private": "boolean",
+                "is_professional_account": "boolean",
+                "is_published": "boolean",
+                "legacy_instagram_user_id": "string",
+                "profile_picture_url": "string",
+                "username": "string"
+              }
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "business_id",
+        "legacy_account_id",
+        "limit"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "legacy_account_id": "string",
+        "limit": "number"
+      }
+    },
     "AdsCreativeInsightsVideoPlayer": {
       "docId": "24893784150293787",
       "operationKind": "query",
@@ -472,6 +816,33 @@
       ],
       "variablesShape": {
         "video_id": "string"
+      }
+    },
+    "AdsDaisyChainWhatsAppFromInstagramStoreSourceServer": {
+      "docId": "28213633418323547",
+      "operationKind": "query",
+      "originalName": "AdsDaisyChainWhatsAppFromInstagramStoreSourceServerQuery",
+      "response": {
+        "page": {
+          "ctwa_business_account_daisy_chain_from_ig": {
+            "id": "string",
+            "phone_number_status": {
+              "country_code": "string",
+              "formatted_phone_number": "string",
+              "id": "string",
+              "national_phone_number": "string"
+            }
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "passCountryCodeGK",
+        "selectedPageID"
+      ],
+      "variablesShape": {
+        "passCountryCodeGK": "boolean",
+        "selectedPageID": "string"
       }
     },
     "AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName": {
@@ -694,6 +1065,16 @@
         "thumbnailSize": "number"
       }
     },
+    "AdsFetaStatusContext": {
+      "docId": "25849331331360391",
+      "operationKind": "query",
+      "originalName": "AdsFetaStatusContextQuery",
+      "response": {
+        "xfb_is_feta_account_eligible_for_flow": "boolean"
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "AdsGuidanceMarketingMessagesInline": {
       "docId": "26540558355608646",
       "operationKind": "query",
@@ -708,7 +1089,7 @@
                     {
                       "inline_style_ranges": [
                         {
-                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                           "length": "number",
                           "offset": "number"
                         }
@@ -739,7 +1120,7 @@
                     "title": {
                       "inline_style_ranges": [
                         {
-                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                           "length": "number",
                           "offset": "number"
                         }
@@ -756,7 +1137,7 @@
                         {
                           "inline_style_ranges": [
                             {
-                              "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                              "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                               "length": "number",
                               "offset": "number"
                             }
@@ -783,7 +1164,7 @@
                       {
                         "inline_style_ranges": [
                           {
-                            "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                            "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                             "length": "number",
                             "offset": "number"
                           }
@@ -806,7 +1187,7 @@
                       {
                         "inline_style_ranges": [
                           {
-                            "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                            "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                             "length": "number",
                             "offset": "number"
                           }
@@ -1066,6 +1447,158 @@
         "input": "string"
       }
     },
+    "AdsInstagramUsernameDataManager": {
+      "docId": "37542322162050238",
+      "operationKind": "query",
+      "originalName": "AdsInstagramUsernameDataManagerQuery",
+      "response": {
+        "fetch__InstagramUserV2": {
+          "date_joined": "unknown",
+          "eimu_id": "string",
+          "full_name": "string",
+          "has_create_ads_access": "boolean",
+          "has_profile_pic": "boolean",
+          "id": "string",
+          "instagram_account_type": "enum:BUSINESS",
+          "instagram_backed_threads_user": {
+            "threads_user_id": "string",
+            "threads_user_profile_pic": "unknown"
+          },
+          "instagram_connected_threads_user": {
+            "threads_user_id": "string",
+            "threads_user_profile_pic": "unknown"
+          },
+          "instagram_user_id": "string",
+          "is_authorized_for_political": "boolean",
+          "is_private": "boolean",
+          "is_professional_account": "boolean",
+          "is_published": "boolean",
+          "is_shopless_ig_account": "boolean",
+          "is_shopping_onsite_checkout_enabled": "boolean",
+          "legacy_instagram_user_id": "string",
+          "profile_picture": {
+            "uri": "string"
+          },
+          "profile_picture_url": "string",
+          "shopping_review_status": "string",
+          "username": "string"
+        }
+      },
+      "variables": [
+        "id",
+        "skip_ibta",
+        "webp_profile_pic"
+      ],
+      "variablesShape": {
+        "id": "string",
+        "skip_ibta": "boolean",
+        "webp_profile_pic": "boolean"
+      }
+    },
+    "AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServer": {
+      "docId": "29598835066467335",
+      "operationKind": "query",
+      "originalName": "AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServerQuery",
+      "response": {
+        "xfb_ads_ui_root": {
+          "campaign_groups_dynamic_tier_1_query_context": {
+            "campaign_group_ids": [
+              "string"
+            ],
+            "campaign_groups": {
+              "nodes": [
+                {
+                  "__typename": "string",
+                  "id": "string",
+                  "node_id": "string"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
+    "AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServer": {
+      "docId": "36119454464367659",
+      "operationKind": "query",
+      "originalName": "AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServerQuery",
+      "response": {
+        "xfb_ads_ui_root": {
+          "campaign_groups_dynamic_tier_1_query_context": {
+            "campaign_group_ids": [
+              "string"
+            ],
+            "campaign_groups": {
+              "nodes": [
+                {
+                  "__typename": "string",
+                  "id": "string",
+                  "node_id": "string"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
+    "AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecs": {
+      "docId": "28227735600236147",
+      "operationKind": "query",
+      "originalName": "AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecsQuery",
+      "response": {
+        "xfb_ads_ui_root": {
+          "adgroups_live_data_query_context": {
+            "adgroups": {
+              "nodes": [
+                {
+                  "__typename": "string",
+                  "id": "string",
+                  "node_id": "string"
+                }
+              ]
+            },
+            "adgroups_ids": [
+              "string"
+            ]
+          }
+        }
+      },
+      "variables": [
+        "thumbnail_size"
+      ],
+      "variablesShape": {
+        "thumbnail_size": "number"
+      }
+    },
+    "AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecs": {
+      "docId": "24808282948853403",
+      "operationKind": "query",
+      "originalName": "AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecsQuery",
+      "response": {
+        "xfb_ads_ui_root": {
+          "adgroups_live_data_query_context": {
+            "adgroups": {
+              "nodes": [
+                {
+                  "__typename": "string",
+                  "id": "string",
+                  "node_id": "string"
+                }
+              ]
+            },
+            "adgroups_ids": [
+              "string"
+            ]
+          }
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "AdsManagerLiveDataCampaign": {
       "docId": "29311533488466587",
       "operationKind": "query",
@@ -1089,6 +1622,50 @@
         "skip_data_transform": "boolean"
       }
     },
+    "AdsManagerLiveDataCampaignGroupThrowOnFieldError": {
+      "docId": "28996934043331707",
+      "operationKind": "query",
+      "originalName": "AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServer": {
+      "docId": "30000948822841322",
+      "operationKind": "query",
+      "originalName": "AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServerQuery",
+      "response": {
+        "xfb_ads_ui_root": {
+          "campaign_groups_live_data_query_context": {
+            "campaign_group_ids": [
+              "string"
+            ],
+            "campaign_groups": {
+              "nodes": [
+                {
+                  "id": "string"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs": {
       "docId": "28996831813322323",
       "operationKind": "query",
@@ -1111,6 +1688,323 @@
       },
       "variables": [],
       "variablesShape": {}
+    },
+    "AdsMediaLibraryTagSearchMedia": {
+      "docId": "29297149463243784",
+      "operationKind": "query",
+      "originalName": "AdsMediaLibraryTagSearchMediaQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "ad_account": {
+            "id": "string",
+            "media_library_media_with_tags": [
+              {
+                "media_key": "string"
+              }
+            ]
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "mediaType",
+        "tags"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "mediaType": "string",
+        "tags": "unknown"
+      }
+    },
+    "AdsMediaLibraryTagSearchSuggestions": {
+      "docId": "29336508866009693",
+      "operationKind": "query",
+      "originalName": "AdsMediaLibraryTagSearchSuggestionsQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "ad_account": {
+            "id": "string",
+            "media_library_tag_suggestions": "unknown"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "text"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "text": "string"
+      }
+    },
+    "AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommon": {
+      "docId": "25871776265822104",
+      "operationKind": "query",
+      "originalName": "AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommonQuery",
+      "response": {
+        "page": {
+          "ctx_dynamic_zo_budget_recommendation": "unknown",
+          "id": "string"
+        }
+      },
+      "variables": [
+        "adAccountId",
+        "inputParams",
+        "pageId",
+        "skipQuery"
+      ],
+      "variablesShape": {
+        "adAccountId": "string",
+        "inputParams": "unknown",
+        "pageId": "string",
+        "skipQuery": "unknown"
+      }
+    },
+    "AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1Server": {
+      "docId": "39988879410759278",
+      "operationKind": "query",
+      "originalName": "AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtAdgroupDynamicStoreSourceTier1Server": {
+      "docId": "29196917396631735",
+      "operationKind": "query",
+      "originalName": "AdsMgmtAdgroupDynamicStoreSourceTier1ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtAdgroupDynamicStoreSourceTier2Server": {
+      "docId": "36643638431916595",
+      "operationKind": "query",
+      "originalName": "AdsMgmtAdgroupDynamicStoreSourceTier2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtAdgroupDynamicStoreSourceTier3V2Server": {
+      "docId": "25292893057043594",
+      "operationKind": "query",
+      "originalName": "AdsMgmtAdgroupDynamicStoreSourceTier3V2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtAdgroupDynamicStoreSourceTier4Server": {
+      "docId": "26343877291867827",
+      "operationKind": "query",
+      "originalName": "AdsMgmtAdgroupDynamicStoreSourceTier4ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server": {
+      "docId": "29281279914845560",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignDynamicStoreSourceTier2Server": {
+      "docId": "27921476860786696",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignDynamicStoreSourceTier2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignDynamicStoreSourceTier3Server": {
+      "docId": "28774217518903982",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignDynamicStoreSourceTier3ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2Server": {
+      "docId": "40085238314424722",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server": {
+      "docId": "40072048265743831",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "AdsMgmtCampaignGroupDynamicStoreSourceTier2Server": {
+      "docId": "26771418132559713",
+      "operationKind": "query",
+      "originalName": "AdsMgmtCampaignGroupDynamicStoreSourceTier2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
     },
     "AdsPETypeAheadAutoSuggestedLabelFilterSearchSource": {
       "docId": "24630536786587887",
@@ -1216,6 +2110,153 @@
         "ad_id": "string"
       }
     },
+    "AdsPageInstagramAccountStoreSourceServer": {
+      "docId": "26393503750284892",
+      "operationKind": "query",
+      "originalName": "AdsPageInstagramAccountStoreSourceServerQuery",
+      "response": {
+        "pages": [
+          {
+            "id": "string",
+            "instagram_accounts": {
+              "nodes": [
+                {
+                  "date_joined": "unknown",
+                  "eimu_id": "string",
+                  "has_profile_pic": "boolean",
+                  "id": "string",
+                  "instagram_account_type": "string",
+                  "instagram_backed_threads_user": {
+                    "threads_user_id": "string",
+                    "threads_user_profile_pic": "unknown"
+                  },
+                  "instagram_connected_threads_user": {
+                    "threads_user_id": "string",
+                    "threads_user_profile_pic": "unknown"
+                  },
+                  "instagram_user_id": "string",
+                  "is_authorized_for_political": "boolean",
+                  "is_ctd_leads_targeting_eligible": "boolean",
+                  "is_ctd_purchase_targeting_eligible": "boolean",
+                  "is_messaging_light_switch_enabled": "boolean",
+                  "is_private": "boolean",
+                  "is_professional_account": "boolean",
+                  "is_published": "boolean",
+                  "is_shopless_ig_account": "boolean",
+                  "is_shopping_onsite_checkout_enabled": "boolean",
+                  "legacy_instagram_user_id": "string",
+                  "mini_shop_storefront": {
+                    "commerce_merchant_settings": {
+                      "display_name": "string",
+                      "id": "string",
+                      "name": "string",
+                      "offsite_iab_checkout_enabled_countries": "unknown",
+                      "onsite_checkout_enabled_countries": "unknown",
+                      "onsite_checkout_enabled_for_shops_ads_supported_countries": "unknown",
+                      "shop_ads_capabilities": "unknown",
+                      "shop_catalog": {
+                        "id": "string",
+                        "name": "string"
+                      }
+                    },
+                    "id": "string",
+                    "ig_user": {
+                      "id": "string",
+                      "legacy_instagram_user_id": "string",
+                      "profile_pic": "unknown",
+                      "profile_picture_url": "string",
+                      "username": "string"
+                    },
+                    "page": {
+                      "id": "string",
+                      "name": "string",
+                      "profile_picture": {
+                        "height": "number",
+                        "is_silhouette": "boolean",
+                        "uri": "string",
+                        "width": "number"
+                      }
+                    },
+                    "shop_status": "string",
+                    "storefront_workspace": {
+                      "id": "string"
+                    },
+                    "title": "string"
+                  },
+                  "profile_picture_url": "string",
+                  "shopping_review_status": "string",
+                  "username": "string"
+                }
+              ]
+            },
+            "page_backed_instagram_accounts": {
+              "nodes": [
+                {
+                  "date_joined": "unknown",
+                  "eimu_id": "string",
+                  "has_profile_pic": "boolean",
+                  "id": "string",
+                  "instagram_account_type": "string",
+                  "instagram_user_id": "string",
+                  "is_authorized_for_political": "boolean",
+                  "is_ctd_leads_targeting_eligible": "boolean",
+                  "is_ctd_purchase_targeting_eligible": "boolean",
+                  "is_messaging_light_switch_enabled": "boolean",
+                  "is_private": "boolean",
+                  "is_professional_account": "boolean",
+                  "is_published": "boolean",
+                  "is_shopless_ig_account": "boolean",
+                  "is_shopping_onsite_checkout_enabled": "boolean",
+                  "legacy_instagram_user_id": "string",
+                  "profile_picture_url": "string",
+                  "shopping_review_status": "string",
+                  "username": "string"
+                }
+              ]
+            },
+            "page_backed_threads_accounts": {
+              "threads_user_id": "string",
+              "threads_user_profile_pic": "unknown"
+            }
+          }
+        ]
+      },
+      "variables": [
+        "ids",
+        "skip_ibta",
+        "skip_pbta"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ],
+        "skip_ibta": "boolean",
+        "skip_pbta": "boolean"
+      }
+    },
+    "AdsPageStoreSourceServer": {
+      "docId": "29517861747837751",
+      "operationKind": "query",
+      "originalName": "AdsPageStoreSourceServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ad_account_id",
+        "ids"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string",
+        "ids": [
+          "string"
+        ]
+      }
+    },
     "AdsPlayableHeatmapPerfSumWidget": {
       "docId": "24913527001677640",
       "operationKind": "query",
@@ -1252,6 +2293,55 @@
         "adID": "string"
       }
     },
+    "AdsProfileVisitSABRCreationUtils": {
+      "docId": "24323774810639690",
+      "operationKind": "query",
+      "originalName": "AdsProfileVisitSABRCreationUtilsQuery",
+      "response": {
+        "ads_manager_profile_visit_sabr_default": {
+          "daily_budget_usd": "unknown"
+        }
+      },
+      "variables": [
+        "accountID"
+      ],
+      "variablesShape": {
+        "accountID": "string"
+      }
+    },
+    "AdsPromotablePageListStoreSourceServer": {
+      "docId": "26138679029145319",
+      "operationKind": "query",
+      "originalName": "AdsPromotablePageListStoreSourceServerQuery",
+      "response": {
+        "user": {
+          "facebook_pages": {
+            "nodes": [
+              {
+                "id": "string"
+              }
+            ],
+            "page_info": {
+              "end_cursor": "string",
+              "has_next_page": "boolean"
+            }
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "after",
+        "filter",
+        "limit",
+        "userId"
+      ],
+      "variablesShape": {
+        "after": "string",
+        "filter": "unknown",
+        "limit": "number",
+        "userId": "string"
+      }
+    },
     "AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange": {
       "docId": "38186213267659452",
       "operationKind": "mutation",
@@ -1278,6 +2368,54 @@
       "variablesShape": {
         "customOrdering": "unknown",
         "reportContextID": "unknown"
+      }
+    },
+    "AdsReelsTrendingAdsUtilsPublisherTopics": {
+      "docId": "25607094672252210",
+      "operationKind": "query",
+      "originalName": "AdsReelsTrendingAdsUtilsPublisherTopicsQuery",
+      "response": {
+        "xfb_rta_program_membership": {
+          "publisher_topics": {
+            "topics": [
+              {
+                "topic_key": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "ad_account_id"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string"
+      }
+    },
+    "AdsReelsTrendingAdsUtilsTentpoleTopics": {
+      "docId": "27863657399976303",
+      "operationKind": "query",
+      "originalName": "AdsReelsTrendingAdsUtilsTentpoleTopicsQuery",
+      "response": {
+        "xfb_rta_program_membership": {
+          "tentpole_topics": {
+            "topics": [
+              {
+                "end_date": "string",
+                "program_id": "string",
+                "start_date": "string",
+                "status": "string",
+                "topic_key": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "ad_account_id"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string"
       }
     },
     "AdsSBGEngagementProgramsChannelsProviderPlugin": {
@@ -1397,8 +2535,75 @@
         "shouldUseV1API": "boolean"
       }
     },
+    "AdsSmartDefaultStoreSourceServer": {
+      "docId": "29462856136671043",
+      "operationKind": "query",
+      "originalName": "AdsSmartDefaultStoreSourceServerQuery",
+      "response": {
+        "xfb_andromeda_XAdsSmartDefaultControllerUpdated": {
+          "ad_account_id": "string",
+          "attribution_model_default": "unknown",
+          "conversions": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ],
+          "engagement": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ],
+          "last_used_buying_type": "string",
+          "last_used_objective": "unknown",
+          "lead_gen": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ],
+          "leads": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ],
+          "sales": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ],
+          "traffic": [
+            {
+              "conversion_location": "string",
+              "default_commerce_product_set_id": "string",
+              "default_page_id": "string",
+              "source": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "ad_account_id"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string"
+      }
+    },
     "AdsSplitTestCommonReportingPaneContainerAllStudies": {
-      "docId": "30348518941404597",
+      "docId": "28609723318706887",
       "operationKind": "query",
       "originalName": "AdsSplitTestCommonReportingPaneContainerAllStudiesQuery",
       "response": {
@@ -1412,12 +2617,14 @@
                 "id": "string",
                 "version_control_config": {
                   "audience": {
-                    "advantage_audience_enabled": "boolean"
+                    "advantage_audience_enabled": "boolean",
+                    "targeting": "unknown"
                   },
                   "change_applied": "boolean",
                   "delivery_percent_split": "unknown",
                   "placements": {
-                    "advantage_placements_enabled": "boolean"
+                    "advantage_placements_enabled": "boolean",
+                    "targeting": "unknown"
                   }
                 }
               },
@@ -1434,6 +2641,9 @@
                       "nodes": [
                         {
                           "__typename": "string",
+                          "api_spec": {
+                            "spec": "unknown"
+                          },
                           "id": "string",
                           "name": "string",
                           "saved_audience": {
@@ -1487,7 +2697,9 @@
                   "timezone_id": "string"
                 }
               },
-              "ad_object_level": "unknown",
+              "ad_object_level": [
+                "string"
+              ],
               "bar_chart_cell_metrics": {
                 "cell_metrics": [
                   {
@@ -1651,7 +2863,7 @@
                 "overview_text_with_entities": {
                   "inline_style_ranges": [
                     {
-                      "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                      "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                       "length": "number",
                       "offset": "number"
                     }
@@ -2084,6 +3296,45 @@
         "secondaryPageID": "string"
       }
     },
+    "AdsUEditorCTXBusinessHourDaypartingUtils": {
+      "docId": "39093816550263405",
+      "operationKind": "query",
+      "originalName": "AdsUEditorCTXBusinessHourDaypartingUtilsQuery",
+      "response": {
+        "page": {
+          "ads_hours": {
+            "fri_1_close": "unknown",
+            "fri_1_open": "unknown",
+            "fri_2_close": "unknown",
+            "mon_1_close": "unknown",
+            "mon_1_open": "unknown",
+            "mon_2_close": "unknown",
+            "sat_1_close": "unknown",
+            "sat_1_open": "unknown",
+            "sat_2_close": "unknown",
+            "sun_1_close": "unknown",
+            "sun_1_open": "unknown",
+            "sun_2_close": "unknown",
+            "thu_1_close": "unknown",
+            "thu_1_open": "unknown",
+            "thu_2_close": "unknown",
+            "tue_1_close": "unknown",
+            "tue_1_open": "unknown",
+            "tue_2_close": "unknown",
+            "wed_1_close": "unknown",
+            "wed_1_open": "unknown",
+            "wed_2_close": "unknown"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "page_id"
+      ],
+      "variablesShape": {
+        "page_id": "string"
+      }
+    },
     "AdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProduct": {
       "docId": "9617002188424656",
       "operationKind": "query",
@@ -2304,7 +3555,7 @@
                     {
                       "inline_style_ranges": [
                         {
-                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                           "length": "number",
                           "offset": "number"
                         }
@@ -2335,7 +3586,7 @@
                     "title": {
                       "inline_style_ranges": [
                         {
-                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                           "length": "number",
                           "offset": "number"
                         }
@@ -2352,7 +3603,7 @@
                         {
                           "inline_style_ranges": [
                             {
-                              "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                              "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                               "length": "number",
                               "offset": "number"
                             }
@@ -2379,7 +3630,7 @@
                       {
                         "inline_style_ranges": [
                           {
-                            "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                            "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                             "length": "number",
                             "offset": "number"
                           }
@@ -2402,7 +3653,7 @@
                       {
                         "inline_style_ranges": [
                           {
-                            "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                            "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                             "length": "number",
                             "offset": "number"
                           }
@@ -2479,6 +3730,65 @@
         ],
         "shouldFetchCIBContent": "unknown",
         "shouldFetchURCContent": "boolean"
+      }
+    },
+    "AdvertiserProfileMessageMarketingDataStoreLoader": {
+      "docId": "27853595397675666",
+      "operationKind": "query",
+      "originalName": "AdvertiserProfileMessageMarketingDataStoreLoaderQuery",
+      "response": {
+        "ad_account": {
+          "id": "string",
+          "marketing_messages_account_settings": {
+            "dfca_automatic_upload_consent_status": "string",
+            "has_created_whatsapp_liquidity_campaign": "boolean",
+            "id": "string",
+            "messenger_activation_status": "string",
+            "messenger_subscriber_pool": {
+              "dfca_automatic_upload_consent_status": "string",
+              "id": "string",
+              "is_custom_audience_populating": "boolean",
+              "name": "string",
+              "subscriber_pool_audience_size": {
+                "upper_bound": "number"
+              }
+            },
+            "whatsapp_activation_status": "string",
+            "whatsapp_phone_number_current_status": {
+              "id": "string",
+              "status": "string"
+            },
+            "whatsapp_subscriber_pool": {
+              "id": "string",
+              "is_agency_subscriber_upload_enabled": "boolean",
+              "name": "string",
+              "owning_business": {
+                "id": "string"
+              },
+              "viewer_permissions": {
+                "can_update_automations": "boolean",
+                "can_upload_to_pool": "boolean"
+              }
+            }
+          },
+          "mm_advertiser_profile_editable_attributes": [
+            {
+              "__typename": "string",
+              "id": "string",
+              "value": {
+                "__typename": "string",
+                "as_boolean": "boolean",
+                "as_string": "string"
+              }
+            }
+          ]
+        }
+      },
+      "variables": [
+        "adAccountID"
+      ],
+      "variablesShape": {
+        "adAccountID": "string"
       }
     },
     "AiAgentAutoReplyControl": {
@@ -3291,7 +4601,7 @@
       "variablesShape": {}
     },
     "BizQueryOrder": {
-      "docId": "26593811266898374",
+      "docId": "40795156080097952",
       "operationKind": "query",
       "originalName": "WAWebBizQueryOrderJobQuery",
       "response": {
@@ -3408,6 +4718,77 @@
             "sensitive_string_value": "string"
           }
         }
+      }
+    },
+    "CTMCatalogProductDataStoreServer": {
+      "docId": "38610681898578098",
+      "operationKind": "query",
+      "originalName": "CTMCatalogProductDataStoreServerQuery",
+      "response": {
+        "page": {
+          "id": "string",
+          "smc_product_catalog": {
+            "ad_catalog_id": "string",
+            "autogen_catalog_consent_status": "string",
+            "autogen_catalog_default_opt_in_status": "string",
+            "catalog_info": {
+              "autogen_use_case": "unknown",
+              "business_id": "string",
+              "catalog_id": "string",
+              "catalog_name": "string",
+              "original_creation_source": "string",
+              "product_set": {
+                "id": "string",
+                "name": "string"
+              },
+              "product_set_id": "string"
+            },
+            "ctwa_guidance_dismissal_count": "number",
+            "ctwa_last_guidance_dismissed_time": "string",
+            "expanded_ctwa_autogen_catalog_consent_status": "string",
+            "expanded_ctwa_autogen_catalog_default_opt_in_status": "string",
+            "expanded_ctwa_catalog_info": {
+              "autogen_use_case": "unknown",
+              "business_id": "string",
+              "catalog_id": "string",
+              "catalog_name": "string",
+              "original_creation_source": "string",
+              "product_set": {
+                "id": "string",
+                "name": "string"
+              },
+              "product_set_id": "string"
+            },
+            "expanded_ctwa_guidance_dismissal_count": "number",
+            "expanded_ctwa_is_auto_gen_catalog_eligible": "boolean",
+            "expanded_ctwa_is_x2p_catalog_selector_eligible": "boolean",
+            "expanded_ctwa_last_guidance_dismissed_time": "string",
+            "is_auto_gen_catalog_eligible": "boolean",
+            "is_eligible": "boolean",
+            "is_x2p_catalog_selector_eligible": "boolean",
+            "is_x2p_catalog_selector_eligible_aa_test": "boolean",
+            "products": [
+              {
+                "availability": "string",
+                "da_display_preview_url": "string",
+                "image_url": "string",
+                "integrity_approved": "unknown",
+                "inventory": "unknown",
+                "price": "string",
+                "product_id": "string",
+                "product_name": "string",
+                "retailer_id": "string",
+                "sale_price": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "page_id"
+      ],
+      "variablesShape": {
+        "page_id": "string"
       }
     },
     "CTXChatBuilderDialogContainerUtils": {
@@ -3624,6 +5005,96 @@
         "id": "string"
       }
     },
+    "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref": {
+      "docId": "28505811669096782",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "ad_account_client_edges": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignGroupIDs",
+        "campaignIDs",
+        "id"
+      ],
+      "variablesShape": {
+        "campaignGroupIDs": [
+          "string"
+        ],
+        "campaignIDs": [
+          "string"
+        ],
+        "id": "string"
+      }
+    },
+    "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref": {
+      "docId": "39717159851261551",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "ad_account_client_edges": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignGroupIDs",
+        "campaignIDs",
+        "id"
+      ],
+      "variablesShape": {
+        "campaignGroupIDs": [
+          "string"
+        ],
+        "campaignIDs": [
+          "string"
+        ],
+        "id": "string"
+      }
+    },
+    "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref": {
+      "docId": "29076153288704018",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "ad_account_client_edges": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignGroupIDs",
+        "campaignIDs",
+        "id"
+      ],
+      "variablesShape": {
+        "campaignGroupIDs": [
+          "string"
+        ],
+        "campaignIDs": [
+          "string"
+        ],
+        "id": "string"
+      }
+    },
     "ClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_ref": {
       "docId": "27955073937502370",
       "operationKind": "query",
@@ -3642,6 +5113,37 @@
         "id"
       ],
       "variablesShape": {
+        "id": "string"
+      }
+    },
+    "ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref": {
+      "docId": "29711838198422859",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "account_id": "string",
+            "ad_account_client_edges": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignGroupIDs",
+        "campaignIDs",
+        "id"
+      ],
+      "variablesShape": {
+        "campaignGroupIDs": [
+          "string"
+        ],
+        "campaignIDs": [
+          "string"
+        ],
         "id": "string"
       }
     },
@@ -4432,6 +5934,173 @@
         "input": "string"
       }
     },
+    "CustomerManagerCustomerProfileCustomFieldDelete": {
+      "docId": "28674799558889818",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldDeleteMutation",
+      "response": {
+        "xfb_wa_delete_customer_profile_custom_field": {
+          "deleted_id": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFieldEnumOptionAdd": {
+      "docId": "28005247625818095",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionAddMutation",
+      "response": {
+        "xfb_wa_add_customer_profile_custom_field_enum_option": {
+          "wa_customer_profile_custom_field": {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "label": "string",
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFieldEnumOptionRemove": {
+      "docId": "39747304711581722",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveMutation",
+      "response": {
+        "xfb_wa_remove_customer_profile_custom_field_enum_option": {
+          "wa_customer_profile_custom_field": {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "enum_option_key": "string",
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFieldEnumOptionRename": {
+      "docId": "29012268771717348",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionRenameMutation",
+      "response": {
+        "xfb_wa_rename_customer_profile_custom_field_enum_option": {
+          "wa_customer_profile_custom_field": {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "enum_option_key": "string",
+          "new_label": "string",
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFieldUpdate": {
+      "docId": "28729901733379634",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldUpdateMutation",
+      "response": {
+        "xfb_wa_update_customer_profile_custom_field": {
+          "wa_customer_profile_custom_field": {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "name": "string",
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFields": {
+      "docId": "40768059849451341",
+      "operationKind": "query",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldsQuery",
+      "response": {
+        "xfb_wa_customer_profile_custom_fields": [
+          {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "name": "string"
+          }
+        ]
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "CustomerManagerStartTrial": {
       "docId": "28905083339086977",
       "operationKind": "mutation",
@@ -5022,6 +6691,40 @@
         "includeAttachmentData": "boolean",
         "restore_payload_strings": "unknown",
         "restore_type": "enum:INITIAL_RESTORE|RANGE_QUERY_RESTORE"
+      }
+    },
+    "EBMinosFetchContactKeys": {
+      "docId": "26531892553066563",
+      "operationKind": "query",
+      "originalName": "EBMinosFetchContactKeysQuery",
+      "response": {
+        "xfb_minos_fetch_mailbox_public_keys": {
+          "__typename": "string",
+          "code": "string",
+          "contact_id_to_minos_params": [
+            {
+              "contact_id": "string",
+              "mailbox_public_keys": {
+                "auth_pk_b64": "unknown",
+                "enc_pk_b64": "unknown",
+                "epoch_anon_id_b64": "unknown",
+                "epoch_head_b64": "unknown",
+                "epoch_head_ctime": "unknown",
+                "fbid": "unknown",
+                "prev_epoch_head_b64": "unknown",
+                "self_signature_b64": "unknown",
+                "sign_pk_b64": "unknown"
+              }
+            }
+          ],
+          "message": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
       }
     },
     "EditBizProfile": {
@@ -6222,6 +7925,36 @@
         }
       }
     },
+    "FetchIntelligentComponentsDataRelay": {
+      "docId": "23913431554915374",
+      "operationKind": "query",
+      "originalName": "FetchIntelligentComponentsDataRelayQuery",
+      "response": {
+        "xfb_andromeda_XAdsInProductGuidanceAsyncController": {
+          "json": "unknown"
+        }
+      },
+      "variables": [
+        "context",
+        "enable_for_test_users",
+        "enable_stages",
+        "inject_tip",
+        "messages_ids",
+        "pathname",
+        "placement"
+      ],
+      "variablesShape": {
+        "context": "string",
+        "enable_for_test_users": "boolean",
+        "enable_stages": "boolean",
+        "inject_tip": "unknown",
+        "messages_ids": [
+          "string"
+        ],
+        "pathname": "unknown",
+        "placement": "unknown"
+      }
+    },
     "FetchLabyrinthEpochChain": {
       "docId": "28763143453350226",
       "operationKind": "query",
@@ -6588,6 +8321,35 @@
         "newsletter_id"
       ],
       "variablesShape": {
+        "newsletter_id": "string"
+      }
+    },
+    "FetchNewsletterAdminProfiles": {
+      "docId": "29890172817338492",
+      "operationKind": "query",
+      "originalName": "WAWebMexFetchNewsletterAdminProfilesJobQuery",
+      "response": {
+        "xwa2_newsletter_admin_profiles": {
+          "admin_profiles": [
+            {
+              "id": "string",
+              "name": "string",
+              "picture": {
+                "direct_path": "string",
+                "id": "string"
+              }
+            }
+          ]
+        }
+      },
+      "variables": [
+        "admin_profile_ids",
+        "newsletter_id"
+      ],
+      "variablesShape": {
+        "admin_profile_ids": [
+          "string"
+        ],
         "newsletter_id": "string"
       }
     },
@@ -8441,6 +10203,76 @@
         ],
         "requested_accounts": "unknown",
         "serfmt": "enum:BASE64"
+      }
+    },
+    "L1LiveThreeTiersReverseInteropStoreSourceTier1V2Server": {
+      "docId": "29081392681522394",
+      "operationKind": "query",
+      "originalName": "L1LiveThreeTiersReverseInteropStoreSourceTier1V2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids",
+        "thumbnail_size"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ],
+        "thumbnail_size": "number"
+      }
+    },
+    "L1LiveThreeTiersReverseInteropStoreSourceTier3Server": {
+      "docId": "26014640568138937",
+      "operationKind": "query",
+      "originalName": "L1LiveThreeTiersReverseInteropStoreSourceTier3ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
+    "L1LiveTrueTieredReverseInteropStoreSourceTier2Server": {
+      "docId": "39289270524054281",
+      "operationKind": "query",
+      "originalName": "L1LiveTrueTieredReverseInteropStoreSourceTier2ServerQuery",
+      "response": {
+        "nodes": [
+          {
+            "__typename": "string",
+            "id": "string",
+            "node_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "fetch_instagram_field",
+        "ids"
+      ],
+      "variablesShape": {
+        "fetch_instagram_field": "boolean",
+        "ids": [
+          "string"
+        ]
       }
     },
     "LeaveNewsletter": {
@@ -11237,7 +13069,7 @@
                                           ],
                                           "inline_style_ranges": [
                                             {
-                                              "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                                              "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                                               "length": "number",
                                               "offset": "number"
                                             }
@@ -11279,7 +13111,7 @@
                                             ],
                                             "inline_style_ranges": [
                                               {
-                                                "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                                                "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                                                 "length": "number",
                                                 "offset": "number"
                                               }
@@ -11598,7 +13430,7 @@
                                       ],
                                       "inline_style_ranges": [
                                         {
-                                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                                           "length": "number",
                                           "offset": "number"
                                         }
@@ -11751,7 +13583,7 @@
                           ],
                           "inline_style_ranges": [
                             {
-                              "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                              "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                               "length": "number",
                               "offset": "number"
                             }
@@ -12080,7 +13912,7 @@
       }
     },
     "MAIBACreativeSuggestionsExperience": {
-      "docId": "29054242070874054",
+      "docId": "39991600717154966",
       "operationKind": "query",
       "originalName": "MAIBACreativeSuggestionsExperienceQuery",
       "response": {
@@ -12092,6 +13924,7 @@
               "concept_id": "string",
               "creative_id": "string",
               "image_url": "string",
+              "is_saved_to_media_library": "boolean",
               "media_type": "string",
               "overlay_elements_json": "unknown",
               "root_creative_id": "string",
@@ -12398,7 +14231,7 @@
       }
     },
     "MAIBAGeoChatThread": {
-      "docId": "30645740078359517",
+      "docId": "30250833107853344",
       "operationKind": "query",
       "originalName": "MAIBAGeoChatThreadQuery",
       "response": {
@@ -15194,7 +17027,7 @@
                           ],
                           "inline_style_ranges": [
                             {
-                              "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                              "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                               "length": "number",
                               "offset": "number"
                             }
@@ -15229,7 +17062,7 @@
                         ],
                         "inline_style_ranges": [
                           {
-                            "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                            "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                             "length": "number",
                             "offset": "number"
                           }
@@ -15260,7 +17093,7 @@
                     "title": {
                       "inline_style_ranges": [
                         {
-                          "inline_style": "enum:BOLD|CODE|ITALIC|LIGHTSTRIKETHROUGH|LINEBREAK|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE",
+                          "inline_style": "enum:BOLD|HEADLINE1|HEADLINE2|HEADLINE3|HORIZONTALRULER|ITALIC|LISTITEM|ORDEREDLIST|QUOTE|SECONDARY_UNDERLINE|STRIKETHROUGH|SUBSCRIPT|SUPERSCRIPT|UNDERLINE|UNORDEREDLIST",
                           "length": "number",
                           "offset": "number"
                         }
@@ -17220,7 +19053,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisAccordionWidget": {
-      "docId": "29638703849049214",
+      "docId": "29105529612473576",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetQuery",
       "response": {
@@ -17252,7 +19085,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP": {
-      "docId": "39901356012843110",
+      "docId": "29316264861349728",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPQuery",
       "response": {
@@ -17280,7 +19113,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisEligibilityGate": {
-      "docId": "29487724124245356",
+      "docId": "29426190103682722",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisEligibilityGateQuery",
       "response": {
@@ -18903,7 +20736,7 @@
                           "budget_recommendation_options": [
                             {
                               "estimated_conv": "unknown",
-                              "estimated_conv_lift": "unknown",
+                              "estimated_conv_lift": "number",
                               "is_recommended": "boolean",
                               "recommended_budget_amount": "number"
                             }
@@ -19057,7 +20890,7 @@
                       ]
                     },
                     "manual_bidding_budget_limited_mfr": {
-                      "additional_budget_percent": "unknown",
+                      "additional_budget_percent": "number",
                       "base_budget_value": "unknown",
                       "base_budget_value_lower_bound": "number",
                       "base_budget_value_upper_bound": "number",
@@ -19131,9 +20964,9 @@
                         "current_lifetime_budget": "unknown",
                         "recommendation_options": [
                           {
-                            "additional_budget_percent": "unknown",
+                            "additional_budget_percent": "number",
                             "estimated_conv": "unknown",
-                            "estimated_conv_lift": "unknown",
+                            "estimated_conv_lift": "number",
                             "is_recommended": "boolean",
                             "spend_future_2d_avg": "number"
                           }
@@ -19159,8 +20992,8 @@
                         {
                           "budget_recommendation_options": [
                             {
-                              "additional_budget_percent": "unknown",
-                              "estimated_conv_lift": "unknown",
+                              "additional_budget_percent": "number",
+                              "estimated_conv_lift": "number",
                               "is_recommended": "boolean"
                             }
                           ],
@@ -19169,8 +21002,8 @@
                           "daily_budget": "string",
                           "fallback_budget_recommendation_options": [
                             {
-                              "additional_budget_percent": "unknown",
-                              "estimated_conv_lift": "unknown",
+                              "additional_budget_percent": "number",
+                              "estimated_conv_lift": "number",
                               "is_recommended": "boolean"
                             }
                           ],
@@ -19179,7 +21012,7 @@
                               {
                                 "additional_budget": "unknown",
                                 "additional_duration_in_days": "number",
-                                "estimated_conv_lift": "unknown",
+                                "estimated_conv_lift": "number",
                                 "recommended_end_date": "string"
                               }
                             ],
@@ -19200,8 +21033,8 @@
                         {
                           "budget_recommendation_options": [
                             {
-                              "additional_budget_percent": "unknown",
-                              "estimated_conv_lift": "unknown",
+                              "additional_budget_percent": "number",
+                              "estimated_conv_lift": "number",
                               "is_recommended": "boolean"
                             }
                           ],
@@ -19222,7 +21055,7 @@
                         {
                           "budget_recommendation_options": [
                             {
-                              "additional_budget_percent": "unknown",
+                              "additional_budget_percent": "number",
                               "estimated_roas_change": "unknown",
                               "estimated_value": "unknown",
                               "is_recommended": "boolean"
@@ -20366,6 +22199,24 @@
         "isIG": "boolean",
         "paymentSummaryEntryPoint": "enum:ig_desktop_boost|maiba",
         "useOutcomeForecastV2": "boolean"
+      }
+    },
+    "MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServer": {
+      "docId": "9961468487242767",
+      "operationKind": "query",
+      "originalName": "MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServerQuery",
+      "response": {
+        "xfb_andromeda_XMessengerAdsExistingPostCTASelectorEligibilityTypedController": {
+          "result": "string"
+        }
+      },
+      "variables": [
+        "current_adgroup_id",
+        "post_id"
+      ],
+      "variablesShape": {
+        "current_adgroup_id": "string",
+        "post_id": "string"
       }
     },
     "MetaPayVaultInitialize": {
@@ -21624,6 +23475,52 @@
         "should_skip": "boolean"
       }
     },
+    "PhoneNumberFetch": {
+      "docId": "29081097114889027",
+      "operationKind": "query",
+      "originalName": "WAWebMexPhoneNumberFetchQuery",
+      "response": {
+        "xwa2_phone_number_fetch": {
+          "lid": "string",
+          "pn_jid": "string",
+          "status": "enum:HIDDEN|SHARED"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "common_group_id": "string",
+          "lid": "string",
+          "tc_token": "string"
+        }
+      }
+    },
+    "PhoneNumberSharingChangeNotification": {
+      "docId": "28765657166450329",
+      "operationKind": "query",
+      "originalName": "WAWebMexPhoneNumberSharingChangeNotificationQuery",
+      "response": {
+        "xwa2_notify_phone_number_sharing_change": {
+          "lid_jid": "string"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
+    "PhoneNumberSharingChangeNotificationSideSub": {
+      "docId": "40190676650575985",
+      "operationKind": "query",
+      "originalName": "WAWebMexPhoneNumberSharingChangeNotificationSideSubQuery",
+      "response": {
+        "xwa2_notify_phone_number_sharing_change_side_sub": {
+          "hash": "string"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "QueryCatalog": {
       "docId": "29516483177936279",
       "operationKind": "query",
@@ -22547,7 +24444,7 @@
       }
     },
     "SYDMAIBAActionHubWidgetRefetch": {
-      "docId": "40585164327741570",
+      "docId": "28716460148032523",
       "operationKind": "query",
       "originalName": "SYDMAIBAActionHubWidgetRefetchQuery",
       "response": {
@@ -22579,12 +24476,27 @@
                 ],
                 "card_actions": {
                   "agent_message": "string",
+                  "buttons": [
+                    {
+                      "action": "enum:EDIT_PANE|OPPORTUNITY_SCORE",
+                      "agent_message": "string",
+                      "label": "string",
+                      "objects": [
+                        {
+                          "level": "enum:AD|AD_SET|CAMPAIGN",
+                          "object_id": "string"
+                        }
+                      ],
+                      "opportunity_score_recommendation_id": "string"
+                    }
+                  ],
                   "objects": [
                     {
                       "level": "enum:AD|AD_SET|CAMPAIGN",
                       "object_id": "string"
                     }
-                  ]
+                  ],
+                  "opportunity_score_recommendation_id": "string"
                 },
                 "description": "string",
                 "entity_level": "enum:ACCOUNT|AD|AD_SET|CAMPAIGN",
@@ -22733,7 +24645,7 @@
       }
     },
     "SharableEventAddInvitations": {
-      "docId": "29278149721778873",
+      "docId": "29676492058651227",
       "operationKind": "mutation",
       "originalName": "WAWebSharableEventAddInvitationsJobMutation",
       "response": {
@@ -22761,7 +24673,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -22780,7 +24692,7 @@
       }
     },
     "SharableEventCreate": {
-      "docId": "29484741347800001",
+      "docId": "29484204027929542",
       "operationKind": "mutation",
       "originalName": "WAWebSharableEventCreateJobMutation",
       "response": {
@@ -22831,7 +24743,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -22868,7 +24780,7 @@
       }
     },
     "SharableEventGet": {
-      "docId": "28647847534844030",
+      "docId": "29363136090034427",
       "operationKind": "query",
       "originalName": "WAWebSharableEventGetJobQuery",
       "response": {
@@ -22921,7 +24833,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23005,7 +24917,7 @@
       }
     },
     "SharableEventJoinViaLink": {
-      "docId": "29149501904676456",
+      "docId": "29516190414667747",
       "operationKind": "mutation",
       "originalName": "WAWebSharableEventJoinViaLinkJobMutation",
       "response": {
@@ -23056,7 +24968,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23093,7 +25005,7 @@
       }
     },
     "SharableEventLinkPreview": {
-      "docId": "29420835400939876",
+      "docId": "40333290082982887",
       "operationKind": "query",
       "originalName": "WAWebSharableEventLinkPreviewJobQuery",
       "response": {
@@ -23146,7 +25058,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23168,7 +25080,7 @@
       }
     },
     "SharableEventList": {
-      "docId": "28535944269435609",
+      "docId": "30010296588553636",
       "operationKind": "query",
       "originalName": "WAWebSharableEventListJobQuery",
       "response": {
@@ -23213,7 +25125,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23260,7 +25172,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23307,7 +25219,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23408,7 +25320,7 @@
       }
     },
     "SharableEventRemoveInvitations": {
-      "docId": "28792445590414542",
+      "docId": "29314053574925399",
       "operationKind": "mutation",
       "originalName": "WAWebSharableEventRemoveInvitationsJobMutation",
       "response": {
@@ -23427,7 +25339,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23493,7 +25405,7 @@
       }
     },
     "SharableEventUpdateRsvp": {
-      "docId": "29299336146421342",
+      "docId": "29227982660226602",
       "operationKind": "mutation",
       "originalName": "WAWebSharableEventUpdateRsvpJobMutation",
       "response": {
@@ -23512,7 +25424,7 @@
                 "guest_name": "string",
                 "invitee_lid": "string",
                 "is_wa_user": "boolean",
-                "last_updated_ts_sec": "number",
+                "last_updated_ts_usec": "unknown",
                 "phone_number": "string",
                 "rsvp_status": "string",
                 "username": "string"
@@ -23528,6 +25440,60 @@
       ],
       "variablesShape": {
         "input": {}
+      }
+    },
+    "SignalsLoadAdAccountSignalSourceContainersStoreSourceServer": {
+      "docId": "32057390420573484",
+      "operationKind": "query",
+      "originalName": "SignalsLoadAdAccountSignalSourceContainersStoreSourceServerQuery",
+      "response": {
+        "xfb_andromeda_XSignalsLoadAdAccountSignalSourceContainersControllerWithoutID": {
+          "signal_containers": [
+            {
+              "business_object_id": "string",
+              "cluster": {
+                "app": {
+                  "id": "string",
+                  "object_store_urls": "unknown"
+                },
+                "data_set_id": "string",
+                "pixel_id": "string"
+              },
+              "creation_time": "string",
+              "has_access_to_shared_event_names_only": "boolean",
+              "has_bapi_domains": "boolean",
+              "has_custom_attribution_source": "boolean",
+              "has_eligible_custom_attribution_source": "boolean",
+              "is_bwi_eligible": "boolean",
+              "is_bwp_eligible": "boolean",
+              "is_eligible_for_value_optimization": "boolean",
+              "is_offline_active": "boolean",
+              "is_signal_setup_recommended_share_to_biz": "boolean",
+              "is_unavailable": "boolean",
+              "last_fired_time": "string",
+              "name": "string",
+              "owner_ad_account": {
+                "account_id": "string"
+              },
+              "owner_business": {
+                "business_id": "string",
+                "name": "string"
+              },
+              "revenue_events_last_56d": "unknown",
+              "server_last_fired_time": "string",
+              "signal_containers_id": "string",
+              "signal_setup_recommendation_ent_id": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "act",
+        "usage_type"
+      ],
+      "variablesShape": {
+        "act": "unknown",
+        "usage_type": "string"
       }
     },
     "SignupMetadata": {
@@ -24267,6 +26233,22 @@
         "studyID": "string"
       }
     },
+    "VideoPlayerCaptionsSetting": {
+      "docId": "8917695971664599",
+      "operationKind": "mutation",
+      "originalName": "VideoPlayerCaptionsSettingMutation",
+      "response": {
+        "video_player_captions_setting": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
     "WAAOnboarding": {
       "docId": "25173295938976172",
       "operationKind": "mutation",
@@ -24507,6 +26489,277 @@
       "variablesShape": {
         "after": "string",
         "first": "number"
+      }
+    },
+    "adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromeda": {
+      "docId": "24908543868768334",
+      "operationKind": "query",
+      "originalName": "adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromedaQuery",
+      "response": {
+        "xfb_andromeda_XShopsAdsSAIPAdAccountExperienceInfoController": {
+          "brand_id": "string",
+          "cms_id": "string",
+          "cms_name": "string",
+          "coupon_amount_cents": "unknown",
+          "has_connected_third_party_marketing_tag": "boolean",
+          "saip_experience": "unknown",
+          "saip_experiences": "unknown",
+          "saoff_onboarding_recommendations": [
+            {
+              "fb_page": {
+                "business": {
+                  "id": "string"
+                },
+                "display_name": "string",
+                "id": "string",
+                "profile_pic_uri": "string"
+              },
+              "ig_asset": {
+                "id": "string",
+                "name": "string",
+                "profile_pic_uri": "string"
+              },
+              "onboarding_cohort": "unknown",
+              "shop_ad_opportunity": {
+                "id": "string"
+              },
+              "shopify_application_installation": {
+                "id": "string",
+                "shop_domain": "unknown"
+              }
+            }
+          ]
+        }
+      },
+      "variables": [
+        "ad_account_id"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string"
+      }
+    },
+    "adsMessageMarketingDeliveryDataServer": {
+      "docId": "24990274343913367",
+      "operationKind": "query",
+      "originalName": "adsMessageMarketingDeliveryDataServerQuery",
+      "response": {
+        "xfb_message_marketing_delivery_data": {
+          "phone_number_id": "string"
+        }
+      },
+      "variables": [
+        "campaign_id"
+      ],
+      "variablesShape": {
+        "campaign_id": "string"
+      }
+    },
+    "adsVideoPaddingQueriesPreview": {
+      "docId": "28705288689080081",
+      "operationKind": "mutation",
+      "originalName": "adsVideoPaddingQueriesPreviewMutation",
+      "response": {
+        "xfb_ads_video_composition_preview": {
+          "results": [
+            {
+              "aspect_ratio": "string",
+              "variants": [
+                {
+                  "aspect_ratio": "string",
+                  "generation_model": "unknown",
+                  "original_video_id": "string",
+                  "playable_url": "boolean",
+                  "refusal_reason": "string",
+                  "should_default_on": "boolean",
+                  "status": "enum:SUCCESS",
+                  "thumbnail_url": "boolean",
+                  "video_id": "string"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "enabledFeatures",
+        "surface",
+        "targetAspectRatios",
+        "videoIDs"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "enabledFeatures": "unknown",
+        "surface": "unknown",
+        "targetAspectRatios": "unknown",
+        "videoIDs": [
+          "string"
+        ]
+      }
+    },
+    "adsVideoPaddingQueriesWhole": {
+      "docId": "28705922839034712",
+      "operationKind": "mutation",
+      "originalName": "adsVideoPaddingQueriesWholeMutation",
+      "response": {
+        "xfb_ads_video_smart_padding": {
+          "results": [
+            {
+              "aspect_ratio": "string",
+              "variants": [
+                {
+                  "aspect_ratio": "string",
+                  "generation_model": "unknown",
+                  "original_video_id": "string",
+                  "playable_url": "boolean",
+                  "refusal_reason": "string",
+                  "should_default_on": "boolean",
+                  "status": "enum:SUCCESS",
+                  "thumbnail_url": "boolean",
+                  "video_id": "string"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "surface",
+        "targetAspectRatios",
+        "videoIDs"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "surface": "unknown",
+        "targetAspectRatios": "unknown",
+        "videoIDs": [
+          "string"
+        ]
+      }
+    },
+    "createAndUsePBTA": {
+      "docId": "26055710087356540",
+      "operationKind": "mutation",
+      "originalName": "createAndUsePBTAMutation",
+      "response": {
+        "xfb_create_page_backed_threads_accounts": {
+          "th_user_id": "string"
+        }
+      },
+      "variables": [
+        "page_id"
+      ],
+      "variablesShape": {
+        "page_id": "string"
+      }
+    },
+    "fetchCtvCastPayload": {
+      "docId": "29808457688745543",
+      "operationKind": "query",
+      "originalName": "fetchCtvCastPayloadQuery",
+      "response": {
+        "ctv_cast_payload": "string"
+      },
+      "variables": [
+        "castSessionID",
+        "mediaParameters",
+        "requestID"
+      ],
+      "variablesShape": {
+        "castSessionID": "string",
+        "mediaParameters": "string",
+        "requestID": "string"
+      }
+    },
+    "fetchProductSetHostname": {
+      "docId": "25522685273986028",
+      "operationKind": "query",
+      "originalName": "fetchProductSetHostnameQuery",
+      "response": {
+        "derived_hostname": "unknown"
+      },
+      "variables": [
+        "productSetID"
+      ],
+      "variablesShape": {
+        "productSetID": "string"
+      }
+    },
+    "fetchVideoCastPayload": {
+      "docId": "9544699068932467",
+      "operationKind": "query",
+      "originalName": "fetchVideoCastPayloadQuery",
+      "response": {
+        "video": {
+          "id": "string",
+          "video_cast_payload": "string"
+        }
+      },
+      "variables": [
+        "castSessionID",
+        "playerOrigin",
+        "playerSubOrigin",
+        "videoID"
+      ],
+      "variablesShape": {
+        "castSessionID": "string",
+        "playerOrigin": "unknown",
+        "playerSubOrigin": "unknown",
+        "videoID": "string"
+      }
+    },
+    "fetchWebsiteMediaImageURLs": {
+      "docId": "29481887578101954",
+      "operationKind": "query",
+      "originalName": "fetchWebsiteMediaImageURLsQuery",
+      "response": {
+        "xfb_creative_metadata_website_media_fields": {
+          "media": [
+            {
+              "background_clean": "unknown",
+              "background_color": "string",
+              "cluster_index": "number",
+              "fanout_link": "unknown",
+              "has_human_face": "boolean",
+              "image_asset_fbid": "string",
+              "image_blurry": "unknown",
+              "image_description": "string",
+              "image_hash": "string",
+              "image_height": "number",
+              "image_phash": "string",
+              "image_sources": "unknown",
+              "image_title": "string",
+              "image_url": "string",
+              "image_width": "number",
+              "is_guardrail_pass": "boolean",
+              "is_human_and_product": "boolean",
+              "is_human_and_service": "boolean",
+              "is_icon": "boolean",
+              "is_illustration": "boolean",
+              "is_immersive_product": "boolean",
+              "is_landscape": "boolean",
+              "is_logo": "boolean",
+              "is_og_image": "boolean",
+              "is_photo_collage": "boolean",
+              "is_poster": "boolean",
+              "is_product_focus": "boolean",
+              "is_text_wall": "boolean",
+              "text_heavy": "unknown",
+              "user_sentiment": "unknown"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "adAccountId",
+        "caller",
+        "url"
+      ],
+      "variablesShape": {
+        "adAccountId": "string",
+        "caller": "unknown",
+        "url": "string"
       }
     },
     "makeA2UIBusinessNameValidator": {
@@ -25448,7 +27701,7 @@
       }
     },
     "refetchMAIBAPlatformPendingMessages": {
-      "docId": "28477639821913506",
+      "docId": "30471082745813735",
       "operationKind": "query",
       "originalName": "refetchMAIBAPlatformPendingMessagesQuery",
       "response": {
@@ -25574,6 +27827,43 @@
         "imageName": "string"
       }
     },
+    "useAdsCreativeFlexRecommendedMediaData": {
+      "docId": "40224852230446440",
+      "operationKind": "query",
+      "originalName": "useAdsCreativeFlexRecommendedMediaDataQuery",
+      "response": {
+        "xfb_ads_creative_flex_recommended_media": {
+          "no_recommendation_reason": "string",
+          "recommended_media_with_info": [
+            {
+              "ad_media_id": "string",
+              "creation_source": "string",
+              "is_default_selected": "boolean",
+              "media_identifier": "unknown",
+              "media_type": "string",
+              "organic_media_source": {
+                "original_ig_account_fbid": "string",
+                "original_ig_media_fbid": "string",
+                "original_ig_media_permalink": "unknown"
+              },
+              "rank_score": "number",
+              "ranker": "unknown",
+              "request_id": "string",
+              "retriever_sources": "unknown",
+              "source": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "input",
+        "skip"
+      ],
+      "variablesShape": {
+        "input": {},
+        "skip": "boolean"
+      }
+    },
     "useAdsRBCuratedReportCTMRateCalculations": {
       "docId": "28732763709750281",
       "operationKind": "query",
@@ -25686,6 +27976,44 @@
         "skip_query": "boolean"
       }
     },
+    "useCatalogDuplicateData": {
+      "docId": "29094353913523630",
+      "operationKind": "query",
+      "originalName": "useCatalogDuplicateDataQuery",
+      "response": {
+        "catalog": {
+          "catalog_duplicate_data": {
+            "is_duplicated_catalog": "boolean"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "catalogID",
+        "hasCatalogID"
+      ],
+      "variablesShape": {
+        "catalogID": "string",
+        "hasCatalogID": "boolean"
+      }
+    },
+    "useCatalogLastUsedInAd": {
+      "docId": "28783378514689094",
+      "operationKind": "query",
+      "originalName": "useCatalogLastUsedInAdQuery",
+      "response": {
+        "catalog": {
+          "id": "string",
+          "last_used_in_ad": "unknown"
+        }
+      },
+      "variables": [
+        "catalogID"
+      ],
+      "variablesShape": {
+        "catalogID": "string"
+      }
+    },
     "useDisableComposerBeforeMAIBAResponds": {
       "docId": "25266043859649823",
       "operationKind": "query",
@@ -25700,6 +28028,84 @@
       "variablesShape": {
         "otid": "unknown",
         "threadKey": "string"
+      }
+    },
+    "useFetchAdAccountsForL4Context": {
+      "docId": "28825106210486219",
+      "operationKind": "query",
+      "originalName": "useFetchAdAccountsForL4ContextQuery",
+      "response": {
+        "custom_analytics_business": {
+          "custom_analytics_onboarding": {
+            "ad_accounts": [
+              {
+                "currency": "string",
+                "id": "string",
+                "legacy_account_id": "string",
+                "name": "string"
+              }
+            ],
+            "id": "string"
+          },
+          "id": "string"
+        },
+        "lwi": {
+          "default_ad_account": {
+            "currency": "string",
+            "id": "string",
+            "legacy_account_id": "string",
+            "name": "string"
+          }
+        },
+        "maiba_ad_accounts": {
+          "edges": [
+            {
+              "node": {
+                "account_status": "string",
+                "currency": "string",
+                "legacy_account_id": "string",
+                "name": "string"
+              }
+            }
+          ]
+        },
+        "maiba_viewer": {
+          "maiba_thread_linked_account_ids": {
+            "nodes": "unknown"
+          }
+        }
+      },
+      "variables": [
+        "customAnalyticsBusinessID",
+        "isCustomAnalyticsPage",
+        "skip",
+        "skipLwiDefaultAdAccount"
+      ],
+      "variablesShape": {
+        "customAnalyticsBusinessID": "string",
+        "isCustomAnalyticsPage": "boolean",
+        "skip": "boolean",
+        "skipLwiDefaultAdAccount": "boolean"
+      }
+    },
+    "useFetchAdAccountsNameById": {
+      "docId": "27797550453214383",
+      "operationKind": "query",
+      "originalName": "useFetchAdAccountsNameByIdQuery",
+      "response": {
+        "maiba_ad_account": {
+          "account_status": "string",
+          "currency": "string",
+          "name": "string"
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "skip"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "skip": "boolean"
       }
     },
     "useFlowJSONValidationLibrary": {
@@ -25721,7 +28127,7 @@
       }
     },
     "useGenerateAdsTableActions": {
-      "docId": "39674688318784944",
+      "docId": "40013628944949078",
       "operationKind": "mutation",
       "originalName": "useGenerateAdsTableActionsMutation",
       "response": {
@@ -25769,6 +28175,64 @@
         "searchSettingsContext": "unknown"
       }
     },
+    "useGetDatasetSplitByAdAccount": {
+      "docId": "38842065355438386",
+      "operationKind": "query",
+      "originalName": "useGetDatasetSplitByAdAccountQuery",
+      "response": {
+        "ad_account": {
+          "dataset_splits": [
+            {
+              "dataset": {
+                "dataset_id": "string",
+                "dataset_type": "string",
+                "is_unavailable": "boolean",
+                "last_fired_time": "string",
+                "name": "string",
+                "retailer_business_name": "string"
+              },
+              "dataset_splits": [
+                {
+                  "filter_key": "string",
+                  "filter_value": "string",
+                  "id": "string"
+                }
+              ]
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "adAccountID",
+        "datasetTypes",
+        "shouldSkip"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "datasetTypes": "unknown",
+        "shouldSkip": "boolean"
+      }
+    },
+    "useIsCreativeTestingCampaignGroupSelection": {
+      "docId": "29120865117516932",
+      "operationKind": "query",
+      "originalName": "useIsCreativeTestingCampaignGroupSelectionQuery",
+      "response": {
+        "xfb_ad_creative_testing_config_for_campaign_group": {
+          "__typename": "string",
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignGroupID",
+        "shouldFetch"
+      ],
+      "variablesShape": {
+        "campaignGroupID": "string",
+        "shouldFetch": "boolean"
+      }
+    },
     "useIsMessengerPlatformBot": {
       "docId": "26663378016650457",
       "operationKind": "query",
@@ -25787,8 +28251,76 @@
         "page_id": "string"
       }
     },
+    "useLiveCostreamerTagSubscription": {
+      "docId": "27160684710259757",
+      "operationKind": "subscription",
+      "originalName": "useLiveCostreamerTagSubscription",
+      "response": {
+        "live_video_tag_subscribe": {
+          "tagged_page": {
+            "currently_live_video": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "tagged_video": {
+            "id": "string",
+            "if_viewer_can_see_costreaming_tools": {
+              "id": "string"
+            },
+            "live_costreaming_streamers": {
+              "nodes": [
+                {
+                  "currently_live_video": {
+                    "id": "string",
+                    "owner": {
+                      "__typename": "string",
+                      "id": "string",
+                      "name": "string",
+                      "profile_picture": {
+                        "uri": "string"
+                      }
+                    },
+                    "preferred_thumbnail": {
+                      "id": "string",
+                      "image": {
+                        "uri": "string"
+                      },
+                      "image_preview_payload": "unknown"
+                    },
+                    "url": "string",
+                    "video_channel": {
+                      "__typename": "string",
+                      "id": "string"
+                    }
+                  },
+                  "id": "string"
+                }
+              ]
+            }
+          },
+          "video": {
+            "id": "string",
+            "live_costreaming_streamers": {
+              "count": "unknown",
+              "nodes": [
+                {
+                  "id": "string"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
     "useMAIBAAnomalyInsight": {
-      "docId": "34740384785609747",
+      "docId": "29234977416169992",
       "operationKind": "query",
       "originalName": "useMAIBAAnomalyInsightQuery",
       "response": {
@@ -25817,7 +28349,9 @@
             "ad_object_ids": [
               "string"
             ],
-            "ad_object_level": "unknown",
+            "ad_object_level": [
+              "string"
+            ],
             "explanation_body": "string",
             "explanation_footer": "unknown",
             "explanation_title": "string",
@@ -25868,7 +28402,7 @@
       }
     },
     "useMAIBABudgetInsightV2": {
-      "docId": "26961851343421030",
+      "docId": "28163382956671908",
       "operationKind": "mutation",
       "originalName": "useMAIBABudgetInsightV2Mutation",
       "response": {
@@ -25886,7 +28420,7 @@
           "recommendation_source": "string",
           "recommendation_title": "string",
           "recommendation_type": "string",
-          "recommended_budget": "number",
+          "recommended_budget": "unknown",
           "recommended_budget_cents": "unknown",
           "thumbnail_urls": "unknown"
         }
@@ -26239,7 +28773,7 @@
       }
     },
     "useMAIBAConversationSubscription": {
-      "docId": "39965841206395637",
+      "docId": "29870119009341168",
       "operationKind": "subscription",
       "originalName": "useMAIBAConversationSubscription",
       "response": {
@@ -26332,7 +28866,7 @@
       }
     },
     "useMAIBAConversationUpdateMutation": {
-      "docId": "40554581694155376",
+      "docId": "29760715296914203",
       "operationKind": "mutation",
       "originalName": "useMAIBAConversationUpdateMutationMutation",
       "response": {},
@@ -26538,7 +29072,7 @@
       }
     },
     "useMAIBAGenerateSearchSettings": {
-      "docId": "27562443323342647",
+      "docId": "28839797065721425",
       "operationKind": "mutation",
       "originalName": "useMAIBAGenerateSearchSettingsMutation",
       "response": {
@@ -27123,7 +29657,7 @@
       }
     },
     "useSummarizeAdsTableActions": {
-      "docId": "28161188326911327",
+      "docId": "29295756983410100",
       "operationKind": "mutation",
       "originalName": "useSummarizeAdsTableActionsMutation",
       "response": {
@@ -27203,6 +29737,20 @@
         "from": "unknown",
         "to": "unknown"
       }
+    },
+    "useVideoPlayerWatchAndScrollControlNUX": {
+      "docId": "29450006731309811",
+      "operationKind": "query",
+      "originalName": "useVideoPlayerWatchAndScrollControlNUXQuery",
+      "response": {
+        "nux": {
+          "__typename": "string",
+          "id": "string",
+          "should_show": "boolean"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
     },
     "useWAWebEstimatedDailyReach": {
       "docId": "28449519141342172",
@@ -27341,5 +29889,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1056554060"
+  "waVersion": "2.3000.1056776232"
 }

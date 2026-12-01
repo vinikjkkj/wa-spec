@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056554060
+// WhatsApp Version: 2.3000.1056776232
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -22,6 +22,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AECompanionOnboard: WaMexPersistId
     readonly AcceptNewsletterAdminInvite: WaMexPersistId
     readonly AccountLinkingAPIGetCerts: WaMexPersistId
+    readonly AdAccountDpaEligibleProductCatalogListStoreSource: WaMexPersistId
     readonly AdAccountReviewBaseCard: WaMexPersistId
     readonly AdAccountReviewUtilsFetchMAIBAAccountReviewStatus: WaMexPersistId
     readonly AdPreferencesDFCABusinessOptOut: WaMexPersistId
@@ -29,31 +30,71 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AdPreferencesHideAdvertiser: WaMexPersistId
     readonly AdPreferencesInterestCategoryOptOut: WaMexPersistId
     readonly AddLabyrinthPeerDevice: WaMexPersistId
+    readonly AdsAccountHasCapabilityQueryPlugin_: WaMexPersistId
+    readonly AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: WaMexPersistId
+    readonly AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: WaMexPersistId
+    readonly AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: WaMexPersistId
+    readonly AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: WaMexPersistId
+    readonly AdsAdAccountSettingsStoreSourceServer: WaMexPersistId
     readonly AdsAutoSuggestedAdgroupNameSearchSource: WaMexPersistId
     readonly AdsAutoSuggestedCampaignGroupNameSearchSource: WaMexPersistId
     readonly AdsAutoSuggestedCampaignNameSearchSource: WaMexPersistId
     readonly AdsBulkEditCampaignGroupAgencyFeeBulkContainer: WaMexPersistId
     readonly AdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFee: WaMexPersistId
     readonly AdsBulkEditCampaignGroupBudgetFieldContainer_: WaMexPersistId
+    readonly AdsBusinessConstraintsAdAccountDataStoreLoader: WaMexPersistId
+    readonly AdsBusinessInstagramAccountStoreSourceServer: WaMexPersistId
+    readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexPersistId
+    readonly AdsConnectedInstagramAccountsWithIABPStoreSourceServer: WaMexPersistId
     readonly AdsCreativeInsightsVideoPlayer: WaMexPersistId
+    readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexPersistId
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexPersistId
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexPersistId
     readonly AdsExperimentsTestDetails: WaMexPersistId
     readonly AdsExperimentsTestScheduledContentContainer: WaMexPersistId
+    readonly AdsFetaStatusContext: WaMexPersistId
     readonly AdsGuidanceMarketingMessagesInline: WaMexPersistId
     readonly AdsGuidanceMarketingMessagesInlineRefresh: WaMexPersistId
     readonly AdsInsightsAnomalyPopoverPreloaded: WaMexPersistId
     readonly AdsInsightsAnomalySidePanel: WaMexPersistId
     readonly AdsInsightsPostCampaignReportSectionSubscription: WaMexPersistId
     readonly AdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChat: WaMexPersistId
+    readonly AdsInstagramUsernameDataManager: WaMexPersistId
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServer: WaMexPersistId
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServer: WaMexPersistId
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecs: WaMexPersistId
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecs: WaMexPersistId
     readonly AdsManagerLiveDataCampaign: WaMexPersistId
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldError: WaMexPersistId
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServer: WaMexPersistId
     readonly AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs: WaMexPersistId
+    readonly AdsMediaLibraryTagSearchMedia: WaMexPersistId
+    readonly AdsMediaLibraryTagSearchSuggestions: WaMexPersistId
+    readonly AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommon: WaMexPersistId
+    readonly AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1Server: WaMexPersistId
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier1Server: WaMexPersistId
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier2Server: WaMexPersistId
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier3V2Server: WaMexPersistId
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier4Server: WaMexPersistId
+    readonly AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server: WaMexPersistId
+    readonly AdsMgmtCampaignDynamicStoreSourceTier2Server: WaMexPersistId
+    readonly AdsMgmtCampaignDynamicStoreSourceTier3Server: WaMexPersistId
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2Server: WaMexPersistId
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexPersistId
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexPersistId
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexPersistId
     readonly AdsPLRPEDuplicationUtilsRecommendationAction: WaMexPersistId
     readonly AdsPLRRecoCTAsPERecosForAd: WaMexPersistId
+    readonly AdsPageInstagramAccountStoreSourceServer: WaMexPersistId
+    readonly AdsPageStoreSourceServer: WaMexPersistId
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexPersistId
+    readonly AdsProfileVisitSABRCreationUtils: WaMexPersistId
+    readonly AdsPromotablePageListStoreSourceServer: WaMexPersistId
     readonly AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange: WaMexPersistId
+    readonly AdsReelsTrendingAdsUtilsPublisherTopics: WaMexPersistId
+    readonly AdsReelsTrendingAdsUtilsTentpoleTopics: WaMexPersistId
     readonly AdsSBGEngagementProgramsChannelsProviderPlugin: WaMexPersistId
+    readonly AdsSmartDefaultStoreSourceServer: WaMexPersistId
     readonly AdsSplitTestCommonReportingPaneContainerAllStudies: WaMexPersistId
     readonly AdsSplitTestReportingGraphWithStudyData: WaMexPersistId
     readonly AdsTALReportAIInsightResults: WaMexPersistId
@@ -64,6 +105,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AdsUEditorAdgroupMessageDestinationPageCategory: WaMexPersistId
     readonly AdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWaba: WaMexPersistId
     readonly AdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_: WaMexPersistId
+    readonly AdsUEditorCTXBusinessHourDaypartingUtils: WaMexPersistId
     readonly AdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProduct: WaMexPersistId
     readonly AdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExist: WaMexPersistId
     readonly AdsUEditorCampaignBudgetFieldContainerDynamicBudget: WaMexPersistId
@@ -73,6 +115,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AdsUniversalComposerSemanticSearchSource: WaMexPersistId
     readonly AdsUniversalComposerSuggestSearchSource: WaMexPersistId
     readonly AdsUpsellSoftOptOutToNonAplusPGuidanceContainer: WaMexPersistId
+    readonly AdvertiserProfileMessageMarketingDataStoreLoader: WaMexPersistId
     readonly AiAgentAutoReplyControl: WaMexPersistId
     readonly AppliedInsightsRepeatReachCard: WaMexPersistId
     readonly AuthAgentFeaturePolicy: WaMexPersistId
@@ -101,6 +144,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BizQueryOrder: WaMexPersistId
     readonly BizSetMerchantCompliance: WaMexPersistId
     readonly BrResolvePaymentAccountLink: WaMexPersistId
+    readonly CTMCatalogProductDataStoreServer: WaMexPersistId
     readonly CTXChatBuilderDialogContainerUtils: WaMexPersistId
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexPersistId
     readonly CachedToken: WaMexPersistId
@@ -111,7 +155,11 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly ClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalog: WaMexPersistId
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalog: WaMexPersistId
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalog: WaMexPersistId
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref: WaMexPersistId
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref: WaMexPersistId
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref: WaMexPersistId
     readonly ClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_ref: WaMexPersistId
+    readonly ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref: WaMexPersistId
     readonly CloseTheLoopChartImpactLoader_: WaMexPersistId
     readonly CoexCanonicalState: WaMexPersistId
     readonly ConsumerFetchQuickPromotions: WaMexPersistId
@@ -131,6 +179,12 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly CustomLabel3pdEvent: WaMexPersistId
     readonly CustomerManagerAccessState: WaMexPersistId
     readonly CustomerManagerCustomerProfileCustomFieldCreate: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldDelete: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionAdd: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRemove: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRename: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFields: WaMexPersistId
     readonly CustomerManagerStartTrial: WaMexPersistId
     readonly DebugLabyrinthAddDevice: WaMexPersistId
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexPersistId
@@ -144,6 +198,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly DirectSupportConsentCardDismiss: WaMexPersistId
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexPersistId
     readonly EBMessageRangeQueryForThreads: WaMexPersistId
+    readonly EBMinosFetchContactKeys: WaMexPersistId
     readonly EditBizProfile: WaMexPersistId
     readonly EmailInviteEligibility: WaMexPersistId
     readonly EmailInviteSendGroup: WaMexPersistId
@@ -166,6 +221,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexPersistId
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexPersistId
     readonly FetchIntegritySignals: WaMexPersistId
+    readonly FetchIntelligentComponentsDataRelay: WaMexPersistId
     readonly FetchLabyrinthEpochChain: WaMexPersistId
     readonly FetchLabyrinthEpochDevices: WaMexPersistId
     readonly FetchLinkedGroupInfo: WaMexPersistId
@@ -175,6 +231,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchNewsletter: WaMexPersistId
     readonly FetchNewsletterAdminCapabilities: WaMexPersistId
     readonly FetchNewsletterAdminInfo: WaMexPersistId
+    readonly FetchNewsletterAdminProfiles: WaMexPersistId
     readonly FetchNewsletterDehydrated: WaMexPersistId
     readonly FetchNewsletterDirectoryCategoriesPreview: WaMexPersistId
     readonly FetchNewsletterDirectoryList: WaMexPersistId
@@ -220,6 +277,9 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly IntegrityChallengeResponse: WaMexPersistId
     readonly JoinNewsletter: WaMexPersistId
     readonly KeyTransparencyGraphQLClient_: WaMexPersistId
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier1V2Server: WaMexPersistId
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier3Server: WaMexPersistId
+    readonly L1LiveTrueTieredReverseInteropStoreSourceTier2Server: WaMexPersistId
     readonly LeaveNewsletter: WaMexPersistId
     readonly LidChangeNotification: WaMexPersistId
     readonly LogNewsletterExposures: WaMexPersistId
@@ -361,6 +421,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MAIBAWarmCacheImplBusinessContext: WaMexPersistId
     readonly MAIBAWorkspaceApplyBatch: WaMexPersistId
     readonly MAIBAWorkspaceValidateFragments: WaMexPersistId
+    readonly MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServer: WaMexPersistId
     readonly MetaPayVaultInitialize: WaMexPersistId
     readonly MetaPayVaultLabyrinthDelete: WaMexPersistId
     readonly MetaPayVaultLabyrinthFetchAll: WaMexPersistId
@@ -404,6 +465,9 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly PerformanceSummaryCustomMetricsContainerFrequencyPersonalization: WaMexPersistId
     readonly PerformanceSummaryFrequencyChartContainerBackfillStatus: WaMexPersistId
     readonly PerformanceSummaryMetricPickerContainerBackfillStatus: WaMexPersistId
+    readonly PhoneNumberFetch: WaMexPersistId
+    readonly PhoneNumberSharingChangeNotification: WaMexPersistId
+    readonly PhoneNumberSharingChangeNotificationSideSub: WaMexPersistId
     readonly QueryCatalog: WaMexPersistId
     readonly QueryCatalogHasCategories: WaMexPersistId
     readonly QueryCatalogProduct: WaMexPersistId
@@ -443,6 +507,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly SharableEventRemoveInvitations: WaMexPersistId
     readonly SharableEventUpdate: WaMexPersistId
     readonly SharableEventUpdateRsvp: WaMexPersistId
+    readonly SignalsLoadAdAccountSignalSourceContainersStoreSourceServer: WaMexPersistId
     readonly SignupMetadata: WaMexPersistId
     readonly SkipStoppedMessages: WaMexPersistId
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexPersistId
@@ -473,6 +538,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly UsernameAvailability: WaMexPersistId
     readonly Usync: WaMexPersistId
     readonly VersionControlTestResultsApply: WaMexPersistId
+    readonly VideoPlayerCaptionsSetting: WaMexPersistId
     readonly WAAOnboarding: WaMexPersistId
     readonly WAMFlowsCTWAEditorModal: WaMexPersistId
     readonly WAMFlowsCTWAFlowPreview: WaMexPersistId
@@ -482,20 +548,37 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexPersistId
     readonly WorkDirectoryFetchCompanyName: WaMexPersistId
     readonly WorkDirectoryFetchMembers: WaMexPersistId
+    readonly adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromeda: WaMexPersistId
+    readonly adsMessageMarketingDeliveryDataServer: WaMexPersistId
+    readonly adsVideoPaddingQueriesPreview: WaMexPersistId
+    readonly adsVideoPaddingQueriesWhole: WaMexPersistId
+    readonly createAndUsePBTA: WaMexPersistId
+    readonly fetchCtvCastPayload: WaMexPersistId
+    readonly fetchProductSetHostname: WaMexPersistId
+    readonly fetchVideoCastPayload: WaMexPersistId
+    readonly fetchWebsiteMediaImageURLs: WaMexPersistId
     readonly makeA2UIBusinessNameValidator: WaMexPersistId
     readonly makeA2UIPageNameValidator: WaMexPersistId
     readonly markMAIBAFabRecommendationToastsRead: WaMexPersistId
     readonly refetchMAIBAPendingMessages: WaMexPersistId
     readonly refetchMAIBAPlatformPendingMessages: WaMexPersistId
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexPersistId
+    readonly useAdsCreativeFlexRecommendedMediaData: WaMexPersistId
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexPersistId
     readonly useAuthenticityIXTA2UINext: WaMexPersistId
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexPersistId
     readonly useBMSupportIsAIChatSession: WaMexPersistId
+    readonly useCatalogDuplicateData: WaMexPersistId
+    readonly useCatalogLastUsedInAd: WaMexPersistId
     readonly useDisableComposerBeforeMAIBAResponds: WaMexPersistId
+    readonly useFetchAdAccountsForL4Context: WaMexPersistId
+    readonly useFetchAdAccountsNameById: WaMexPersistId
     readonly useFlowJSONValidationLibrary: WaMexPersistId
     readonly useGenerateAdsTableActions: WaMexPersistId
+    readonly useGetDatasetSplitByAdAccount: WaMexPersistId
+    readonly useIsCreativeTestingCampaignGroupSelection: WaMexPersistId
     readonly useIsMessengerPlatformBot: WaMexPersistId
+    readonly useLiveCostreamerTagSubscription: WaMexPersistId
     readonly useMAIBAAnomalyInsight: WaMexPersistId
     readonly useMAIBAAsyncNotification: WaMexPersistId
     readonly useMAIBABudgetInsightV2: WaMexPersistId
@@ -549,6 +632,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexPersistId
     readonly useSummarizeAdsTableActions: WaMexPersistId
     readonly useVersionControlChartData: WaMexPersistId
+    readonly useVideoPlayerWatchAndScrollControlNUX: WaMexPersistId
     readonly useWAWebEstimatedDailyReach: WaMexPersistId
     readonly useWAWebEstimatedDailyReachShadow: WaMexPersistId
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexPersistId
@@ -565,6 +649,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AECompanionOnboard: WaMexOperationSchema<'mutation', readonly ['phoneNumber']>
     readonly AcceptNewsletterAdminInvite: WaMexOperationSchema<'mutation', readonly ['newsletter_id']>
     readonly AccountLinkingAPIGetCerts: WaMexOperationSchema<'query', readonly []>
+    readonly AdAccountDpaEligibleProductCatalogListStoreSource: WaMexOperationSchema<'query', readonly ['filters', 'include_product_count_issues', 'is_additional_cms_fields_enabled', 'is_optimisation_enabled', 'legacy_account_id', 'limit', 'skip_unused_catalog_fields', 'skip_user_tasks']>
     readonly AdAccountReviewBaseCard: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly AdAccountReviewUtilsFetchMAIBAAccountReviewStatus: WaMexOperationSchema<'query', readonly ['accountReviewTrackerId']>
     readonly AdPreferencesDFCABusinessOptOut: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -572,31 +657,71 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AdPreferencesHideAdvertiser: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly AdPreferencesInterestCategoryOptOut: WaMexOperationSchema<'mutation', readonly ['interestID', 'isUndo']>
     readonly AddLabyrinthPeerDevice: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsAccountHasCapabilityQueryPlugin_: WaMexOperationSchema<'query', readonly ['accountID', 'capability']>
+    readonly AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsAdAccountSettingsStoreSourceServer: WaMexOperationSchema<'query', readonly ['ad_account_id']>
     readonly AdsAutoSuggestedAdgroupNameSearchSource: WaMexOperationSchema<'query', readonly ['accountID', 'first', 'searchTerm']>
     readonly AdsAutoSuggestedCampaignGroupNameSearchSource: WaMexOperationSchema<'query', readonly ['accountID', 'first', 'searchTerm']>
     readonly AdsAutoSuggestedCampaignNameSearchSource: WaMexOperationSchema<'query', readonly ['accountID', 'first', 'searchTerm']>
     readonly AdsBulkEditCampaignGroupAgencyFeeBulkContainer: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly AdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFee: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly AdsBulkEditCampaignGroupBudgetFieldContainer_: WaMexOperationSchema<'query', readonly ['accountID', 'ads_andromeda_bulk_edit_campaign_group_budget', 'campaignGroupRelayIDs', 'contextKey']>
+    readonly AdsBusinessConstraintsAdAccountDataStoreLoader: WaMexOperationSchema<'query', readonly ['adAccountID']>
+    readonly AdsBusinessInstagramAccountStoreSourceServer: WaMexOperationSchema<'query', readonly ['business_id', 'legacy_account_id', 'skip_ibta']>
+    readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexOperationSchema<'query', readonly ['wabaIds']>
+    readonly AdsConnectedInstagramAccountsWithIABPStoreSourceServer: WaMexOperationSchema<'query', readonly ['business_id', 'legacy_account_id', 'limit']>
     readonly AdsCreativeInsightsVideoPlayer: WaMexOperationSchema<'query', readonly ['video_id']>
+    readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexOperationSchema<'query', readonly ['passCountryCodeGK', 'selectedPageID']>
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexOperationSchema<'query', readonly ['first_adgroup_id', 'skip_campaign_name', 'thumbnail_size']>
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexOperationSchema<'query', readonly ['account_id', 'adgroup_ids', 'campaign_group_ids', 'objective_ids', 'skip_ad_account', 'skip_adgroups', 'skip_study_portfolio_optimizer', 'studyID', 'thumbnail_size']>
     readonly AdsExperimentsTestDetails: WaMexOperationSchema<'query', readonly ['id', 'skip']>
     readonly AdsExperimentsTestScheduledContentContainer: WaMexOperationSchema<'query', readonly ['account_id', 'adgroupIds', 'campaign_group_ids', 'skip_ad_account', 'skip_adgroups', 'thumbnailSize']>
+    readonly AdsFetaStatusContext: WaMexOperationSchema<'query', readonly []>
     readonly AdsGuidanceMarketingMessagesInline: WaMexOperationSchema<'query', readonly ['campaignRelayIDs', 'channel', 'clientId', 'options', 'pfrInputs', 'requestId', 'scope', 'scoreSettingIds', 'shouldFetchCIBContent', 'shouldFetchURCContent']>
     readonly AdsGuidanceMarketingMessagesInlineRefresh: WaMexOperationSchema<'query', readonly ['accountID']>
     readonly AdsInsightsAnomalyPopoverPreloaded: WaMexOperationSchema<'query', readonly ['params']>
     readonly AdsInsightsAnomalySidePanel: WaMexOperationSchema<'query', readonly ['input']>
     readonly AdsInsightsPostCampaignReportSectionSubscription: WaMexOperationSchema<'subscription', readonly ['downloadableID']>
     readonly AdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChat: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly AdsInstagramUsernameDataManager: WaMexOperationSchema<'query', readonly ['id', 'skip_ibta', 'webp_profile_pic']>
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServer: WaMexOperationSchema<'query', readonly []>
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServer: WaMexOperationSchema<'query', readonly []>
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecs: WaMexOperationSchema<'query', readonly ['thumbnail_size']>
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecs: WaMexOperationSchema<'query', readonly []>
     readonly AdsManagerLiveDataCampaign: WaMexOperationSchema<'query', readonly ['ids', 'skip_data_transform']>
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldError: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServer: WaMexOperationSchema<'query', readonly []>
     readonly AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs: WaMexOperationSchema<'query', readonly []>
+    readonly AdsMediaLibraryTagSearchMedia: WaMexOperationSchema<'query', readonly ['adAccountID', 'mediaType', 'tags']>
+    readonly AdsMediaLibraryTagSearchSuggestions: WaMexOperationSchema<'query', readonly ['adAccountID', 'text']>
+    readonly AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommon: WaMexOperationSchema<'query', readonly ['adAccountId', 'inputParams', 'pageId', 'skipQuery']>
+    readonly AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier1Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier2Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier3V2Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier4Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignDynamicStoreSourceTier2Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignDynamicStoreSourceTier3Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexOperationSchema<'query', readonly ['ids']>
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexOperationSchema<'query', readonly ['accountID', 'activeOnly', 'limit', 'searchText']>
     readonly AdsPLRPEDuplicationUtilsRecommendationAction: WaMexOperationSchema<'mutation', readonly ['actionType', 'adAccountID', 'category', 'entityID', 'productSetID']>
     readonly AdsPLRRecoCTAsPERecosForAd: WaMexOperationSchema<'query', readonly ['ad_account_id', 'ad_id']>
+    readonly AdsPageInstagramAccountStoreSourceServer: WaMexOperationSchema<'query', readonly ['ids', 'skip_ibta', 'skip_pbta']>
+    readonly AdsPageStoreSourceServer: WaMexOperationSchema<'query', readonly ['ad_account_id', 'ids']>
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexOperationSchema<'query', readonly ['adID']>
+    readonly AdsProfileVisitSABRCreationUtils: WaMexOperationSchema<'query', readonly ['accountID']>
+    readonly AdsPromotablePageListStoreSourceServer: WaMexOperationSchema<'query', readonly ['after', 'filter', 'limit', 'userId']>
     readonly AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange: WaMexOperationSchema<'mutation', readonly ['customOrdering', 'reportContextID']>
+    readonly AdsReelsTrendingAdsUtilsPublisherTopics: WaMexOperationSchema<'query', readonly ['ad_account_id']>
+    readonly AdsReelsTrendingAdsUtilsTentpoleTopics: WaMexOperationSchema<'query', readonly ['ad_account_id']>
     readonly AdsSBGEngagementProgramsChannelsProviderPlugin: WaMexOperationSchema<'query', readonly ['data', 'shouldIncludeExperimentData', 'shouldUseV1API']>
+    readonly AdsSmartDefaultStoreSourceServer: WaMexOperationSchema<'query', readonly ['ad_account_id']>
     readonly AdsSplitTestCommonReportingPaneContainerAllStudies: WaMexOperationSchema<'query', readonly ['adObjectID', 'canSeeVersionControl', 'isAdgroupLevel', 'isCampaignGroupLevel', 'isCampaignLevel', 'isReportMigrationEnabled', 'shouldSkip']>
     readonly AdsSplitTestReportingGraphWithStudyData: WaMexOperationSchema<'query', readonly ['kpi', 'study_id']>
     readonly AdsTALReportAIInsightResults: WaMexOperationSchema<'query', readonly ['studyID']>
@@ -607,6 +732,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AdsUEditorAdgroupMessageDestinationPageCategory: WaMexOperationSchema<'query', readonly ['pageID']>
     readonly AdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWaba: WaMexOperationSchema<'query', readonly ['adAccountID', 'skipRequest']>
     readonly AdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_: WaMexOperationSchema<'query', readonly ['hasPrimaryPage', 'hasSecondaryPage', 'primaryPageID', 'secondaryPageID']>
+    readonly AdsUEditorCTXBusinessHourDaypartingUtils: WaMexOperationSchema<'query', readonly ['page_id']>
     readonly AdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProduct: WaMexOperationSchema<'query', readonly ['id']>
     readonly AdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExist: WaMexOperationSchema<'query', readonly ['campaignID', 'includeBudgetSplitSet']>
     readonly AdsUEditorCampaignBudgetFieldContainerDynamicBudget: WaMexOperationSchema<'query', readonly ['adAccountId', 'budgetFieldAdAccountID', 'inputParams', 'pageId', 'recommendationAccountID', 'recommendationDFODestinationType', 'recommendationDFOEnabled', 'recommendationDeferred', 'recommendationDestinationType', 'recommendationEnabled', 'recommendationOptimizationGoal', 'recommendationPageID', 'skipQuery']>
@@ -616,6 +742,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AdsUniversalComposerSemanticSearchSource: WaMexOperationSchema<'query', readonly ['anchor', 'count', 'query']>
     readonly AdsUniversalComposerSuggestSearchSource: WaMexOperationSchema<'query', readonly ['anchor', 'count', 'query']>
     readonly AdsUpsellSoftOptOutToNonAplusPGuidanceContainer: WaMexOperationSchema<'query', readonly ['channel', 'clientId', 'options', 'pfrInputs', 'requestId', 'scope', 'scoreSettingIds', 'shouldFetchCIBContent', 'shouldFetchURCContent']>
+    readonly AdvertiserProfileMessageMarketingDataStoreLoader: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly AiAgentAutoReplyControl: WaMexOperationSchema<'mutation', readonly ['consumer_lid', 'phone_number', 'thread_status']>
     readonly AppliedInsightsRepeatReachCard: WaMexOperationSchema<'query', readonly ['params', 'shouldQuery']>
     readonly AuthAgentFeaturePolicy: WaMexOperationSchema<'query', readonly []>
@@ -644,6 +771,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BizQueryOrder: WaMexOperationSchema<'query', readonly ['request']>
     readonly BizSetMerchantCompliance: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BrResolvePaymentAccountLink: WaMexOperationSchema<'query', readonly ['request']>
+    readonly CTMCatalogProductDataStoreServer: WaMexOperationSchema<'query', readonly ['page_id']>
     readonly CTXChatBuilderDialogContainerUtils: WaMexOperationSchema<'query', readonly ['input']>
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CachedToken: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -654,7 +782,11 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly ClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalog: WaMexOperationSchema<'query', readonly ['id']>
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalog: WaMexOperationSchema<'query', readonly ['id']>
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalog: WaMexOperationSchema<'query', readonly ['id']>
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref: WaMexOperationSchema<'query', readonly ['campaignGroupIDs', 'campaignIDs', 'id']>
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref: WaMexOperationSchema<'query', readonly ['campaignGroupIDs', 'campaignIDs', 'id']>
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref: WaMexOperationSchema<'query', readonly ['campaignGroupIDs', 'campaignIDs', 'id']>
     readonly ClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_ref: WaMexOperationSchema<'query', readonly ['id']>
+    readonly ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref: WaMexOperationSchema<'query', readonly ['campaignGroupIDs', 'campaignIDs', 'id']>
     readonly CloseTheLoopChartImpactLoader_: WaMexOperationSchema<'query', readonly ['ctlParams']>
     readonly CoexCanonicalState: WaMexOperationSchema<'query', readonly ['request']>
     readonly ConsumerFetchQuickPromotions: WaMexOperationSchema<'query', readonly ['nux_ids', 'trigger_context']>
@@ -674,6 +806,12 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly CustomLabel3pdEvent: WaMexOperationSchema<'query', readonly ['custom_labels', 'expt_group']>
     readonly CustomerManagerAccessState: WaMexOperationSchema<'query', readonly []>
     readonly CustomerManagerCustomerProfileCustomFieldCreate: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFieldDelete: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionAdd: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRemove: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRename: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CustomerManagerCustomerProfileCustomFields: WaMexOperationSchema<'query', readonly []>
     readonly CustomerManagerStartTrial: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly DebugLabyrinthAddDevice: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexOperationSchema<'query', readonly ['input']>
@@ -687,6 +825,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly DirectSupportConsentCardDismiss: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly EBMessageRangeQueryForThreads: WaMexOperationSchema<'query', readonly ['app_id', 'includeAttachmentData', 'restore_payload_strings', 'restore_type']>
+    readonly EBMinosFetchContactKeys: WaMexOperationSchema<'query', readonly ['input']>
     readonly EditBizProfile: WaMexOperationSchema<'mutation', readonly ['input', 'lid']>
     readonly EmailInviteEligibility: WaMexOperationSchema<'query', readonly []>
     readonly EmailInviteSendGroup: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -709,6 +848,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexOperationSchema<'query', readonly ['invite_code']>
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexOperationSchema<'query', readonly ['group_jid', 'sub_group_jid_hint']>
     readonly FetchIntegritySignals: WaMexOperationSchema<'query', readonly ['input']>
+    readonly FetchIntelligentComponentsDataRelay: WaMexOperationSchema<'query', readonly ['context', 'enable_for_test_users', 'enable_stages', 'inject_tip', 'messages_ids', 'pathname', 'placement']>
     readonly FetchLabyrinthEpochChain: WaMexOperationSchema<'query', readonly []>
     readonly FetchLabyrinthEpochDevices: WaMexOperationSchema<'query', readonly []>
     readonly FetchLinkedGroupInfo: WaMexOperationSchema<'query', readonly ['group_jid', 'include_username', 'sub_group_jid_hint']>
@@ -718,6 +858,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchNewsletter: WaMexOperationSchema<'query', readonly ['fetch_creation_time', 'fetch_full_image', 'fetch_pinned_messages', 'fetch_status_metadata', 'fetch_viewer_metadata', 'fetch_wamo_sub', 'input']>
     readonly FetchNewsletterAdminCapabilities: WaMexOperationSchema<'query', readonly ['newsletter_id']>
     readonly FetchNewsletterAdminInfo: WaMexOperationSchema<'query', readonly ['newsletter_id']>
+    readonly FetchNewsletterAdminProfiles: WaMexOperationSchema<'query', readonly ['admin_profile_ids', 'newsletter_id']>
     readonly FetchNewsletterDehydrated: WaMexOperationSchema<'query', readonly ['fetch_pinned_messages', 'fetch_wamo_sub', 'input']>
     readonly FetchNewsletterDirectoryCategoriesPreview: WaMexOperationSchema<'query', readonly ['fetch_status_metadata', 'input']>
     readonly FetchNewsletterDirectoryList: WaMexOperationSchema<'query', readonly ['fetch_status_metadata', 'input']>
@@ -763,6 +904,9 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly IntegrityChallengeResponse: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly JoinNewsletter: WaMexOperationSchema<'mutation', readonly ['newsletter_id']>
     readonly KeyTransparencyGraphQLClient_: WaMexOperationSchema<'query', readonly ['auditor_ids', 'requested_accounts', 'serfmt']>
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier1V2Server: WaMexOperationSchema<'query', readonly ['ids', 'thumbnail_size']>
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier3Server: WaMexOperationSchema<'query', readonly ['ids']>
+    readonly L1LiveTrueTieredReverseInteropStoreSourceTier2Server: WaMexOperationSchema<'query', readonly ['fetch_instagram_field', 'ids']>
     readonly LeaveNewsletter: WaMexOperationSchema<'mutation', readonly ['newsletter_id']>
     readonly LidChangeNotification: WaMexOperationSchema<'query', readonly []>
     readonly LogNewsletterExposures: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -904,6 +1048,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MAIBAWarmCacheImplBusinessContext: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MAIBAWorkspaceApplyBatch: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
     readonly MAIBAWorkspaceValidateFragments: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
+    readonly MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServer: WaMexOperationSchema<'query', readonly ['current_adgroup_id', 'post_id']>
     readonly MetaPayVaultInitialize: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MetaPayVaultLabyrinthDelete: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MetaPayVaultLabyrinthFetchAll: WaMexOperationSchema<'query', readonly ['input']>
@@ -947,6 +1092,9 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly PerformanceSummaryCustomMetricsContainerFrequencyPersonalization: WaMexOperationSchema<'query', readonly ['metrics_entity_id', 'should_skip']>
     readonly PerformanceSummaryFrequencyChartContainerBackfillStatus: WaMexOperationSchema<'query', readonly ['metrics_entity_id', 'should_skip']>
     readonly PerformanceSummaryMetricPickerContainerBackfillStatus: WaMexOperationSchema<'query', readonly ['metrics_entity_id', 'should_skip']>
+    readonly PhoneNumberFetch: WaMexOperationSchema<'query', readonly ['input']>
+    readonly PhoneNumberSharingChangeNotification: WaMexOperationSchema<'query', readonly []>
+    readonly PhoneNumberSharingChangeNotificationSideSub: WaMexOperationSchema<'query', readonly []>
     readonly QueryCatalog: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryCatalogHasCategories: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryCatalogProduct: WaMexOperationSchema<'query', readonly ['request']>
@@ -986,6 +1134,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly SharableEventRemoveInvitations: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly SharableEventUpdate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly SharableEventUpdateRsvp: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly SignalsLoadAdAccountSignalSourceContainersStoreSourceServer: WaMexOperationSchema<'query', readonly ['act', 'usage_type']>
     readonly SignupMetadata: WaMexOperationSchema<'query', readonly ['phone_number', 'signup_id']>
     readonly SkipStoppedMessages: WaMexOperationSchema<'mutation', readonly ['external_conversation_id', 'linked_ad_account_id', 'offline_threading_id', 'surface']>
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexOperationSchema<'query', readonly ['page_id']>
@@ -1016,6 +1165,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly UsernameAvailability: WaMexOperationSchema<'query', readonly ['input', 'session_id', 'source']>
     readonly Usync: WaMexOperationSchema<'query', readonly ['include_country_code', 'include_orgs', 'include_username', 'input']>
     readonly VersionControlTestResultsApply: WaMexOperationSchema<'mutation', readonly ['reason', 'studyID']>
+    readonly VideoPlayerCaptionsSetting: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly WAAOnboarding: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly WAMFlowsCTWAEditorModal: WaMexOperationSchema<'query', readonly ['adObjective', 'businessName', 'flowId', 'skipRequest']>
     readonly WAMFlowsCTWAFlowPreview: WaMexOperationSchema<'query', readonly ['adObjective', 'businessName', 'defaultCtaToGetStarted', 'flowId', 'skipRequest']>
@@ -1025,20 +1175,37 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexOperationSchema<'query', readonly ['wabaId']>
     readonly WorkDirectoryFetchCompanyName: WaMexOperationSchema<'query', readonly ['lid']>
     readonly WorkDirectoryFetchMembers: WaMexOperationSchema<'query', readonly ['after', 'first']>
+    readonly adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromeda: WaMexOperationSchema<'query', readonly ['ad_account_id']>
+    readonly adsMessageMarketingDeliveryDataServer: WaMexOperationSchema<'query', readonly ['campaign_id']>
+    readonly adsVideoPaddingQueriesPreview: WaMexOperationSchema<'mutation', readonly ['adAccountID', 'enabledFeatures', 'surface', 'targetAspectRatios', 'videoIDs']>
+    readonly adsVideoPaddingQueriesWhole: WaMexOperationSchema<'mutation', readonly ['adAccountID', 'surface', 'targetAspectRatios', 'videoIDs']>
+    readonly createAndUsePBTA: WaMexOperationSchema<'mutation', readonly ['page_id']>
+    readonly fetchCtvCastPayload: WaMexOperationSchema<'query', readonly ['castSessionID', 'mediaParameters', 'requestID']>
+    readonly fetchProductSetHostname: WaMexOperationSchema<'query', readonly ['productSetID']>
+    readonly fetchVideoCastPayload: WaMexOperationSchema<'query', readonly ['castSessionID', 'playerOrigin', 'playerSubOrigin', 'videoID']>
+    readonly fetchWebsiteMediaImageURLs: WaMexOperationSchema<'query', readonly ['adAccountId', 'caller', 'url']>
     readonly makeA2UIBusinessNameValidator: WaMexOperationSchema<'query', readonly ['business_name']>
     readonly makeA2UIPageNameValidator: WaMexOperationSchema<'query', readonly ['input_name']>
     readonly markMAIBAFabRecommendationToastsRead: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly refetchMAIBAPendingMessages: WaMexOperationSchema<'query', readonly ['messageFetchId', 'shouldFetchMessageDebugInfo']>
     readonly refetchMAIBAPlatformPendingMessages: WaMexOperationSchema<'query', readonly ['id']>
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexOperationSchema<'mutation', readonly ['adAccountId', 'imageBase64', 'imageName']>
+    readonly useAdsCreativeFlexRecommendedMediaData: WaMexOperationSchema<'query', readonly ['input', 'skip']>
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexOperationSchema<'query', readonly ['adAccountID', 'campaignGroupIDs', 'dateRange', 'funnelDefinition', 'reportType']>
     readonly useAuthenticityIXTA2UINext: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexOperationSchema<'mutation', readonly ['input', 'submission_id']>
     readonly useBMSupportIsAIChatSession: WaMexOperationSchema<'query', readonly ['external_conversation_id', 'skip_query']>
+    readonly useCatalogDuplicateData: WaMexOperationSchema<'query', readonly ['catalogID', 'hasCatalogID']>
+    readonly useCatalogLastUsedInAd: WaMexOperationSchema<'query', readonly ['catalogID']>
     readonly useDisableComposerBeforeMAIBAResponds: WaMexOperationSchema<'query', readonly ['otid', 'threadKey']>
+    readonly useFetchAdAccountsForL4Context: WaMexOperationSchema<'query', readonly ['customAnalyticsBusinessID', 'isCustomAnalyticsPage', 'skip', 'skipLwiDefaultAdAccount']>
+    readonly useFetchAdAccountsNameById: WaMexOperationSchema<'query', readonly ['adAccountID', 'skip']>
     readonly useFlowJSONValidationLibrary: WaMexOperationSchema<'query', readonly ['skipRequest', 'version', 'wabaID']>
     readonly useGenerateAdsTableActions: WaMexOperationSchema<'mutation', readonly ['clientContext', 'prompt', 'searchSettingsContext']>
+    readonly useGetDatasetSplitByAdAccount: WaMexOperationSchema<'query', readonly ['adAccountID', 'datasetTypes', 'shouldSkip']>
+    readonly useIsCreativeTestingCampaignGroupSelection: WaMexOperationSchema<'query', readonly ['campaignGroupID', 'shouldFetch']>
     readonly useIsMessengerPlatformBot: WaMexOperationSchema<'query', readonly ['page_id']>
+    readonly useLiveCostreamerTagSubscription: WaMexOperationSchema<'subscription', readonly ['input']>
     readonly useMAIBAAnomalyInsight: WaMexOperationSchema<'query', readonly ['adAccountId', 'input']>
     readonly useMAIBAAsyncNotification: WaMexOperationSchema<'mutation', readonly ['external_conversation_id', 'include_support_completion_result', 'support_completion_surface']>
     readonly useMAIBABudgetInsightV2: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1092,6 +1259,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexOperationSchema<'query', readonly ['currentPageID']>
     readonly useSummarizeAdsTableActions: WaMexOperationSchema<'mutation', readonly ['applied', 'clientContext', 'prompt']>
     readonly useVersionControlChartData: WaMexOperationSchema<'query', readonly ['campaignID', 'from', 'to']>
+    readonly useVideoPlayerWatchAndScrollControlNUX: WaMexOperationSchema<'query', readonly []>
     readonly useWAWebEstimatedDailyReach: WaMexOperationSchema<'query', readonly ['audienceOptionAudience', 'configuredPlacementSpec', 'currency', 'fetchOfsForecast', 'flow', 'flowID', 'forecastRequest', 'legacyAdAccountID', 'optimizationGoalInput', 'postID', 'targetingSpecAudience', 'useOfsForecast']>
     readonly useWAWebEstimatedDailyReachShadow: WaMexOperationSchema<'query', readonly ['forecastRequest']>
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1133,6 +1301,17 @@ export type WaMexAcceptNewsletterAdminInviteVariables = {
 
 export type WaMexAccountLinkingAPIGetCertsVariables = Readonly<Record<string, never>>
 
+export type WaMexAdAccountDpaEligibleProductCatalogListStoreSourceVariables = {
+    readonly filters?: Readonly<Record<string, unknown>>
+    readonly include_product_count_issues?: boolean
+    readonly is_additional_cms_fields_enabled?: boolean
+    readonly is_optimisation_enabled?: boolean
+    readonly legacy_account_id?: string
+    readonly limit?: number
+    readonly skip_unused_catalog_fields?: boolean
+    readonly skip_user_tasks?: boolean
+}
+
 export type WaMexAdAccountReviewBaseCardVariables = {
     readonly adAccountID?: string
 }
@@ -1161,6 +1340,31 @@ export type WaMexAdPreferencesInterestCategoryOptOutVariables = {
 
 export type WaMexAddLabyrinthPeerDeviceVariables = {
     readonly input?: Readonly<Record<string, unknown>>
+}
+
+export type WaMexAdsAccountHasCapabilityQueryPlugin_Variables = {
+    readonly accountID?: string
+    readonly capability?: unknown
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusVariables = {
+    readonly input?: string
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetL1AESourceStickyStatusVariables = {
+    readonly input?: string
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetMultiMediaStickyStatusVariables = {
+    readonly input?: string
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusVariables = {
+    readonly input?: string
+}
+
+export type WaMexAdsAdAccountSettingsStoreSourceServerVariables = {
+    readonly ad_account_id?: string
 }
 
 export type WaMexAdsAutoSuggestedAdgroupNameSearchSourceVariables = {
@@ -1196,8 +1400,33 @@ export type WaMexAdsBulkEditCampaignGroupBudgetFieldContainer_Variables = {
     readonly contextKey?: unknown
 }
 
+export type WaMexAdsBusinessConstraintsAdAccountDataStoreLoaderVariables = {
+    readonly adAccountID?: string
+}
+
+export type WaMexAdsBusinessInstagramAccountStoreSourceServerVariables = {
+    readonly business_id?: string
+    readonly legacy_account_id?: string
+    readonly skip_ibta?: boolean
+}
+
+export type WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPVariables = {
+    readonly wabaIds?: ReadonlyArray<string>
+}
+
+export type WaMexAdsConnectedInstagramAccountsWithIABPStoreSourceServerVariables = {
+    readonly business_id?: string
+    readonly legacy_account_id?: string
+    readonly limit?: number
+}
+
 export type WaMexAdsCreativeInsightsVideoPlayerVariables = {
     readonly video_id?: string
+}
+
+export type WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerVariables = {
+    readonly passCountryCodeGK?: boolean
+    readonly selectedPageID?: string
 }
 
 export type WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameVariables = {
@@ -1232,6 +1461,8 @@ export type WaMexAdsExperimentsTestScheduledContentContainerVariables = {
     readonly thumbnailSize?: number
 }
 
+export type WaMexAdsFetaStatusContextVariables = Readonly<Record<string, never>>
+
 export type WaMexAdsGuidanceMarketingMessagesInlineVariables = {
     readonly campaignRelayIDs?: ReadonlyArray<string>
     readonly channel?: string
@@ -1265,12 +1496,96 @@ export type WaMexAdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChatVari
     readonly input?: string
 }
 
+export type WaMexAdsInstagramUsernameDataManagerVariables = {
+    readonly id?: string
+    readonly skip_ibta?: boolean
+    readonly webp_profile_pic?: boolean
+}
+
+export type WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServerVariables = Readonly<Record<string, never>>
+
+export type WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServerVariables = Readonly<Record<string, never>>
+
+export type WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecsVariables = {
+    readonly thumbnail_size?: number
+}
+
+export type WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecsVariables = Readonly<Record<string, never>>
+
 export type WaMexAdsManagerLiveDataCampaignVariables = {
     readonly ids?: ReadonlyArray<string>
     readonly skip_data_transform?: boolean
 }
 
+export type WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServerVariables = Readonly<Record<string, never>>
+
 export type WaMexAdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsVariables = Readonly<Record<string, never>>
+
+export type WaMexAdsMediaLibraryTagSearchMediaVariables = {
+    readonly adAccountID?: string
+    readonly mediaType?: string
+    readonly tags?: unknown
+}
+
+export type WaMexAdsMediaLibraryTagSearchSuggestionsVariables = {
+    readonly adAccountID?: string
+    readonly text?: string
+}
+
+export type WaMexAdsMessagesCampaignCTXDynamicBudgetQueryUtilCommonVariables = {
+    readonly adAccountId?: string
+    readonly inputParams?: unknown
+    readonly pageId?: string
+    readonly skipQuery?: unknown
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier1ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier3V2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier4ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceTier2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceTier3ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
 
 export type WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceVariables = {
     readonly accountID?: string
@@ -1292,8 +1607,30 @@ export type WaMexAdsPLRRecoCTAsPERecosForAdVariables = {
     readonly ad_id?: string
 }
 
+export type WaMexAdsPageInstagramAccountStoreSourceServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+    readonly skip_ibta?: boolean
+    readonly skip_pbta?: boolean
+}
+
+export type WaMexAdsPageStoreSourceServerVariables = {
+    readonly ad_account_id?: string
+    readonly ids?: ReadonlyArray<string>
+}
+
 export type WaMexAdsPlayableHeatmapPerfSumWidgetVariables = {
     readonly adID?: string
+}
+
+export type WaMexAdsProfileVisitSABRCreationUtilsVariables = {
+    readonly accountID?: string
+}
+
+export type WaMexAdsPromotablePageListStoreSourceServerVariables = {
+    readonly after?: string
+    readonly filter?: unknown
+    readonly limit?: number
+    readonly userId?: string
 }
 
 export type WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeVariables = {
@@ -1301,10 +1638,22 @@ export type WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeVar
     readonly reportContextID?: unknown
 }
 
+export type WaMexAdsReelsTrendingAdsUtilsPublisherTopicsVariables = {
+    readonly ad_account_id?: string
+}
+
+export type WaMexAdsReelsTrendingAdsUtilsTentpoleTopicsVariables = {
+    readonly ad_account_id?: string
+}
+
 export type WaMexAdsSBGEngagementProgramsChannelsProviderPluginVariables = {
     readonly data?: string
     readonly shouldIncludeExperimentData?: boolean
     readonly shouldUseV1API?: boolean
+}
+
+export type WaMexAdsSmartDefaultStoreSourceServerVariables = {
+    readonly ad_account_id?: string
 }
 
 export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesVariables = {
@@ -1368,6 +1717,10 @@ export type WaMexAdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_Variabl
     readonly secondaryPageID?: string
 }
 
+export type WaMexAdsUEditorCTXBusinessHourDaypartingUtilsVariables = {
+    readonly page_id?: string
+}
+
 export type WaMexAdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProductVariables = {
     readonly id?: string
 }
@@ -1429,6 +1782,10 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerVariables = {
     readonly scoreSettingIds?: ReadonlyArray<string>
     readonly shouldFetchCIBContent?: unknown
     readonly shouldFetchURCContent?: boolean
+}
+
+export type WaMexAdvertiserProfileMessageMarketingDataStoreLoaderVariables = {
+    readonly adAccountID?: string
 }
 
 export type WaMexAiAgentAutoReplyControlVariables = {
@@ -1589,6 +1946,10 @@ export type WaMexBrResolvePaymentAccountLinkVariables = {
     }
 }
 
+export type WaMexCTMCatalogProductDataStoreServerVariables = {
+    readonly page_id?: string
+}
+
 export type WaMexCTXChatBuilderDialogContainerUtilsVariables = {
     readonly input?: string
 }
@@ -1635,7 +1996,31 @@ export type WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentCont
     readonly id?: string
 }
 
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_refVariables = {
+    readonly campaignGroupIDs?: ReadonlyArray<string>
+    readonly campaignIDs?: ReadonlyArray<string>
+    readonly id?: string
+}
+
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_refVariables = {
+    readonly campaignGroupIDs?: ReadonlyArray<string>
+    readonly campaignIDs?: ReadonlyArray<string>
+    readonly id?: string
+}
+
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_refVariables = {
+    readonly campaignGroupIDs?: ReadonlyArray<string>
+    readonly campaignIDs?: ReadonlyArray<string>
+    readonly id?: string
+}
+
 export type WaMexClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_refVariables = {
+    readonly id?: string
+}
+
+export type WaMexClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_refVariables = {
+    readonly campaignGroupIDs?: ReadonlyArray<string>
+    readonly campaignIDs?: ReadonlyArray<string>
     readonly id?: string
 }
 
@@ -1765,6 +2150,43 @@ export type WaMexCustomerManagerCustomerProfileCustomFieldCreateVariables = {
     readonly input?: string
 }
 
+export type WaMexCustomerManagerCustomerProfileCustomFieldDeleteVariables = {
+    readonly input?: {
+        readonly wa_customer_profile_custom_field_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionAddVariables = {
+    readonly input?: {
+        readonly label?: string
+        readonly wa_customer_profile_custom_field_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveVariables = {
+    readonly input?: {
+        readonly enum_option_key?: string
+        readonly wa_customer_profile_custom_field_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRenameVariables = {
+    readonly input?: {
+        readonly enum_option_key?: string
+        readonly new_label?: string
+        readonly wa_customer_profile_custom_field_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldUpdateVariables = {
+    readonly input?: {
+        readonly name?: string
+        readonly wa_customer_profile_custom_field_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldsVariables = Readonly<Record<string, never>>
+
 export type WaMexCustomerManagerStartTrialVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -1831,6 +2253,10 @@ export type WaMexEBMessageRangeQueryForThreadsVariables = {
     readonly includeAttachmentData?: boolean
     readonly restore_payload_strings?: unknown
     readonly restore_type?: 'INITIAL_RESTORE' | 'RANGE_QUERY_RESTORE'
+}
+
+export type WaMexEBMinosFetchContactKeysVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
 }
 
 export type WaMexEditBizProfileVariables = {
@@ -1971,6 +2397,16 @@ export type WaMexFetchIntegritySignalsVariables = {
     }
 }
 
+export type WaMexFetchIntelligentComponentsDataRelayVariables = {
+    readonly context?: string
+    readonly enable_for_test_users?: boolean
+    readonly enable_stages?: boolean
+    readonly inject_tip?: unknown
+    readonly messages_ids?: ReadonlyArray<string>
+    readonly pathname?: unknown
+    readonly placement?: unknown
+}
+
 export type WaMexFetchLabyrinthEpochChainVariables = Readonly<Record<string, never>>
 
 export type WaMexFetchLabyrinthEpochDevicesVariables = Readonly<Record<string, never>>
@@ -2019,6 +2455,11 @@ export type WaMexFetchNewsletterAdminCapabilitiesVariables = {
 }
 
 export type WaMexFetchNewsletterAdminInfoVariables = {
+    readonly newsletter_id?: string
+}
+
+export type WaMexFetchNewsletterAdminProfilesVariables = {
+    readonly admin_profile_ids?: ReadonlyArray<string>
     readonly newsletter_id?: string
 }
 
@@ -2335,6 +2776,20 @@ export type WaMexKeyTransparencyGraphQLClient_Variables = {
     readonly auditor_ids?: ReadonlyArray<string>
     readonly requested_accounts?: unknown
     readonly serfmt?: 'BASE64'
+}
+
+export type WaMexL1LiveThreeTiersReverseInteropStoreSourceTier1V2ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+    readonly thumbnail_size?: number
+}
+
+export type WaMexL1LiveThreeTiersReverseInteropStoreSourceTier3ServerVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
+export type WaMexL1LiveTrueTieredReverseInteropStoreSourceTier2ServerVariables = {
+    readonly fetch_instagram_field?: boolean
+    readonly ids?: ReadonlyArray<string>
 }
 
 export type WaMexLeaveNewsletterVariables = {
@@ -3143,6 +3598,11 @@ export type WaMexMAIBAWorkspaceValidateFragmentsVariables = {
     readonly useOutcomeForecastV2?: boolean
 }
 
+export type WaMexMessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServerVariables = {
+    readonly current_adgroup_id?: string
+    readonly post_id?: string
+}
+
 export type WaMexMetaPayVaultInitializeVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -3379,6 +3839,18 @@ export type WaMexPerformanceSummaryMetricPickerContainerBackfillStatusVariables 
     readonly metrics_entity_id?: string
     readonly should_skip?: boolean
 }
+
+export type WaMexPhoneNumberFetchVariables = {
+    readonly input?: {
+        readonly common_group_id?: string
+        readonly lid?: string
+        readonly tc_token?: string
+    }
+}
+
+export type WaMexPhoneNumberSharingChangeNotificationVariables = Readonly<Record<string, never>>
+
+export type WaMexPhoneNumberSharingChangeNotificationSideSubVariables = Readonly<Record<string, never>>
 
 export type WaMexQueryCatalogVariables = {
     readonly request?: {
@@ -3634,6 +4106,11 @@ export type WaMexSharableEventUpdateRsvpVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexSignalsLoadAdAccountSignalSourceContainersStoreSourceServerVariables = {
+    readonly act?: unknown
+    readonly usage_type?: string
+}
+
 export type WaMexSignupMetadataVariables = {
     readonly phone_number?: string
     readonly signup_id?: string
@@ -3800,6 +4277,10 @@ export type WaMexVersionControlTestResultsApplyVariables = {
     readonly studyID?: string
 }
 
+export type WaMexVideoPlayerCaptionsSettingVariables = {
+    readonly input?: string
+}
+
 export type WaMexWAAOnboardingVariables = {
     readonly input?: {
         readonly flow_id?: string
@@ -3843,6 +4324,56 @@ export type WaMexWorkDirectoryFetchMembersVariables = {
     readonly first?: number
 }
 
+export type WaMexadExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromedaVariables = {
+    readonly ad_account_id?: string
+}
+
+export type WaMexadsMessageMarketingDeliveryDataServerVariables = {
+    readonly campaign_id?: string
+}
+
+export type WaMexadsVideoPaddingQueriesPreviewVariables = {
+    readonly adAccountID?: string
+    readonly enabledFeatures?: unknown
+    readonly surface?: unknown
+    readonly targetAspectRatios?: unknown
+    readonly videoIDs?: ReadonlyArray<string>
+}
+
+export type WaMexadsVideoPaddingQueriesWholeVariables = {
+    readonly adAccountID?: string
+    readonly surface?: unknown
+    readonly targetAspectRatios?: unknown
+    readonly videoIDs?: ReadonlyArray<string>
+}
+
+export type WaMexcreateAndUsePBTAVariables = {
+    readonly page_id?: string
+}
+
+export type WaMexfetchCtvCastPayloadVariables = {
+    readonly castSessionID?: string
+    readonly mediaParameters?: string
+    readonly requestID?: string
+}
+
+export type WaMexfetchProductSetHostnameVariables = {
+    readonly productSetID?: string
+}
+
+export type WaMexfetchVideoCastPayloadVariables = {
+    readonly castSessionID?: string
+    readonly playerOrigin?: unknown
+    readonly playerSubOrigin?: unknown
+    readonly videoID?: string
+}
+
+export type WaMexfetchWebsiteMediaImageURLsVariables = {
+    readonly adAccountId?: string
+    readonly caller?: unknown
+    readonly url?: string
+}
+
 export type WaMexmakeA2UIBusinessNameValidatorVariables = {
     readonly business_name?: string
 }
@@ -3870,6 +4401,11 @@ export type WaMexuseAdsAutoAddBrandLogoAddLogoVariables = {
     readonly imageName?: string
 }
 
+export type WaMexuseAdsCreativeFlexRecommendedMediaDataVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+    readonly skip?: boolean
+}
+
 export type WaMexuseAdsRBCuratedReportCTMRateCalculationsVariables = {
     readonly adAccountID?: string
     readonly campaignGroupIDs?: ReadonlyArray<string>
@@ -3892,9 +4428,30 @@ export type WaMexuseBMSupportIsAIChatSessionVariables = {
     readonly skip_query?: boolean
 }
 
+export type WaMexuseCatalogDuplicateDataVariables = {
+    readonly catalogID?: string
+    readonly hasCatalogID?: boolean
+}
+
+export type WaMexuseCatalogLastUsedInAdVariables = {
+    readonly catalogID?: string
+}
+
 export type WaMexuseDisableComposerBeforeMAIBARespondsVariables = {
     readonly otid?: unknown
     readonly threadKey?: string
+}
+
+export type WaMexuseFetchAdAccountsForL4ContextVariables = {
+    readonly customAnalyticsBusinessID?: string
+    readonly isCustomAnalyticsPage?: boolean
+    readonly skip?: boolean
+    readonly skipLwiDefaultAdAccount?: boolean
+}
+
+export type WaMexuseFetchAdAccountsNameByIdVariables = {
+    readonly adAccountID?: string
+    readonly skip?: boolean
 }
 
 export type WaMexuseFlowJSONValidationLibraryVariables = {
@@ -3909,8 +4466,23 @@ export type WaMexuseGenerateAdsTableActionsVariables = {
     readonly searchSettingsContext?: unknown
 }
 
+export type WaMexuseGetDatasetSplitByAdAccountVariables = {
+    readonly adAccountID?: string
+    readonly datasetTypes?: unknown
+    readonly shouldSkip?: boolean
+}
+
+export type WaMexuseIsCreativeTestingCampaignGroupSelectionVariables = {
+    readonly campaignGroupID?: string
+    readonly shouldFetch?: boolean
+}
+
 export type WaMexuseIsMessengerPlatformBotVariables = {
     readonly page_id?: string
+}
+
+export type WaMexuseLiveCostreamerTagSubscriptionVariables = {
+    readonly input?: string
 }
 
 export type WaMexuseMAIBAAnomalyInsightVariables = {
@@ -4166,6 +4738,8 @@ export type WaMexuseVersionControlChartDataVariables = {
     readonly to?: unknown
 }
 
+export type WaMexuseVideoPlayerWatchAndScrollControlNUXVariables = Readonly<Record<string, never>>
+
 export type WaMexuseWAWebEstimatedDailyReachVariables = {
     readonly audienceOptionAudience?: Readonly<Record<string, unknown>>
     readonly configuredPlacementSpec?: Readonly<Record<string, unknown>>
@@ -4209,6 +4783,7 @@ export interface WaMexOperationVariables {
     readonly AECompanionOnboard: WaMexAECompanionOnboardVariables
     readonly AcceptNewsletterAdminInvite: WaMexAcceptNewsletterAdminInviteVariables
     readonly AccountLinkingAPIGetCerts: WaMexAccountLinkingAPIGetCertsVariables
+    readonly AdAccountDpaEligibleProductCatalogListStoreSource: WaMexAdAccountDpaEligibleProductCatalogListStoreSourceVariables
     readonly AdAccountReviewBaseCard: WaMexAdAccountReviewBaseCardVariables
     readonly AdAccountReviewUtilsFetchMAIBAAccountReviewStatus: WaMexAdAccountReviewUtilsFetchMAIBAAccountReviewStatusVariables
     readonly AdPreferencesDFCABusinessOptOut: WaMexAdPreferencesDFCABusinessOptOutVariables
@@ -4216,31 +4791,71 @@ export interface WaMexOperationVariables {
     readonly AdPreferencesHideAdvertiser: WaMexAdPreferencesHideAdvertiserVariables
     readonly AdPreferencesInterestCategoryOptOut: WaMexAdPreferencesInterestCategoryOptOutVariables
     readonly AddLabyrinthPeerDevice: WaMexAddLabyrinthPeerDeviceVariables
+    readonly AdsAccountHasCapabilityQueryPlugin_: WaMexAdsAccountHasCapabilityQueryPlugin_Variables
+    readonly AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: WaMexAdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusVariables
+    readonly AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: WaMexAdsAdAccountSettingsStoreSetL1AESourceStickyStatusVariables
+    readonly AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: WaMexAdsAdAccountSettingsStoreSetMultiMediaStickyStatusVariables
+    readonly AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: WaMexAdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusVariables
+    readonly AdsAdAccountSettingsStoreSourceServer: WaMexAdsAdAccountSettingsStoreSourceServerVariables
     readonly AdsAutoSuggestedAdgroupNameSearchSource: WaMexAdsAutoSuggestedAdgroupNameSearchSourceVariables
     readonly AdsAutoSuggestedCampaignGroupNameSearchSource: WaMexAdsAutoSuggestedCampaignGroupNameSearchSourceVariables
     readonly AdsAutoSuggestedCampaignNameSearchSource: WaMexAdsAutoSuggestedCampaignNameSearchSourceVariables
     readonly AdsBulkEditCampaignGroupAgencyFeeBulkContainer: WaMexAdsBulkEditCampaignGroupAgencyFeeBulkContainerVariables
     readonly AdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFee: WaMexAdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFeeVariables
     readonly AdsBulkEditCampaignGroupBudgetFieldContainer_: WaMexAdsBulkEditCampaignGroupBudgetFieldContainer_Variables
+    readonly AdsBusinessConstraintsAdAccountDataStoreLoader: WaMexAdsBusinessConstraintsAdAccountDataStoreLoaderVariables
+    readonly AdsBusinessInstagramAccountStoreSourceServer: WaMexAdsBusinessInstagramAccountStoreSourceServerVariables
+    readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPVariables
+    readonly AdsConnectedInstagramAccountsWithIABPStoreSourceServer: WaMexAdsConnectedInstagramAccountsWithIABPStoreSourceServerVariables
     readonly AdsCreativeInsightsVideoPlayer: WaMexAdsCreativeInsightsVideoPlayerVariables
+    readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerVariables
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameVariables
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexAdsExperimentsPortfolioOptimizerReportContainerVariables
     readonly AdsExperimentsTestDetails: WaMexAdsExperimentsTestDetailsVariables
     readonly AdsExperimentsTestScheduledContentContainer: WaMexAdsExperimentsTestScheduledContentContainerVariables
+    readonly AdsFetaStatusContext: WaMexAdsFetaStatusContextVariables
     readonly AdsGuidanceMarketingMessagesInline: WaMexAdsGuidanceMarketingMessagesInlineVariables
     readonly AdsGuidanceMarketingMessagesInlineRefresh: WaMexAdsGuidanceMarketingMessagesInlineRefreshVariables
     readonly AdsInsightsAnomalyPopoverPreloaded: WaMexAdsInsightsAnomalyPopoverPreloadedVariables
     readonly AdsInsightsAnomalySidePanel: WaMexAdsInsightsAnomalySidePanelVariables
     readonly AdsInsightsPostCampaignReportSectionSubscription: WaMexAdsInsightsPostCampaignReportSectionSubscriptionVariables
     readonly AdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChat: WaMexAdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChatVariables
+    readonly AdsInstagramUsernameDataManager: WaMexAdsInstagramUsernameDataManagerVariables
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServer: WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServerVariables
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServer: WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServerVariables
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecs: WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecsVariables
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecs: WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecsVariables
     readonly AdsManagerLiveDataCampaign: WaMexAdsManagerLiveDataCampaignVariables
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldError: WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorVariables
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServer: WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServerVariables
     readonly AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs: WaMexAdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsVariables
+    readonly AdsMediaLibraryTagSearchMedia: WaMexAdsMediaLibraryTagSearchMediaVariables
+    readonly AdsMediaLibraryTagSearchSuggestions: WaMexAdsMediaLibraryTagSearchSuggestionsVariables
+    readonly AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommon: WaMexAdsMessagesCampaignCTXDynamicBudgetQueryUtilCommonVariables
+    readonly AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1Server: WaMexAdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1ServerVariables
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier1Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier1ServerVariables
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier2Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier2ServerVariables
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier3V2Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier3V2ServerVariables
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier4Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier4ServerVariables
+    readonly AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server: WaMexAdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerVariables
+    readonly AdsMgmtCampaignDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignDynamicStoreSourceTier2ServerVariables
+    readonly AdsMgmtCampaignDynamicStoreSourceTier3Server: WaMexAdsMgmtCampaignDynamicStoreSourceTier3ServerVariables
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2ServerVariables
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerVariables
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerVariables
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceVariables
     readonly AdsPLRPEDuplicationUtilsRecommendationAction: WaMexAdsPLRPEDuplicationUtilsRecommendationActionVariables
     readonly AdsPLRRecoCTAsPERecosForAd: WaMexAdsPLRRecoCTAsPERecosForAdVariables
+    readonly AdsPageInstagramAccountStoreSourceServer: WaMexAdsPageInstagramAccountStoreSourceServerVariables
+    readonly AdsPageStoreSourceServer: WaMexAdsPageStoreSourceServerVariables
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexAdsPlayableHeatmapPerfSumWidgetVariables
+    readonly AdsProfileVisitSABRCreationUtils: WaMexAdsProfileVisitSABRCreationUtilsVariables
+    readonly AdsPromotablePageListStoreSourceServer: WaMexAdsPromotablePageListStoreSourceServerVariables
     readonly AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange: WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeVariables
+    readonly AdsReelsTrendingAdsUtilsPublisherTopics: WaMexAdsReelsTrendingAdsUtilsPublisherTopicsVariables
+    readonly AdsReelsTrendingAdsUtilsTentpoleTopics: WaMexAdsReelsTrendingAdsUtilsTentpoleTopicsVariables
     readonly AdsSBGEngagementProgramsChannelsProviderPlugin: WaMexAdsSBGEngagementProgramsChannelsProviderPluginVariables
+    readonly AdsSmartDefaultStoreSourceServer: WaMexAdsSmartDefaultStoreSourceServerVariables
     readonly AdsSplitTestCommonReportingPaneContainerAllStudies: WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesVariables
     readonly AdsSplitTestReportingGraphWithStudyData: WaMexAdsSplitTestReportingGraphWithStudyDataVariables
     readonly AdsTALReportAIInsightResults: WaMexAdsTALReportAIInsightResultsVariables
@@ -4251,6 +4866,7 @@ export interface WaMexOperationVariables {
     readonly AdsUEditorAdgroupMessageDestinationPageCategory: WaMexAdsUEditorAdgroupMessageDestinationPageCategoryVariables
     readonly AdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWaba: WaMexAdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWabaVariables
     readonly AdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_: WaMexAdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_Variables
+    readonly AdsUEditorCTXBusinessHourDaypartingUtils: WaMexAdsUEditorCTXBusinessHourDaypartingUtilsVariables
     readonly AdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProduct: WaMexAdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProductVariables
     readonly AdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExist: WaMexAdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExistVariables
     readonly AdsUEditorCampaignBudgetFieldContainerDynamicBudget: WaMexAdsUEditorCampaignBudgetFieldContainerDynamicBudgetVariables
@@ -4260,6 +4876,7 @@ export interface WaMexOperationVariables {
     readonly AdsUniversalComposerSemanticSearchSource: WaMexAdsUniversalComposerSemanticSearchSourceVariables
     readonly AdsUniversalComposerSuggestSearchSource: WaMexAdsUniversalComposerSuggestSearchSourceVariables
     readonly AdsUpsellSoftOptOutToNonAplusPGuidanceContainer: WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerVariables
+    readonly AdvertiserProfileMessageMarketingDataStoreLoader: WaMexAdvertiserProfileMessageMarketingDataStoreLoaderVariables
     readonly AiAgentAutoReplyControl: WaMexAiAgentAutoReplyControlVariables
     readonly AppliedInsightsRepeatReachCard: WaMexAppliedInsightsRepeatReachCardVariables
     readonly AuthAgentFeaturePolicy: WaMexAuthAgentFeaturePolicyVariables
@@ -4288,6 +4905,7 @@ export interface WaMexOperationVariables {
     readonly BizQueryOrder: WaMexBizQueryOrderVariables
     readonly BizSetMerchantCompliance: WaMexBizSetMerchantComplianceVariables
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkVariables
+    readonly CTMCatalogProductDataStoreServer: WaMexCTMCatalogProductDataStoreServerVariables
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsVariables
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalVariables
     readonly CachedToken: WaMexCachedTokenVariables
@@ -4298,7 +4916,11 @@ export interface WaMexOperationVariables {
     readonly ClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalog: WaMexClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalogVariables
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalog: WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalogVariables
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalog: WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalogVariables
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_refVariables
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_refVariables
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_refVariables
     readonly ClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_refVariables
+    readonly ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_refVariables
     readonly CloseTheLoopChartImpactLoader_: WaMexCloseTheLoopChartImpactLoader_Variables
     readonly CoexCanonicalState: WaMexCoexCanonicalStateVariables
     readonly ConsumerFetchQuickPromotions: WaMexConsumerFetchQuickPromotionsVariables
@@ -4318,6 +4940,12 @@ export interface WaMexOperationVariables {
     readonly CustomLabel3pdEvent: WaMexCustomLabel3pdEventVariables
     readonly CustomerManagerAccessState: WaMexCustomerManagerAccessStateVariables
     readonly CustomerManagerCustomerProfileCustomFieldCreate: WaMexCustomerManagerCustomerProfileCustomFieldCreateVariables
+    readonly CustomerManagerCustomerProfileCustomFieldDelete: WaMexCustomerManagerCustomerProfileCustomFieldDeleteVariables
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionAdd: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionAddVariables
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRemove: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveVariables
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRename: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRenameVariables
+    readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexCustomerManagerCustomerProfileCustomFieldUpdateVariables
+    readonly CustomerManagerCustomerProfileCustomFields: WaMexCustomerManagerCustomerProfileCustomFieldsVariables
     readonly CustomerManagerStartTrial: WaMexCustomerManagerStartTrialVariables
     readonly DebugLabyrinthAddDevice: WaMexDebugLabyrinthAddDeviceVariables
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexDebugLabyrinthFetchVirtualDeviceInfoVariables
@@ -4331,6 +4959,7 @@ export interface WaMexOperationVariables {
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissVariables
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Variables
     readonly EBMessageRangeQueryForThreads: WaMexEBMessageRangeQueryForThreadsVariables
+    readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysVariables
     readonly EditBizProfile: WaMexEditBizProfileVariables
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityVariables
     readonly EmailInviteSendGroup: WaMexEmailInviteSendGroupVariables
@@ -4353,6 +4982,7 @@ export interface WaMexOperationVariables {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexFetchGroupMembershipFormForJoinJobInviteVariables
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexFetchGroupMembershipFormForJoinJobLinkedVariables
     readonly FetchIntegritySignals: WaMexFetchIntegritySignalsVariables
+    readonly FetchIntelligentComponentsDataRelay: WaMexFetchIntelligentComponentsDataRelayVariables
     readonly FetchLabyrinthEpochChain: WaMexFetchLabyrinthEpochChainVariables
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesVariables
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoVariables
@@ -4362,6 +4992,7 @@ export interface WaMexOperationVariables {
     readonly FetchNewsletter: WaMexFetchNewsletterVariables
     readonly FetchNewsletterAdminCapabilities: WaMexFetchNewsletterAdminCapabilitiesVariables
     readonly FetchNewsletterAdminInfo: WaMexFetchNewsletterAdminInfoVariables
+    readonly FetchNewsletterAdminProfiles: WaMexFetchNewsletterAdminProfilesVariables
     readonly FetchNewsletterDehydrated: WaMexFetchNewsletterDehydratedVariables
     readonly FetchNewsletterDirectoryCategoriesPreview: WaMexFetchNewsletterDirectoryCategoriesPreviewVariables
     readonly FetchNewsletterDirectoryList: WaMexFetchNewsletterDirectoryListVariables
@@ -4407,6 +5038,9 @@ export interface WaMexOperationVariables {
     readonly IntegrityChallengeResponse: WaMexIntegrityChallengeResponseVariables
     readonly JoinNewsletter: WaMexJoinNewsletterVariables
     readonly KeyTransparencyGraphQLClient_: WaMexKeyTransparencyGraphQLClient_Variables
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier1V2Server: WaMexL1LiveThreeTiersReverseInteropStoreSourceTier1V2ServerVariables
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier3Server: WaMexL1LiveThreeTiersReverseInteropStoreSourceTier3ServerVariables
+    readonly L1LiveTrueTieredReverseInteropStoreSourceTier2Server: WaMexL1LiveTrueTieredReverseInteropStoreSourceTier2ServerVariables
     readonly LeaveNewsletter: WaMexLeaveNewsletterVariables
     readonly LidChangeNotification: WaMexLidChangeNotificationVariables
     readonly LogNewsletterExposures: WaMexLogNewsletterExposuresVariables
@@ -4548,6 +5182,7 @@ export interface WaMexOperationVariables {
     readonly MAIBAWarmCacheImplBusinessContext: WaMexMAIBAWarmCacheImplBusinessContextVariables
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchVariables
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsVariables
+    readonly MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServer: WaMexMessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServerVariables
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeVariables
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteVariables
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllVariables
@@ -4591,6 +5226,9 @@ export interface WaMexOperationVariables {
     readonly PerformanceSummaryCustomMetricsContainerFrequencyPersonalization: WaMexPerformanceSummaryCustomMetricsContainerFrequencyPersonalizationVariables
     readonly PerformanceSummaryFrequencyChartContainerBackfillStatus: WaMexPerformanceSummaryFrequencyChartContainerBackfillStatusVariables
     readonly PerformanceSummaryMetricPickerContainerBackfillStatus: WaMexPerformanceSummaryMetricPickerContainerBackfillStatusVariables
+    readonly PhoneNumberFetch: WaMexPhoneNumberFetchVariables
+    readonly PhoneNumberSharingChangeNotification: WaMexPhoneNumberSharingChangeNotificationVariables
+    readonly PhoneNumberSharingChangeNotificationSideSub: WaMexPhoneNumberSharingChangeNotificationSideSubVariables
     readonly QueryCatalog: WaMexQueryCatalogVariables
     readonly QueryCatalogHasCategories: WaMexQueryCatalogHasCategoriesVariables
     readonly QueryCatalogProduct: WaMexQueryCatalogProductVariables
@@ -4630,6 +5268,7 @@ export interface WaMexOperationVariables {
     readonly SharableEventRemoveInvitations: WaMexSharableEventRemoveInvitationsVariables
     readonly SharableEventUpdate: WaMexSharableEventUpdateVariables
     readonly SharableEventUpdateRsvp: WaMexSharableEventUpdateRsvpVariables
+    readonly SignalsLoadAdAccountSignalSourceContainersStoreSourceServer: WaMexSignalsLoadAdAccountSignalSourceContainersStoreSourceServerVariables
     readonly SignupMetadata: WaMexSignupMetadataVariables
     readonly SkipStoppedMessages: WaMexSkipStoppedMessagesVariables
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexStartConversationTemplateReengagementWithCatalogSectionVariables
@@ -4660,6 +5299,7 @@ export interface WaMexOperationVariables {
     readonly UsernameAvailability: WaMexUsernameAvailabilityVariables
     readonly Usync: WaMexUsyncVariables
     readonly VersionControlTestResultsApply: WaMexVersionControlTestResultsApplyVariables
+    readonly VideoPlayerCaptionsSetting: WaMexVideoPlayerCaptionsSettingVariables
     readonly WAAOnboarding: WaMexWAAOnboardingVariables
     readonly WAMFlowsCTWAEditorModal: WaMexWAMFlowsCTWAEditorModalVariables
     readonly WAMFlowsCTWAFlowPreview: WaMexWAMFlowsCTWAFlowPreviewVariables
@@ -4669,20 +5309,37 @@ export interface WaMexOperationVariables {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsVariables
     readonly WorkDirectoryFetchCompanyName: WaMexWorkDirectoryFetchCompanyNameVariables
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersVariables
+    readonly adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromeda: WaMexadExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromedaVariables
+    readonly adsMessageMarketingDeliveryDataServer: WaMexadsMessageMarketingDeliveryDataServerVariables
+    readonly adsVideoPaddingQueriesPreview: WaMexadsVideoPaddingQueriesPreviewVariables
+    readonly adsVideoPaddingQueriesWhole: WaMexadsVideoPaddingQueriesWholeVariables
+    readonly createAndUsePBTA: WaMexcreateAndUsePBTAVariables
+    readonly fetchCtvCastPayload: WaMexfetchCtvCastPayloadVariables
+    readonly fetchProductSetHostname: WaMexfetchProductSetHostnameVariables
+    readonly fetchVideoCastPayload: WaMexfetchVideoCastPayloadVariables
+    readonly fetchWebsiteMediaImageURLs: WaMexfetchWebsiteMediaImageURLsVariables
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorVariables
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorVariables
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadVariables
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesVariables
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesVariables
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoVariables
+    readonly useAdsCreativeFlexRecommendedMediaData: WaMexuseAdsCreativeFlexRecommendedMediaDataVariables
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexuseAdsRBCuratedReportCTMRateCalculationsVariables
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextVariables
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexuseAuthenticityIXTA2UITempFileUploadVariables
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionVariables
+    readonly useCatalogDuplicateData: WaMexuseCatalogDuplicateDataVariables
+    readonly useCatalogLastUsedInAd: WaMexuseCatalogLastUsedInAdVariables
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsVariables
+    readonly useFetchAdAccountsForL4Context: WaMexuseFetchAdAccountsForL4ContextVariables
+    readonly useFetchAdAccountsNameById: WaMexuseFetchAdAccountsNameByIdVariables
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryVariables
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsVariables
+    readonly useGetDatasetSplitByAdAccount: WaMexuseGetDatasetSplitByAdAccountVariables
+    readonly useIsCreativeTestingCampaignGroupSelection: WaMexuseIsCreativeTestingCampaignGroupSelectionVariables
     readonly useIsMessengerPlatformBot: WaMexuseIsMessengerPlatformBotVariables
+    readonly useLiveCostreamerTagSubscription: WaMexuseLiveCostreamerTagSubscriptionVariables
     readonly useMAIBAAnomalyInsight: WaMexuseMAIBAAnomalyInsightVariables
     readonly useMAIBAAsyncNotification: WaMexuseMAIBAAsyncNotificationVariables
     readonly useMAIBABudgetInsightV2: WaMexuseMAIBABudgetInsightV2Variables
@@ -4736,6 +5393,7 @@ export interface WaMexOperationVariables {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingVariables
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsVariables
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataVariables
+    readonly useVideoPlayerWatchAndScrollControlNUX: WaMexuseVideoPlayerWatchAndScrollControlNUXVariables
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachVariables
     readonly useWAWebEstimatedDailyReachShadow: WaMexuseWAWebEstimatedDailyReachShadowVariables
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyVariables
@@ -4817,6 +5475,15 @@ export type WaMexAccountLinkingAPIGetCertsResponse = {
     }
 }
 
+export type WaMexAdAccountDpaEligibleProductCatalogListStoreSourceResponse = {
+    readonly ad_account?: {
+        readonly dpa_eligible_product_catalogs?: ReadonlyArray<{
+            readonly id?: string
+        }>
+        readonly id?: string
+    }
+}
+
 export type WaMexAdAccountReviewBaseCardResponse = {
     readonly maiba_ad_account?: {
         readonly account_dsl?: {
@@ -4877,6 +5544,95 @@ export type WaMexAddLabyrinthPeerDeviceResponse = {
     }
 }
 
+export type WaMexAdsAccountHasCapabilityQueryPlugin_Response = {
+    readonly ad_account?: {
+        readonly has_capability?: boolean
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusResponse = {
+    readonly set_aplus_cfeature_sticky_status_ads_ad_account_settings?: {
+        readonly ads_ad_account_settings?: {
+            readonly feature_sticky_entries?: ReadonlyArray<{
+                readonly feature_name?: string
+                readonly status?: string
+                readonly timestamp?: string
+            }>
+            readonly id?: string
+        }
+    }
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetL1AESourceStickyStatusResponse = {
+    readonly set_l1_ae_source_sticky_status_ads_ad_account_settings?: {
+        readonly ads_ad_account_settings?: {
+            readonly id?: string
+            readonly l1ae_source_sticky_entries?: ReadonlyArray<{
+                readonly container?: unknown
+                readonly source?: string
+                readonly status?: string
+                readonly timestamp?: string
+            }>
+        }
+    }
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetMultiMediaStickyStatusResponse = {
+    readonly set_multi_media_sticky_status_ads_ad_account_settings?: {
+        readonly ads_ad_account_settings?: {
+            readonly id?: string
+            readonly multi_media_sticky_entries?: ReadonlyArray<{
+                readonly feature?: unknown
+                readonly status?: string
+                readonly timestamp?: string
+            }>
+        }
+    }
+}
+
+export type WaMexAdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusResponse = {
+    readonly set_video_optimization_sticky_status_ads_ad_account_settings?: {
+        readonly ads_ad_account_settings?: {
+            readonly id?: string
+            readonly video_optimization_sticky_entries?: ReadonlyArray<{
+                readonly optimization?: unknown
+                readonly status?: string
+                readonly timestamp?: string
+            }>
+        }
+    }
+}
+
+export type WaMexAdsAdAccountSettingsStoreSourceServerResponse = {
+    readonly ads_ad_account_settings_from_ad_account?: {
+        readonly feature_sticky_entries?: ReadonlyArray<{
+            readonly feature_name?: string
+            readonly status?: string
+            readonly timestamp?: string
+        }>
+        readonly id?: string
+        readonly is_genai_adoption_survey_exhausted?: boolean
+        readonly is_video_gen_survey_exhausted?: boolean
+        readonly l1ae_source_sticky_entries?: ReadonlyArray<{
+            readonly container?: unknown
+            readonly source?: string
+            readonly status?: string
+            readonly timestamp?: string
+        }>
+        readonly multi_media_sticky_entries?: ReadonlyArray<{
+            readonly feature?: unknown
+            readonly status?: string
+            readonly timestamp?: string
+        }>
+        readonly video_optimization_sticky_entries?: ReadonlyArray<{
+            readonly optimization?: unknown
+            readonly status?: string
+            readonly timestamp?: string
+        }>
+    }
+}
+
 export type WaMexAdsAutoSuggestedAdgroupNameSearchSourceResponse = {
     readonly ad_account?: {
         readonly adgroups_typeahead?: {
@@ -4923,7 +5679,7 @@ export type WaMexAdsBulkEditCampaignGroupAgencyFeeBulkContainerResponse = {
         readonly can_manage_agency_fee?: boolean
         readonly can_see_agency_fee?: boolean
         readonly id?: string
-        readonly tax_country?: unknown
+        readonly tax_country?: string
     }
 }
 
@@ -4937,12 +5693,96 @@ export type WaMexAdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFeeRes
         readonly can_manage_agency_fee?: boolean
         readonly can_see_agency_fee?: boolean
         readonly id?: string
-        readonly tax_country?: unknown
+        readonly tax_country?: string
     }
 }
 
 export type WaMexAdsBulkEditCampaignGroupBudgetFieldContainer_Response = {
     readonly ad_account?: {
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsBusinessConstraintsAdAccountDataStoreLoaderResponse = {
+    readonly ad_account?: {
+        readonly advertiser_profile_editable_attributes?: ReadonlyArray<{
+            readonly __typename?: string
+            readonly id?: string
+            readonly value?: {
+                readonly __typename?: string
+                readonly as_ad_target_geo_locations?: Readonly<Record<string, unknown>>
+                readonly as_integer?: number
+                readonly as_multi_string?: unknown
+            }
+        }>
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsBusinessInstagramAccountStoreSourceServerResponse = {
+    readonly ad_account?: {
+        readonly id?: string
+        readonly instagram_accounts?: ReadonlyArray<{
+            readonly eimu_id?: string
+            readonly has_create_ads_access?: boolean
+            readonly has_profile_pic?: boolean
+            readonly id?: string
+            readonly instagram_account_type?: 'BUSINESS'
+            readonly instagram_backed_threads_user?: {
+                readonly threads_user_id?: string
+                readonly threads_user_profile_pic?: unknown
+            }
+            readonly instagram_connected_threads_user?: {
+                readonly threads_user_id?: string
+                readonly threads_user_profile_pic?: unknown
+            }
+            readonly is_authorized_for_political?: boolean
+            readonly is_connected_to_ad_account?: boolean
+            readonly is_ctd_leads_targeting_eligible?: boolean
+            readonly is_ctd_purchase_targeting_eligible?: boolean
+            readonly is_private?: boolean
+            readonly is_professional_account?: boolean
+            readonly is_published?: boolean
+            readonly is_shopless_ig_account?: boolean
+            readonly is_shopping_onsite_checkout_enabled?: boolean
+            readonly legacy_instagram_user_id?: string
+            readonly profile_picture_url?: string
+            readonly shopping_review_status?: string
+            readonly username?: string
+        }>
+    }
+}
+
+export type WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly bsp_partner_business?: {
+            readonly id?: string
+            readonly name?: string
+            readonly profile_picture_url?: string
+        }
+        readonly id?: string
+    }>
+}
+
+export type WaMexAdsConnectedInstagramAccountsWithIABPStoreSourceServerResponse = {
+    readonly ad_account?: {
+        readonly connected_instagram_accounts_with_iabp?: ReadonlyArray<{
+            readonly iabp_id?: string
+            readonly ig_user?: {
+                readonly eimu_id?: string
+                readonly has_create_ads_access?: boolean
+                readonly has_profile_pic?: boolean
+                readonly id?: string
+                readonly is_authorized_for_political?: boolean
+                readonly is_private?: boolean
+                readonly is_professional_account?: boolean
+                readonly is_published?: boolean
+                readonly legacy_instagram_user_id?: string
+                readonly profile_picture_url?: string
+                readonly username?: string
+            }
+        }>
         readonly id?: string
     }
 }
@@ -4964,6 +5804,21 @@ export type WaMexAdsCreativeInsightsVideoPlayerResponse = {
             readonly uri?: string
         }
         readonly width?: number
+    }
+}
+
+export type WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerResponse = {
+    readonly page?: {
+        readonly ctwa_business_account_daisy_chain_from_ig?: {
+            readonly id?: string
+            readonly phone_number_status?: {
+                readonly country_code?: string
+                readonly formatted_phone_number?: string
+                readonly id?: string
+                readonly national_phone_number?: string
+            }
+        }
+        readonly id?: string
     }
 }
 
@@ -5087,13 +5942,17 @@ export type WaMexAdsExperimentsTestScheduledContentContainerResponse = {
     }>
 }
 
+export type WaMexAdsFetaStatusContextResponse = {
+    readonly xfb_is_feta_account_eligible_for_flow?: boolean
+}
+
 export type WaMexAdsGuidanceMarketingMessagesInlineResponse = {
     readonly xfb_ugp_gen_pfrs?: {
         readonly contents?: ReadonlyArray<{
             readonly recommendation_contents?: ReadonlyArray<{
                 readonly body?: ReadonlyArray<{
                     readonly inline_style_ranges?: ReadonlyArray<{
-                        readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                        readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                         readonly length?: number
                         readonly offset?: number
                     }>
@@ -5117,7 +5976,7 @@ export type WaMexAdsGuidanceMarketingMessagesInlineResponse = {
                 readonly header?: {
                     readonly title?: {
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -5131,7 +5990,7 @@ export type WaMexAdsGuidanceMarketingMessagesInlineResponse = {
                     readonly explanation?: {
                         readonly body?: ReadonlyArray<{
                             readonly inline_style_ranges?: ReadonlyArray<{
-                                readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                 readonly length?: number
                                 readonly offset?: number
                             }>
@@ -5152,7 +6011,7 @@ export type WaMexAdsGuidanceMarketingMessagesInlineResponse = {
                 readonly tooltip?: {
                     readonly calculation_description?: ReadonlyArray<{
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -5169,7 +6028,7 @@ export type WaMexAdsGuidanceMarketingMessagesInlineResponse = {
                     }>
                     readonly detailed_description?: ReadonlyArray<{
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -5325,11 +6184,125 @@ export type WaMexAdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChatResp
     }
 }
 
+export type WaMexAdsInstagramUsernameDataManagerResponse = {
+    readonly fetch__InstagramUserV2?: {
+        readonly date_joined?: unknown
+        readonly eimu_id?: string
+        readonly full_name?: string
+        readonly has_create_ads_access?: boolean
+        readonly has_profile_pic?: boolean
+        readonly id?: string
+        readonly instagram_account_type?: 'BUSINESS'
+        readonly instagram_backed_threads_user?: {
+            readonly threads_user_id?: string
+            readonly threads_user_profile_pic?: unknown
+        }
+        readonly instagram_connected_threads_user?: {
+            readonly threads_user_id?: string
+            readonly threads_user_profile_pic?: unknown
+        }
+        readonly instagram_user_id?: string
+        readonly is_authorized_for_political?: boolean
+        readonly is_private?: boolean
+        readonly is_professional_account?: boolean
+        readonly is_published?: boolean
+        readonly is_shopless_ig_account?: boolean
+        readonly is_shopping_onsite_checkout_enabled?: boolean
+        readonly legacy_instagram_user_id?: string
+        readonly profile_picture?: {
+            readonly uri?: string
+        }
+        readonly profile_picture_url?: string
+        readonly shopping_review_status?: string
+        readonly username?: string
+    }
+}
+
+export type WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServerResponse = {
+    readonly xfb_ads_ui_root?: {
+        readonly campaign_groups_dynamic_tier_1_query_context?: {
+            readonly campaign_group_ids?: ReadonlyArray<string>
+            readonly campaign_groups?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly __typename?: string
+                    readonly id?: string
+                    readonly node_id?: string
+                }>
+            }
+        }
+    }
+}
+
+export type WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServerResponse = {
+    readonly xfb_ads_ui_root?: {
+        readonly campaign_groups_dynamic_tier_1_query_context?: {
+            readonly campaign_group_ids?: ReadonlyArray<string>
+            readonly campaign_groups?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly __typename?: string
+                    readonly id?: string
+                    readonly node_id?: string
+                }>
+            }
+        }
+    }
+}
+
+export type WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecsResponse = {
+    readonly xfb_ads_ui_root?: {
+        readonly adgroups_live_data_query_context?: {
+            readonly adgroups?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly __typename?: string
+                    readonly id?: string
+                    readonly node_id?: string
+                }>
+            }
+            readonly adgroups_ids?: ReadonlyArray<string>
+        }
+    }
+}
+
+export type WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecsResponse = {
+    readonly xfb_ads_ui_root?: {
+        readonly adgroups_live_data_query_context?: {
+            readonly adgroups?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly __typename?: string
+                    readonly id?: string
+                    readonly node_id?: string
+                }>
+            }
+            readonly adgroups_ids?: ReadonlyArray<string>
+        }
+    }
+}
+
 export type WaMexAdsManagerLiveDataCampaignResponse = {
     readonly nodes?: ReadonlyArray<{
         readonly __typename?: string
         readonly id?: string
     }>
+}
+
+export type WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+    }>
+}
+
+export type WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServerResponse = {
+    readonly xfb_ads_ui_root?: {
+        readonly campaign_groups_live_data_query_context?: {
+            readonly campaign_group_ids?: ReadonlyArray<string>
+            readonly campaign_groups?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly id?: string
+                }>
+            }
+        }
+    }
 }
 
 export type WaMexAdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsResponse = {
@@ -5343,6 +6316,125 @@ export type WaMexAdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsResponse 
             }
         }
     }
+}
+
+export type WaMexAdsMediaLibraryTagSearchMediaResponse = {
+    readonly node?: {
+        readonly __typename?: string
+        readonly ad_account?: {
+            readonly id?: string
+            readonly media_library_media_with_tags?: ReadonlyArray<{
+                readonly media_key?: string
+            }>
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsMediaLibraryTagSearchSuggestionsResponse = {
+    readonly node?: {
+        readonly __typename?: string
+        readonly ad_account?: {
+            readonly id?: string
+            readonly media_library_tag_suggestions?: unknown
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsMessagesCampaignCTXDynamicBudgetQueryUtilCommonResponse = {
+    readonly page?: {
+        readonly ctx_dynamic_zo_budget_recommendation?: unknown
+        readonly id?: string
+    }
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier1ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier3V2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtAdgroupDynamicStoreSourceTier4ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceTier2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignDynamicStoreSourceTier3ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
 }
 
 export type WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceResponse = {
@@ -5393,6 +6485,115 @@ export type WaMexAdsPLRRecoCTAsPERecosForAdResponse = {
     }
 }
 
+export type WaMexAdsPageInstagramAccountStoreSourceServerResponse = {
+    readonly pages?: ReadonlyArray<{
+        readonly id?: string
+        readonly instagram_accounts?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly date_joined?: unknown
+                readonly eimu_id?: string
+                readonly has_profile_pic?: boolean
+                readonly id?: string
+                readonly instagram_account_type?: string
+                readonly instagram_backed_threads_user?: {
+                    readonly threads_user_id?: string
+                    readonly threads_user_profile_pic?: unknown
+                }
+                readonly instagram_connected_threads_user?: {
+                    readonly threads_user_id?: string
+                    readonly threads_user_profile_pic?: unknown
+                }
+                readonly instagram_user_id?: string
+                readonly is_authorized_for_political?: boolean
+                readonly is_ctd_leads_targeting_eligible?: boolean
+                readonly is_ctd_purchase_targeting_eligible?: boolean
+                readonly is_messaging_light_switch_enabled?: boolean
+                readonly is_private?: boolean
+                readonly is_professional_account?: boolean
+                readonly is_published?: boolean
+                readonly is_shopless_ig_account?: boolean
+                readonly is_shopping_onsite_checkout_enabled?: boolean
+                readonly legacy_instagram_user_id?: string
+                readonly mini_shop_storefront?: {
+                    readonly commerce_merchant_settings?: {
+                        readonly display_name?: string
+                        readonly id?: string
+                        readonly name?: string
+                        readonly offsite_iab_checkout_enabled_countries?: unknown
+                        readonly onsite_checkout_enabled_countries?: unknown
+                        readonly onsite_checkout_enabled_for_shops_ads_supported_countries?: unknown
+                        readonly shop_ads_capabilities?: unknown
+                        readonly shop_catalog?: {
+                            readonly id?: string
+                            readonly name?: string
+                        }
+                    }
+                    readonly id?: string
+                    readonly ig_user?: {
+                        readonly id?: string
+                        readonly legacy_instagram_user_id?: string
+                        readonly profile_pic?: unknown
+                        readonly profile_picture_url?: string
+                        readonly username?: string
+                    }
+                    readonly page?: {
+                        readonly id?: string
+                        readonly name?: string
+                        readonly profile_picture?: {
+                            readonly height?: number
+                            readonly is_silhouette?: boolean
+                            readonly uri?: string
+                            readonly width?: number
+                        }
+                    }
+                    readonly shop_status?: string
+                    readonly storefront_workspace?: {
+                        readonly id?: string
+                    }
+                    readonly title?: string
+                }
+                readonly profile_picture_url?: string
+                readonly shopping_review_status?: string
+                readonly username?: string
+            }>
+        }
+        readonly page_backed_instagram_accounts?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly date_joined?: unknown
+                readonly eimu_id?: string
+                readonly has_profile_pic?: boolean
+                readonly id?: string
+                readonly instagram_account_type?: string
+                readonly instagram_user_id?: string
+                readonly is_authorized_for_political?: boolean
+                readonly is_ctd_leads_targeting_eligible?: boolean
+                readonly is_ctd_purchase_targeting_eligible?: boolean
+                readonly is_messaging_light_switch_enabled?: boolean
+                readonly is_private?: boolean
+                readonly is_professional_account?: boolean
+                readonly is_published?: boolean
+                readonly is_shopless_ig_account?: boolean
+                readonly is_shopping_onsite_checkout_enabled?: boolean
+                readonly legacy_instagram_user_id?: string
+                readonly profile_picture_url?: string
+                readonly shopping_review_status?: string
+                readonly username?: string
+            }>
+        }
+        readonly page_backed_threads_accounts?: {
+            readonly threads_user_id?: string
+            readonly threads_user_profile_pic?: unknown
+        }
+    }>
+}
+
+export type WaMexAdsPageStoreSourceServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+    }>
+}
+
 export type WaMexAdsPlayableHeatmapPerfSumWidgetResponse = {
     readonly adgroup?: {
         readonly __typename?: string
@@ -5415,6 +6616,27 @@ export type WaMexAdsPlayableHeatmapPerfSumWidgetResponse = {
     }
 }
 
+export type WaMexAdsProfileVisitSABRCreationUtilsResponse = {
+    readonly ads_manager_profile_visit_sabr_default?: {
+        readonly daily_budget_usd?: unknown
+    }
+}
+
+export type WaMexAdsPromotablePageListStoreSourceServerResponse = {
+    readonly user?: {
+        readonly facebook_pages?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly id?: string
+            }>
+            readonly page_info?: {
+                readonly end_cursor?: string
+                readonly has_next_page?: boolean
+            }
+        }
+        readonly id?: string
+    }
+}
+
 export type WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeResponse = {
     readonly xfb_update_ctm_funnel_definition_ctx_messaging_report?: {
         readonly ctx_messaging_report?: {
@@ -5425,6 +6647,30 @@ export type WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeRes
                 readonly visible?: boolean
             }>
             readonly id?: string
+        }
+    }
+}
+
+export type WaMexAdsReelsTrendingAdsUtilsPublisherTopicsResponse = {
+    readonly xfb_rta_program_membership?: {
+        readonly publisher_topics?: {
+            readonly topics?: ReadonlyArray<{
+                readonly topic_key?: string
+            }>
+        }
+    }
+}
+
+export type WaMexAdsReelsTrendingAdsUtilsTentpoleTopicsResponse = {
+    readonly xfb_rta_program_membership?: {
+        readonly tentpole_topics?: {
+            readonly topics?: ReadonlyArray<{
+                readonly end_date?: string
+                readonly program_id?: string
+                readonly start_date?: string
+                readonly status?: string
+                readonly topic_key?: string
+            }>
         }
     }
 }
@@ -5512,6 +6758,51 @@ export type WaMexAdsSBGEngagementProgramsChannelsProviderPluginResponse = {
     }
 }
 
+export type WaMexAdsSmartDefaultStoreSourceServerResponse = {
+    readonly xfb_andromeda_XAdsSmartDefaultControllerUpdated?: {
+        readonly ad_account_id?: string
+        readonly attribution_model_default?: unknown
+        readonly conversions?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+        readonly engagement?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+        readonly last_used_buying_type?: string
+        readonly last_used_objective?: unknown
+        readonly lead_gen?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+        readonly leads?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+        readonly sales?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+        readonly traffic?: ReadonlyArray<{
+            readonly conversion_location?: string
+            readonly default_commerce_product_set_id?: string
+            readonly default_page_id?: string
+            readonly source?: string
+        }>
+    }
+}
+
 export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
     readonly node?: {
         readonly __typename?: string
@@ -5523,11 +6814,13 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                 readonly version_control_config?: {
                     readonly audience?: {
                         readonly advantage_audience_enabled?: boolean
+                        readonly targeting?: unknown
                     }
                     readonly change_applied?: boolean
                     readonly delivery_percent_split?: unknown
                     readonly placements?: {
                         readonly advantage_placements_enabled?: boolean
+                        readonly targeting?: unknown
                     }
                 }
             }
@@ -5542,6 +6835,9 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                     readonly ad_entities?: {
                         readonly nodes?: ReadonlyArray<{
                             readonly __typename?: string
+                            readonly api_spec?: {
+                                readonly spec?: unknown
+                            }
                             readonly id?: string
                             readonly name?: string
                             readonly saved_audience?: {
@@ -5587,7 +6883,7 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                     readonly timezone_id?: string
                 }
             }
-            readonly ad_object_level?: unknown
+            readonly ad_object_level?: ReadonlyArray<string>
             readonly bar_chart_cell_metrics?: {
                 readonly cell_metrics?: ReadonlyArray<{
                     readonly cell_id?: string
@@ -5730,7 +7026,7 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                 readonly overview_link_uri?: string
                 readonly overview_text_with_entities?: {
                     readonly inline_style_ranges?: ReadonlyArray<{
-                        readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                        readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                         readonly length?: number
                         readonly offset?: number
                     }>
@@ -5983,6 +7279,35 @@ export type WaMexAdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_Respons
     }
 }
 
+export type WaMexAdsUEditorCTXBusinessHourDaypartingUtilsResponse = {
+    readonly page?: {
+        readonly ads_hours?: {
+            readonly fri_1_close?: unknown
+            readonly fri_1_open?: unknown
+            readonly fri_2_close?: unknown
+            readonly mon_1_close?: unknown
+            readonly mon_1_open?: unknown
+            readonly mon_2_close?: unknown
+            readonly sat_1_close?: unknown
+            readonly sat_1_open?: unknown
+            readonly sat_2_close?: unknown
+            readonly sun_1_close?: unknown
+            readonly sun_1_open?: unknown
+            readonly sun_2_close?: unknown
+            readonly thu_1_close?: unknown
+            readonly thu_1_open?: unknown
+            readonly thu_2_close?: unknown
+            readonly tue_1_close?: unknown
+            readonly tue_1_open?: unknown
+            readonly tue_2_close?: unknown
+            readonly wed_1_close?: unknown
+            readonly wed_1_open?: unknown
+            readonly wed_2_close?: unknown
+        }
+        readonly id?: string
+    }
+}
+
 export type WaMexAdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProductResponse = {
     readonly node?: {
         readonly __typename?: string
@@ -6073,7 +7398,7 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
             readonly recommendation_contents?: ReadonlyArray<{
                 readonly body?: ReadonlyArray<{
                     readonly inline_style_ranges?: ReadonlyArray<{
-                        readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                        readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                         readonly length?: number
                         readonly offset?: number
                     }>
@@ -6097,7 +7422,7 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
                 readonly header?: {
                     readonly title?: {
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -6111,7 +7436,7 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
                     readonly explanation?: {
                         readonly body?: ReadonlyArray<{
                             readonly inline_style_ranges?: ReadonlyArray<{
-                                readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                 readonly length?: number
                                 readonly offset?: number
                             }>
@@ -6132,7 +7457,7 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
                 readonly tooltip?: {
                     readonly calculation_description?: ReadonlyArray<{
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -6149,7 +7474,7 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
                     }>
                     readonly detailed_description?: ReadonlyArray<{
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -6187,6 +7512,53 @@ export type WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse = {
                     readonly ad_object_id?: string
                     readonly id?: string
                 }>
+            }
+        }>
+    }
+}
+
+export type WaMexAdvertiserProfileMessageMarketingDataStoreLoaderResponse = {
+    readonly ad_account?: {
+        readonly id?: string
+        readonly marketing_messages_account_settings?: {
+            readonly dfca_automatic_upload_consent_status?: string
+            readonly has_created_whatsapp_liquidity_campaign?: boolean
+            readonly id?: string
+            readonly messenger_activation_status?: string
+            readonly messenger_subscriber_pool?: {
+                readonly dfca_automatic_upload_consent_status?: string
+                readonly id?: string
+                readonly is_custom_audience_populating?: boolean
+                readonly name?: string
+                readonly subscriber_pool_audience_size?: {
+                    readonly upper_bound?: number
+                }
+            }
+            readonly whatsapp_activation_status?: string
+            readonly whatsapp_phone_number_current_status?: {
+                readonly id?: string
+                readonly status?: string
+            }
+            readonly whatsapp_subscriber_pool?: {
+                readonly id?: string
+                readonly is_agency_subscriber_upload_enabled?: boolean
+                readonly name?: string
+                readonly owning_business?: {
+                    readonly id?: string
+                }
+                readonly viewer_permissions?: {
+                    readonly can_update_automations?: boolean
+                    readonly can_upload_to_pool?: boolean
+                }
+            }
+        }
+        readonly mm_advertiser_profile_editable_attributes?: ReadonlyArray<{
+            readonly __typename?: string
+            readonly id?: string
+            readonly value?: {
+                readonly __typename?: string
+                readonly as_boolean?: boolean
+                readonly as_string?: string
             }
         }>
     }
@@ -6720,6 +8092,65 @@ export type WaMexBrResolvePaymentAccountLinkResponse = {
     }
 }
 
+export type WaMexCTMCatalogProductDataStoreServerResponse = {
+    readonly page?: {
+        readonly id?: string
+        readonly smc_product_catalog?: {
+            readonly ad_catalog_id?: string
+            readonly autogen_catalog_consent_status?: string
+            readonly autogen_catalog_default_opt_in_status?: string
+            readonly catalog_info?: {
+                readonly autogen_use_case?: unknown
+                readonly business_id?: string
+                readonly catalog_id?: string
+                readonly catalog_name?: string
+                readonly original_creation_source?: string
+                readonly product_set?: {
+                    readonly id?: string
+                    readonly name?: string
+                }
+                readonly product_set_id?: string
+            }
+            readonly ctwa_guidance_dismissal_count?: number
+            readonly ctwa_last_guidance_dismissed_time?: string
+            readonly expanded_ctwa_autogen_catalog_consent_status?: string
+            readonly expanded_ctwa_autogen_catalog_default_opt_in_status?: string
+            readonly expanded_ctwa_catalog_info?: {
+                readonly autogen_use_case?: unknown
+                readonly business_id?: string
+                readonly catalog_id?: string
+                readonly catalog_name?: string
+                readonly original_creation_source?: string
+                readonly product_set?: {
+                    readonly id?: string
+                    readonly name?: string
+                }
+                readonly product_set_id?: string
+            }
+            readonly expanded_ctwa_guidance_dismissal_count?: number
+            readonly expanded_ctwa_is_auto_gen_catalog_eligible?: boolean
+            readonly expanded_ctwa_is_x2p_catalog_selector_eligible?: boolean
+            readonly expanded_ctwa_last_guidance_dismissed_time?: string
+            readonly is_auto_gen_catalog_eligible?: boolean
+            readonly is_eligible?: boolean
+            readonly is_x2p_catalog_selector_eligible?: boolean
+            readonly is_x2p_catalog_selector_eligible_aa_test?: boolean
+            readonly products?: ReadonlyArray<{
+                readonly availability?: string
+                readonly da_display_preview_url?: string
+                readonly image_url?: string
+                readonly integrity_approved?: unknown
+                readonly inventory?: unknown
+                readonly price?: string
+                readonly product_id?: string
+                readonly product_name?: string
+                readonly retailer_id?: string
+                readonly sale_price?: string
+            }>
+        }
+    }
+}
+
 export type WaMexCTXChatBuilderDialogContainerUtilsResponse = {
     readonly welcome_message_flows?: {
         readonly has_welcome_message_flows?: boolean
@@ -6821,12 +8252,61 @@ export type WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentCont
     }
 }
 
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_refResponse = {
+    readonly fetch__AdAccountRef?: {
+        readonly ad_account?: {
+            readonly ad_account_client_edges?: {
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_refResponse = {
+    readonly fetch__AdAccountRef?: {
+        readonly ad_account?: {
+            readonly ad_account_client_edges?: {
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_refResponse = {
+    readonly fetch__AdAccountRef?: {
+        readonly ad_account?: {
+            readonly ad_account_client_edges?: {
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly id?: string
+    }
+}
+
 export type WaMexClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_refResponse = {
     readonly fetch__AdAccountRef?: {
         readonly ad_account?: {
             readonly account_id?: string
             readonly id?: string
             readonly override_currency?: string
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_refResponse = {
+    readonly fetch__AdAccountRef?: {
+        readonly ad_account?: {
+            readonly account_id?: string
+            readonly ad_account_client_edges?: {
+                readonly id?: string
+            }
+            readonly id?: string
         }
         readonly id?: string
     }
@@ -7276,6 +8756,80 @@ export type WaMexCustomerManagerCustomerProfileCustomFieldCreateResponse = {
     }
 }
 
+export type WaMexCustomerManagerCustomerProfileCustomFieldDeleteResponse = {
+    readonly xfb_wa_delete_customer_profile_custom_field?: {
+        readonly deleted_id?: string
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionAddResponse = {
+    readonly xfb_wa_add_customer_profile_custom_field_enum_option?: {
+        readonly wa_customer_profile_custom_field?: {
+            readonly currency?: string
+            readonly currency_decimal_places?: number
+            readonly enum_option_keys?: ReadonlyArray<string>
+            readonly enum_values?: ReadonlyArray<string>
+            readonly field_type?: string
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveResponse = {
+    readonly xfb_wa_remove_customer_profile_custom_field_enum_option?: {
+        readonly wa_customer_profile_custom_field?: {
+            readonly currency?: string
+            readonly currency_decimal_places?: number
+            readonly enum_option_keys?: ReadonlyArray<string>
+            readonly enum_values?: ReadonlyArray<string>
+            readonly field_type?: string
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRenameResponse = {
+    readonly xfb_wa_rename_customer_profile_custom_field_enum_option?: {
+        readonly wa_customer_profile_custom_field?: {
+            readonly currency?: string
+            readonly currency_decimal_places?: number
+            readonly enum_option_keys?: ReadonlyArray<string>
+            readonly enum_values?: ReadonlyArray<string>
+            readonly field_type?: string
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldUpdateResponse = {
+    readonly xfb_wa_update_customer_profile_custom_field?: {
+        readonly wa_customer_profile_custom_field?: {
+            readonly currency?: string
+            readonly currency_decimal_places?: number
+            readonly enum_option_keys?: ReadonlyArray<string>
+            readonly enum_values?: ReadonlyArray<string>
+            readonly field_type?: string
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexCustomerManagerCustomerProfileCustomFieldsResponse = {
+    readonly xfb_wa_customer_profile_custom_fields?: ReadonlyArray<{
+        readonly currency?: string
+        readonly currency_decimal_places?: number
+        readonly enum_option_keys?: ReadonlyArray<string>
+        readonly enum_values?: ReadonlyArray<string>
+        readonly field_type?: string
+        readonly id?: string
+        readonly name?: string
+    }>
+}
+
 export type WaMexCustomerManagerStartTrialResponse = {
     readonly xfb_wa_start_contact_manager_trial?: {
         readonly access_state?: {
@@ -7665,6 +9219,28 @@ export type WaMexEBMessageRangeQueryForThreadsResponse = {
                 }>
             }
         }
+    }
+}
+
+export type WaMexEBMinosFetchContactKeysResponse = {
+    readonly xfb_minos_fetch_mailbox_public_keys?: {
+        readonly __typename?: string
+        readonly code?: string
+        readonly contact_id_to_minos_params?: ReadonlyArray<{
+            readonly contact_id?: string
+            readonly mailbox_public_keys?: {
+                readonly auth_pk_b64?: unknown
+                readonly enc_pk_b64?: unknown
+                readonly epoch_anon_id_b64?: unknown
+                readonly epoch_head_b64?: unknown
+                readonly epoch_head_ctime?: unknown
+                readonly fbid?: unknown
+                readonly prev_epoch_head_b64?: unknown
+                readonly self_signature_b64?: unknown
+                readonly sign_pk_b64?: unknown
+            }
+        }>
+        readonly message?: string
     }
 }
 
@@ -8529,6 +10105,12 @@ export type WaMexFetchIntegritySignalsResponse = {
     }>
 }
 
+export type WaMexFetchIntelligentComponentsDataRelayResponse = {
+    readonly xfb_andromeda_XAdsInProductGuidanceAsyncController?: {
+        readonly json?: unknown
+    }
+}
+
 export type WaMexFetchLabyrinthEpochChainResponse = {
     readonly wa_labyrinth_fetch_epoch_chain?: {
         readonly __typename?: string
@@ -8767,6 +10349,19 @@ export type WaMexFetchNewsletterAdminInfoResponse = {
             readonly admin_profiles_enabled?: boolean
         }
         readonly id?: string
+    }
+}
+
+export type WaMexFetchNewsletterAdminProfilesResponse = {
+    readonly xwa2_newsletter_admin_profiles?: {
+        readonly admin_profiles?: ReadonlyArray<{
+            readonly id?: string
+            readonly name?: string
+            readonly picture?: {
+                readonly direct_path?: string
+                readonly id?: string
+            }
+        }>
     }
 }
 
@@ -9836,6 +11431,30 @@ export type WaMexKeyTransparencyGraphQLClient_Response = {
             readonly proto_for_client?: unknown
         }>
     }
+}
+
+export type WaMexL1LiveThreeTiersReverseInteropStoreSourceTier1V2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexL1LiveThreeTiersReverseInteropStoreSourceTier3ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
+}
+
+export type WaMexL1LiveTrueTieredReverseInteropStoreSourceTier2ServerResponse = {
+    readonly nodes?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly id?: string
+        readonly node_id?: string
+    }>
 }
 
 export type WaMexLeaveNewsletterResponse = {
@@ -11754,7 +13373,7 @@ export type WaMexMAIBAChatThreadResponse = {
                                                         readonly offset?: number
                                                     }>
                                                     readonly inline_style_ranges?: ReadonlyArray<{
-                                                        readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                                        readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                                         readonly length?: number
                                                         readonly offset?: number
                                                     }>
@@ -11787,7 +13406,7 @@ export type WaMexMAIBAChatThreadResponse = {
                                                         readonly offset?: number
                                                     }>
                                                     readonly inline_style_ranges?: ReadonlyArray<{
-                                                        readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                                        readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                                         readonly length?: number
                                                         readonly offset?: number
                                                     }>
@@ -12068,7 +13687,7 @@ export type WaMexMAIBAChatThreadResponse = {
                                                     readonly offset?: number
                                                 }>
                                                 readonly inline_style_ranges?: ReadonlyArray<{
-                                                    readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                                    readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                                     readonly length?: number
                                                     readonly offset?: number
                                                 }>
@@ -12205,7 +13824,7 @@ export type WaMexMAIBAChatThreadResponse = {
                                     readonly offset?: number
                                 }>
                                 readonly inline_style_ranges?: ReadonlyArray<{
-                                    readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                    readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                     readonly length?: number
                                     readonly offset?: number
                                 }>
@@ -12416,6 +14035,7 @@ export type WaMexMAIBACreativeSuggestionsExperienceResponse = {
             readonly concept_id?: string
             readonly creative_id?: string
             readonly image_url?: string
+            readonly is_saved_to_media_library?: boolean
             readonly media_type?: string
             readonly overlay_elements_json?: unknown
             readonly root_creative_id?: string
@@ -14639,7 +16259,7 @@ export type WaMexMAIBAMessagePLEDisclaimerContentPFRResponse = {
                                 readonly offset?: number
                             }>
                             readonly inline_style_ranges?: ReadonlyArray<{
-                                readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                 readonly length?: number
                                 readonly offset?: number
                             }>
@@ -14667,7 +16287,7 @@ export type WaMexMAIBAMessagePLEDisclaimerContentPFRResponse = {
                                 readonly offset?: number
                             }>
                             readonly inline_style_ranges?: ReadonlyArray<{
-                                readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                                readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                                 readonly length?: number
                                 readonly offset?: number
                             }>
@@ -14694,7 +16314,7 @@ export type WaMexMAIBAMessagePLEDisclaimerContentPFRResponse = {
                     }
                     readonly title?: {
                         readonly inline_style_ranges?: ReadonlyArray<{
-                            readonly inline_style?: 'BOLD' | 'CODE' | 'ITALIC' | 'LIGHTSTRIKETHROUGH' | 'LINEBREAK' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE'
+                            readonly inline_style?: 'BOLD' | 'HEADLINE1' | 'HEADLINE2' | 'HEADLINE3' | 'HORIZONTALRULER' | 'ITALIC' | 'LISTITEM' | 'ORDEREDLIST' | 'QUOTE' | 'SECONDARY_UNDERLINE' | 'STRIKETHROUGH' | 'SUBSCRIPT' | 'SUPERSCRIPT' | 'UNDERLINE' | 'UNORDEREDLIST'
                             readonly length?: number
                             readonly offset?: number
                         }>
@@ -17383,7 +19003,7 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                             readonly budget_limited_mapping?: ReadonlyArray<{
                                 readonly budget_recommendation_options?: ReadonlyArray<{
                                     readonly estimated_conv?: unknown
-                                    readonly estimated_conv_lift?: unknown
+                                    readonly estimated_conv_lift?: number
                                     readonly is_recommended?: boolean
                                     readonly recommended_budget_amount?: number
                                 }>
@@ -17511,7 +19131,7 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                             }>
                         }
                         readonly manual_bidding_budget_limited_mfr?: {
-                            readonly additional_budget_percent?: unknown
+                            readonly additional_budget_percent?: number
                             readonly base_budget_value?: unknown
                             readonly base_budget_value_lower_bound?: number
                             readonly base_budget_value_upper_bound?: number
@@ -17584,9 +19204,9 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                                 readonly current_daily_budget?: unknown
                                 readonly current_lifetime_budget?: unknown
                                 readonly recommendation_options?: ReadonlyArray<{
-                                    readonly additional_budget_percent?: unknown
+                                    readonly additional_budget_percent?: number
                                     readonly estimated_conv?: unknown
-                                    readonly estimated_conv_lift?: unknown
+                                    readonly estimated_conv_lift?: number
                                     readonly is_recommended?: boolean
                                     readonly spend_future_2d_avg?: number
                                 }>
@@ -17607,23 +19227,23 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                         readonly scale_good_campaign?: {
                             readonly good_campaign_budget_mappings?: ReadonlyArray<{
                                 readonly budget_recommendation_options?: ReadonlyArray<{
-                                    readonly additional_budget_percent?: unknown
-                                    readonly estimated_conv_lift?: unknown
+                                    readonly additional_budget_percent?: number
+                                    readonly estimated_conv_lift?: number
                                     readonly is_recommended?: boolean
                                 }>
                                 readonly campaign_group_id?: string
                                 readonly campaign_id?: string
                                 readonly daily_budget?: string
                                 readonly fallback_budget_recommendation_options?: ReadonlyArray<{
-                                    readonly additional_budget_percent?: unknown
-                                    readonly estimated_conv_lift?: unknown
+                                    readonly additional_budget_percent?: number
+                                    readonly estimated_conv_lift?: number
                                     readonly is_recommended?: boolean
                                 }>
                                 readonly good_campaign_duration?: {
                                     readonly duration_recommendation_options?: ReadonlyArray<{
                                         readonly additional_budget?: unknown
                                         readonly additional_duration_in_days?: number
-                                        readonly estimated_conv_lift?: unknown
+                                        readonly estimated_conv_lift?: number
                                         readonly recommended_end_date?: string
                                     }>
                                     readonly end_date?: string
@@ -17640,8 +19260,8 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                         readonly scale_good_ctx_campaign?: {
                             readonly good_ctx_campaign_budget_mappings?: ReadonlyArray<{
                                 readonly budget_recommendation_options?: ReadonlyArray<{
-                                    readonly additional_budget_percent?: unknown
-                                    readonly estimated_conv_lift?: unknown
+                                    readonly additional_budget_percent?: number
+                                    readonly estimated_conv_lift?: number
                                     readonly is_recommended?: boolean
                                 }>
                                 readonly campaign_group_id?: string
@@ -17658,7 +19278,7 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                         readonly scale_good_vo_campaign?: {
                             readonly good_vo_campaign_budget_mappings?: ReadonlyArray<{
                                 readonly budget_recommendation_options?: ReadonlyArray<{
-                                    readonly additional_budget_percent?: unknown
+                                    readonly additional_budget_percent?: number
                                     readonly estimated_roas_change?: unknown
                                     readonly estimated_value?: unknown
                                     readonly is_recommended?: boolean
@@ -18565,6 +20185,12 @@ export type WaMexMAIBAWorkspaceValidateFragmentsResponse = {
     }
 }
 
+export type WaMexMessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServerResponse = {
+    readonly xfb_andromeda_XMessengerAdsExistingPostCTASelectorEligibilityTypedController?: {
+        readonly result?: string
+    }
+}
+
 export type WaMexMetaPayVaultInitializeResponse = {
     readonly meta_pay_vault_initialize?: {
         readonly error_reason?: string
@@ -19215,6 +20841,26 @@ export type WaMexPerformanceSummaryMetricPickerContainerBackfillStatusResponse =
     }
 }
 
+export type WaMexPhoneNumberFetchResponse = {
+    readonly xwa2_phone_number_fetch?: {
+        readonly lid?: string
+        readonly pn_jid?: string
+        readonly status?: 'HIDDEN' | 'SHARED'
+    }
+}
+
+export type WaMexPhoneNumberSharingChangeNotificationResponse = {
+    readonly xwa2_notify_phone_number_sharing_change?: {
+        readonly lid_jid?: string
+    }
+}
+
+export type WaMexPhoneNumberSharingChangeNotificationSideSubResponse = {
+    readonly xwa2_notify_phone_number_sharing_change_side_sub?: {
+        readonly hash?: string
+    }
+}
+
 export type WaMexQueryCatalogResponse = {
     readonly xwa_product_catalog_get_product_catalog?: {
         readonly __typename?: string
@@ -19829,10 +21475,21 @@ export type WaMexSYDMAIBAActionHubWidgetRefetchResponse = {
                 }>
                 readonly card_actions?: {
                     readonly agent_message?: string
+                    readonly buttons?: ReadonlyArray<{
+                        readonly action?: 'EDIT_PANE' | 'OPPORTUNITY_SCORE'
+                        readonly agent_message?: string
+                        readonly label?: string
+                        readonly objects?: ReadonlyArray<{
+                            readonly level?: 'AD' | 'AD_SET' | 'CAMPAIGN'
+                            readonly object_id?: string
+                        }>
+                        readonly opportunity_score_recommendation_id?: string
+                    }>
                     readonly objects?: ReadonlyArray<{
                         readonly level?: 'AD' | 'AD_SET' | 'CAMPAIGN'
                         readonly object_id?: string
                     }>
+                    readonly opportunity_score_recommendation_id?: string
                 }
                 readonly description?: string
                 readonly entity_level?: 'ACCOUNT' | 'AD' | 'AD_SET' | 'CAMPAIGN'
@@ -19937,7 +21594,7 @@ export type WaMexSharableEventAddInvitationsResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -19995,7 +21652,7 @@ export type WaMexSharableEventCreateResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20061,7 +21718,7 @@ export type WaMexSharableEventGetResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20148,7 +21805,7 @@ export type WaMexSharableEventJoinViaLinkResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20214,7 +21871,7 @@ export type WaMexSharableEventLinkPreviewResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20269,7 +21926,7 @@ export type WaMexSharableEventListResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20314,7 +21971,7 @@ export type WaMexSharableEventListResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20359,7 +22016,7 @@ export type WaMexSharableEventListResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20420,7 +22077,7 @@ export type WaMexSharableEventRemoveInvitationsResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20483,7 +22140,7 @@ export type WaMexSharableEventUpdateRsvpResponse = {
                 readonly guest_name?: string
                 readonly invitee_lid?: string
                 readonly is_wa_user?: boolean
-                readonly last_updated_ts_sec?: number
+                readonly last_updated_ts_usec?: unknown
                 readonly phone_number?: string
                 readonly rsvp_status?: string
                 readonly username?: string
@@ -20491,6 +22148,46 @@ export type WaMexSharableEventUpdateRsvpResponse = {
             readonly last_updated_ts_usec?: unknown
             readonly total_invited_count?: number
         }
+    }
+}
+
+export type WaMexSignalsLoadAdAccountSignalSourceContainersStoreSourceServerResponse = {
+    readonly xfb_andromeda_XSignalsLoadAdAccountSignalSourceContainersControllerWithoutID?: {
+        readonly signal_containers?: ReadonlyArray<{
+            readonly business_object_id?: string
+            readonly cluster?: {
+                readonly app?: {
+                    readonly id?: string
+                    readonly object_store_urls?: unknown
+                }
+                readonly data_set_id?: string
+                readonly pixel_id?: string
+            }
+            readonly creation_time?: string
+            readonly has_access_to_shared_event_names_only?: boolean
+            readonly has_bapi_domains?: boolean
+            readonly has_custom_attribution_source?: boolean
+            readonly has_eligible_custom_attribution_source?: boolean
+            readonly is_bwi_eligible?: boolean
+            readonly is_bwp_eligible?: boolean
+            readonly is_eligible_for_value_optimization?: boolean
+            readonly is_offline_active?: boolean
+            readonly is_signal_setup_recommended_share_to_biz?: boolean
+            readonly is_unavailable?: boolean
+            readonly last_fired_time?: string
+            readonly name?: string
+            readonly owner_ad_account?: {
+                readonly account_id?: string
+            }
+            readonly owner_business?: {
+                readonly business_id?: string
+                readonly name?: string
+            }
+            readonly revenue_events_last_56d?: unknown
+            readonly server_last_fired_time?: string
+            readonly signal_containers_id?: string
+            readonly signal_setup_recommendation_ent_id?: string
+        }>
     }
 }
 
@@ -20835,6 +22532,12 @@ export type WaMexVersionControlTestResultsApplyResponse = {
     }
 }
 
+export type WaMexVideoPlayerCaptionsSettingResponse = {
+    readonly video_player_captions_setting?: {
+        readonly success?: boolean
+    }
+}
+
 export type WaMexWAAOnboardingResponse = {
     readonly create_or_onboard_wa_ad_account?: {
         readonly ad_account_id?: string
@@ -20961,6 +22664,143 @@ export type WaMexWorkDirectoryFetchMembersResponse = {
             readonly end_cursor?: string
             readonly has_next_page?: boolean
         }
+    }
+}
+
+export type WaMexadExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromedaResponse = {
+    readonly xfb_andromeda_XShopsAdsSAIPAdAccountExperienceInfoController?: {
+        readonly brand_id?: string
+        readonly cms_id?: string
+        readonly cms_name?: string
+        readonly coupon_amount_cents?: unknown
+        readonly has_connected_third_party_marketing_tag?: boolean
+        readonly saip_experience?: unknown
+        readonly saip_experiences?: unknown
+        readonly saoff_onboarding_recommendations?: ReadonlyArray<{
+            readonly fb_page?: {
+                readonly business?: {
+                    readonly id?: string
+                }
+                readonly display_name?: string
+                readonly id?: string
+                readonly profile_pic_uri?: string
+            }
+            readonly ig_asset?: {
+                readonly id?: string
+                readonly name?: string
+                readonly profile_pic_uri?: string
+            }
+            readonly onboarding_cohort?: unknown
+            readonly shop_ad_opportunity?: {
+                readonly id?: string
+            }
+            readonly shopify_application_installation?: {
+                readonly id?: string
+                readonly shop_domain?: unknown
+            }
+        }>
+    }
+}
+
+export type WaMexadsMessageMarketingDeliveryDataServerResponse = {
+    readonly xfb_message_marketing_delivery_data?: {
+        readonly phone_number_id?: string
+    }
+}
+
+export type WaMexadsVideoPaddingQueriesPreviewResponse = {
+    readonly xfb_ads_video_composition_preview?: {
+        readonly results?: ReadonlyArray<{
+            readonly aspect_ratio?: string
+            readonly variants?: ReadonlyArray<{
+                readonly aspect_ratio?: string
+                readonly generation_model?: unknown
+                readonly original_video_id?: string
+                readonly playable_url?: boolean
+                readonly refusal_reason?: string
+                readonly should_default_on?: boolean
+                readonly status?: 'SUCCESS'
+                readonly thumbnail_url?: boolean
+                readonly video_id?: string
+            }>
+        }>
+    }
+}
+
+export type WaMexadsVideoPaddingQueriesWholeResponse = {
+    readonly xfb_ads_video_smart_padding?: {
+        readonly results?: ReadonlyArray<{
+            readonly aspect_ratio?: string
+            readonly variants?: ReadonlyArray<{
+                readonly aspect_ratio?: string
+                readonly generation_model?: unknown
+                readonly original_video_id?: string
+                readonly playable_url?: boolean
+                readonly refusal_reason?: string
+                readonly should_default_on?: boolean
+                readonly status?: 'SUCCESS'
+                readonly thumbnail_url?: boolean
+                readonly video_id?: string
+            }>
+        }>
+    }
+}
+
+export type WaMexcreateAndUsePBTAResponse = {
+    readonly xfb_create_page_backed_threads_accounts?: {
+        readonly th_user_id?: string
+    }
+}
+
+export type WaMexfetchCtvCastPayloadResponse = {
+    readonly ctv_cast_payload?: string
+}
+
+export type WaMexfetchProductSetHostnameResponse = {
+    readonly derived_hostname?: unknown
+}
+
+export type WaMexfetchVideoCastPayloadResponse = {
+    readonly video?: {
+        readonly id?: string
+        readonly video_cast_payload?: string
+    }
+}
+
+export type WaMexfetchWebsiteMediaImageURLsResponse = {
+    readonly xfb_creative_metadata_website_media_fields?: {
+        readonly media?: ReadonlyArray<{
+            readonly background_clean?: unknown
+            readonly background_color?: string
+            readonly cluster_index?: number
+            readonly fanout_link?: unknown
+            readonly has_human_face?: boolean
+            readonly image_asset_fbid?: string
+            readonly image_blurry?: unknown
+            readonly image_description?: string
+            readonly image_hash?: string
+            readonly image_height?: number
+            readonly image_phash?: string
+            readonly image_sources?: unknown
+            readonly image_title?: string
+            readonly image_url?: string
+            readonly image_width?: number
+            readonly is_guardrail_pass?: boolean
+            readonly is_human_and_product?: boolean
+            readonly is_human_and_service?: boolean
+            readonly is_icon?: boolean
+            readonly is_illustration?: boolean
+            readonly is_immersive_product?: boolean
+            readonly is_landscape?: boolean
+            readonly is_logo?: boolean
+            readonly is_og_image?: boolean
+            readonly is_photo_collage?: boolean
+            readonly is_poster?: boolean
+            readonly is_product_focus?: boolean
+            readonly is_text_wall?: boolean
+            readonly text_heavy?: unknown
+            readonly user_sentiment?: unknown
+        }>
     }
 }
 
@@ -21837,6 +23677,29 @@ export type WaMexuseAdsAutoAddBrandLogoAddLogoResponse = {
     }
 }
 
+export type WaMexuseAdsCreativeFlexRecommendedMediaDataResponse = {
+    readonly xfb_ads_creative_flex_recommended_media?: {
+        readonly no_recommendation_reason?: string
+        readonly recommended_media_with_info?: ReadonlyArray<{
+            readonly ad_media_id?: string
+            readonly creation_source?: string
+            readonly is_default_selected?: boolean
+            readonly media_identifier?: unknown
+            readonly media_type?: string
+            readonly organic_media_source?: {
+                readonly original_ig_account_fbid?: string
+                readonly original_ig_media_fbid?: string
+                readonly original_ig_media_permalink?: unknown
+            }
+            readonly rank_score?: number
+            readonly ranker?: unknown
+            readonly request_id?: string
+            readonly retriever_sources?: unknown
+            readonly source?: string
+        }>
+    }
+}
+
 export type WaMexuseAdsRBCuratedReportCTMRateCalculationsResponse = {
     readonly ctm_metric_rate_calculation?: {
         readonly ctm_funnel_metric_rate_calculation?: {
@@ -21891,8 +23754,70 @@ export type WaMexuseBMSupportIsAIChatSessionResponse = {
     readonly bm_support_is_ai_chat_session?: boolean
 }
 
+export type WaMexuseCatalogDuplicateDataResponse = {
+    readonly catalog?: {
+        readonly catalog_duplicate_data?: {
+            readonly is_duplicated_catalog?: boolean
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexuseCatalogLastUsedInAdResponse = {
+    readonly catalog?: {
+        readonly id?: string
+        readonly last_used_in_ad?: unknown
+    }
+}
+
 export type WaMexuseDisableComposerBeforeMAIBARespondsResponse = {
     readonly is_maiba_bot_active?: boolean
+}
+
+export type WaMexuseFetchAdAccountsForL4ContextResponse = {
+    readonly custom_analytics_business?: {
+        readonly custom_analytics_onboarding?: {
+            readonly ad_accounts?: ReadonlyArray<{
+                readonly currency?: string
+                readonly id?: string
+                readonly legacy_account_id?: string
+                readonly name?: string
+            }>
+            readonly id?: string
+        }
+        readonly id?: string
+    }
+    readonly lwi?: {
+        readonly default_ad_account?: {
+            readonly currency?: string
+            readonly id?: string
+            readonly legacy_account_id?: string
+            readonly name?: string
+        }
+    }
+    readonly maiba_ad_accounts?: {
+        readonly edges?: ReadonlyArray<{
+            readonly node?: {
+                readonly account_status?: string
+                readonly currency?: string
+                readonly legacy_account_id?: string
+                readonly name?: string
+            }
+        }>
+    }
+    readonly maiba_viewer?: {
+        readonly maiba_thread_linked_account_ids?: {
+            readonly nodes?: unknown
+        }
+    }
+}
+
+export type WaMexuseFetchAdAccountsNameByIdResponse = {
+    readonly maiba_ad_account?: {
+        readonly account_status?: string
+        readonly currency?: string
+        readonly name?: string
+    }
 }
 
 export type WaMexuseFlowJSONValidationLibraryResponse = {
@@ -21928,11 +23853,93 @@ export type WaMexuseGenerateAdsTableActionsResponse = {
     }
 }
 
+export type WaMexuseGetDatasetSplitByAdAccountResponse = {
+    readonly ad_account?: {
+        readonly dataset_splits?: ReadonlyArray<{
+            readonly dataset?: {
+                readonly dataset_id?: string
+                readonly dataset_type?: string
+                readonly is_unavailable?: boolean
+                readonly last_fired_time?: string
+                readonly name?: string
+                readonly retailer_business_name?: string
+            }
+            readonly dataset_splits?: ReadonlyArray<{
+                readonly filter_key?: string
+                readonly filter_value?: string
+                readonly id?: string
+            }>
+        }>
+        readonly id?: string
+    }
+}
+
+export type WaMexuseIsCreativeTestingCampaignGroupSelectionResponse = {
+    readonly xfb_ad_creative_testing_config_for_campaign_group?: {
+        readonly __typename?: string
+        readonly id?: string
+    }
+}
+
 export type WaMexuseIsMessengerPlatformBotResponse = {
     readonly node?: {
         readonly __typename?: string
         readonly id?: string
         readonly is_messenger_platform_bot?: boolean
+    }
+}
+
+export type WaMexuseLiveCostreamerTagSubscriptionResponse = {
+    readonly live_video_tag_subscribe?: {
+        readonly tagged_page?: {
+            readonly currently_live_video?: {
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly tagged_video?: {
+            readonly id?: string
+            readonly if_viewer_can_see_costreaming_tools?: {
+                readonly id?: string
+            }
+            readonly live_costreaming_streamers?: {
+                readonly nodes?: ReadonlyArray<{
+                    readonly currently_live_video?: {
+                        readonly id?: string
+                        readonly owner?: {
+                            readonly __typename?: string
+                            readonly id?: string
+                            readonly name?: string
+                            readonly profile_picture?: {
+                                readonly uri?: string
+                            }
+                        }
+                        readonly preferred_thumbnail?: {
+                            readonly id?: string
+                            readonly image?: {
+                                readonly uri?: string
+                            }
+                            readonly image_preview_payload?: unknown
+                        }
+                        readonly url?: string
+                        readonly video_channel?: {
+                            readonly __typename?: string
+                            readonly id?: string
+                        }
+                    }
+                    readonly id?: string
+                }>
+            }
+        }
+        readonly video?: {
+            readonly id?: string
+            readonly live_costreaming_streamers?: {
+                readonly count?: unknown
+                readonly nodes?: ReadonlyArray<{
+                    readonly id?: string
+                }>
+            }
+        }
     }
 }
 
@@ -21950,7 +23957,7 @@ export type WaMexuseMAIBAAnomalyInsightResponse = {
         }
         readonly guidance_data?: {
             readonly ad_object_ids?: ReadonlyArray<string>
-            readonly ad_object_level?: unknown
+            readonly ad_object_level?: ReadonlyArray<string>
             readonly explanation_body?: string
             readonly explanation_footer?: unknown
             readonly explanation_title?: string
@@ -21993,7 +24000,7 @@ export type WaMexuseMAIBABudgetInsightV2Response = {
         readonly recommendation_source?: string
         readonly recommendation_title?: string
         readonly recommendation_type?: string
-        readonly recommended_budget?: number
+        readonly recommended_budget?: unknown
         readonly recommended_budget_cents?: unknown
         readonly thumbnail_urls?: unknown
     }
@@ -22641,6 +24648,14 @@ export type WaMexuseVersionControlChartDataResponse = {
     }
 }
 
+export type WaMexuseVideoPlayerWatchAndScrollControlNUXResponse = {
+    readonly nux?: {
+        readonly __typename?: string
+        readonly id?: string
+        readonly should_show?: boolean
+    }
+}
+
 export type WaMexuseWAWebEstimatedDailyReachResponse = {
     readonly lwi?: {
         readonly budget_estimate_data_v2?: {
@@ -22701,6 +24716,7 @@ export interface WaMexOperationResponses {
     readonly AECompanionOnboard: WaMexAECompanionOnboardResponse
     readonly AcceptNewsletterAdminInvite: WaMexAcceptNewsletterAdminInviteResponse
     readonly AccountLinkingAPIGetCerts: WaMexAccountLinkingAPIGetCertsResponse
+    readonly AdAccountDpaEligibleProductCatalogListStoreSource: WaMexAdAccountDpaEligibleProductCatalogListStoreSourceResponse
     readonly AdAccountReviewBaseCard: WaMexAdAccountReviewBaseCardResponse
     readonly AdAccountReviewUtilsFetchMAIBAAccountReviewStatus: WaMexAdAccountReviewUtilsFetchMAIBAAccountReviewStatusResponse
     readonly AdPreferencesDFCABusinessOptOut: WaMexAdPreferencesDFCABusinessOptOutResponse
@@ -22708,31 +24724,71 @@ export interface WaMexOperationResponses {
     readonly AdPreferencesHideAdvertiser: WaMexAdPreferencesHideAdvertiserResponse
     readonly AdPreferencesInterestCategoryOptOut: WaMexAdPreferencesInterestCategoryOptOutResponse
     readonly AddLabyrinthPeerDevice: WaMexAddLabyrinthPeerDeviceResponse
+    readonly AdsAccountHasCapabilityQueryPlugin_: WaMexAdsAccountHasCapabilityQueryPlugin_Response
+    readonly AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: WaMexAdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusResponse
+    readonly AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: WaMexAdsAdAccountSettingsStoreSetL1AESourceStickyStatusResponse
+    readonly AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: WaMexAdsAdAccountSettingsStoreSetMultiMediaStickyStatusResponse
+    readonly AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: WaMexAdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusResponse
+    readonly AdsAdAccountSettingsStoreSourceServer: WaMexAdsAdAccountSettingsStoreSourceServerResponse
     readonly AdsAutoSuggestedAdgroupNameSearchSource: WaMexAdsAutoSuggestedAdgroupNameSearchSourceResponse
     readonly AdsAutoSuggestedCampaignGroupNameSearchSource: WaMexAdsAutoSuggestedCampaignGroupNameSearchSourceResponse
     readonly AdsAutoSuggestedCampaignNameSearchSource: WaMexAdsAutoSuggestedCampaignNameSearchSourceResponse
     readonly AdsBulkEditCampaignGroupAgencyFeeBulkContainer: WaMexAdsBulkEditCampaignGroupAgencyFeeBulkContainerResponse
     readonly AdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFee: WaMexAdsBulkEditCampaignGroupAgencyFeeContainerAdAccountAgencyFeeResponse
     readonly AdsBulkEditCampaignGroupBudgetFieldContainer_: WaMexAdsBulkEditCampaignGroupBudgetFieldContainer_Response
+    readonly AdsBusinessConstraintsAdAccountDataStoreLoader: WaMexAdsBusinessConstraintsAdAccountDataStoreLoaderResponse
+    readonly AdsBusinessInstagramAccountStoreSourceServer: WaMexAdsBusinessInstagramAccountStoreSourceServerResponse
+    readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPResponse
+    readonly AdsConnectedInstagramAccountsWithIABPStoreSourceServer: WaMexAdsConnectedInstagramAccountsWithIABPStoreSourceServerResponse
     readonly AdsCreativeInsightsVideoPlayer: WaMexAdsCreativeInsightsVideoPlayerResponse
+    readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerResponse
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameResponse
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexAdsExperimentsPortfolioOptimizerReportContainerResponse
     readonly AdsExperimentsTestDetails: WaMexAdsExperimentsTestDetailsResponse
     readonly AdsExperimentsTestScheduledContentContainer: WaMexAdsExperimentsTestScheduledContentContainerResponse
+    readonly AdsFetaStatusContext: WaMexAdsFetaStatusContextResponse
     readonly AdsGuidanceMarketingMessagesInline: WaMexAdsGuidanceMarketingMessagesInlineResponse
     readonly AdsGuidanceMarketingMessagesInlineRefresh: WaMexAdsGuidanceMarketingMessagesInlineRefreshResponse
     readonly AdsInsightsAnomalyPopoverPreloaded: WaMexAdsInsightsAnomalyPopoverPreloadedResponse
     readonly AdsInsightsAnomalySidePanel: WaMexAdsInsightsAnomalySidePanelResponse
     readonly AdsInsightsPostCampaignReportSectionSubscription: WaMexAdsInsightsPostCampaignReportSectionSubscriptionResponse
     readonly AdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChat: WaMexAdsInsightsSBGMEEligible1ClickSignupModalTip_CreateLiveChatResponse
+    readonly AdsInstagramUsernameDataManager: WaMexAdsInstagramUsernameDataManagerResponse
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServer: WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigNoSpecsServerResponse
+    readonly AdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServer: WaMexAdsManagerDynamicCampaignGroupQueryPreloadingConfigTier2NoSpecsServerResponse
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecs: WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigNoSpecsResponse
+    readonly AdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecs: WaMexAdsManagerLiveDataAdgroupQueryPreloadingConfigTier3ServerNoSpecsResponse
     readonly AdsManagerLiveDataCampaign: WaMexAdsManagerLiveDataCampaignResponse
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldError: WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorResponse
+    readonly AdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServer: WaMexAdsManagerLiveDataCampaignGroupThrowOnFieldErrorQueryNoSpecsServerResponse
     readonly AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs: WaMexAdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsResponse
+    readonly AdsMediaLibraryTagSearchMedia: WaMexAdsMediaLibraryTagSearchMediaResponse
+    readonly AdsMediaLibraryTagSearchSuggestions: WaMexAdsMediaLibraryTagSearchSuggestionsResponse
+    readonly AdsMessagesCampaignCTXDynamicBudgetQueryUtilCommon: WaMexAdsMessagesCampaignCTXDynamicBudgetQueryUtilCommonResponse
+    readonly AdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1Server: WaMexAdsMgmtAdgroupDynamicStoreSourceFieldErrorTier1ServerResponse
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier1Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier1ServerResponse
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier2Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier2ServerResponse
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier3V2Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier3V2ServerResponse
+    readonly AdsMgmtAdgroupDynamicStoreSourceTier4Server: WaMexAdsMgmtAdgroupDynamicStoreSourceTier4ServerResponse
+    readonly AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server: WaMexAdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerResponse
+    readonly AdsMgmtCampaignDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignDynamicStoreSourceTier2ServerResponse
+    readonly AdsMgmtCampaignDynamicStoreSourceTier3Server: WaMexAdsMgmtCampaignDynamicStoreSourceTier3ServerResponse
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceFieldErrorTier1V2ServerResponse
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerResponse
+    readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerResponse
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceResponse
     readonly AdsPLRPEDuplicationUtilsRecommendationAction: WaMexAdsPLRPEDuplicationUtilsRecommendationActionResponse
     readonly AdsPLRRecoCTAsPERecosForAd: WaMexAdsPLRRecoCTAsPERecosForAdResponse
+    readonly AdsPageInstagramAccountStoreSourceServer: WaMexAdsPageInstagramAccountStoreSourceServerResponse
+    readonly AdsPageStoreSourceServer: WaMexAdsPageStoreSourceServerResponse
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexAdsPlayableHeatmapPerfSumWidgetResponse
+    readonly AdsProfileVisitSABRCreationUtils: WaMexAdsProfileVisitSABRCreationUtilsResponse
+    readonly AdsPromotablePageListStoreSourceServer: WaMexAdsPromotablePageListStoreSourceServerResponse
     readonly AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange: WaMexAdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChangeResponse
+    readonly AdsReelsTrendingAdsUtilsPublisherTopics: WaMexAdsReelsTrendingAdsUtilsPublisherTopicsResponse
+    readonly AdsReelsTrendingAdsUtilsTentpoleTopics: WaMexAdsReelsTrendingAdsUtilsTentpoleTopicsResponse
     readonly AdsSBGEngagementProgramsChannelsProviderPlugin: WaMexAdsSBGEngagementProgramsChannelsProviderPluginResponse
+    readonly AdsSmartDefaultStoreSourceServer: WaMexAdsSmartDefaultStoreSourceServerResponse
     readonly AdsSplitTestCommonReportingPaneContainerAllStudies: WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse
     readonly AdsSplitTestReportingGraphWithStudyData: WaMexAdsSplitTestReportingGraphWithStudyDataResponse
     readonly AdsTALReportAIInsightResults: WaMexAdsTALReportAIInsightResultsResponse
@@ -22743,6 +24799,7 @@ export interface WaMexOperationResponses {
     readonly AdsUEditorAdgroupMessageDestinationPageCategory: WaMexAdsUEditorAdgroupMessageDestinationPageCategoryResponse
     readonly AdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWaba: WaMexAdsUEditorAdgroupMessageDestinationPreviewContainerCTWAWabaResponse
     readonly AdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_: WaMexAdsUEditorAdgroupPartnershipAdsStatusVerifiedIdentities_Response
+    readonly AdsUEditorCTXBusinessHourDaypartingUtils: WaMexAdsUEditorCTXBusinessHourDaypartingUtilsResponse
     readonly AdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProduct: WaMexAdsUEditorCampaignBudgetContainerCampaignGroupBasedRecommendedBudgetProductResponse
     readonly AdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExist: WaMexAdsUEditorCampaignBudgetContainerDoesBudgetSplitSetExistResponse
     readonly AdsUEditorCampaignBudgetFieldContainerDynamicBudget: WaMexAdsUEditorCampaignBudgetFieldContainerDynamicBudgetResponse
@@ -22752,6 +24809,7 @@ export interface WaMexOperationResponses {
     readonly AdsUniversalComposerSemanticSearchSource: WaMexAdsUniversalComposerSemanticSearchSourceResponse
     readonly AdsUniversalComposerSuggestSearchSource: WaMexAdsUniversalComposerSuggestSearchSourceResponse
     readonly AdsUpsellSoftOptOutToNonAplusPGuidanceContainer: WaMexAdsUpsellSoftOptOutToNonAplusPGuidanceContainerResponse
+    readonly AdvertiserProfileMessageMarketingDataStoreLoader: WaMexAdvertiserProfileMessageMarketingDataStoreLoaderResponse
     readonly AiAgentAutoReplyControl: WaMexAiAgentAutoReplyControlResponse
     readonly AppliedInsightsRepeatReachCard: WaMexAppliedInsightsRepeatReachCardResponse
     readonly AuthAgentFeaturePolicy: WaMexAuthAgentFeaturePolicyResponse
@@ -22780,6 +24838,7 @@ export interface WaMexOperationResponses {
     readonly BizQueryOrder: WaMexBizQueryOrderResponse
     readonly BizSetMerchantCompliance: WaMexBizSetMerchantComplianceResponse
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkResponse
+    readonly CTMCatalogProductDataStoreServer: WaMexCTMCatalogProductDataStoreServerResponse
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsResponse
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalResponse
     readonly CachedToken: WaMexCachedTokenResponse
@@ -22790,7 +24849,11 @@ export interface WaMexOperationResponses {
     readonly ClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalog: WaMexClientEdgeQuery_AdsBulkEditAdgroupAgenticCheckoutOptInPlugin_Query_selected_ad_account__shops_ads_identity_product_catalogResponse
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalog: WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_combined_campaign_group__product_catalogResponse
     readonly ClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalog: WaMexClientEdgeQuery_AdsBulkEditAgenticCheckoutOptInFieldContentContainer_adgroups_creative__product_set__product_catalogResponse
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftAdgroupContainerImplQuery_selected_ad_account_server_refResponse
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignContainerImplQuery_selected_ad_account_server_refResponse
+    readonly ClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInlineGuidanceOSScoreLiftCampaignGroupContainerImplQuery_selected_ad_account_server_refResponse
     readonly ClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsInsightsAnomalyPopoverPreloadedAdsAccountInfoQuery_selected_ad_account_server_refResponse
+    readonly ClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_ref: WaMexClientEdgeQuery_AdsProductCatalogLowEventMatchRateNoticeContainerImplQuery_selected_ad_account_server_refResponse
     readonly CloseTheLoopChartImpactLoader_: WaMexCloseTheLoopChartImpactLoader_Response
     readonly CoexCanonicalState: WaMexCoexCanonicalStateResponse
     readonly ConsumerFetchQuickPromotions: WaMexConsumerFetchQuickPromotionsResponse
@@ -22810,6 +24873,12 @@ export interface WaMexOperationResponses {
     readonly CustomLabel3pdEvent: WaMexCustomLabel3pdEventResponse
     readonly CustomerManagerAccessState: WaMexCustomerManagerAccessStateResponse
     readonly CustomerManagerCustomerProfileCustomFieldCreate: WaMexCustomerManagerCustomerProfileCustomFieldCreateResponse
+    readonly CustomerManagerCustomerProfileCustomFieldDelete: WaMexCustomerManagerCustomerProfileCustomFieldDeleteResponse
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionAdd: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionAddResponse
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRemove: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveResponse
+    readonly CustomerManagerCustomerProfileCustomFieldEnumOptionRename: WaMexCustomerManagerCustomerProfileCustomFieldEnumOptionRenameResponse
+    readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexCustomerManagerCustomerProfileCustomFieldUpdateResponse
+    readonly CustomerManagerCustomerProfileCustomFields: WaMexCustomerManagerCustomerProfileCustomFieldsResponse
     readonly CustomerManagerStartTrial: WaMexCustomerManagerStartTrialResponse
     readonly DebugLabyrinthAddDevice: WaMexDebugLabyrinthAddDeviceResponse
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexDebugLabyrinthFetchVirtualDeviceInfoResponse
@@ -22823,6 +24892,7 @@ export interface WaMexOperationResponses {
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissResponse
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Response
     readonly EBMessageRangeQueryForThreads: WaMexEBMessageRangeQueryForThreadsResponse
+    readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysResponse
     readonly EditBizProfile: WaMexEditBizProfileResponse
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityResponse
     readonly EmailInviteSendGroup: WaMexEmailInviteSendGroupResponse
@@ -22845,6 +24915,7 @@ export interface WaMexOperationResponses {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexFetchGroupMembershipFormForJoinJobInviteResponse
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexFetchGroupMembershipFormForJoinJobLinkedResponse
     readonly FetchIntegritySignals: WaMexFetchIntegritySignalsResponse
+    readonly FetchIntelligentComponentsDataRelay: WaMexFetchIntelligentComponentsDataRelayResponse
     readonly FetchLabyrinthEpochChain: WaMexFetchLabyrinthEpochChainResponse
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesResponse
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoResponse
@@ -22854,6 +24925,7 @@ export interface WaMexOperationResponses {
     readonly FetchNewsletter: WaMexFetchNewsletterResponse
     readonly FetchNewsletterAdminCapabilities: WaMexFetchNewsletterAdminCapabilitiesResponse
     readonly FetchNewsletterAdminInfo: WaMexFetchNewsletterAdminInfoResponse
+    readonly FetchNewsletterAdminProfiles: WaMexFetchNewsletterAdminProfilesResponse
     readonly FetchNewsletterDehydrated: WaMexFetchNewsletterDehydratedResponse
     readonly FetchNewsletterDirectoryCategoriesPreview: WaMexFetchNewsletterDirectoryCategoriesPreviewResponse
     readonly FetchNewsletterDirectoryList: WaMexFetchNewsletterDirectoryListResponse
@@ -22899,6 +24971,9 @@ export interface WaMexOperationResponses {
     readonly IntegrityChallengeResponse: WaMexIntegrityChallengeResponseResponse
     readonly JoinNewsletter: WaMexJoinNewsletterResponse
     readonly KeyTransparencyGraphQLClient_: WaMexKeyTransparencyGraphQLClient_Response
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier1V2Server: WaMexL1LiveThreeTiersReverseInteropStoreSourceTier1V2ServerResponse
+    readonly L1LiveThreeTiersReverseInteropStoreSourceTier3Server: WaMexL1LiveThreeTiersReverseInteropStoreSourceTier3ServerResponse
+    readonly L1LiveTrueTieredReverseInteropStoreSourceTier2Server: WaMexL1LiveTrueTieredReverseInteropStoreSourceTier2ServerResponse
     readonly LeaveNewsletter: WaMexLeaveNewsletterResponse
     readonly LidChangeNotification: WaMexLidChangeNotificationResponse
     readonly LogNewsletterExposures: WaMexLogNewsletterExposuresResponse
@@ -23040,6 +25115,7 @@ export interface WaMexOperationResponses {
     readonly MAIBAWarmCacheImplBusinessContext: WaMexMAIBAWarmCacheImplBusinessContextResponse
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchResponse
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsResponse
+    readonly MessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServer: WaMexMessengerAdsExistingPostCTASelectorEligibilityTypedStoreSourceServerResponse
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeResponse
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteResponse
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllResponse
@@ -23083,6 +25159,9 @@ export interface WaMexOperationResponses {
     readonly PerformanceSummaryCustomMetricsContainerFrequencyPersonalization: WaMexPerformanceSummaryCustomMetricsContainerFrequencyPersonalizationResponse
     readonly PerformanceSummaryFrequencyChartContainerBackfillStatus: WaMexPerformanceSummaryFrequencyChartContainerBackfillStatusResponse
     readonly PerformanceSummaryMetricPickerContainerBackfillStatus: WaMexPerformanceSummaryMetricPickerContainerBackfillStatusResponse
+    readonly PhoneNumberFetch: WaMexPhoneNumberFetchResponse
+    readonly PhoneNumberSharingChangeNotification: WaMexPhoneNumberSharingChangeNotificationResponse
+    readonly PhoneNumberSharingChangeNotificationSideSub: WaMexPhoneNumberSharingChangeNotificationSideSubResponse
     readonly QueryCatalog: WaMexQueryCatalogResponse
     readonly QueryCatalogHasCategories: WaMexQueryCatalogHasCategoriesResponse
     readonly QueryCatalogProduct: WaMexQueryCatalogProductResponse
@@ -23122,6 +25201,7 @@ export interface WaMexOperationResponses {
     readonly SharableEventRemoveInvitations: WaMexSharableEventRemoveInvitationsResponse
     readonly SharableEventUpdate: WaMexSharableEventUpdateResponse
     readonly SharableEventUpdateRsvp: WaMexSharableEventUpdateRsvpResponse
+    readonly SignalsLoadAdAccountSignalSourceContainersStoreSourceServer: WaMexSignalsLoadAdAccountSignalSourceContainersStoreSourceServerResponse
     readonly SignupMetadata: WaMexSignupMetadataResponse
     readonly SkipStoppedMessages: WaMexSkipStoppedMessagesResponse
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexStartConversationTemplateReengagementWithCatalogSectionResponse
@@ -23152,6 +25232,7 @@ export interface WaMexOperationResponses {
     readonly UsernameAvailability: WaMexUsernameAvailabilityResponse
     readonly Usync: WaMexUsyncResponse
     readonly VersionControlTestResultsApply: WaMexVersionControlTestResultsApplyResponse
+    readonly VideoPlayerCaptionsSetting: WaMexVideoPlayerCaptionsSettingResponse
     readonly WAAOnboarding: WaMexWAAOnboardingResponse
     readonly WAMFlowsCTWAEditorModal: WaMexWAMFlowsCTWAEditorModalResponse
     readonly WAMFlowsCTWAFlowPreview: WaMexWAMFlowsCTWAFlowPreviewResponse
@@ -23161,20 +25242,37 @@ export interface WaMexOperationResponses {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsResponse
     readonly WorkDirectoryFetchCompanyName: WaMexWorkDirectoryFetchCompanyNameResponse
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersResponse
+    readonly adExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromeda: WaMexadExperienceInfoEnumConversionUtilGraphQLQueryUtilAndromedaResponse
+    readonly adsMessageMarketingDeliveryDataServer: WaMexadsMessageMarketingDeliveryDataServerResponse
+    readonly adsVideoPaddingQueriesPreview: WaMexadsVideoPaddingQueriesPreviewResponse
+    readonly adsVideoPaddingQueriesWhole: WaMexadsVideoPaddingQueriesWholeResponse
+    readonly createAndUsePBTA: WaMexcreateAndUsePBTAResponse
+    readonly fetchCtvCastPayload: WaMexfetchCtvCastPayloadResponse
+    readonly fetchProductSetHostname: WaMexfetchProductSetHostnameResponse
+    readonly fetchVideoCastPayload: WaMexfetchVideoCastPayloadResponse
+    readonly fetchWebsiteMediaImageURLs: WaMexfetchWebsiteMediaImageURLsResponse
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorResponse
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorResponse
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadResponse
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesResponse
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesResponse
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoResponse
+    readonly useAdsCreativeFlexRecommendedMediaData: WaMexuseAdsCreativeFlexRecommendedMediaDataResponse
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexuseAdsRBCuratedReportCTMRateCalculationsResponse
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextResponse
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexuseAuthenticityIXTA2UITempFileUploadResponse
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionResponse
+    readonly useCatalogDuplicateData: WaMexuseCatalogDuplicateDataResponse
+    readonly useCatalogLastUsedInAd: WaMexuseCatalogLastUsedInAdResponse
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsResponse
+    readonly useFetchAdAccountsForL4Context: WaMexuseFetchAdAccountsForL4ContextResponse
+    readonly useFetchAdAccountsNameById: WaMexuseFetchAdAccountsNameByIdResponse
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryResponse
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsResponse
+    readonly useGetDatasetSplitByAdAccount: WaMexuseGetDatasetSplitByAdAccountResponse
+    readonly useIsCreativeTestingCampaignGroupSelection: WaMexuseIsCreativeTestingCampaignGroupSelectionResponse
     readonly useIsMessengerPlatformBot: WaMexuseIsMessengerPlatformBotResponse
+    readonly useLiveCostreamerTagSubscription: WaMexuseLiveCostreamerTagSubscriptionResponse
     readonly useMAIBAAnomalyInsight: WaMexuseMAIBAAnomalyInsightResponse
     readonly useMAIBAAsyncNotification: WaMexuseMAIBAAsyncNotificationResponse
     readonly useMAIBABudgetInsightV2: WaMexuseMAIBABudgetInsightV2Response
@@ -23228,6 +25326,7 @@ export interface WaMexOperationResponses {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingResponse
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsResponse
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataResponse
+    readonly useVideoPlayerWatchAndScrollControlNUX: WaMexuseVideoPlayerWatchAndScrollControlNUXResponse
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachResponse
     readonly useWAWebEstimatedDailyReachShadow: WaMexuseWAWebEstimatedDailyReachShadowResponse
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyResponse

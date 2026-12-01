@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056554060
+// WhatsApp Version: 2.3000.1056776232
 
 export interface WaXmlOperationSummary {
     readonly module: string
@@ -6560,7 +6560,7 @@ export interface WaXmlOperations {
         readonly type: null
         readonly request: unknown
         readonly response:
-        | { readonly variant: 'QuestionResponseMixin'; readonly value: {
+        | { readonly variant: 'Request'; readonly value: {
             readonly tag: 'message'
             readonly attrs: {
                 readonly addressing_mode?: 'lid' | 'pn'
@@ -6590,7 +6590,7 @@ export interface WaXmlOperations {
                 readonly tag?: string
                 readonly to: string
                 readonly ttl?: number
-                readonly type: 'text' | 'native_flow'
+                readonly type: 'event' | 'media' | 'medianotify' | 'pay' | 'poll' | 'reaction' | 'text'
                 readonly v?: '1'
                 readonly value: string
                 readonly verified_name: string
@@ -6889,38 +6889,6 @@ export interface WaXmlOperations {
                 }
             }
         } }
-        | { readonly variant: 'QuestionResponseRevokeFanoutMixin'; readonly value: {
-            readonly tag: 'message'
-            readonly attrs: {
-                readonly edit: '7'
-                readonly type?: 'text'
-            }
-        } }
-        | { readonly variant: 'QuestionTypeResponseMixin'; readonly value: {
-            readonly tag: 'message'
-            readonly children: {
-                readonly meta: {
-                    readonly tag: 'meta'
-                    readonly attrs: {
-                        readonly questiontype: 'response'
-                    }
-                }
-            }
-        } }
-        | { readonly variant: 'ServerIDMixin'; readonly value: {
-            readonly tag: 'message'
-            readonly children: {
-                readonly meta: {
-                    readonly tag: 'meta'
-                    readonly attrs: {
-                        readonly response_server_id: string
-                    }
-                }
-            }
-        } }
-        | { readonly variant: 'Request'; readonly value: {
-            readonly tag: 'message'
-        } }
     }
     readonly MessageDeliverPeer: {
         readonly module: 'WASmaxMessageDeliverPeerRPC'
@@ -7043,30 +7011,6 @@ export interface WaXmlOperations {
         readonly type: null
         readonly request: unknown
         readonly response:
-        | { readonly variant: 'BizAutoResponseMixin'; readonly value: {
-            readonly tag: 'message'
-            readonly children: {
-                readonly biz: {
-                    readonly tag: 'biz'
-                    readonly attrs: {
-                        readonly auto_response: string
-                    }
-                }
-            }
-        } }
-        | { readonly variant: 'RetryOrIndividualRegularOrBotResponseMessageMixinGroup'; readonly value: unknown }
-        | { readonly variant: 'BotResponseMessageMixin'; readonly value: {
-            readonly tag: 'message'
-        } }
-        | { readonly variant: 'BotResponseMixin'; readonly value: {
-            readonly tag: 'bot'
-            readonly attrs: {
-                readonly edit?: 'first' | 'full' | 'inner' | 'last'
-                readonly edit_target_id?: string
-                readonly sender_timestamp_ms?: number
-                readonly type?: 'voice'
-            }
-        } }
         | { readonly variant: 'Request'; readonly value: {
             readonly tag: 'message'
             readonly attrs: {
@@ -9043,37 +8987,11 @@ export interface WaXmlOperations {
             readonly xmlns: 'encrypt'
         }
         readonly children: {
-            readonly id: {
-                readonly tag: 'id'
-            }
             readonly op: {
                 readonly tag: 'op'
                 readonly attrs: {
                     readonly mode: 'add'
                 }
-            }
-            readonly pq_list: {
-                readonly tag: 'pq_list'
-                readonly children: {
-                    readonly key: ReadonlyArray<{
-                        readonly tag: 'key'
-                        readonly children: {
-                            readonly id: {
-                                readonly tag: 'id'
-                            }
-                            readonly signature: {
-                                readonly tag: 'signature'
-                                readonly content: Uint8Array
-                            }
-                            readonly value: {
-                                readonly tag: 'value'
-                            }
-                        }
-                    }>
-                }
-            }
-            readonly value: {
-                readonly tag: 'value'
             }
         }
     }
@@ -9252,24 +9170,6 @@ export interface WaXmlOperations {
                 readonly id: string
                 readonly type: 'error'
             }
-            readonly children: {
-                readonly error: {
-                    readonly tag: 'error'
-                    readonly attrs: {
-                        readonly code?: number
-                        readonly text?: 'not-acceptable'
-                    }
-                    readonly children: {
-                        readonly field: {
-                            readonly tag: 'field'
-                            readonly attrs: {
-                                readonly name: string
-                                readonly reason: string
-                            }
-                        } | undefined
-                    }
-                }
-            }
         } }
         | { readonly variant: 'ServerError'; readonly value: {
             readonly tag: 'iq'
@@ -9300,68 +9200,6 @@ export interface WaXmlOperations {
                     readonly tag: 'digest'
                     readonly attrs: {
                         readonly identity_type?: string
-                    }
-                    readonly children: {
-                        readonly hash: {
-                            readonly tag: 'hash'
-                            readonly content: Uint8Array
-                        }
-                        readonly identity: {
-                            readonly tag: 'identity'
-                            readonly content: Uint8Array
-                        }
-                        readonly list: {
-                            readonly tag: 'list'
-                            readonly children: {
-                                readonly id: ReadonlyArray<{
-                                    readonly tag: 'id'
-                                    readonly content: Uint8Array
-                                }>
-                            }
-                        }
-                        readonly pq_last_resort_key: {
-                            readonly tag: 'pq_last_resort_key'
-                            readonly children: {
-                                readonly id: {
-                                    readonly tag: 'id'
-                                    readonly content: Uint8Array
-                                }
-                            }
-                        }
-                        readonly pq_list: {
-                            readonly tag: 'pq_list'
-                            readonly children: {
-                                readonly id: ReadonlyArray<{
-                                    readonly tag: 'id'
-                                    readonly content: Uint8Array
-                                }>
-                            }
-                        }
-                        readonly registration: {
-                            readonly tag: 'registration'
-                            readonly content: Uint8Array
-                        }
-                        readonly skey: {
-                            readonly tag: 'skey'
-                            readonly children: {
-                                readonly id: {
-                                    readonly tag: 'id'
-                                    readonly content: Uint8Array
-                                }
-                                readonly signature: {
-                                    readonly tag: 'signature'
-                                    readonly content: Uint8Array
-                                }
-                                readonly value: {
-                                    readonly tag: 'value'
-                                    readonly content: Uint8Array
-                                }
-                            }
-                        }
-                        readonly type: {
-                            readonly tag: 'type'
-                            readonly content: Uint8Array
-                        }
                     }
                 }
             }
@@ -9448,118 +9286,7 @@ export interface WaXmlOperations {
                         readonly user: ReadonlyArray<{
                             readonly tag: 'user'
                             readonly attrs: {
-                                readonly is_cloud_api?: 'true'
                                 readonly jid: string
-                                readonly t?: number
-                            }
-                            readonly children: {
-                                readonly 'device-identity': {
-                                    readonly tag: 'device-identity'
-                                    readonly content: Uint8Array
-                                }
-                                readonly error: {
-                                    readonly tag: 'error'
-                                    readonly attrs: {
-                                        readonly code: number
-                                        readonly text: 'INCORRECT_NONCE' | 'TOO_MANY_ATTEMPTS' | 'already-exists' | 'bad-request' | 'conflict' | 'feature-not-implemented' | 'forbidden' | 'gone' | 'internal-server-error' | 'item-not-found' | 'not-acceptable' | 'rate-overlimit' | 'service-unavailable'
-                                    }
-                                }
-                                readonly identity: {
-                                    readonly tag: 'identity'
-                                    readonly content: Uint8Array
-                                }
-                                readonly identity_auth: {
-                                    readonly tag: 'identity_auth'
-                                    readonly attrs: {
-                                        readonly version: number
-                                    }
-                                    readonly children: {
-                                        readonly certs: {
-                                            readonly tag: 'certs'
-                                            readonly children: {
-                                                readonly cert: ReadonlyArray<{
-                                                    readonly tag: 'cert'
-                                                    readonly content: Uint8Array
-                                                }>
-                                            }
-                                        }
-                                        readonly signature: {
-                                            readonly tag: 'signature'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }
-                                readonly key: {
-                                    readonly tag: 'key'
-                                    readonly children: {
-                                        readonly id: {
-                                            readonly tag: 'id'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly value: {
-                                            readonly tag: 'value'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }
-                                readonly non_e2ee_attestation: {
-                                    readonly tag: 'non_e2ee_attestation'
-                                    readonly attrs: {
-                                        readonly account_type: 'hybrid_e2ee' | 'non_e2ee'
-                                    }
-                                    readonly children: {
-                                        readonly signature: {
-                                            readonly tag: 'signature'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly value: {
-                                            readonly tag: 'value'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }
-                                readonly pqkey: {
-                                    readonly tag: 'pqkey'
-                                    readonly children: {
-                                        readonly id: {
-                                            readonly tag: 'id'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly signature: {
-                                            readonly tag: 'signature'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly value: {
-                                            readonly tag: 'value'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }
-                                readonly registration: {
-                                    readonly tag: 'registration'
-                                    readonly content: Uint8Array
-                                }
-                                readonly skey: {
-                                    readonly tag: 'skey'
-                                    readonly children: {
-                                        readonly id: {
-                                            readonly tag: 'id'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly signature: {
-                                            readonly tag: 'signature'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly value: {
-                                            readonly tag: 'value'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }
-                                readonly type: {
-                                    readonly tag: 'type'
-                                    readonly content: Uint8Array
-                                }
                             }
                         }>
                     }
@@ -9668,132 +9395,6 @@ export interface WaXmlOperations {
                             readonly attrs: {
                                 readonly jid: string
                             }
-                            readonly children: {
-                                readonly device: ReadonlyArray<{
-                                    readonly tag: 'device'
-                                    readonly attrs: {
-                                        readonly id: number
-                                        readonly is_cloud_api?: 'true'
-                                        readonly t?: number
-                                    }
-                                    readonly children: {
-                                        readonly 'device-identity': {
-                                            readonly tag: 'device-identity'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly error: {
-                                            readonly tag: 'error'
-                                            readonly attrs: {
-                                                readonly code: number
-                                                readonly text: 'INCORRECT_NONCE' | 'TOO_MANY_ATTEMPTS' | 'already-exists' | 'bad-request' | 'conflict' | 'feature-not-implemented' | 'forbidden' | 'gone' | 'internal-server-error' | 'item-not-found' | 'not-acceptable' | 'rate-overlimit' | 'service-unavailable'
-                                            }
-                                        }
-                                        readonly identity: {
-                                            readonly tag: 'identity'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly identity_auth: {
-                                            readonly tag: 'identity_auth'
-                                            readonly attrs: {
-                                                readonly version: number
-                                            }
-                                            readonly children: {
-                                                readonly certs: {
-                                                    readonly tag: 'certs'
-                                                    readonly children: {
-                                                        readonly cert: ReadonlyArray<{
-                                                            readonly tag: 'cert'
-                                                            readonly content: Uint8Array
-                                                        }>
-                                                    }
-                                                }
-                                                readonly signature: {
-                                                    readonly tag: 'signature'
-                                                    readonly content: Uint8Array
-                                                }
-                                            }
-                                        }
-                                        readonly key: {
-                                            readonly tag: 'key'
-                                            readonly children: {
-                                                readonly id: {
-                                                    readonly tag: 'id'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly value: {
-                                                    readonly tag: 'value'
-                                                    readonly content: Uint8Array
-                                                }
-                                            }
-                                        }
-                                        readonly non_e2ee_attestation: {
-                                            readonly tag: 'non_e2ee_attestation'
-                                            readonly attrs: {
-                                                readonly account_type: 'hybrid_e2ee' | 'non_e2ee'
-                                            }
-                                            readonly children: {
-                                                readonly signature: {
-                                                    readonly tag: 'signature'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly value: {
-                                                    readonly tag: 'value'
-                                                    readonly content: Uint8Array
-                                                }
-                                            }
-                                        }
-                                        readonly pqkey: {
-                                            readonly tag: 'pqkey'
-                                            readonly children: {
-                                                readonly id: {
-                                                    readonly tag: 'id'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly signature: {
-                                                    readonly tag: 'signature'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly value: {
-                                                    readonly tag: 'value'
-                                                    readonly content: Uint8Array
-                                                }
-                                            }
-                                        }
-                                        readonly registration: {
-                                            readonly tag: 'registration'
-                                            readonly content: Uint8Array
-                                        }
-                                        readonly skey: {
-                                            readonly tag: 'skey'
-                                            readonly children: {
-                                                readonly id: {
-                                                    readonly tag: 'id'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly signature: {
-                                                    readonly tag: 'signature'
-                                                    readonly content: Uint8Array
-                                                }
-                                                readonly value: {
-                                                    readonly tag: 'value'
-                                                    readonly content: Uint8Array
-                                                }
-                                            }
-                                        }
-                                        readonly type: {
-                                            readonly tag: 'type'
-                                            readonly content: Uint8Array
-                                        }
-                                    }
-                                }>
-                                readonly error: {
-                                    readonly tag: 'error'
-                                    readonly attrs: {
-                                        readonly code: number
-                                        readonly text: 'INCORRECT_NONCE' | 'TOO_MANY_ATTEMPTS' | 'already-exists' | 'bad-request' | 'conflict' | 'feature-not-implemented' | 'forbidden' | 'gone' | 'internal-server-error' | 'item-not-found' | 'not-acceptable' | 'rate-overlimit' | 'service-unavailable'
-                                    }
-                                }
-                            }
                         }>
                     }
                 }
@@ -9814,26 +9415,11 @@ export interface WaXmlOperations {
         | { readonly variant: 'Request'; readonly value: {
             readonly tag: 'notification'
             readonly attrs: {
-                readonly display_name?: string
                 readonly from: string
                 readonly id: string
-                readonly lid?: string
                 readonly offline?: number
                 readonly t: number
                 readonly type: 'encrypt'
-            }
-            readonly children: {
-                readonly groups: {
-                    readonly tag: 'groups'
-                    readonly children: {
-                        readonly group: ReadonlyArray<{
-                            readonly tag: 'group'
-                            readonly attrs: {
-                                readonly jid: string
-                            }
-                        }>
-                    }
-                }
             }
         } }
     }
@@ -9871,20 +9457,6 @@ export interface WaXmlOperations {
                 readonly t: number
                 readonly type: 'encrypt'
             }
-            readonly children: {
-                readonly count: {
-                    readonly tag: 'count'
-                    readonly attrs: {
-                        readonly value?: number
-                    }
-                }
-                readonly pq_count: {
-                    readonly tag: 'pq_count'
-                    readonly attrs: {
-                        readonly value?: number
-                    }
-                }
-            }
         } }
     }
     readonly PreKeysRotateSigned: {
@@ -9901,12 +9473,6 @@ export interface WaXmlOperations {
             readonly xmlns: 'encrypt'
         }
         readonly children: {
-            readonly op: {
-                readonly tag: 'op'
-                readonly attrs: {
-                    readonly mode: 'rotate'
-                }
-            }
             readonly rotate: {
                 readonly tag: 'rotate'
                 readonly children: {
@@ -10043,101 +9609,6 @@ export interface WaXmlOperations {
             readonly type: 'set'
             readonly xmlns: 'encrypt'
         }
-        readonly children: {
-            readonly id: {
-                readonly tag: 'id'
-            }
-            readonly identity: {
-                readonly tag: 'identity'
-            }
-            readonly non_e2ee_attestation: {
-                readonly tag: 'non_e2ee_attestation'
-                readonly attrs: {
-                    readonly account_type: string
-                }
-                readonly children: {
-                    readonly signature: {
-                        readonly tag: 'signature'
-                        readonly content: Uint8Array
-                    }
-                    readonly value: {
-                        readonly tag: 'value'
-                    }
-                }
-            }
-            readonly padding: {
-                readonly tag: 'padding'
-                readonly content: Uint8Array
-            }
-            readonly pq_last_resort_key: {
-                readonly tag: 'pq_last_resort_key'
-                readonly children: {
-                    readonly id: {
-                        readonly tag: 'id'
-                    }
-                    readonly signature: {
-                        readonly tag: 'signature'
-                        readonly content: Uint8Array
-                    }
-                    readonly value: {
-                        readonly tag: 'value'
-                    }
-                }
-            }
-            readonly pq_list: {
-                readonly tag: 'pq_list'
-                readonly children: {
-                    readonly key: ReadonlyArray<{
-                        readonly tag: 'key'
-                        readonly children: {
-                            readonly id: {
-                                readonly tag: 'id'
-                            }
-                            readonly signature: {
-                                readonly tag: 'signature'
-                                readonly content: Uint8Array
-                            }
-                            readonly value: {
-                                readonly tag: 'value'
-                            }
-                        }
-                    }>
-                }
-            }
-            readonly registration: {
-                readonly tag: 'registration'
-                readonly content: Uint8Array
-            }
-            readonly signature: {
-                readonly tag: 'signature'
-                readonly content: Uint8Array
-            }
-            readonly skey: {
-                readonly tag: 'skey'
-                readonly children: {
-                    readonly id: {
-                        readonly tag: 'id'
-                    }
-                    readonly signature: {
-                        readonly tag: 'signature'
-                        readonly content: Uint8Array
-                    }
-                    readonly value: {
-                        readonly tag: 'value'
-                    }
-                }
-            }
-            readonly type: {
-                readonly tag: 'type'
-            }
-            readonly value: {
-                readonly tag: 'value'
-            }
-            readonly verified_name: {
-                readonly tag: 'verified_name'
-                readonly content: Uint8Array
-            }
-        }
     }
         readonly response:
         | { readonly variant: 'PreKeySuccessVnameFailure'; readonly value: {
@@ -10159,17 +9630,6 @@ export interface WaXmlOperations {
                             readonly tag: 'error'
                             readonly attrs: {
                                 readonly code: number
-                                readonly text?: 'not-acceptable'
-                            }
-                            readonly children: {
-                                readonly violation: {
-                                    readonly tag: 'violation'
-                                    readonly attrs: {
-                                        readonly length?: number
-                                        readonly max?: number
-                                        readonly reason: string
-                                    }
-                                }
                             }
                         }
                     }
@@ -14264,7 +13724,7 @@ export interface WaXmlStanzas {
                 readonly tag?: string
                 readonly to: string
                 readonly ttl?: number
-                readonly type: 'text' | 'native_flow'
+                readonly type: 'event' | 'media' | 'medianotify' | 'pay' | 'poll' | 'reaction' | 'text'
                 readonly v?: '1'
                 readonly value: string
                 readonly verified_name: string
@@ -14626,7 +14086,7 @@ export interface WaXmlStanzas {
                                 readonly content: Uint8Array
                             } | undefined
                         }
-                    } | undefined
+                    }
                     readonly disappearing_mode: {
                         readonly tag: 'disappearing_mode'
                         readonly attrs: {
@@ -14644,12 +14104,6 @@ export interface WaXmlStanzas {
                             readonly version?: number
                         }
                     }
-                    readonly picture: {
-                        readonly tag: 'picture'
-                    } | undefined
-                    readonly privacy: {
-                        readonly tag: 'privacy'
-                    } | undefined
                     readonly status: {
                         readonly tag: 'status'
                         readonly attrs: {
@@ -14705,19 +14159,6 @@ export interface WaXmlStanzas {
                     readonly type: 'business'
                 }
                 readonly children: {
-                    readonly feature_flags: {
-                        readonly tag: 'feature_flags'
-                        readonly children: {
-                            readonly feature_flag: ReadonlyArray<{
-                                readonly tag: 'feature_flag'
-                                readonly attrs: {
-                                    readonly enabled: boolean
-                                    readonly limit?: number
-                                    readonly name: 'ADS_CREDIT' | 'BUSINESS_BROADCAST' | 'BUSINESS_SEARCH' | 'CHAT_ASSIGNMENT' | 'CUSTOM_APP_ICON' | 'CUSTOM_APP_THEME' | 'CUSTOM_RINGTONES' | 'CUSTOM_URL' | 'ENHANCED_LISTS' | 'IMAGE_GEN' | 'IMAGINE_IMAGE' | 'IMAGINE_VIDEO' | 'MD_EXTENSION' | 'NEW_CHATS_LIMIT' | 'NEXT_GEN_WA_BENEFIT' | 'PIN_MORE_CHATS' | 'PREMIUM_MESSAGE_STICKERS' | 'PROTECTED_BUSINESS_ACCOUNT' | 'THINK_HARD' | 'VERIFIED_CHANNEL'
-                                }
-                            }>
-                        }
-                    }
                     readonly product_catalog: {
                         readonly tag: 'product_catalog'
                         readonly children: {
@@ -14768,23 +14209,6 @@ export interface WaXmlStanzas {
                         readonly attrs: {
                             readonly hash: string
                             readonly jid?: string
-                        }
-                    }
-                    readonly subscriptions: {
-                        readonly tag: 'subscriptions'
-                        readonly children: {
-                            readonly subscription: ReadonlyArray<{
-                                readonly tag: 'subscription'
-                                readonly attrs: {
-                                    readonly id: string
-                                    readonly source?: 'AURA' | 'BLUE' | 'META_NOVA' | 'PREMIUM'
-                                    readonly status: string
-                                    readonly subscription_creation_time?: number
-                                    readonly subscription_end_time?: number
-                                    readonly subscription_start_time?: number
-                                    readonly subscription_tier?: number
-                                }
-                            }>
                         }
                     }
                     readonly verified_name: {
@@ -14992,16 +14416,10 @@ export interface WaXmlStanzas {
                 readonly children: {
                     readonly count: {
                         readonly tag: 'count'
-                        readonly attrs: {
-                            readonly value?: number
-                        }
-                    }
+                    } | undefined
                     readonly pq_count: {
                         readonly tag: 'pq_count'
-                        readonly attrs: {
-                            readonly value?: number
-                        }
-                    }
+                    } | undefined
                 }
             }
             }
