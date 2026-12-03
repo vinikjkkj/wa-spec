@@ -1690,7 +1690,7 @@
       "variablesShape": {}
     },
     "AdsMediaLibraryTagSearchMedia": {
-      "docId": "29297149463243784",
+      "docId": "41291687433763142",
       "operationKind": "query",
       "originalName": "AdsMediaLibraryTagSearchMediaQuery",
       "response": {
@@ -1709,11 +1709,13 @@
       },
       "variables": [
         "adAccountID",
+        "includeInternalImages",
         "mediaType",
         "tags"
       ],
       "variablesShape": {
         "adAccountID": "string",
+        "includeInternalImages": "boolean",
         "mediaType": "string",
         "tags": "unknown"
       }
@@ -1875,7 +1877,7 @@
       }
     },
     "AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1Server": {
-      "docId": "29281279914845560",
+      "docId": "30418117857776514",
       "operationKind": "query",
       "originalName": "AdsMgmtCampaignDynamicStoreSourceFieldErrorTier1ServerQuery",
       "response": {
@@ -1919,7 +1921,7 @@
       }
     },
     "AdsMgmtCampaignDynamicStoreSourceTier3Server": {
-      "docId": "28774217518903982",
+      "docId": "28862840493393915",
       "operationKind": "query",
       "originalName": "AdsMgmtCampaignDynamicStoreSourceTier3ServerQuery",
       "response": {
@@ -2235,7 +2237,7 @@
       }
     },
     "AdsPageStoreSourceServer": {
-      "docId": "29517861747837751",
+      "docId": "29512384948371241",
       "operationKind": "query",
       "originalName": "AdsPageStoreSourceServerQuery",
       "response": {
@@ -4531,7 +4533,7 @@
       }
     },
     "BizProfileLinkedFacebookPage": {
-      "docId": "28847973718207459",
+      "docId": "30030585929877696",
       "operationKind": "query",
       "originalName": "WAWebBizProfileLinkedFacebookPageJobQuery",
       "response": {
@@ -4539,7 +4541,6 @@
           "linked_accounts": {
             "fb_page": {
               "display_name": "string",
-              "fb_add_whatsapp_btn_enabled": "boolean",
               "id": "string",
               "profile_picture": {
                 "url": "string"
@@ -5469,8 +5470,45 @@
         "input": "string"
       }
     },
+    "ContactDiscovery": {
+      "docId": "30099113899677332",
+      "operationKind": "query",
+      "originalName": "WAWebMexContactDiscoveryJobQuery",
+      "response": {
+        "xwa2_contact_discovery": {
+          "results": [
+            {
+              "detail": {
+                "__typename": "string",
+                "display_username": "string",
+                "error": "boolean",
+                "normalized_phone": "string",
+                "phone_status": "string",
+                "raw_pn": "string",
+                "raw_un": "string",
+                "username_status": "string"
+              },
+              "failed": "boolean",
+              "lid": "string"
+            }
+          ],
+          "retry_after_seconds": "number"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "contacts": [
+            {}
+          ],
+          "context": "string"
+        }
+      }
+    },
     "ContactManagerCustomerProfile": {
-      "docId": "29183443294669133",
+      "docId": "29383571287959571",
       "operationKind": "query",
       "originalName": "WAWebContactManagerCustomerProfileQuery",
       "response": {
@@ -5486,6 +5524,7 @@
           "last_updates": [
             {
               "field_name": "string",
+              "item_key": "string",
               "source": "boolean",
               "ts": "unknown"
             }
@@ -5625,6 +5664,42 @@
           "page_size": "number",
           "sort_column": "unknown",
           "sort_descending": "boolean"
+        }
+      }
+    },
+    "ContactsDeltaSync": {
+      "docId": "29075106388788204",
+      "operationKind": "mutation",
+      "originalName": "WAWebMexContactsDeltaSyncJobMutation",
+      "response": {
+        "xwa2_contacts_delta_sync": {
+          "results": [
+            {
+              "client_cached_lid": "string",
+              "detail": {
+                "__typename": "string",
+                "lid": "string",
+                "normalized_phone": "string",
+                "phone_status": "string",
+                "raw_pn": "string",
+                "username_status": "string"
+              },
+              "failed": "boolean"
+            }
+          ],
+          "retry_after_seconds": "number"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "context": "string",
+          "primary_contacts_add": "unknown",
+          "primary_contacts_remove": [
+            "unknown"
+          ]
         }
       }
     },
@@ -5845,7 +5920,7 @@
       }
     },
     "CreateWhatsAppAdsIdentity": {
-      "docId": "28563449513306594",
+      "docId": "40284180891229753",
       "operationKind": "mutation",
       "originalName": "WAWebCreateWhatsAppAdsIdentityMutation",
       "response": {
@@ -7576,7 +7651,7 @@
       }
     },
     "FetchGroupInviteInfo": {
-      "docId": "40409254805339535",
+      "docId": "29529909513314569",
       "operationKind": "query",
       "originalName": "WAWebMexFetchGroupInviteInfoJobQuery",
       "response": {
@@ -7641,6 +7716,7 @@
               "expiration_time_in_sec": "number"
             },
             "general_chat": "boolean",
+            "group_join_context": "boolean",
             "lid_migration_state": {
               "addressing_mode": "string"
             },
@@ -8284,7 +8360,7 @@
       "response": {
         "xwa2_newsletter_admin": {
           "capabilities": [
-            "enum:ADMIN_CONTEXT_CARD_1|ADMIN_CONTEXT_CARD_2|ADMIN_CONTEXT_CARD_3|ADMIN_NOTIFICATIONS|ADMIN_ONBOARDING|ADMIN_ONBOARDING_2|ADMIN_PROFILE|CHANNEL_STATUS_ADMIN_INSIGHTS|CHANNEL_STATUS_API|CHANNEL_STATUS_MUSIC|CHANNEL_STATUS_PRODUCER|INSIGHTS|INVITE_ADMINS_BUTTON|INVITE_FOLLOWERS|JARVIS_INTEGRATION_ENABLED|MUSIC|NEW_MESSAGE_TYPES_TOOLTIP|PHOTO_POLLS|PINNED_MESSAGES|PINNING_NUDGE|QUESTIONS|QUESTIONS_M2|QUESTIONS_STARRING|QUESTION_RESPONSE_LIKES|QUIZ|SCHEDULED_UPDATES|SHARE_STICKER_PACKS|THREAD_MENU"
+            "enum:ADMIN_CONTEXT_CARD_1|ADMIN_CONTEXT_CARD_2|ADMIN_CONTEXT_CARD_3|ADMIN_NOTIFICATIONS|ADMIN_ONBOARDING|ADMIN_ONBOARDING_2|ADMIN_PROFILE|CHANNEL_STATUS_ADMIN_INSIGHTS|CHANNEL_STATUS_API|CHANNEL_STATUS_MUSIC|CHANNEL_STATUS_PRODUCER|INSIGHTS|INVITE_ADMINS_BUTTON|INVITE_FOLLOWERS|JARVIS_INTEGRATION_ENABLED|MUSIC|NEW_MESSAGE_TYPES_TOOLTIP|PHOTO_POLLS|PINNED_MESSAGES|PINNING_NUDGE|QUESTIONS|QUESTIONS_CHANNEL_STATUS|QUESTIONS_M2|QUESTIONS_STARRING|QUESTION_RESPONSE_LIKES|QUIZ|SCHEDULED_UPDATES|SHARE_STICKER_PACKS|THREAD_MENU"
           ],
           "id": "string"
         }
@@ -9077,7 +9153,7 @@
       "variablesShape": {}
     },
     "FetchOIDCState": {
-      "docId": "24622479247368194",
+      "docId": "28372738595735367",
       "operationKind": "query",
       "originalName": "WAWebFetchOIDCStateQuery",
       "response": {
@@ -9720,7 +9796,7 @@
       }
     },
     "GetAccessTokenFromOIDCCode": {
-      "docId": "25278212845117908",
+      "docId": "29444210008564434",
       "operationKind": "mutation",
       "originalName": "WAWebGetAccessTokenFromOIDCCodeMutation",
       "response": {
@@ -9739,7 +9815,7 @@
       }
     },
     "GetAccountNonce": {
-      "docId": "25091178200467555",
+      "docId": "29589281667350473",
       "operationKind": "mutation",
       "originalName": "WAWebGetAccountNonceMutation",
       "response": {
@@ -9782,7 +9858,7 @@
       }
     },
     "GetFBAccountPages": {
-      "docId": "24564518546541529",
+      "docId": "29148456158158865",
       "operationKind": "query",
       "originalName": "WAWebGetFBAccountPagesQuery",
       "response": {
@@ -9937,7 +10013,7 @@
       "variablesShape": {}
     },
     "GetWAAEligibility": {
-      "docId": "24346676171620002",
+      "docId": "40733486979598809",
       "operationKind": "query",
       "originalName": "WAWebGetWAAEligibilityQuery",
       "response": {
@@ -10323,7 +10399,7 @@
         "input": {
           "exposures": [
             {
-              "capability": "enum:ADMIN_CONTEXT_CARD_1|ADMIN_CONTEXT_CARD_2|ADMIN_CONTEXT_CARD_3|ADMIN_NOTIFICATIONS|ADMIN_ONBOARDING|ADMIN_ONBOARDING_2|ADMIN_PROFILE|CHANNEL_STATUS_ADMIN_INSIGHTS|CHANNEL_STATUS_API|CHANNEL_STATUS_MUSIC|CHANNEL_STATUS_PRODUCER|INSIGHTS|INVITE_ADMINS_BUTTON|INVITE_FOLLOWERS|JARVIS_INTEGRATION_ENABLED|MUSIC|NEW_MESSAGE_TYPES_TOOLTIP|PHOTO_POLLS|PINNED_MESSAGES|PINNING_NUDGE|QUESTIONS|QUESTIONS_M2|QUESTIONS_STARRING|QUESTION_RESPONSE_LIKES|QUIZ|SCHEDULED_UPDATES|SHARE_STICKER_PACKS|THREAD_MENU",
+              "capability": "enum:ADMIN_CONTEXT_CARD_1|ADMIN_CONTEXT_CARD_2|ADMIN_CONTEXT_CARD_3|ADMIN_NOTIFICATIONS|ADMIN_ONBOARDING|ADMIN_ONBOARDING_2|ADMIN_PROFILE|CHANNEL_STATUS_ADMIN_INSIGHTS|CHANNEL_STATUS_API|CHANNEL_STATUS_MUSIC|CHANNEL_STATUS_PRODUCER|INSIGHTS|INVITE_ADMINS_BUTTON|INVITE_FOLLOWERS|JARVIS_INTEGRATION_ENABLED|MUSIC|NEW_MESSAGE_TYPES_TOOLTIP|PHOTO_POLLS|PINNED_MESSAGES|PINNING_NUDGE|QUESTIONS|QUESTIONS_CHANNEL_STATUS|QUESTIONS_M2|QUESTIONS_STARRING|QUESTION_RESPONSE_LIKES|QUIZ|SCHEDULED_UPDATES|SHARE_STICKER_PACKS|THREAD_MENU",
               "newsletter_id": "string"
             }
           ]
@@ -12817,7 +12893,7 @@
       }
     },
     "MAIBAChatThread": {
-      "docId": "40731464856444828",
+      "docId": "29240673102249573",
       "operationKind": "query",
       "originalName": "MAIBAChatThreadQuery",
       "response": {
@@ -13201,7 +13277,7 @@
                                     "concept_id": "string",
                                     "cover_image_url": "string",
                                     "cover_video_url": "string",
-                                    "rationale": "string",
+                                    "rationale": "unknown",
                                     "reasoning": "string",
                                     "title": "string",
                                     "type": "string"
@@ -13545,7 +13621,7 @@
                                 "tool_status": "string",
                                 "tooltip": "string",
                                 "tooltip_text": "string",
-                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                                 "total_budget": "string",
                                 "total_count": "number",
                                 "type": "string",
@@ -13912,7 +13988,7 @@
       }
     },
     "MAIBACreativeSuggestionsExperience": {
-      "docId": "39991600717154966",
+      "docId": "29294993496828221",
       "operationKind": "query",
       "originalName": "MAIBACreativeSuggestionsExperienceQuery",
       "response": {
@@ -13935,6 +14011,7 @@
             {
               "concept_id": "string",
               "rationale": "string",
+              "reasoning": "string",
               "title": "string"
             }
           ],
@@ -14231,7 +14308,7 @@
       }
     },
     "MAIBAGeoChatThread": {
-      "docId": "30250833107853344",
+      "docId": "28987757174257295",
       "operationKind": "query",
       "originalName": "MAIBAGeoChatThreadQuery",
       "response": {
@@ -14409,7 +14486,7 @@
               "concept_id": "string",
               "cover_image_url": "string",
               "cover_video_url": "string",
-              "rationale": "string",
+              "rationale": "unknown",
               "reasoning": "string",
               "title": "string",
               "type": "string"
@@ -14430,7 +14507,7 @@
       }
     },
     "MAIBAGovernedActionCard": {
-      "docId": "29450385051311506",
+      "docId": "29544488668494957",
       "operationKind": "query",
       "originalName": "MAIBAGovernedActionCardQuery",
       "response": {
@@ -14508,6 +14585,10 @@
             },
             "recipe": "enum:CHOICE|RESOLUTION"
           },
+          "credential": {
+            "kind": "string",
+            "subject_id": "string"
+          },
           "digest": "string",
           "error": "boolean",
           "expires_at": "string",
@@ -14523,7 +14604,7 @@
       }
     },
     "MAIBAGovernedActionCardApprove": {
-      "docId": "28985213107775652",
+      "docId": "29779919101612223",
       "operationKind": "mutation",
       "originalName": "MAIBAGovernedActionCardApproveMutation",
       "response": {
@@ -14543,12 +14624,14 @@
       },
       "variables": [
         "action_id",
+        "credential",
         "digest",
         "external_conversation_id",
         "state_revision"
       ],
       "variablesShape": {
         "action_id": "string",
+        "credential": "unknown",
         "digest": "string",
         "external_conversation_id": "string",
         "state_revision": "number"
@@ -14578,7 +14661,7 @@
       }
     },
     "MAIBAGraphQLSendMessageV2Query": {
-      "docId": "29324042723911691",
+      "docId": "29608463118839216",
       "operationKind": "mutation",
       "originalName": "MAIBAGraphQLSendMessageV2QueryMutation",
       "response": {},
@@ -14614,7 +14697,7 @@
         "contextChips": "unknown",
         "displayMessage": "unknown",
         "entrypoint": "string",
-        "externalConversationId": "string",
+        "externalConversationId": "boolean",
         "hideUserMessage": "boolean",
         "includeEntryPointClaimState": "boolean",
         "isInsituPregeneration": "boolean",
@@ -14677,7 +14760,7 @@
         "contextChips": "unknown",
         "displayMessage": "unknown",
         "entrypoint": "string",
-        "externalConversationId": "string",
+        "externalConversationId": "boolean",
         "hideUserMessage": "boolean",
         "includeEntryPointClaimState": "boolean",
         "isInsituPregeneration": "unknown",
@@ -14785,7 +14868,7 @@
       }
     },
     "MAIBAHoverHookCard": {
-      "docId": "29062766646683774",
+      "docId": "29203884519279330",
       "operationKind": "mutation",
       "originalName": "MAIBAHoverHookCardMutation",
       "response": {
@@ -15086,7 +15169,7 @@
                           "concept_id": "string",
                           "cover_image_url": "string",
                           "cover_video_url": "string",
-                          "rationale": "string",
+                          "rationale": "unknown",
                           "reasoning": "string",
                           "title": "string",
                           "type": "string"
@@ -15431,7 +15514,7 @@
                       "tool_status": "string",
                       "tooltip": "string",
                       "tooltip_text": "string",
-                      "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                      "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                       "total_budget": "string",
                       "total_count": "number",
                       "type": "string",
@@ -16073,7 +16156,7 @@
       }
     },
     "MAIBAMessageList": {
-      "docId": "29561149456904381",
+      "docId": "30484118217843521",
       "operationKind": "query",
       "originalName": "MAIBAMessageListQuery",
       "response": {
@@ -16448,7 +16531,7 @@
                                     "concept_id": "string",
                                     "cover_image_url": "string",
                                     "cover_video_url": "string",
-                                    "rationale": "string",
+                                    "rationale": "unknown",
                                     "reasoning": "string",
                                     "title": "string",
                                     "type": "string"
@@ -16794,7 +16877,7 @@
                                 "tool_status": "string",
                                 "tooltip": "string",
                                 "tooltip_text": "string",
-                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                                 "total_budget": "string",
                                 "total_count": "number",
                                 "type": "string",
@@ -17270,7 +17353,7 @@
       }
     },
     "MAIBAOrgmanInviteConfirmation": {
-      "docId": "29209314122012432",
+      "docId": "29396530153307360",
       "operationKind": "mutation",
       "originalName": "MAIBAOrgmanInviteConfirmationMutation",
       "response": {
@@ -17635,7 +17718,7 @@
                               "concept_id": "string",
                               "cover_image_url": "string",
                               "cover_video_url": "string",
-                              "rationale": "string",
+                              "rationale": "unknown",
                               "reasoning": "string",
                               "title": "string",
                               "type": "string"
@@ -17981,7 +18064,7 @@
                           "tool_status": "string",
                           "tooltip": "string",
                           "tooltip_text": "string",
-                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
                           "total_count": "number",
                           "type": "string",
@@ -18500,7 +18583,7 @@
                               "concept_id": "string",
                               "cover_image_url": "string",
                               "cover_video_url": "string",
-                              "rationale": "string",
+                              "rationale": "unknown",
                               "reasoning": "string",
                               "title": "string",
                               "type": "string"
@@ -18846,7 +18929,7 @@
                           "tool_status": "string",
                           "tooltip": "string",
                           "tooltip_text": "string",
-                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
                           "total_count": "number",
                           "type": "string",
@@ -19053,7 +19136,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisAccordionWidget": {
-      "docId": "29105529612473576",
+      "docId": "29342654168748732",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetQuery",
       "response": {
@@ -19085,7 +19168,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP": {
-      "docId": "29316264861349728",
+      "docId": "29584578657827897",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPQuery",
       "response": {
@@ -19113,7 +19196,7 @@
       }
     },
     "MAIBAPerformanceDiagnosisEligibilityGate": {
-      "docId": "29426190103682722",
+      "docId": "40362826756694645",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisEligibilityGateQuery",
       "response": {
@@ -22455,6 +22538,42 @@
         "state": "string"
       }
     },
+    "NewsletterStarCountJobDecrement": {
+      "docId": "29205792952420958",
+      "operationKind": "mutation",
+      "originalName": "WAWebMexNewsletterStarCountJobDecrementMutation",
+      "response": {
+        "xwa2_newsletter_counter_decrement": {
+          "id": "string"
+        }
+      },
+      "variables": [
+        "input",
+        "newsletter_id"
+      ],
+      "variablesShape": {
+        "input": {},
+        "newsletter_id": "string"
+      }
+    },
+    "NewsletterStarCountJobIncrement": {
+      "docId": "29297669133230872",
+      "operationKind": "mutation",
+      "originalName": "WAWebMexNewsletterStarCountJobIncrementMutation",
+      "response": {
+        "xwa2_newsletter_counter_increment": {
+          "id": "string"
+        }
+      },
+      "variables": [
+        "input",
+        "newsletter_id"
+      ],
+      "variablesShape": {
+        "input": {},
+        "newsletter_id": "string"
+      }
+    },
     "NewsletterUnpinMessages": {
       "docId": "28007176042216937",
       "operationKind": "mutation",
@@ -23164,79 +23283,6 @@
       },
       "variables": [],
       "variablesShape": {}
-    },
-    "PerformanceSummaryBenchmarkChartsPeerset": {
-      "docId": "29942117215390622",
-      "operationKind": "query",
-      "originalName": "PerformanceSummaryBenchmarkChartsPeersetQuery",
-      "response": {
-        "cost_per_result_industry_benchmark_l2_from_campaign_id_v2": {
-          "benchmarks": [
-            {
-              "benchmark": {
-                "p50": "unknown"
-              },
-              "date": "unknown"
-            }
-          ]
-        }
-      },
-      "variables": [
-        "callerId",
-        "campaignId",
-        "dateRange"
-      ],
-      "variablesShape": {
-        "callerId": "enum:ADS_MANAGER_PERFORMANCE_SUMMARY",
-        "campaignId": "string",
-        "dateRange": "enum:NINE_MONTHS|SIX_MONTHS|THREE_MONTHS|TWELVE_MONTHS"
-      }
-    },
-    "PerformanceSummaryBenchmarkChartsSelfHistorical": {
-      "docId": "24420597277625403",
-      "operationKind": "query",
-      "originalName": "PerformanceSummaryBenchmarkChartsSelfHistoricalQuery",
-      "response": {
-        "node": {
-          "__typename": "string",
-          "cost_per_result_self_historical_benchmark": "unknown",
-          "id": "string"
-        }
-      },
-      "variables": [
-        "campaignId",
-        "dateRange"
-      ],
-      "variablesShape": {
-        "campaignId": "string",
-        "dateRange": "enum:NINE_MONTHS|SIX_MONTHS|THREE_MONTHS|TWELVE_MONTHS"
-      }
-    },
-    "PerformanceSummaryBenchmarkReport": {
-      "docId": "25227160223604349",
-      "operationKind": "query",
-      "originalName": "PerformanceSummaryBenchmarkReportQuery",
-      "response": {
-        "xfb_camp_benchmarking_report_campaign_metrics": {
-          "date_range_used": {
-            "end": "string",
-            "start": "string"
-          },
-          "industry_benchmark_p50": "number",
-          "objective": "unknown",
-          "relative_pct": "number"
-        }
-      },
-      "variables": [
-        "campaignGroupID",
-        "campaignID",
-        "shouldQuery"
-      ],
-      "variablesShape": {
-        "campaignGroupID": "unknown",
-        "campaignID": "unknown",
-        "shouldQuery": "unknown"
-      }
     },
     "PerformanceSummaryCAPIGuidanceCard": {
       "docId": "9560134327356582",
@@ -24379,7 +24425,7 @@
       }
     },
     "ResolveAccountTypeAndAdPage": {
-      "docId": "24732033759799062",
+      "docId": "29925629377055590",
       "operationKind": "mutation",
       "originalName": "WAWebResolveAccountTypeAndAdPageMutation",
       "response": {
@@ -24389,7 +24435,7 @@
       "variablesShape": {}
     },
     "ResolveAccountTypeAndAdPageQuery": {
-      "docId": "24856134350695832",
+      "docId": "29480377844958185",
       "operationKind": "query",
       "originalName": "WAWebResolveAccountTypeAndAdPageQuery",
       "response": {
@@ -24444,7 +24490,7 @@
       }
     },
     "SYDMAIBAActionHubWidgetRefetch": {
-      "docId": "28716460148032523",
+      "docId": "41549898214609098",
       "operationKind": "query",
       "originalName": "SYDMAIBAActionHubWidgetRefetchQuery",
       "response": {
@@ -24501,6 +24547,7 @@
                 "description": "string",
                 "entity_level": "enum:ACCOUNT|AD|AD_SET|CAMPAIGN",
                 "headline": "string",
+                "is_nightly_recommendation": "boolean",
                 "kind": "string",
                 "opportunity_score_lift_points": "number",
                 "recommendation_priority": "number",
@@ -25443,7 +25490,7 @@
       }
     },
     "SignalsLoadAdAccountSignalSourceContainersStoreSourceServer": {
-      "docId": "32057390420573484",
+      "docId": "29163613039975355",
       "operationKind": "query",
       "originalName": "SignalsLoadAdAccountSignalSourceContainersStoreSourceServerQuery",
       "response": {
@@ -25479,6 +25526,7 @@
                 "business_id": "string",
                 "name": "string"
               },
+              "pixel_last_fired_time": "string",
               "revenue_events_last_56d": "unknown",
               "server_last_fired_time": "string",
               "signal_containers_id": "string",
@@ -26250,7 +26298,7 @@
       }
     },
     "WAAOnboarding": {
-      "docId": "25173295938976172",
+      "docId": "29306092809082902",
       "operationKind": "mutation",
       "originalName": "WAWebWAAOnboardingMutation",
       "response": {
@@ -26818,7 +26866,7 @@
       }
     },
     "refetchMAIBAPendingMessages": {
-      "docId": "29735513176139701",
+      "docId": "29318281534493178",
       "operationKind": "query",
       "originalName": "refetchMAIBAPendingMessagesQuery",
       "response": {
@@ -27182,7 +27230,7 @@
                             "concept_id": "string",
                             "cover_image_url": "string",
                             "cover_video_url": "string",
-                            "rationale": "string",
+                            "rationale": "unknown",
                             "reasoning": "string",
                             "title": "string",
                             "type": "string"
@@ -27528,7 +27576,7 @@
                         "tool_status": "string",
                         "tooltip": "string",
                         "tooltip_text": "string",
-                        "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_RESULTS_RANGE|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                        "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                         "total_budget": "string",
                         "total_count": "number",
                         "type": "string",
@@ -27974,6 +28022,50 @@
       "variablesShape": {
         "external_conversation_id": "string",
         "skip_query": "boolean"
+      }
+    },
+    "useBillingNextAvailableActions": {
+      "docId": "29095380040142741",
+      "operationKind": "query",
+      "originalName": "useBillingNextAvailableActionsQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "account_dsl": {
+              "amount_in_currency": "string",
+              "formatted_amount": "number"
+            },
+            "id": "string",
+            "next_available_actions": "unknown",
+            "spend_info": {
+              "amount_spent_currency_amount": {
+                "amount_in_currency": "string"
+              },
+              "spend_limit_currency_amount": {
+                "amount_in_currency": "string",
+                "formatted_amount": "number"
+              }
+            },
+            "spending_over_past_n_days_currency_amount": {
+              "amount_in_currency": "string"
+            }
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID",
+        "paymentUsabilityIntent",
+        "surface",
+        "uplLoggingData"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string",
+        "paymentUsabilityIntent": "unknown",
+        "surface": "unknown",
+        "uplLoggingData": "unknown"
       }
     },
     "useCatalogDuplicateData": {
@@ -28645,6 +28737,30 @@
         "query": "string"
       }
     },
+    "useMAIBAContextAssetSearchCatalog": {
+      "docId": "40025806157065077",
+      "operationKind": "query",
+      "originalName": "useMAIBAContextAssetSearchCatalogQuery",
+      "response": {
+        "ad_account": {
+          "id": "string",
+          "maiba_eligible_product_catalogs": [
+            {
+              "id": "string",
+              "name": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "accountID",
+        "query"
+      ],
+      "variablesShape": {
+        "accountID": "string",
+        "query": "string"
+      }
+    },
     "useMAIBAContextForms": {
       "docId": "28895776450064618",
       "operationKind": "query",
@@ -28878,23 +28994,35 @@
       }
     },
     "useMAIBACreativeCompassSourceAd": {
-      "docId": "29375020485461873",
+      "docId": "29654550567515177",
       "operationKind": "query",
       "originalName": "useMAIBACreativeCompassSourceAdQuery",
       "response": {
         "maiba_adgroup": {
+          "ad_set_name": "string",
           "creative": {
+            "preview_url": "string",
             "thumbnail_url": "string"
+          },
+          "delivery_status_info": {
+            "status": "string",
+            "substatuses": [
+              {
+                "id": "string"
+              }
+            ]
           },
           "id": "string",
           "name": "string"
         }
       },
       "variables": [
-        "adgroupID"
+        "adgroupID",
+        "withDetails"
       ],
       "variablesShape": {
-        "adgroupID": "string"
+        "adgroupID": "string",
+        "withDetails": "unknown"
       }
     },
     "useMAIBADismissProactiveSummary": {
@@ -29466,7 +29594,7 @@
       }
     },
     "useMAIBAR21LinkStep": {
-      "docId": "29697523216512308",
+      "docId": "29244969361837580",
       "operationKind": "query",
       "originalName": "useMAIBAR21LinkStepQuery",
       "response": {
@@ -29481,12 +29609,14 @@
       "variables": [
         "boostID",
         "currency",
-        "dailyBudgetMinorUnits"
+        "dailyBudgetMinorUnits",
+        "durationDays"
       ],
       "variablesShape": {
         "boostID": "string",
         "currency": "string",
-        "dailyBudgetMinorUnits": "unknown"
+        "dailyBudgetMinorUnits": "unknown",
+        "durationDays": "number"
       }
     },
     "useMAIBAR23E2EODAXDefaultMode": {
@@ -29889,5 +30019,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1056776232"
+  "waVersion": "2.3000.1057002372"
 }

@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1056776232
+// WhatsApp Version: 2.3000.1057002372
 
 export interface WaXmlOperationSummary {
     readonly module: string
@@ -14420,21 +14420,6 @@ export interface WaXmlStanzas {
                     readonly pq_count: {
                         readonly tag: 'pq_count'
                     } | undefined
-                }
-            }
-            }
-            readonly 'encrypt/digest': {
-                readonly handler: { readonly module: 'WAWebHandleDigestKey'; readonly method: 'default' }
-                readonly node: {
-                readonly tag: 'notification'
-                readonly attrs: {
-                    readonly id: string
-                    readonly type: 'encrypt'
-                }
-                readonly children: {
-                    readonly digest: {
-                        readonly tag: 'digest'
-                    }
                 }
             }
             }

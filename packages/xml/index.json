@@ -18198,9 +18198,9 @@
                     "type": "string"
                   },
                   "status_setting": {
+                    "arg": "o(\"WAWebStatusPublishRequestArgs\").toStatusSettingMetaAttribute(r)",
                     "direction": "out",
                     "optional": true,
-                    "raw": "o(\"WAWebStatusPublishRequestArgs\").toStatusSettingMetaAttribute(r)",
                     "type": "string"
                   },
                   "tag_reason": {
@@ -38089,9 +38089,9 @@
                 "type": "string"
               },
               "status_setting": {
+                "arg": "o(\"WAWebStatusPublishRequestArgs\").toStatusSettingMetaAttribute(r)",
                 "direction": "out",
                 "optional": true,
-                "raw": "o(\"WAWebStatusPublishRequestArgs\").toStatusSettingMetaAttribute(r)",
                 "type": "string"
               },
               "tag_reason": {
@@ -39447,38 +39447,6 @@
             "tag": "notification"
           },
           "parserName": "lowKeyParser"
-        },
-        "encrypt/digest": {
-          "entryName": "default",
-          "handler": {
-            "method": "default",
-            "module": "WAWebHandleDigestKey"
-          },
-          "node": {
-            "attrs": {
-              "id": {
-                "type": "stanzaId"
-              },
-              "type": {
-                "type": "literal",
-                "value": "encrypt"
-              }
-            },
-            "children": [
-              {
-                "attrs": {},
-                "children": [],
-                "content": null,
-                "max": 1,
-                "min": 1,
-                "presence": true,
-                "tag": "digest"
-              }
-            ],
-            "content": null,
-            "tag": "notification"
-          },
-          "parserName": "digestKeyParser"
         },
         "encrypt/identity": {
           "entryName": "handleE2eIdentityChange",
@@ -42621,5 +42589,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1056776232"
+  "waVersion": "2.3000.1057002372"
 }

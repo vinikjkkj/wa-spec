@@ -1123,6 +1123,7 @@
         "WEB_CALLING_ACTIVATION_BANNER": 125,
         "WEB_META_AI_GLASSES_CTA_BANNER": 97,
         "WHATSAPP_BACKUP_FIX_ENCRYPTION": 134,
+        "WHATSAPP_BACKUP_MUCH_SMALLER": 146,
         "WHATSAPP_BACKUP_RESTORE_INCOMPLETE": 135,
         "WHATSAPP_BACKUP_ROLLBACK": 136,
         "WHATSAPP_STORAGE_70_PERCENT_FULL": 130,
@@ -1409,6 +1410,7 @@
         "META_AI_LONG_PRESS_CONTEXT_MENU": 37,
         "META_AI_SETTINGS": 45,
         "NEW_CHAT": 3,
+        "NON_META_AI_USER_ACTIVATION": 54,
         "NOTIFICATION": 6,
         "SHARE": 27,
         "SHARED_AI": 5,
@@ -3101,6 +3103,7 @@
       "export": "CHAT_ACTION_CHAT_TYPE",
       "module": "WAWebWamEnumChatActionChatType",
       "values": {
+        "BIZ_AI": 8,
         "BROADCAST_LIST": 4,
         "BUSINESS": 3,
         "CHANNEL": 5,
@@ -7082,6 +7085,7 @@
         "HITL_CART_DETAILS_IMPRESSION": 13,
         "HITL_CHECKOUT_PREVIEW_TAP": 179,
         "HITL_CHECKOUT_RESULT": 180,
+        "HITL_DECISION_RESULT": 181,
         "HITL_DECISION_TAP": 12,
         "HITL_DETAIL_IMPRESSION": 8,
         "HITL_LEGAL_LINK_TAP": 18,
@@ -7872,6 +7876,8 @@
       "values": {
         "CHAT_INFO": 3,
         "CONVERSATION_SCROLL_UP": 1,
+        "HEADER_ICON": 4,
+        "KEYBOARD_SHORTCUT": 5,
         "OVERFLOW_MENU": 2
       }
     },
@@ -9997,6 +10003,14 @@
         "ORIGINAL": 4
       }
     },
+    "MEDIA_SIZE_SOURCE_TYPE": {
+      "export": "MEDIA_SIZE_SOURCE_TYPE",
+      "module": "WAWebWamEnumMediaSizeSourceType",
+      "values": {
+        "CHAT_DB_FETCH": 1,
+        "FOLDER_WALK": 2
+      }
+    },
     "MEDIA_SOURCE": {
       "export": "MEDIA_SOURCE",
       "module": "WAWebWamEnumMediaSource",
@@ -11140,6 +11154,7 @@
       "export": "MUTE_CHAT_TYPE",
       "module": "WAWebWamEnumMuteChatType",
       "values": {
+        "BIZ_AI": 8,
         "CHANNEL": 3,
         "GROUP": 2,
         "INORGANIC_NOTIFICATION": 5,
@@ -13368,6 +13383,17 @@
         "STANZA_MESSAGE_RECEIVE": 0,
         "STANZA_MESSAGE_SEND": 1,
         "STANZA_PSA_MESSAGE_RECEIVE": 4
+      }
+    },
+    "PROXIMITY_SCORE_BACKFILL_STATE_TYPE": {
+      "export": "PROXIMITY_SCORE_BACKFILL_STATE_TYPE",
+      "module": "WAWebWamEnumProximityScoreBackfillStateType",
+      "values": {
+        "COMPLETE": 3,
+        "FAILED": 4,
+        "NOT_READY": 2,
+        "PENDING": 1,
+        "UNAVAILABLE": 5
       }
     },
     "PSA_BLOCK_REASON": {
@@ -16885,6 +16911,8 @@
         "FMX_UNMUTE": 28,
         "INTERESTED": 16,
         "MARK_AS_READ": 11,
+        "MOVE_TO_ALL": 55,
+        "MOVE_TO_BUSINESS_FOLDER": 54,
         "MUTE": 2,
         "NOT_INTERESTED": 17,
         "OPT_IN": 9,
@@ -34137,9 +34165,24 @@
           "id": 685,
           "type": "number"
         },
+        "videoEncAvgSizeKeyFrame": {
+          "falcoName": "video_enc_avg_size_key_frame",
+          "id": 3385,
+          "type": "number"
+        },
         "videoEncAvgSizeKeyFrameAv1": {
           "falcoName": "video_enc_avg_size_key_frame_av1",
           "id": 3364,
+          "type": "number"
+        },
+        "videoEncAvgSizeKeyFrameHq": {
+          "falcoName": "video_enc_avg_size_key_frame_hq",
+          "id": 3386,
+          "type": "number"
+        },
+        "videoEncAvgSizeKeyFrameSs": {
+          "falcoName": "video_enc_avg_size_key_frame_ss",
+          "id": 3387,
           "type": "number"
         },
         "videoEncAvgSizeKeyFrameVp8": {
@@ -34320,6 +34363,56 @@
         "videoEncMsInOpenh264UltrahighComp": {
           "falcoName": "video_enc_ms_in_openh264_ultrahigh_comp",
           "id": 1403,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Fast": {
+          "falcoName": "video_enc_ms_in_wzav1_fast",
+          "id": 3375,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Faster": {
+          "falcoName": "video_enc_ms_in_wzav1_faster",
+          "id": 3376,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Medium": {
+          "falcoName": "video_enc_ms_in_wzav1_medium",
+          "id": 3377,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Medium1": {
+          "falcoName": "video_enc_ms_in_wzav1_medium1",
+          "id": 3378,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Medium2": {
+          "falcoName": "video_enc_ms_in_wzav1_medium2",
+          "id": 3379,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Superfast": {
+          "falcoName": "video_enc_ms_in_wzav1_superfast",
+          "id": 3380,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Ultrafast": {
+          "falcoName": "video_enc_ms_in_wzav1_ultrafast",
+          "id": 3381,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Ultrafast1": {
+          "falcoName": "video_enc_ms_in_wzav1_ultrafast1",
+          "id": 3382,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Ultrafast2": {
+          "falcoName": "video_enc_ms_in_wzav1_ultrafast2",
+          "id": 3383,
+          "type": "timer"
+        },
+        "videoEncMsInWzav1Veryfast": {
+          "falcoName": "video_enc_ms_in_wzav1_veryfast",
+          "id": 3384,
           "type": "timer"
         },
         "videoEncName": {
@@ -35459,6 +35552,16 @@
           "id": 2874,
           "type": "integer"
         },
+        "videoWebcodecsEncFatalErrorNum": {
+          "falcoName": "video_webcodecs_enc_fatal_error_num",
+          "id": 3388,
+          "type": "integer"
+        },
+        "videoWebcodecsEncFatalErrorNumSs": {
+          "falcoName": "video_webcodecs_enc_fatal_error_num_ss",
+          "id": 3389,
+          "type": "integer"
+        },
         "videoWidth": {
           "falcoName": "video_width",
           "id": 188,
@@ -36435,6 +36538,21 @@
           "falcoName": "web_video_capture_present_to_construct_avg_ms",
           "id": 2908,
           "type": "timer"
+        },
+        "webVideoCodecFallbackMask": {
+          "falcoName": "web_video_codec_fallback_mask",
+          "id": 3390,
+          "type": "integer"
+        },
+        "webVideoCodecFallbackT": {
+          "falcoName": "web_video_codec_fallback_t",
+          "id": 3391,
+          "type": "timer"
+        },
+        "webVideoCodecPolicyMask": {
+          "falcoName": "web_video_codec_policy_mask",
+          "id": 3392,
+          "type": "integer"
         },
         "webVideoDecOrderingMode": {
           "falcoName": "web_video_dec_ordering_mode",
@@ -41487,6 +41605,12 @@
           "id": 239,
           "type": "integer"
         },
+        "mediaSizeSource": {
+          "enum": "MEDIA_SIZE_SOURCE_TYPE",
+          "falcoName": "media_size_source",
+          "id": 377,
+          "type": "enum"
+        },
         "metaAiModelActual": {
           "enum": "META_AI_MODEL_TIER_TYPE",
           "falcoName": "meta_ai_model_actual",
@@ -41744,6 +41868,12 @@
           "falcoName": "profile_links_count",
           "id": 211,
           "type": "integer"
+        },
+        "proximityScoreBackfillState": {
+          "enum": "PROXIMITY_SCORE_BACKFILL_STATE_TYPE",
+          "falcoName": "proximity_score_backfill_state",
+          "id": 378,
+          "type": "enum"
         },
         "receiptsEnabled": {
           "falcoName": "receipts_enabled",
@@ -46446,6 +46576,11 @@
           "id": 1,
           "type": "string"
         },
+        "approvalId": {
+          "falcoName": "approval_id",
+          "id": 21,
+          "type": "string"
+        },
         "connectorId": {
           "falcoName": "connector_id",
           "id": 12,
@@ -46764,6 +46899,12 @@
       "emittedByWorker": false,
       "falcoName": "wam_in_chat_search_user_journey",
       "fields": {
+        "chatType": {
+          "enum": "MESSAGE_CHAT_TYPE",
+          "falcoName": "chat_type",
+          "id": 6,
+          "type": "enum"
+        },
         "dedupKey": {
           "falcoName": "dedup_key",
           "id": 5,
@@ -75129,7 +75270,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1056776232",
+  "waVersion": "2.3000.1057002372",
   "wireFormat": {
     "markers": {
       "event": 1,
