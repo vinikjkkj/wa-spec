@@ -25661,84 +25661,6 @@
       "type": null,
       "xmlns": null
     },
-    "PreKeysNotificationDigest": {
-      "module": "WASmaxPreKeysNotificationDigestRPC",
-      "opName": "NotificationDigest",
-      "outgoingResponses": [
-        {
-          "argShape": {
-            "e": true
-          },
-          "local": true,
-          "module": "WASmaxPreKeysNotificationDigestRPC",
-          "node": {
-            "appliedMixin": "WASmaxOutPreKeysNotificationClientAckMixin",
-            "attrs": {
-              "class": {
-                "type": "literal",
-                "value": "notification"
-              },
-              "id": {
-                "arg": "t.value",
-                "type": "stanzaId"
-              },
-              "to": {
-                "arg": "n.value",
-                "type": "jid"
-              },
-              "type": {
-                "arg": "r.value",
-                "type": "string"
-              }
-            },
-            "children": [],
-            "tag": "ack"
-          },
-          "outgoing": true,
-          "variant": "Ack"
-        }
-      ],
-      "request": null,
-      "responses": [
-        {
-          "entryName": "parseNotificationDigestRequest",
-          "incoming": true,
-          "local": true,
-          "module": "WASmaxPreKeysNotificationDigestRPC",
-          "node": {
-            "attrs": {
-              "from": {
-                "type": "literal",
-                "value": "s.whatsapp.net"
-              },
-              "id": {
-                "type": "stanzaId"
-              },
-              "offline": {
-                "optional": true,
-                "type": "int"
-              },
-              "t": {
-                "max": null,
-                "min": 0,
-                "type": "int"
-              },
-              "type": {
-                "type": "literal",
-                "value": "encrypt"
-              }
-            },
-            "children": [],
-            "content": null,
-            "tag": "notification"
-          },
-          "variant": "Request"
-        }
-      ],
-      "rootTag": "notification",
-      "type": null,
-      "xmlns": null
-    },
     "PreKeysNotificationLowCount": {
       "module": "WASmaxPreKeysNotificationLowCountRPC",
       "opName": "NotificationLowCount",
@@ -42589,5 +42511,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1057002372"
+  "waVersion": "2.3000.1057286283"
 }

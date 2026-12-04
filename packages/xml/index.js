@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057002372
+// WhatsApp Version: 2.3000.1057286283
 'use strict'
 
 const WA_XML_OPERATIONS = Object.freeze({
@@ -140,7 +140,6 @@ const WA_XML_OPERATIONS = Object.freeze({
     PreKeysFetchKeyBundles: Object.freeze({ module: 'WASmaxPreKeysFetchKeyBundlesRPC', opName: 'FetchKeyBundles', rootTag: 'iq', xmlns: 'encrypt', type: 'get', requestModule: 'WASmaxPreKeysFetchKeyBundlesRPC', responseModules: Object.freeze(['WASmaxPreKeysFetchKeyBundlesRPC', 'WASmaxPreKeysFetchKeyBundlesRPC', 'WASmaxPreKeysFetchKeyBundlesRPC']) }),
     PreKeysFetchMissingPreKeys: Object.freeze({ module: 'WASmaxPreKeysFetchMissingPreKeysRPC', opName: 'FetchMissingPreKeys', rootTag: 'iq', xmlns: 'encrypt', type: 'get', requestModule: 'WASmaxPreKeysFetchMissingPreKeysRPC', responseModules: Object.freeze(['WASmaxPreKeysFetchMissingPreKeysRPC', 'WASmaxPreKeysFetchMissingPreKeysRPC', 'WASmaxPreKeysFetchMissingPreKeysRPC']) }),
     PreKeysNotificationContactIDChanged: Object.freeze({ module: 'WASmaxPreKeysNotificationContactIDChangedRPC', opName: 'NotificationContactIDChanged', rootTag: 'notification', xmlns: null, type: null, requestModule: null, responseModules: Object.freeze(['WASmaxPreKeysNotificationContactIDChangedRPC']) }),
-    PreKeysNotificationDigest: Object.freeze({ module: 'WASmaxPreKeysNotificationDigestRPC', opName: 'NotificationDigest', rootTag: 'notification', xmlns: null, type: null, requestModule: null, responseModules: Object.freeze(['WASmaxPreKeysNotificationDigestRPC']) }),
     PreKeysNotificationLowCount: Object.freeze({ module: 'WASmaxPreKeysNotificationLowCountRPC', opName: 'NotificationLowCount', rootTag: 'notification', xmlns: null, type: null, requestModule: null, responseModules: Object.freeze(['WASmaxPreKeysNotificationLowCountRPC']) }),
     PreKeysRotateSigned: Object.freeze({ module: 'WASmaxPreKeysRotateSignedRPC', opName: 'RotateSigned', rootTag: 'iq', xmlns: 'encrypt', type: 'set', requestModule: 'WASmaxPreKeysRotateSignedRPC', responseModules: Object.freeze(['WASmaxPreKeysRotateSignedRPC', 'WASmaxPreKeysRotateSignedRPC', 'WASmaxPreKeysRotateSignedRPC', 'WASmaxPreKeysRotateSignedRPC']) }),
     PreKeysSet: Object.freeze({ module: 'WASmaxPreKeysSetRPC', opName: 'Set', rootTag: 'iq', xmlns: 'encrypt', type: 'set', requestModule: 'WASmaxPreKeysSetRPC', responseModules: Object.freeze(['WASmaxPreKeysSetRPC', 'WASmaxPreKeysSetRPC', 'WASmaxPreKeysSetRPC', 'WASmaxPreKeysSetRPC']) }),

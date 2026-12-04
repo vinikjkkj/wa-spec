@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1057002372
+/// WhatsApp Version: 2.3000.1057286283
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -2860,6 +2860,7 @@ message ContextInfo {
         STREAMED_VIDEO_CHILD = 12;
         ORIGINAL_VIDEO_CHILD = 13;
         ORIGINAL_IMAGE_CHILD = 14;
+        STREAMED_HEVC_VIDEO_CHILD = 15;
     }
     enum StatusAttributionType {
         NONE = 0;
@@ -2937,6 +2938,7 @@ message ContextInfo {
         optional bool canRequestFeedback = 3;
         optional bool canBeReshared = 4;
         optional bool canReceiveMultiReact = 5;
+        optional bool canReceivePersonalizedQuickReplyEmojis = 6;
     }
     message DataSharingContext {
         optional bool showMmDisclosure = 1;
@@ -4200,6 +4202,7 @@ message HistorySync {
     repeated StickerMetadata favoriteStickers = 22;
     optional OmittedConversationMetadata omittedConversationMetadata = 25;
     optional string omittedConversationMetadataSnapshotId = 26;
+    optional bytes spieKey = 27;
     enum BotAIWaitListState {
         IN_WAITLIST = 0;
         AI_AVAILABLE = 1;
@@ -4353,6 +4356,7 @@ message InteractiveAnnotation {
         bool embeddedAction = 6;
         TapLinkAction tapAction = 7;
         StatusPixKey pixKey = 9;
+        Message.StickerMessage sticker = 10;
     }
     enum StatusLinkType {
         RASTERIZED_LINK_PREVIEW = 1;
@@ -6585,6 +6589,7 @@ message MessageAssociation {
         STREAMED_HD_VIDEO_DUAL_UPLOAD = 22;
         ORIGINAL_VIDEO_DUAL_UPLOAD = 23;
         ORIGINAL_IMAGE_DUAL_UPLOAD = 24;
+        STREAMED_HEVC_VIDEO_DUAL_UPLOAD = 25;
     }
 }
 
@@ -8288,6 +8293,7 @@ message StatusAttribution {
             RAY_BAN_META_GLASSES = 1;
             OAKLEY_META_GLASSES = 2;
             HYPERNOVA_GLASSES = 3;
+            META_GLASSES = 4;
         }
     }
     message GroupStatus {

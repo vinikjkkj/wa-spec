@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057002372
+// WhatsApp Version: 2.3000.1057286283
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -573,6 +573,18 @@ const WA_WAM_ENUMS = Object.freeze({
         'MEMBER': 2
         })
     }),
+    AI_ARTIFACT_TYPE: Object.freeze({
+        module: 'WAWebWamEnumAiArtifactType',
+        export: 'AI_ARTIFACT_TYPE',
+        values: Object.freeze({
+        'DOC': 5,
+        'HTML': 3,
+        'IMAGE': 1,
+        'MIXED': 4,
+        'OTHER': 6,
+        'PDF': 2
+        })
+    }),
     AI_CHAT_ORIGINS_TYPE: Object.freeze({
         module: 'WAWebWamEnumAiChatOriginsType',
         export: 'AI_CHAT_ORIGINS_TYPE',
@@ -600,6 +612,120 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'HERO_CARD': 2,
         'SUGGESTED_PROMPT': 1
+        })
+    }),
+    AI_RESPONSE_ACTION_TYPES: Object.freeze({
+        module: 'WAWebWamEnumAiResponseActionTypes',
+        export: 'AI_RESPONSE_ACTION_TYPES',
+        values: Object.freeze({
+        'AI_STOP_RESOLVED': 79,
+        'ARTIFACT_DOWNLOAD': 73,
+        'ARTIFACT_SHARE': 72,
+        'ARTIFACT_VIEWER_OPEN': 74,
+        'BOTTOM_SHEET_SOURCES_LINK_CLICK': 18,
+        'CITATION_GROUPED_1P_CLICKED': 52,
+        'CITATION_GROUPED_1P_IMPRESSION': 51,
+        'CITATION_GROUPED_3P_CLICKED': 50,
+        'CITATION_GROUPED_3P_IMPRESSION': 49,
+        'CITATION_SINGLE_1P_CLICKED': 48,
+        'CITATION_SINGLE_1P_IMPRESSION': 47,
+        'CITATION_SINGLE_3P_CLICKED': 46,
+        'CITATION_SINGLE_3P_IMPRESSION': 45,
+        'COPY_CODE_FULL_SCREEN_CLICK': 33,
+        'COPY_TABLE_FULL_SCREEN_CLICK': 31,
+        'DELETE_SUCCESS': 11,
+        'DOWNLOAD_SUCCESS': 93,
+        'EXPANDED_MAP_IMPRESSION': 37,
+        'EXTERNAL_MAP_APP_NAVIGATION': 39,
+        'EXTERNAL_REELS_PLAYER': 24,
+        'FORWARD_SUCCESS': 10,
+        'GRID_IMAGE_CLICK': 27,
+        'HIGHLIGHT_CLICK': 25,
+        'HIGHLIGHT_PROMPT_CLICK': 26,
+        'IMAGE_GALLERY_VIEWER_SCROLL': 29,
+        'IMAGE_GRID_IMPRESSION': 80,
+        'IMAGE_SOURCE_PILL_CLICK': 82,
+        'IMAGE_SOURCE_PILL_IMPRESSION': 81,
+        'IMAGE_TAP_DOWNLOAD': 28,
+        'INLINE_CITATION_CLICK': 19,
+        'INLINE_CITATION_LINK_CLICK': 20,
+        'INLINE_LINK_ENTITY_CLICK': 64,
+        'INLINE_LINK_ENTITY_IMPRESSION': 63,
+        'IN_APP_REELS_PLAYER': 23,
+        'LATEX_SCROLL': 34,
+        'MAP_CARD_CLICK': 69,
+        'MAP_CLICK': 36,
+        'MAP_IMPRESSION': 35,
+        'MAP_MAKER_CLICK': 38,
+        'MUTE_ANNOUNCEMENTS_SUCCESS': 77,
+        'PARTIAL_SELECT_CANCEL': 60,
+        'PARTIAL_SELECT_COPY': 57,
+        'PARTIAL_SELECT_REPLY': 58,
+        'PARTIAL_SELECT_SHARE': 59,
+        'PARTIAL_SELECT_START': 56,
+        'PLACE_ENTITY_CHIP_CLICK': 68,
+        'PLACE_ENTITY_CHIP_IMPRESSION': 67,
+        'READ_ALOUD_CARD_IMPRESSION': 85,
+        'READ_ALOUD_ERROR_IMPRESSION': 96,
+        'READ_ALOUD_LOAD_FAILURE': 88,
+        'READ_ALOUD_PAUSE_CLICK': 87,
+        'READ_ALOUD_PLAYBACK_END': 94,
+        'READ_ALOUD_PLAYBACK_START': 89,
+        'READ_ALOUD_PLAY_CLICK': 86,
+        'READ_ALOUD_SEEK': 97,
+        'READ_ALOUD_SPEAKER_IMPRESSION': 99,
+        'READ_ALOUD_SPEED_CLICK': 98,
+        'READ_ALOUD_STALL': 95,
+        'REASONING_PROGRESS_IMPRESSION': 42,
+        'REASONING_SKIP_CTA_CLICKED': 44,
+        'REASONING_SKIP_CTA_IMPRESSION': 43,
+        'REELS_CLICK': 21,
+        'REELS_SCROLL': 22,
+        'REPLY_SUCCESS': 9,
+        'RESPONSE_RECEIVED': 16,
+        'RESPONSE_VIEWED': 40,
+        'SHARE_SUCCESS': 91,
+        'SHOPPING_PRODUCT_CLICK': 61,
+        'SHOPPING_PRODUCT_IMPRESSION': 62,
+        'SINGLE_IMAGE_CLICK': 84,
+        'SINGLE_IMAGE_IMPRESSION': 83,
+        'SOCIAL_ENTITY_CHIP_CLICK': 66,
+        'SOCIAL_ENTITY_CHIP_IMPRESSION': 65,
+        'SOCIAL_ENTITY_INLINE_MEDIA_CLICK': 71,
+        'SOCIAL_ENTITY_INLINE_MEDIA_IMPRESSION': 70,
+        'SOURCES_BOTTOM_SHEET_IMPRESSION': 53,
+        'SOURCES_BOTTOM_SHEET_ITEM_CLICKED': 55,
+        'SOURCES_BOTTOM_SHEET_ITEM_IMPRESSION': 54,
+        'SWIPE_TO_REPLY': 8,
+        'TAP_ASK_META_AI': 12,
+        'TAP_ASK_META_AI_SEND': 14,
+        'TAP_INLINE_SUGGESTIONS': 13,
+        'TAP_SHARE_TO_CHAT': 15,
+        'TAP_TO_COPY': 4,
+        'TAP_TO_DELETE': 6,
+        'TAP_TO_DOWNLOAD': 92,
+        'TAP_TO_FORWARD': 3,
+        'TAP_TO_MUTE_ANNOUNCEMENTS': 76,
+        'TAP_TO_OPEN': 1,
+        'TAP_TO_PIN': 41,
+        'TAP_TO_REACT': 7,
+        'TAP_TO_REPLY': 2,
+        'TAP_TO_SHARE': 90,
+        'TAP_TO_STAR': 5,
+        'UNMUTE_ANNOUNCEMENTS_SUCCESS': 78,
+        'USER_STOP_RESPONSE_GEN': 75,
+        'VIEW_CODE_LINK_CLICK': 32,
+        'VIEW_SOURCES_LINK_CLICK': 17,
+        'VIEW_TABLE_LINK_CLICK': 30
+        })
+    }),
+    AI_RESPONSE_USER_JOURNEY_THREAD_TYPE: Object.freeze({
+        module: 'WAWebWamEnumAiResponseUserJourneyThreadType',
+        export: 'AI_RESPONSE_USER_JOURNEY_THREAD_TYPE',
+        values: Object.freeze({
+        'GROUP_CHAT': 2,
+        'META_AI': 3,
+        'P2P_THREAD': 1
         })
     }),
     AI_SUB_BLOCK_SOURCE: Object.freeze({
@@ -1174,6 +1300,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SMB_UPDATE_CATEGORY_BANNER': 34,
         'SMB_WELCOME': 2,
         'STATUS_OPT_IN_UPSELL_BANNER': 126,
+        'STORAGE_SETUP': 147,
         'WEB_CALLING_ACTIVATION_BANNER': 125,
         'WEB_META_AI_GLASSES_CTA_BANNER': 97,
         'WHATSAPP_BACKUP_FIX_ENCRYPTION': 134,
@@ -1488,6 +1615,26 @@ const WA_WAM_ENUMS = Object.freeze({
         'UNKNOWN': 0
         })
     }),
+    BOT_MESSAGE_RESPONSE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumBotMessageResponseType',
+        export: 'BOT_MESSAGE_RESPONSE_TYPE',
+        values: Object.freeze({
+        'MULTIPLE_RESPONSE_TYPES': 4,
+        'NON_SEARCH': 1,
+        'SEARCH': 2,
+        'SEARCH_PLUS_PLUS': 3
+        })
+    }),
+    BOT_MESSAGE_TYPES: Object.freeze({
+        module: 'WAWebWamEnumBotMessageTypes',
+        export: 'BOT_MESSAGE_TYPES',
+        values: Object.freeze({
+        'BOT_RESPONSE': 7,
+        'MULTIPLE_MESSAGE_TYPES': 6,
+        'USER_MESSAGE': 5,
+        'USER_PROMPT': 4
+        })
+    }),
     BOT_PROMPT_TYPE: Object.freeze({
         module: 'WAWebWamEnumBotPromptType',
         export: 'BOT_PROMPT_TYPE',
@@ -1510,6 +1657,24 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'TEXT': 1,
         'VOICE': 2
+        })
+    }),
+    BOT_STOP_ACTOR_ROLE: Object.freeze({
+        module: 'WAWebWamEnumBotStopActorRole',
+        export: 'BOT_STOP_ACTOR_ROLE',
+        values: Object.freeze({
+        'GROUP_ADMIN': 3,
+        'GROUP_MEMBER': 2,
+        'PROMPTER': 1
+        })
+    }),
+    BOT_STOP_OUTCOME: Object.freeze({
+        module: 'WAWebWamEnumBotStopOutcome',
+        export: 'BOT_STOP_OUTCOME',
+        values: Object.freeze({
+        'COMPLETED_ANYWAY': 2,
+        'HONORED': 1,
+        'NO_RESPONSE': 3
         })
     }),
     BOT_TYPE: Object.freeze({
@@ -3943,6 +4108,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'GROUP_MEMBER': 8,
         'NEW_CHAT': 3,
         'NEW_CHAT_DRAWER': 6,
+        'PEOPLE': 11,
+        'PEOPLE_SAVE_SUGGESTION': 12,
         'PHONE_NUMBER_DIALER': 4,
         'SUSPICIOUS_CHAT_BANNER': 10,
         'VCARD': 1
@@ -4553,6 +4720,7 @@ const WA_WAM_ENUMS = Object.freeze({
         export: 'DEEP_LINK_TYPE',
         values: Object.freeze({
         'DEEPLINK_ADD_STATUS_GALLERY': 177,
+        'DEEPLINK_SETTINGS_EDIT_COVER_PHOTO': 278,
         'DEEPLINK_SETTINGS_EDIT_PROFILE_PHOTO': 176,
         'DEEPLINK_SMB_BIZ_WEBSITE': 57,
         'DEEP_LINK_3P_OAUTH_ACCOUNT_LINKING_BLOKS_REDIRECT': 214,
@@ -6042,6 +6210,42 @@ const WA_WAM_ENUMS = Object.freeze({
         'NOT_GOING': 4
         })
     }),
+    EVENT_V2_LINK_SHARING_ACTION_TYPE: Object.freeze({
+        module: 'WAWebWamEnumEventV2LinkSharingActionType',
+        export: 'EVENT_V2_LINK_SHARING_ACTION_TYPE',
+        values: Object.freeze({
+        'ENTRY_POINT_STARTED': 1,
+        'SHARING_LINK_RESET_COMPLETED': 4,
+        'SHARING_LINK_RESET_FAILED': 5,
+        'SHARING_LINK_RESET_TAPPED': 3,
+        'SHARING_TARGET_CANCELED': 8,
+        'SHARING_TARGET_COMPLETED': 7,
+        'SHARING_TARGET_TAPPED': 6,
+        'SHARING_UI_DISMISSED': 9,
+        'SHARING_UI_SHOWN': 2
+        })
+    }),
+    EVENT_V2_LINK_SHARING_ENTRY_POINT: Object.freeze({
+        module: 'WAWebWamEnumEventV2LinkSharingEntryPoint',
+        export: 'EVENT_V2_LINK_SHARING_ENTRY_POINT',
+        values: Object.freeze({
+        'EVENT_CONTACT_PICKER': 1,
+        'EVENT_DETAIL': 2
+        })
+    }),
+    EVENT_V2_LINK_SHARING_TARGET: Object.freeze({
+        module: 'WAWebWamEnumEventV2LinkSharingTarget',
+        export: 'EVENT_V2_LINK_SHARING_TARGET',
+        values: Object.freeze({
+        'COPY': 1,
+        'QR_CODE': 7,
+        'VIA_EMAIL': 5,
+        'VIA_SMS': 4,
+        'VIA_STATUS': 6,
+        'VIA_SYSTEM_ACTIVITY': 3,
+        'VIA_WHATSAPP': 2
+        })
+    }),
     EVENT_V2_LIST_ACTION_TYPE: Object.freeze({
         module: 'WAWebWamEnumEventV2ListActionType',
         export: 'EVENT_V2_LIST_ACTION_TYPE',
@@ -6418,6 +6622,15 @@ const WA_WAM_ENUMS = Object.freeze({
         'STATUS_VIEWER': 1
         })
     }),
+    FORWARD_SOURCE: Object.freeze({
+        module: 'WAWebWamEnumForwardSource',
+        export: 'FORWARD_SOURCE',
+        values: Object.freeze({
+        'BUTTON_RAIL': 2,
+        'CONTEXT_MENU': 1,
+        'IMAGE_FORWARD': 3
+        })
+    }),
     GALLERY_PERMISSION_STATE: Object.freeze({
         module: 'WAWebWamEnumGalleryPermissionState',
         export: 'GALLERY_PERMISSION_STATE',
@@ -6784,6 +6997,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'GROUP_INFO': 3,
         'MANAGE_MEMBERS': 5,
         'NOTIFICATION': 4,
+        'PEOPLE': 6,
         'SYSTEM_MESSAGE': 1
         })
     }),
@@ -7043,6 +7257,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'NO_SIDECAR': 8,
         'PLAINTEXT_SHA256_MISMATCH': 3,
         'PLAINTEXT_SHA256_NULL': 5,
+        'SIDECAR_SCAN_LENGTH_MISMATCH': 9,
         'TRUNCATED_HMAC_VERIFICATION_FAILED': 7
         })
     }),
@@ -9881,6 +10096,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'ERROR_NO_SIDECAR': 38,
         'ERROR_OUTPUT_STREAM': 10,
         'ERROR_SERVER': 25,
+        'ERROR_SIDECAR_SCAN_LENGTH_MISMATCH': 41,
         'ERROR_SSL': 19,
         'ERROR_SUSPICIOUS_CONTENT': 33,
         'ERROR_THROTTLE': 18,
@@ -12251,6 +12467,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'HELP': 39,
         'HELP_BUTTON': 61,
         'HELP_CENTER_BUTTON': 113,
+        'HELP_PAYMENTS_HOME': 427,
         'IMAGE_BUTTON': 215,
         'INFO_LINK': 150,
         'INSTRUCTIONS': 137,
@@ -12318,6 +12535,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'PAYMENTS_HOME_SHARE_YOUR_PIX': 354,
         'PAYMENTS_PASSKEY_DELETE': 319,
         'PAYMENTS_ROW': 365,
+        'PAYMENTS_TAB': 428,
         'PAYMENTS_WHATSAPP_BUTTON': 203,
         'PAYMENT_ACCOUNT_SENT_RECEIVED_BUTTON': 60,
         'PAYMENT_BUBBLE_SENT': 339,
@@ -12349,6 +12567,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'PIX_APP_SWITCH_DEEP_LINK': 407,
         'PIX_APP_SWITCH_HANDOFF_STATUS': 406,
         'PIX_ICON_ATTACHMENT_TRAY': 381,
+        'PIX_ICON_COMPOSER': 426,
         'PIX_INVITE_ASK_TO_SHARE_PIX_KEY': 376,
         'PIX_INVITE_GO_TO_PAYMENTS': 378,
         'PIX_INVITE_REQUEST_PAYMENT': 377,
@@ -12379,6 +12598,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'QR_SCANNER_ZOOM': 393,
         'QUICK_PAY_BUTTON': 168,
         'RAISE_COMPLAINT_BUTTON': 138,
+        'REAL_ICON_CHAT_LIST': 425,
         'RECEIVER_BUTTON': 56,
         'RECENT_MERCHANT_CONTACT': 187,
         'RECIPIENT_ID': 134,
@@ -12410,6 +12630,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SAVE_FORM_FOR_NEXT_TIME': 285,
         'SAVE_QR_BUTTON': 239,
         'SAVE_SUCCESS': 295,
+        'SCANNER_ICON_CHAT_LIST': 429,
         'SCAN_CODE_BUTTON': 197,
         'SCAN_PAYMENT_QR_CODE_BUTTON': 97,
         'SCAN_QR': 208,
@@ -13554,6 +13775,26 @@ const WA_WAM_ENUMS = Object.freeze({
         'GROUP_EXIT_EXPERIENCE_DIALOG_OPEN': 0
         })
     }),
+    PS_GROUP_JOIN_EXPERIMENT_ARM: Object.freeze({
+        module: 'WAWebWamEnumPsGroupJoinExperimentArm',
+        export: 'PS_GROUP_JOIN_EXPERIMENT_ARM',
+        values: Object.freeze({
+        'CONTROL': 1,
+        'TEST': 0
+        })
+    }),
+    PS_GROUP_JOIN_SAFETY_CHECK_ACTION: Object.freeze({
+        module: 'WAWebWamEnumPsGroupJoinSafetyCheckAction',
+        export: 'PS_GROUP_JOIN_SAFETY_CHECK_ACTION',
+        values: Object.freeze({
+        'BOTTOM_SHEET_DISMISSED': 3,
+        'BOTTOM_SHEET_SHOWN': 0,
+        'CANCEL_BUTTON_PRESSED': 2,
+        'CANCEL_JOIN_REQUEST_PRESSED': 5,
+        'JOIN_BUTTON_PRESSED': 1,
+        'REQUEST_TO_JOIN_PRESSED': 4
+        })
+    }),
     PS_GROUP_SAFETY_CHECK_EXIT_DIALOG_ACTIONS: Object.freeze({
         module: 'WAWebWamEnumPsGroupSafetyCheckExitDialogActions',
         export: 'PS_GROUP_SAFETY_CHECK_EXIT_DIALOG_ACTIONS',
@@ -14129,6 +14370,101 @@ const WA_WAM_ENUMS = Object.freeze({
         'VOICE_CHAT_REACTION_BUTTON': 8
         })
     }),
+    READ_ALOUD_CONTROL: Object.freeze({
+        module: 'WAWebWamEnumReadAloudControl',
+        export: 'READ_ALOUD_CONTROL',
+        values: Object.freeze({
+        'PLAYBACK_BAR': 2,
+        'PLAYER': 1,
+        'SPEAKER': 4,
+        'TRY_AGAIN': 3
+        })
+    }),
+    READ_ALOUD_END_REASON: Object.freeze({
+        module: 'WAWebWamEnumReadAloudEndReason',
+        export: 'READ_ALOUD_END_REASON',
+        values: Object.freeze({
+        'BAR_CLOSED': 2,
+        'COMPLETED': 1,
+        'ERROR': 4,
+        'OTHER': 5,
+        'OTHER_AUDIO': 3
+        })
+    }),
+    READ_ALOUD_ERROR_MESSAGE: Object.freeze({
+        module: 'WAWebWamEnumReadAloudErrorMessage',
+        export: 'READ_ALOUD_ERROR_MESSAGE',
+        values: Object.freeze({
+        'COULDNT_PLAY': 1,
+        'NOT_AVAILABLE': 2
+        })
+    }),
+    READ_ALOUD_ERROR_STAGE: Object.freeze({
+        module: 'WAWebWamEnumReadAloudErrorStage',
+        export: 'READ_ALOUD_ERROR_STAGE',
+        values: Object.freeze({
+        'FETCH': 2,
+        'PLAYBACK': 3,
+        'PREPARE': 1
+        })
+    }),
+    READ_ALOUD_ERROR_TYPE: Object.freeze({
+        module: 'WAWebWamEnumReadAloudErrorType',
+        export: 'READ_ALOUD_ERROR_TYPE',
+        values: Object.freeze({
+        'INVALID_RESPONSE': 5,
+        'NETWORK': 3,
+        'OTHER': 6,
+        'SERVER': 1,
+        'TIMEOUT': 2,
+        'UNSUPPORTED_LANGUAGE': 4
+        })
+    }),
+    READ_ALOUD_PLAY_TYPE: Object.freeze({
+        module: 'WAWebWamEnumReadAloudPlayType',
+        export: 'READ_ALOUD_PLAY_TYPE',
+        values: Object.freeze({
+        'FIRST': 1,
+        'REPLAY': 3,
+        'RESUME': 2,
+        'RETRY': 4
+        })
+    }),
+    READ_ALOUD_SPEED: Object.freeze({
+        module: 'WAWebWamEnumReadAloudSpeed',
+        export: 'READ_ALOUD_SPEED',
+        values: Object.freeze({
+        'SPEED_1': 1,
+        'SPEED_1_5': 2,
+        'SPEED_2': 3
+        })
+    }),
+    READ_ALOUD_STALL_END: Object.freeze({
+        module: 'WAWebWamEnumReadAloudStallEnd',
+        export: 'READ_ALOUD_STALL_END',
+        values: Object.freeze({
+        'ERROR': 3,
+        'RESUMED': 1,
+        'USER_PAUSED': 2
+        })
+    }),
+    READ_ALOUD_STATE: Object.freeze({
+        module: 'WAWebWamEnumReadAloudState',
+        export: 'READ_ALOUD_STATE',
+        values: Object.freeze({
+        'PLAYING': 1
+        })
+    }),
+    READ_ALOUD_VARIANT: Object.freeze({
+        module: 'WAWebWamEnumReadAloudVariant',
+        export: 'READ_ALOUD_VARIANT',
+        values: Object.freeze({
+        'ACTION_ROW': 4,
+        'BOTTOM': 3,
+        'TOP_ALWAYS': 2,
+        'TOP_TAP_TO_PLAY': 1
+        })
+    }),
     READ_ENTRY_POINT: Object.freeze({
         module: 'WAWebWamEnumReadEntryPoint',
         export: 'READ_ENTRY_POINT',
@@ -14414,6 +14750,16 @@ const WA_WAM_ENUMS = Object.freeze({
         'FTS': 1,
         'FTS_AND_SEMANTIC': 3,
         'SEMANTIC': 2
+        })
+    }),
+    SEARCH_UJ_CHAT_RANKING: Object.freeze({
+        module: 'WAWebWamEnumSearchUjChatRanking',
+        export: 'SEARCH_UJ_CHAT_RANKING',
+        values: Object.freeze({
+        'CONTROL': 0,
+        'RECENT_ONE_ON_ONE_FIRST': 1,
+        'RECENT_ONE_ON_ONE_THEN_SELF_CHAT': 3,
+        'SELF_CHAT_FIRST': 2
         })
     }),
     SEARCH_UJ_CRITERIA_TYPE: Object.freeze({
@@ -17720,6 +18066,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'APP_SWITCH_FROM_IG_KEY_FLOW': 84,
         'APP_SWITCH_TO_FB_KEY_FLOW': 90,
         'APP_SWITCH_TO_IG_KEY_FLOW': 91,
+        'CLICK_ACTIVATE_USERNAME': 95,
         'CLICK_ADD_PIN': 11,
         'CLICK_BACK_BUTTON': 17,
         'CLICK_CANCEL': 58,
@@ -17743,6 +18090,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CLICK_LINK_ERROR_UPSELL_USE_FOA': 66,
         'CLICK_LINK_ERROR_UPSELL_USE_IG': 65,
         'CLICK_LINK_ERROR_UPSELL_USE_SMB': 67,
+        'CLICK_NEXT': 96,
         'CLICK_NOT_YOU': 93,
         'CLICK_OK': 59,
         'CLICK_SAVE_PIN': 19,
@@ -17824,6 +18172,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'USERNAME_EDIT': 3,
         'USERNAME_EDIT_OPTIONS': 4,
         'USERNAME_EDUCATION': 2,
+        'USERNAME_FINAL_ACTIVATION': 23,
         'USERNAME_MANAGE': 1,
         'USERNAME_PIN_DELETE_DIALOG': 11,
         'USERNAME_PIN_EDIT': 10,
@@ -18557,6 +18906,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHATS': 1,
         'COMMUNITIES': 2,
         'NEWSLETTERS': 3,
+        'PEOPLE': 13,
         'PROFILE': 9,
         'SETTINGS': 8,
         'SETTINGS_HELP': 7,
@@ -18815,6 +19165,19 @@ const WA_WAM_ENUMS = Object.freeze({
         'THUMBNAIL': 4
         })
     }),
+    WEB_CONTACT_LIST_START_NEW_CHAT_RANKING_OUTCOME: Object.freeze({
+        module: 'WAWebWamEnumWebContactListStartNewChatRankingOutcome',
+        export: 'WEB_CONTACT_LIST_START_NEW_CHAT_RANKING_OUTCOME',
+        values: Object.freeze({
+        'CACHED': 3,
+        'EMPTY': 5,
+        'FAILED': 7,
+        'NONE': 1,
+        'PENDING': 2,
+        'RANKED': 4,
+        'TIMED_OUT': 6
+        })
+    }),
     WEB_CONTACT_LIST_START_NEW_CHAT_TYPE: Object.freeze({
         module: 'WAWebWamEnumWebContactListStartNewChatType',
         export: 'WEB_CONTACT_LIST_START_NEW_CHAT_TYPE',
@@ -19003,6 +19366,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'NOT_APPLICABLE': 7,
         'ORIGINAL_MEDIA': 11,
         'PINNED_CHATS': 4,
+        'PROFILE_BADGE': 12,
         'RINGTONES': 3,
         'STICKERS': 5
         })
@@ -19057,7 +19421,9 @@ const WA_WAM_ENUMS = Object.freeze({
         'APP_THEME': 1,
         'BACKUP_NEW_USER_SETUP': 16,
         'BACKUP_PROVIDER_SELECTION': 15,
+        'CHAT_HEADER': 33,
         'CHAT_THEME': 5,
+        'CONTACT_INFO': 32,
         'CUSTOM_REACTIONS_SETTINGS': 17,
         'FOCUS_SCHEDULES': 21,
         'FOCUS_SCHEDULES_ENTRY': 20,
@@ -19070,7 +19436,9 @@ const WA_WAM_ENUMS = Object.freeze({
         'MEDIA_SEND': 29,
         'NOTIFICATION_SETTINGS': 12,
         'ORIGINAL_MEDIA_RECEIVED': 30,
+        'OWN_PROFILE': 31,
         'PINNED_CHAT': 7,
+        'PROFILE_BADGE_SHEET': 34,
         'REACTION_KEYBOARD': 19,
         'REACTION_TRAY': 18,
         'RINGTONE': 3,
@@ -19204,6 +19572,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'MUSE_CVM_SIGNUP': 44,
         'NOTIFICATION': 14,
         'ORIGINAL_MEDIA': 42,
+        'PROFILE_BADGE': 45,
         'QUICK_PROMOTION': 15,
         'SETTINGS': 1,
         'STICKER_RECEIVED': 8,
@@ -19228,6 +19597,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'BACKUP_SETTINGS_PROVIDER_SELECTION': 80,
         'BB_CREDITS': 28,
         'BIZ_AI_AGENT_THREAD': 46,
+        'BIZ_AI_DAILY_ACTIONS': 116,
         'BIZ_AI_HOME': 47,
         'BIZ_SUBS_CHURNED_USER_REMINDER_NOTIF': 97,
         'BIZ_SUBS_EXPIRATION_REMINDER_NOTIF': 100,
@@ -19257,6 +19627,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF': 96,
         'CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF': 99,
         'CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF': 92,
+        'CONTACT_INFO': 115,
         'CUSTOMER_LEAD_GEN': 51,
         'CUSTOMER_MANAGER': 101,
         'CUSTOM_REACTIONS_SETTINGS': 69,
@@ -19609,6 +19980,92 @@ const WA_WAM_EVENTS = Object.freeze({
         fields: Object.freeze({
             advExpireTimeInHours: Object.freeze({ id: 1, type: 'integer', falcoName: 'adv_expire_time_in_hours' }),
             dedupKey: Object.freeze({ id: 2, type: 'integer', falcoName: 'dedup_key' })
+        })
+    }),
+    AiResponseUserJourney: Object.freeze({
+        id: 6602,
+        falcoName: 'wam_ai_response_user_journey',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            aiArtifactCount: Object.freeze({ id: 45, type: 'integer', falcoName: 'ai_artifact_count' }),
+            aiArtifactType: Object.freeze({ id: 46, type: 'enum', enum: 'AI_ARTIFACT_TYPE', falcoName: 'ai_artifact_type' }),
+            aiArtifactTypeCounts: Object.freeze({ id: 47, type: 'string', falcoName: 'ai_artifact_type_counts' }),
+            aiMessageMediaType: Object.freeze({ id: 40, type: 'enum', enum: 'MEDIA_TYPE', falcoName: 'ai_message_media_type' }),
+            aiResponseActionType: Object.freeze({ id: 1, type: 'enum', enum: 'AI_RESPONSE_ACTION_TYPES', falcoName: 'ai_response_action_type' }),
+            aiResponseMediaTypeCnts: Object.freeze({ id: 41, type: 'string', falcoName: 'ai_response_media_type_cnts' }),
+            aiSessionId: Object.freeze({ id: 2, type: 'string', falcoName: 'ai_session_id' }),
+            aiSrToUrTransformerVersion: Object.freeze({ id: 54, type: 'integer', falcoName: 'ai_sr_to_ur_transformer_version' }),
+            appSessionId: Object.freeze({ id: 19, type: 'string', falcoName: 'app_session_id' }),
+            botEntryPointOrigin: Object.freeze({ id: 31, type: 'string', falcoName: 'bot_entry_point_origin' }),
+            botMessageResponseType: Object.freeze({ id: 29, type: 'enum', enum: 'BOT_MESSAGE_RESPONSE_TYPE', falcoName: 'bot_message_response_type' }),
+            botMessageType: Object.freeze({ id: 4, type: 'enum', enum: 'BOT_MESSAGE_TYPES', falcoName: 'bot_message_type' }),
+            botResponseCnt: Object.freeze({ id: 30, type: 'integer', falcoName: 'bot_response_cnt' }),
+            botStopActorRole: Object.freeze({ id: 49, type: 'enum', enum: 'BOT_STOP_ACTOR_ROLE', falcoName: 'bot_stop_actor_role' }),
+            botStopOutcome: Object.freeze({ id: 50, type: 'enum', enum: 'BOT_STOP_OUTCOME', falcoName: 'bot_stop_outcome' }),
+            botStopResolutionMs: Object.freeze({ id: 51, type: 'timer', falcoName: 'bot_stop_resolution_ms' }),
+            conversationThreadId: Object.freeze({ id: 52, type: 'string', falcoName: 'conversation_thread_id' }),
+            currentGroupSize: Object.freeze({ id: 32, type: 'enum', enum: 'CLIENT_GROUP_SIZE_BUCKET', falcoName: 'current_group_size' }),
+            currentThreadType: Object.freeze({ id: 33, type: 'enum', enum: 'AI_RESPONSE_USER_JOURNEY_THREAD_TYPE', falcoName: 'current_thread_type' }),
+            dedupKey: Object.freeze({ id: 48, type: 'integer', falcoName: 'dedup_key' }),
+            destinationGroupSize: Object.freeze({ id: 34, type: 'enum', enum: 'CLIENT_GROUP_SIZE_BUCKET', falcoName: 'destination_group_size' }),
+            destinationThreadType: Object.freeze({ id: 35, type: 'enum', enum: 'AI_RESPONSE_USER_JOURNEY_THREAD_TYPE', falcoName: 'destination_thread_type' }),
+            deviceLanguage: Object.freeze({ id: 20, type: 'string', falcoName: 'device_language' }),
+            directForwardedResponseCnt: Object.freeze({ id: 36, type: 'integer', falcoName: 'direct_forwarded_response_cnt' }),
+            directResponseCnt: Object.freeze({ id: 37, type: 'integer', falcoName: 'direct_response_cnt' }),
+            forwardScore: Object.freeze({ id: 38, type: 'integer', falcoName: 'forward_score' }),
+            forwardSource: Object.freeze({ id: 28, type: 'enum', enum: 'FORWARD_SOURCE', falcoName: 'forward_source' }),
+            isCanonicalThread: Object.freeze({ id: 53, type: 'boolean', falcoName: 'is_canonical_thread' }),
+            messageKeyHash: Object.freeze({ id: 18, type: 'string', falcoName: 'message_key_hash' }),
+            metaAiConversationThreadId: Object.freeze({ id: 43, type: 'string', falcoName: 'meta_ai_conversation_thread_id' }),
+            nonSearchCnt: Object.freeze({ id: 24, type: 'integer', falcoName: 'non_search_cnt' }),
+            rawBotEntryPoint: Object.freeze({ id: 5, type: 'string', falcoName: 'raw_bot_entry_point' }),
+            readAloudControl: Object.freeze({ id: 55, type: 'enum', enum: 'READ_ALOUD_CONTROL', falcoName: 'read_aloud_control' }),
+            readAloudDurationMs: Object.freeze({ id: 56, type: 'integer', falcoName: 'read_aloud_duration_ms' }),
+            readAloudEndReason: Object.freeze({ id: 57, type: 'enum', enum: 'READ_ALOUD_END_REASON', falcoName: 'read_aloud_end_reason' }),
+            readAloudErrorCode: Object.freeze({ id: 58, type: 'string', falcoName: 'read_aloud_error_code' }),
+            readAloudErrorMessage: Object.freeze({ id: 59, type: 'enum', enum: 'READ_ALOUD_ERROR_MESSAGE', falcoName: 'read_aloud_error_message' }),
+            readAloudErrorStage: Object.freeze({ id: 60, type: 'enum', enum: 'READ_ALOUD_ERROR_STAGE', falcoName: 'read_aloud_error_stage' }),
+            readAloudErrorType: Object.freeze({ id: 61, type: 'enum', enum: 'READ_ALOUD_ERROR_TYPE', falcoName: 'read_aloud_error_type' }),
+            readAloudFirstAudioMs: Object.freeze({ id: 62, type: 'timer', falcoName: 'read_aloud_first_audio_ms' }),
+            readAloudListenedMs: Object.freeze({ id: 63, type: 'timer', falcoName: 'read_aloud_listened_ms' }),
+            readAloudPlayType: Object.freeze({ id: 64, type: 'enum', enum: 'READ_ALOUD_PLAY_TYPE', falcoName: 'read_aloud_play_type' }),
+            readAloudPositionMs: Object.freeze({ id: 65, type: 'integer', falcoName: 'read_aloud_position_ms' }),
+            readAloudSeekFromMs: Object.freeze({ id: 66, type: 'integer', falcoName: 'read_aloud_seek_from_ms' }),
+            readAloudSeekToMs: Object.freeze({ id: 67, type: 'integer', falcoName: 'read_aloud_seek_to_ms' }),
+            readAloudSpeed: Object.freeze({ id: 68, type: 'enum', enum: 'READ_ALOUD_SPEED', falcoName: 'read_aloud_speed' }),
+            readAloudStallEnd: Object.freeze({ id: 69, type: 'enum', enum: 'READ_ALOUD_STALL_END', falcoName: 'read_aloud_stall_end' }),
+            readAloudStallMs: Object.freeze({ id: 70, type: 'timer', falcoName: 'read_aloud_stall_ms' }),
+            readAloudState: Object.freeze({ id: 71, type: 'enum', enum: 'READ_ALOUD_STATE', falcoName: 'read_aloud_state' }),
+            readAloudVariant: Object.freeze({ id: 72, type: 'enum', enum: 'READ_ALOUD_VARIANT', falcoName: 'read_aloud_variant' }),
+            searchCnt: Object.freeze({ id: 25, type: 'integer', falcoName: 'search_cnt' }),
+            searchPlusCnt: Object.freeze({ id: 26, type: 'integer', falcoName: 'search_plus_cnt' }),
+            secondaryForwardedResponseCnt: Object.freeze({ id: 39, type: 'integer', falcoName: 'secondary_forwarded_response_cnt' }),
+            uiSurface: Object.freeze({ id: 21, type: 'enum', enum: 'TS_SURFACE', falcoName: 'ui_surface' }),
+            unifiedSessionId: Object.freeze({ id: 44, type: 'string', falcoName: 'unified_session_id' }),
+            userPromptCnt: Object.freeze({ id: 27, type: 'integer', falcoName: 'user_prompt_cnt' }),
+            userPromptMediaTypeCnts: Object.freeze({ id: 42, type: 'string', falcoName: 'user_prompt_media_type_cnts' })
+        })
+    }),
+    AiResponseUserJourneyGenai: Object.freeze({
+        id: 8554,
+        falcoName: 'wam_ai_response_user_journey_genai',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            aiResponseActionType: Object.freeze({ id: 1, type: 'enum', enum: 'AI_RESPONSE_ACTION_TYPES', falcoName: 'ai_response_action_type' }),
+            botResponseCnt: Object.freeze({ id: 2, type: 'integer', falcoName: 'bot_response_cnt' }),
+            botResponseId: Object.freeze({ id: 3, type: 'string', falcoName: 'bot_response_id' }),
+            dedupKey: Object.freeze({ id: 5, type: 'integer', falcoName: 'dedup_key' }),
+            fbid: Object.freeze({ id: 4, type: 'string', falcoName: 'fbid' })
         })
     }),
     AiSubsBenefitUj: Object.freeze({
@@ -25457,6 +25914,27 @@ const WA_WAM_EVENTS = Object.freeze({
             waEventId: Object.freeze({ id: 7, type: 'string', falcoName: 'wa_event_id' })
         })
     }),
+    EventV2EventLinkSharingUserJourney: Object.freeze({
+        id: 8534,
+        falcoName: 'wam_event_v2_event_link_sharing_user_journey',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            actionTs: Object.freeze({ id: 1, type: 'timer', falcoName: 'action_ts' }),
+            appSessionId: Object.freeze({ id: 2, type: 'string', falcoName: 'app_session_id' }),
+            dedupKey: Object.freeze({ id: 9, type: 'integer', falcoName: 'dedup_key' }),
+            eventV2ErrorType: Object.freeze({ id: 8, type: 'enum', enum: 'EVENT_V2_ERROR_TYPE', falcoName: 'event_v2_error_type' }),
+            eventV2LinkSharingActionType: Object.freeze({ id: 3, type: 'enum', enum: 'EVENT_V2_LINK_SHARING_ACTION_TYPE', falcoName: 'event_v2_link_sharing_action_type' }),
+            eventV2LinkSharingEntryPoint: Object.freeze({ id: 4, type: 'enum', enum: 'EVENT_V2_LINK_SHARING_ENTRY_POINT', falcoName: 'event_v2_link_sharing_entry_point' }),
+            eventV2LinkSharingTarget: Object.freeze({ id: 5, type: 'enum', enum: 'EVENT_V2_LINK_SHARING_TARGET', falcoName: 'event_v2_link_sharing_target' }),
+            userJourneyFunnelId: Object.freeze({ id: 6, type: 'string', falcoName: 'user_journey_funnel_id' }),
+            waEventId: Object.freeze({ id: 7, type: 'string', falcoName: 'wa_event_id' })
+        })
+    }),
     EventV2ListUserJourney: Object.freeze({
         id: 8540,
         falcoName: 'wam_event_v2_list_user_journey',
@@ -27000,6 +27478,7 @@ const WA_WAM_EVENTS = Object.freeze({
             applicationState: Object.freeze({ id: 21, type: 'enum', enum: 'APPLICATION_STATE', falcoName: 'application_state' }),
             chunkChatsApplied: Object.freeze({ id: 15, type: 'integer', falcoName: 'chunk_chats_applied' }),
             chunkMsgsApplied: Object.freeze({ id: 16, type: 'integer', falcoName: 'chunk_msgs_applied' }),
+            chunkPnLearnStatesApplied: Object.freeze({ id: 29, type: 'integer', falcoName: 'chunk_pn_learn_states_applied' }),
             collection: Object.freeze({ id: 5, type: 'enum', enum: 'COLLECTION', falcoName: 'collection' }),
             dedupKey: Object.freeze({ id: 27, type: 'integer', falcoName: 'dedup_key' }),
             gkContext: Object.freeze({ id: 26, type: 'string', falcoName: 'gk_context' }),
@@ -27012,6 +27491,7 @@ const WA_WAM_EVENTS = Object.freeze({
             mdBootstrapInlineContactsCount: Object.freeze({ id: 25, type: 'integer', falcoName: 'md_bootstrap_inline_contacts_count' }),
             mdBootstrapMessagesCount: Object.freeze({ id: 18, type: 'integer', falcoName: 'md_bootstrap_messages_count' }),
             mdBootstrapPayloadType: Object.freeze({ id: 3, type: 'enum', enum: 'MD_BOOTSTRAP_PAYLOAD_TYPE', falcoName: 'md_bootstrap_payload_type' }),
+            mdBootstrapPnLearnStatesCount: Object.freeze({ id: 30, type: 'integer', falcoName: 'md_bootstrap_pn_learn_states_count' }),
             mdBootstrapSource: Object.freeze({ id: 2, type: 'enum', enum: 'MD_BOOTSTRAP_SOURCE', falcoName: 'md_bootstrap_source' }),
             mdBootstrapStepDuration: Object.freeze({ id: 6, type: 'integer', falcoName: 'md_bootstrap_step_duration' }),
             mdBootstrapStepResult: Object.freeze({ id: 12, type: 'enum', enum: 'MD_BOOTSTRAP_STEP_RESULT', falcoName: 'md_bootstrap_step_result' }),
@@ -29603,6 +30083,22 @@ const WA_WAM_EVENTS = Object.freeze({
             psGroupExitExperienceTouchPoint: Object.freeze({ id: 4, type: 'enum', enum: 'GROUP_EXIT_EXPERIENCE_ORIGIN', falcoName: 'ps_group_exit_experience_touch_point' })
         })
     }),
+    PsGroupJoinSafetyCheck: Object.freeze({
+        id: 8526,
+        falcoName: 'wam_ps_group_join_safety_check',
+        channel: 'private',
+        privateStatsIdInt: 216763284,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            psGroupJoinExperimentArm: Object.freeze({ id: 1, type: 'enum', enum: 'PS_GROUP_JOIN_EXPERIMENT_ARM', falcoName: 'ps_group_join_experiment_arm' }),
+            psGroupJoinGroupId: Object.freeze({ id: 2, type: 'string', falcoName: 'ps_group_join_group_id' }),
+            psGroupJoinSafetyCheckAction: Object.freeze({ id: 3, type: 'enum', enum: 'PS_GROUP_JOIN_SAFETY_CHECK_ACTION', falcoName: 'ps_group_join_safety_check_action' }),
+            psUserGroupHash: Object.freeze({ id: 4, type: 'string', falcoName: 'ps_user_group_hash' })
+        })
+    }),
     PsGroupSafetyCheckEnabled: Object.freeze({
         id: 6238,
         falcoName: 'wam_ps_group_safety_check_enabled',
@@ -30815,7 +31311,7 @@ const WA_WAM_EVENTS = Object.freeze({
             searchUjAiSuggestionCount: Object.freeze({ id: 1, type: 'integer', falcoName: 'search_uj_ai_suggestion_count' }),
             searchUjBizCount: Object.freeze({ id: 2, type: 'integer', falcoName: 'search_uj_biz_count' }),
             searchUjChatRankChanged: Object.freeze({ id: 36, type: 'boolean', falcoName: 'search_uj_chat_rank_changed' }),
-            searchUjChatRankingStrategy: Object.freeze({ id: 37, type: 'integer', falcoName: 'search_uj_chat_ranking_strategy' }),
+            searchUjChatRanking: Object.freeze({ id: 38, type: 'enum', enum: 'SEARCH_UJ_CHAT_RANKING', falcoName: 'search_uj_chat_ranking' }),
             searchUjChatsCount: Object.freeze({ id: 3, type: 'integer', falcoName: 'search_uj_chats_count' }),
             searchUjContactsCount: Object.freeze({ id: 4, type: 'integer', falcoName: 'search_uj_contacts_count' }),
             searchUjCriteriaType: Object.freeze({ id: 5, type: 'enum', enum: 'SEARCH_UJ_CRITERIA_TYPE', falcoName: 'search_uj_criteria_type' }),
@@ -33112,7 +33608,12 @@ const WA_WAM_EVENTS = Object.freeze({
         conditions: Object.freeze([]),
         fields: Object.freeze({
             dedupKey: Object.freeze({ id: 3, type: 'integer', falcoName: 'dedup_key' }),
+            unifiedSessionId: Object.freeze({ id: 4, type: 'string', falcoName: 'unified_session_id' }),
+            webContactListStartNewChatPosition: Object.freeze({ id: 5, type: 'integer', falcoName: 'web_contact_list_start_new_chat_position' }),
+            webContactListStartNewChatProximityRank: Object.freeze({ id: 6, type: 'integer', falcoName: 'web_contact_list_start_new_chat_proximity_rank' }),
+            webContactListStartNewChatRankingOutcome: Object.freeze({ id: 7, type: 'enum', enum: 'WEB_CONTACT_LIST_START_NEW_CHAT_RANKING_OUTCOME', falcoName: 'web_contact_list_start_new_chat_ranking_outcome' }),
             webContactListStartNewChatSearch: Object.freeze({ id: 1, type: 'boolean', falcoName: 'web_contact_list_start_new_chat_search' }),
+            webContactListStartNewChatTimeToTapT: Object.freeze({ id: 8, type: 'timer', falcoName: 'web_contact_list_start_new_chat_time_to_tap_t' }),
             webContactListStartNewChatType: Object.freeze({ id: 2, type: 'enum', enum: 'WEB_CONTACT_LIST_START_NEW_CHAT_TYPE', falcoName: 'web_contact_list_start_new_chat_type' })
         })
     }),
