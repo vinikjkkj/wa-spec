@@ -41442,7 +41442,7 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "T",
+                "arg": "N",
                 "direction": "both",
                 "type": "string"
               },
@@ -41480,7 +41480,7 @@
                 "type": "userJid"
               },
               "peer_participant_pn": {
-                "arg": "w",
+                "arg": "O",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -41498,7 +41498,7 @@
               },
               "subtype": {
                 "direction": "out",
-                "raw": "v(g,a)",
+                "raw": "S(g,a)",
                 "type": "string"
               },
               "t": {
@@ -41506,7 +41506,7 @@
                 "type": "time"
               },
               "to": {
-                "arg": "f",
+                "arg": "C",
                 "direction": "both",
                 "type": "jid"
               },
@@ -41685,7 +41685,7 @@
                     "type": "int"
                   },
                   "error": {
-                    "arg": "y",
+                    "arg": "S",
                     "direction": "out",
                     "optional": true,
                     "type": "int"
@@ -41695,7 +41695,7 @@
                     "type": "string"
                   },
                   "t": {
-                    "arg": "_",
+                    "arg": "y",
                     "direction": "out",
                     "type": "int"
                   },
@@ -41725,7 +41725,7 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "T",
+                "arg": "N",
                 "direction": "both",
                 "type": "string"
               },
@@ -41756,13 +41756,13 @@
                 "type": "deviceJid"
               },
               "peer_participant_pn": {
-                "arg": "w",
+                "arg": "O",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
               },
               "recipient": {
-                "arg": "u",
+                "arg": "h",
                 "direction": "both",
                 "optional": true,
                 "type": "userJid"
@@ -41775,7 +41775,7 @@
               },
               "subtype": {
                 "direction": "out",
-                "raw": "v(g,a)",
+                "raw": "S(g,a)",
                 "type": "string"
               },
               "t": {
@@ -41785,7 +41785,7 @@
                 "type": "int"
               },
               "to": {
-                "arg": "f",
+                "arg": "C",
                 "direction": "both",
                 "type": "jid"
               },
@@ -41890,7 +41890,7 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "T",
+                "arg": "N",
                 "direction": "both",
                 "type": "string"
               },
@@ -41936,7 +41936,7 @@
                 "type": "string"
               },
               "peer_participant_pn": {
-                "arg": "w",
+                "arg": "O",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -41954,7 +41954,7 @@
               },
               "subtype": {
                 "direction": "out",
-                "raw": "v(g,a)",
+                "raw": "S(g,a)",
                 "type": "string"
               },
               "t": {
@@ -41962,7 +41962,7 @@
                 "type": "time"
               },
               "to": {
-                "arg": "f",
+                "arg": "C",
                 "direction": "both",
                 "type": "jid"
               },
@@ -42119,7 +42119,7 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "T",
+                "arg": "N",
                 "direction": "both",
                 "type": "string"
               },
@@ -42157,7 +42157,7 @@
                 "type": "userJid"
               },
               "peer_participant_pn": {
-                "arg": "w",
+                "arg": "O",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -42175,7 +42175,7 @@
               },
               "subtype": {
                 "direction": "out",
-                "raw": "v(g,a)",
+                "raw": "S(g,a)",
                 "type": "string"
               },
               "t": {
@@ -42183,7 +42183,7 @@
                 "type": "time"
               },
               "to": {
-                "arg": "f",
+                "arg": "C",
                 "direction": "both",
                 "type": "jid"
               },
@@ -42362,7 +42362,7 @@
                     "type": "int"
                   },
                   "error": {
-                    "arg": "y",
+                    "arg": "S",
                     "direction": "out",
                     "optional": true,
                     "type": "int"
@@ -42372,7 +42372,7 @@
                     "type": "string"
                   },
                   "t": {
-                    "arg": "_",
+                    "arg": "y",
                     "direction": "out",
                     "type": "int"
                   },
@@ -42511,5 +42511,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1057286283"
+  "waVersion": "2.3000.1057913156"
 }

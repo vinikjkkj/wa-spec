@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057286283
+// WhatsApp Version: 2.3000.1057913156
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -726,6 +726,14 @@ const WA_WAM_ENUMS = Object.freeze({
         'GROUP_CHAT': 2,
         'META_AI': 3,
         'P2P_THREAD': 1
+        })
+    }),
+    AI_RESPONSE_VIEWED_MOMENT_TYPE: Object.freeze({
+        module: 'WAWebWamEnumAiResponseViewedMomentType',
+        export: 'AI_RESPONSE_VIEWED_MOMENT_TYPE',
+        values: Object.freeze({
+        'FIRST_RESPONSE_TOKEN_VIEWED': 1,
+        'RESPONSE_VIEWED': 2
         })
     }),
     AI_SUB_BLOCK_SOURCE: Object.freeze({
@@ -1649,6 +1657,25 @@ const WA_WAM_ENUMS = Object.freeze({
         'VOICE': 2,
         'VOICE_BACKGROUND': 3,
         'VOICE_CONVERSATION_STARTER': 4
+        })
+    }),
+    BOT_RESPONSE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumBotResponseType',
+        export: 'BOT_RESPONSE_TYPE',
+        values: Object.freeze({
+        'CARD': 12,
+        'CODE': 7,
+        'DOC': 6,
+        'HTML': 5,
+        'IMAGE': 2,
+        'LATEX': 8,
+        'MAP': 10,
+        'OTHER': 0,
+        'PDF': 4,
+        'REEL': 11,
+        'TABLE': 9,
+        'TEXT': 1,
+        'VIDEO': 3
         })
     }),
     BOT_SESSION_TYPE: Object.freeze({
@@ -3716,6 +3743,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'BUSINESS_AI': 25,
         'BUSINESS_FOLDER': 28,
         'CAMPAIGN_REPLIES': 27,
+        'CHANNEL': 34,
         'COMMUNITY': 24,
         'CONTACT': 10,
         'DOCUMENTS': 16,
@@ -6495,6 +6523,8 @@ const WA_WAM_ENUMS = Object.freeze({
         export: 'FEATURE_ENTRY_POINT',
         values: Object.freeze({
         'CHAT': 1,
+        'GROUP_ACTIVITY': 5,
+        'INVITE_LINK': 4,
         'SETTINGS': 2,
         'SIDE_DRAWER': 3,
         'UNKNOWN': 0
@@ -6809,6 +6839,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CONTACT_INFO_GROUPS_IN_COMMON': 7,
         'CONTACT_INFO_OVERFLOW': 6,
         'CONVERSATION_OVERFLOW': 18,
+        'EVENT': 33,
         'FORWARD': 16,
         'GROUPS_FILTER_EMPTY_CTA': 19,
         'GROUP_AI_DEEPLINK': 24,
@@ -7085,6 +7116,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumGroupMemberTagUpdateActionType',
         export: 'GROUP_MEMBER_TAG_UPDATE_ACTION_TYPE',
         values: Object.freeze({
+        'ADMIN_BADGE_UPDATE': 5,
         'DELETE_CONFIRM': 2,
         'ERROR': 3,
         'OPEN': 4,
@@ -7310,6 +7342,41 @@ const WA_WAM_ENUMS = Object.freeze({
         'BROWSER_STOP_TASK_CONFIRM_CANCEL': 106,
         'BROWSER_STOP_TASK_TAP': 104,
         'BROWSER_TAKE_CONTROL_TAP': 102,
+        'CONNECTIONS_PAGE_IMPRESSION': 182,
+        'CONNECTIONS_REFRESH_RESULT': 185,
+        'CONNECTIONS_REFRESH_TAP': 184,
+        'CONNECTIONS_SEARCH_TAP': 183,
+        'CONNECTION_ACCEPT_RESULT': 195,
+        'CONNECTION_ACCEPT_TAP': 192,
+        'CONNECTION_CARD_IMPRESSION': 190,
+        'CONNECTION_CARD_TAP': 191,
+        'CONNECTION_CONFIRM_RESULT': 204,
+        'CONNECTION_CONFIRM_TAP': 202,
+        'CONNECTION_DETAIL_IMPRESSION': 205,
+        'CONNECTION_DISCONNECT_RESULT': 207,
+        'CONNECTION_DISCONNECT_TAP': 206,
+        'CONNECTION_HISTORY_EXPORT_RESULT': 216,
+        'CONNECTION_HISTORY_EXPORT_TAP': 215,
+        'CONNECTION_HISTORY_IMPRESSION': 214,
+        'CONNECTION_IGNORE_TAP': 193,
+        'CONNECTION_INTRO_IMPRESSION': 194,
+        'CONNECTION_INVITE_LINK_IMPRESSION': 199,
+        'CONNECTION_INVITE_LINK_RESULT': 201,
+        'CONNECTION_INVITE_LINK_TAP': 200,
+        'CONNECTION_INVITE_TAP': 196,
+        'CONNECTION_LINK_RESULT': 198,
+        'CONNECTION_NOT_THEM_TAP': 203,
+        'CONNECTION_PERMISSIONS_IMPRESSION': 208,
+        'CONNECTION_PERMISSION_ADD_TAP': 210,
+        'CONNECTION_PERMISSION_EDIT_TAP': 211,
+        'CONNECTION_PERMISSION_REMOVE_RESULT': 213,
+        'CONNECTION_PERMISSION_REMOVE_TAP': 212,
+        'CONNECTION_PERMISSION_SHEET_IMPRESSION': 209,
+        'CONNECTION_RECOMMENDATION_IMPRESSION': 186,
+        'CONNECTION_REQUEST_CANCEL_TAP': 189,
+        'CONNECTION_REQUEST_RESULT': 188,
+        'CONNECTION_REQUEST_TAP': 187,
+        'CONNECTION_SHARE_LINK_TAP': 197,
         'CONNECTORS_TAP': 27,
         'CONNECTOR_ADD_ACCOUNT_ERROR': 32,
         'CONNECTOR_ADD_ACCOUNT_SUCCESS': 31,
@@ -8132,6 +8199,7 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'DISMISS_SEARCH': 2,
         'OPEN_SEARCH': 1,
+        'OPEN_SEARCH_RESULT': 8,
         'OPEN_TIME_SELECTOR': 6,
         'SELECT_TIME': 7,
         'TAP_DOWN_ARROW': 5,
@@ -10138,6 +10206,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHATS_TAB_CAMERA_MEDIA_STRIP': 74,
         'CHATS_TAB_NEW_CHAT_ADD_STATUS': 121,
         'CHATS_TAB_SELF_POG': 122,
+        'CHATS_TAB_STATUS_TRAY_SWIPE': 145,
         'CHAT_BUTTON_CAMERA_CAPTURE': 12,
         'CHAT_BUTTON_CAMERA_MEDIA_STRIP': 13,
         'CHAT_BUTTON_CAMERA_PHOTO_LIBRARY': 14,
@@ -14332,44 +14401,6 @@ const WA_WAM_ENUMS = Object.freeze({
         'UPDATE': 3
         })
     }),
-    REACTION_USER_JOURNEY_ACTION: Object.freeze({
-        module: 'WAWebWamEnumReactionUserJourneyAction',
-        export: 'REACTION_USER_JOURNEY_ACTION',
-        values: Object.freeze({
-        'DETAILS_DISMISS': 10,
-        'REACTION_DETAILS': 8,
-        'REACTION_SEARCH': 5,
-        'REACTION_SELECT': 3,
-        'REACTION_UNSELECT': 4,
-        'SEARCH_CLOSE': 6,
-        'SEARCH_OPEN': 2,
-        'SELECT_ALBUM_THUMBNAIL': 11,
-        'SELECT_PROFILE': 9,
-        'SELECT_TAB_IN_REACTION_DETAILS': 12,
-        'STICKER_REACTION_OPEN': 13,
-        'STICKER_REACTION_SELECT': 14,
-        'TRAY_CLOSE': 7,
-        'TRAY_OPEN': 1
-        })
-    }),
-    REACTION_USER_JOURNEY_ENTRY_POINT: Object.freeze({
-        module: 'WAWebWamEnumReactionUserJourneyEntryPoint',
-        export: 'REACTION_USER_JOURNEY_ENTRY_POINT',
-        values: Object.freeze({
-        'EXISTING_REACTION_CTA': 4,
-        'MACOS_LAST_MESSAGE_REACT_SHORTCUT': 7,
-        'MACOS_MESSAGE_MENU_ITEM_REACTION': 6,
-        'MACOS_MESSAGE_REACTION_BUTTON': 5,
-        'MEDIA_VIEWER_REACTION_CTA': 3,
-        'MESSAGE_DOUBLE_TAP': 2,
-        'MESSAGE_HOLD': 1,
-        'MESSAGE_MENU_ITEM_REACTION': 11,
-        'MESSAGE_REACTION_BUTTON': 10,
-        'MULTI_MESSAGE_HOLD': 12,
-        'VOICE_CHAT_MINI_PLAYER_HOLD': 9,
-        'VOICE_CHAT_REACTION_BUTTON': 8
-        })
-    }),
     READ_ALOUD_CONTROL: Object.freeze({
         module: 'WAWebWamEnumReadAloudControl',
         export: 'READ_ALOUD_CONTROL',
@@ -15935,12 +15966,21 @@ const WA_WAM_ENUMS = Object.freeze({
         'MEDIA_ERROR_CRONET': 25,
         'MEDIA_ERROR_DNS': 5,
         'MEDIA_ERROR_HASH_MISMATCH': 10,
+        'MEDIA_ERROR_HASH_VERIFICATION': 32,
         'MEDIA_ERROR_INSUFFICIENT_SPACE': 7,
         'MEDIA_ERROR_INVALID_URL': 11,
         'MEDIA_ERROR_MEDIA_CONN': 13,
+        'MEDIA_ERROR_MEDIA_UNCOMPRESS': 33,
         'MEDIA_ERROR_NETWORK': 20,
+        'MEDIA_ERROR_NO_ENCRYPTED_HASH': 28,
+        'MEDIA_ERROR_NO_ENCRYPTION_ALGORITHM': 27,
+        'MEDIA_ERROR_NO_MEDIA_HASH': 29,
+        'MEDIA_ERROR_NO_MEDIA_KEY': 30,
+        'MEDIA_ERROR_NO_SIDECAR': 31,
         'MEDIA_ERROR_OUTPUT_STREAM': 12,
+        'MEDIA_ERROR_POLICY': 34,
         'MEDIA_ERROR_SERVER': 18,
+        'MEDIA_ERROR_SIDECAR_SCAN_LENGTH_MISMATCH': 35,
         'MEDIA_ERROR_THROTTLE': 14,
         'MEDIA_ERROR_TIMEOUT': 6,
         'MEDIA_ERROR_TOO_OLD': 8,
@@ -16019,6 +16059,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHATS_TAB_CAMERA': 17,
         'CHATS_TAB_NEW_CHAT': 51,
         'CHATS_TAB_SELF_POG': 50,
+        'CHATS_TAB_STATUS_TRAY_SWIPE': 70,
         'CLOSE_SHARING_MIMICRY': 54,
         'COMMUNITIES_TAB_CAMERA': 11,
         'CONTACTS_TAB': 59,
@@ -17542,6 +17583,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'COMMUNITY_TAB': 3,
         'COMPANION_LOADING': 254,
         'COMPANION_REGISTRATION': 255,
+        'CONNECTIONS_HATCH': 299,
         'CONNECTORS_HATCH': 275,
         'CONNECTOR_DETAIL_HATCH': 276,
         'CONTACT_CREATION': 167,
@@ -18163,6 +18205,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'ACCOUNT_CENTER_HELP_ARTICLE': 16,
         'BACKGROUND_NO_UI': 12,
         'FB_ACCOUNT_ALREADY_LINKED_DIALOG': 17,
+        'FB_LINK_AND_RESERVE_USERNAME': 24,
         'FOA_USERNAME_NOT_AVAILABLE_BOTTOMSHEET': 15,
         'IG_LINK_AND_RESERVE_USERNAME': 21,
         'PN_SHARING_SETTING': 22,
@@ -19693,6 +19736,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'STICKER_TRAY': 13,
         'STORAGE_WARNING_NOTIF': 98,
         'SUBSCRIPTION_MANAGEMENT': 20,
+        'SUBSCRIPTION_MOBILE_HANDOFF': 117,
         'SUB_HUB': 32,
         'TIER_SELECTION_SCREEN': 40,
         'VALID_NAME_BOTTOMSHEET': 35,
@@ -20066,6 +20110,52 @@ const WA_WAM_EVENTS = Object.freeze({
             botResponseId: Object.freeze({ id: 3, type: 'string', falcoName: 'bot_response_id' }),
             dedupKey: Object.freeze({ id: 5, type: 'integer', falcoName: 'dedup_key' }),
             fbid: Object.freeze({ id: 4, type: 'string', falcoName: 'fbid' })
+        })
+    }),
+    AiResponseViewed: Object.freeze({
+        id: 6604,
+        falcoName: 'wam_ai_response_viewed',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            aiResponseViewedMoment: Object.freeze({ id: 1, type: 'enum', enum: 'AI_RESPONSE_VIEWED_MOMENT_TYPE', falcoName: 'ai_response_viewed_moment' }),
+            aiSessionId: Object.freeze({ id: 2, type: 'string', falcoName: 'ai_session_id' }),
+            botPromptType: Object.freeze({ id: 4, type: 'enum', enum: 'BOT_PROMPT_TYPE', falcoName: 'bot_prompt_type' }),
+            botResponseType: Object.freeze({ id: 9, type: 'enum', enum: 'BOT_RESPONSE_TYPE', falcoName: 'bot_response_type' }),
+            botType: Object.freeze({ id: 5, type: 'enum', enum: 'BOT_TYPE', falcoName: 'bot_type' }),
+            conversationThreadId: Object.freeze({ id: 13, type: 'string', falcoName: 'conversation_thread_id' }),
+            dedupKey: Object.freeze({ id: 12, type: 'integer', falcoName: 'dedup_key' }),
+            hashedResponseId: Object.freeze({ id: 6, type: 'string', falcoName: 'hashed_response_id' }),
+            isCanonicalThread: Object.freeze({ id: 14, type: 'boolean', falcoName: 'is_canonical_thread' }),
+            isGreeting: Object.freeze({ id: 15, type: 'boolean', falcoName: 'is_greeting' }),
+            metaAiConversationThreadId: Object.freeze({ id: 11, type: 'string', falcoName: 'meta_ai_conversation_thread_id' }),
+            msElapsedSincePrompt: Object.freeze({ id: 7, type: 'integer', falcoName: 'ms_elapsed_since_prompt' }),
+            rawBotEntryPoint: Object.freeze({ id: 8, type: 'string', falcoName: 'raw_bot_entry_point' }),
+            rawPromptEntryPoint: Object.freeze({ id: 10, type: 'string', falcoName: 'raw_prompt_entry_point' })
+        })
+    }),
+    AiResponseViewedGenai: Object.freeze({
+        id: 6606,
+        falcoName: 'wam_ai_response_viewed_genai',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            aiResponseViewedMoment: Object.freeze({ id: 1, type: 'enum', enum: 'AI_RESPONSE_VIEWED_MOMENT_TYPE', falcoName: 'ai_response_viewed_moment' }),
+            botPromptType: Object.freeze({ id: 5, type: 'enum', enum: 'BOT_PROMPT_TYPE', falcoName: 'bot_prompt_type' }),
+            botResponseId: Object.freeze({ id: 2, type: 'string', falcoName: 'bot_response_id' }),
+            botResponseType: Object.freeze({ id: 6, type: 'enum', enum: 'BOT_RESPONSE_TYPE', falcoName: 'bot_response_type' }),
+            botType: Object.freeze({ id: 7, type: 'enum', enum: 'BOT_TYPE', falcoName: 'bot_type' }),
+            dedupKey: Object.freeze({ id: 8, type: 'integer', falcoName: 'dedup_key' }),
+            hashedAiSessionId: Object.freeze({ id: 3, type: 'string', falcoName: 'hashed_ai_session_id' }),
+            sElapsedSincePrompt: Object.freeze({ id: 4, type: 'integer', falcoName: 's_elapsed_since_prompt' })
         })
     }),
     AiSubsBenefitUj: Object.freeze({
@@ -20929,8 +21019,10 @@ const WA_WAM_EVENTS = Object.freeze({
             auxVideoEncAvgFps: Object.freeze({ id: 3334, type: 'number', falcoName: 'aux_video_enc_avg_fps' }),
             auxVideoEncErrorFrames: Object.freeze({ id: 3335, type: 'integer', falcoName: 'aux_video_enc_error_frames' }),
             auxVideoEncFatalErrorNum: Object.freeze({ id: 3336, type: 'integer', falcoName: 'aux_video_enc_fatal_error_num' }),
+            auxVideoEncKeyframesBlank: Object.freeze({ id: 3393, type: 'integer', falcoName: 'aux_video_enc_keyframes_blank' }),
             auxVideoEncLatency: Object.freeze({ id: 3337, type: 'timer', falcoName: 'aux_video_enc_latency' }),
             auxVideoFecRecovered: Object.freeze({ id: 3338, type: 'integer', falcoName: 'aux_video_fec_recovered' }),
+            auxVideoFreezeDisableDurationAppBackground: Object.freeze({ id: 3394, type: 'timer', falcoName: 'aux_video_freeze_disable_duration_app_background' }),
             auxVideoNackRtpRetransmitRecvdCount: Object.freeze({ id: 3094, type: 'integer', falcoName: 'aux_video_nack_rtp_retransmit_recvd_count' }),
             auxVideoNackRtpRetransmitReqCount: Object.freeze({ id: 3095, type: 'integer', falcoName: 'aux_video_nack_rtp_retransmit_req_count' }),
             auxVideoNackRtpRetransmitRetryCount: Object.freeze({ id: 3096, type: 'integer', falcoName: 'aux_video_nack_rtp_retransmit_retry_count' }),
@@ -22370,6 +22462,9 @@ const WA_WAM_EVENTS = Object.freeze({
             rbeTargetingPpValueLast: Object.freeze({ id: 2961, type: 'integer', falcoName: 'rbe_targeting_pp_value_last' }),
             rbeTargetingPpValueMax: Object.freeze({ id: 2962, type: 'integer', falcoName: 'rbe_targeting_pp_value_max' }),
             rbeTargetingPpValueMin: Object.freeze({ id: 2963, type: 'integer', falcoName: 'rbe_targeting_pp_value_min' }),
+            rbeTargetingSsCount: Object.freeze({ id: 3395, type: 'integer', falcoName: 'rbe_targeting_ss_count' }),
+            rbeTargetingSsSuccess: Object.freeze({ id: 3396, type: 'integer', falcoName: 'rbe_targeting_ss_success' }),
+            rbeTargetingSsValue: Object.freeze({ id: 3397, type: 'integer', falcoName: 'rbe_targeting_ss_value' }),
             rbeUpdateBitmap: Object.freeze({ id: 2964, type: 'integer', falcoName: 'rbe_update_bitmap' }),
             rbeVidDynCondCount: Object.freeze({ id: 2965, type: 'integer', falcoName: 'rbe_vid_dyn_cond_count' }),
             rbeVidDynCount: Object.freeze({ id: 2966, type: 'integer', falcoName: 'rbe_vid_dyn_count' }),
@@ -22736,6 +22831,7 @@ const WA_WAM_EVENTS = Object.freeze({
             ssReceiverStopSuccessCount: Object.freeze({ id: 1450, type: 'integer', falcoName: 'ss_receiver_stop_success_count' }),
             ssReceiverVersion: Object.freeze({ id: 1451, type: 'integer', falcoName: 'ss_receiver_version' }),
             ssSharerBweBeforeSs: Object.freeze({ id: 2249, type: 'integer', falcoName: 'ss_sharer_bwe_before_ss' }),
+            ssSharerCameraOnT: Object.freeze({ id: 3398, type: 'timer', falcoName: 'ss_sharer_camera_on_t' }),
             ssSharerContentTypeChange: Object.freeze({ id: 1707, type: 'integer', falcoName: 'ss_sharer_content_type_change' }),
             ssSharerPlrBeforeSs: Object.freeze({ id: 2250, type: 'number', falcoName: 'ss_sharer_plr_before_ss' }),
             ssSharerStartFailCount: Object.freeze({ id: 1452, type: 'integer', falcoName: 'ss_sharer_start_fail_count' }),
@@ -26482,7 +26578,8 @@ const WA_WAM_EVENTS = Object.freeze({
             uiSurface: Object.freeze({ id: 8, type: 'enum', enum: 'TS_SURFACE', falcoName: 'ui_surface' }),
             unifiedSessionId: Object.freeze({ id: 23, type: 'string', falcoName: 'unified_session_id' }),
             userJourneyEventMs: Object.freeze({ id: 15, type: 'integer', falcoName: 'user_journey_event_ms' }),
-            userJourneyFunnelId: Object.freeze({ id: 9, type: 'string', falcoName: 'user_journey_funnel_id' })
+            userJourneyFunnelId: Object.freeze({ id: 9, type: 'string', falcoName: 'user_journey_funnel_id' }),
+            waEventId: Object.freeze({ id: 32, type: 'string', falcoName: 'wa_event_id' })
         })
     }),
     GroupMemberTagUpdate: Object.freeze({
@@ -26498,6 +26595,8 @@ const WA_WAM_EVENTS = Object.freeze({
             dedupKey: Object.freeze({ id: 8, type: 'integer', falcoName: 'dedup_key' }),
             groupId: Object.freeze({ id: 1, type: 'string', falcoName: 'group_id' }),
             groupMemberTagUpdateAction: Object.freeze({ id: 2, type: 'enum', enum: 'GROUP_MEMBER_TAG_UPDATE_ACTION_TYPE', falcoName: 'group_member_tag_update_action' }),
+            hasAdminBadge: Object.freeze({ id: 9, type: 'boolean', falcoName: 'has_admin_badge' }),
+            hasAdminBadgeAtStart: Object.freeze({ id: 10, type: 'boolean', falcoName: 'has_admin_badge_at_start' }),
             hasMemberTagAtStart: Object.freeze({ id: 3, type: 'boolean', falcoName: 'has_member_tag_at_start' }),
             memberTagEntryPoint: Object.freeze({ id: 4, type: 'enum', enum: 'GROUP_MEMBER_TAG_ENTRY_POINT_TYPE', falcoName: 'member_tag_entry_point' }),
             uiSurface: Object.freeze({ id: 5, type: 'enum', enum: 'TS_SURFACE', falcoName: 'ui_surface' }),
@@ -28426,6 +28525,8 @@ const WA_WAM_EVENTS = Object.freeze({
             isViewOnce: Object.freeze({ id: 9, type: 'boolean', falcoName: 'is_view_once' }),
             localAddressingMode: Object.freeze({ id: 33, type: 'enum', enum: 'ADDRESSING_MODE', falcoName: 'local_addressing_mode' }),
             messageAddressingMode: Object.freeze({ id: 34, type: 'enum', enum: 'ADDRESSING_MODE', falcoName: 'message_addressing_mode' }),
+            messageDeliveryHistoryClipped: Object.freeze({ id: 78, type: 'boolean', falcoName: 'message_delivery_history_clipped' }),
+            messageDeliveryLatencyT: Object.freeze({ id: 79, type: 'timer', falcoName: 'message_delivery_latency_t' }),
             messageIsInternational: Object.freeze({ id: 4, type: 'boolean', falcoName: 'message_is_international' }),
             messageIsInvisible: Object.freeze({ id: 23, type: 'boolean', falcoName: 'message_is_invisible' }),
             messageIsOffline: Object.freeze({ id: 5, type: 'boolean', falcoName: 'message_is_offline' }),
@@ -28434,6 +28535,7 @@ const WA_WAM_EVENTS = Object.freeze({
             messageReceiveT0: Object.freeze({ id: 6, type: 'timer', falcoName: 'message_receive_t0' }),
             messageReceiveT1: Object.freeze({ id: 7, type: 'timer', falcoName: 'message_receive_t1' }),
             messageReceiveT2: Object.freeze({ id: 49, type: 'timer', falcoName: 'message_receive_t2' }),
+            messageSessionsSpanned: Object.freeze({ id: 80, type: 'integer', falcoName: 'message_sessions_spanned' }),
             messageType: Object.freeze({ id: 1, type: 'enum', enum: 'MESSAGE_TYPE', falcoName: 'message_type' }),
             mutedGroupMessage: Object.freeze({ id: 8, type: 'boolean', falcoName: 'muted_group_message' }),
             numOfWebUrlsInTextMessage: Object.freeze({ id: 3, type: 'integer', falcoName: 'num_of_web_urls_in_text_message' }),
@@ -31024,31 +31126,6 @@ const WA_WAM_EVENTS = Object.freeze({
             reactionAction: Object.freeze({ id: 2, type: 'enum', enum: 'REACTION_ACTION_TYPE', falcoName: 'reaction_action' })
         })
     }),
-    ReactionUserJourney: Object.freeze({
-        id: 5752,
-        falcoName: 'wam_reaction_user_journey',
-        channel: 'regular',
-        privateStatsIdInt: null,
-        emittedByWorker: false,
-        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
-        requiredFields: Object.freeze([]),
-        conditions: Object.freeze([]),
-        fields: Object.freeze({
-            appSessionId: Object.freeze({ id: 1, type: 'string', falcoName: 'app_session_id' }),
-            dedupKey: Object.freeze({ id: 13, type: 'integer', falcoName: 'dedup_key' }),
-            messageHasOwnReaction: Object.freeze({ id: 2, type: 'boolean', falcoName: 'message_has_own_reaction' }),
-            messageHasReaction: Object.freeze({ id: 3, type: 'boolean', falcoName: 'message_has_reaction' }),
-            messageMediaType: Object.freeze({ id: 10, type: 'enum', enum: 'MEDIA_TYPE', falcoName: 'message_media_type' }),
-            messageType: Object.freeze({ id: 4, type: 'enum', enum: 'MESSAGE_TYPE', falcoName: 'message_type' }),
-            reactionUserJourneyAction: Object.freeze({ id: 5, type: 'enum', enum: 'REACTION_USER_JOURNEY_ACTION', falcoName: 'reaction_user_journey_action' }),
-            reactionUserJourneyEntryPoint: Object.freeze({ id: 6, type: 'enum', enum: 'REACTION_USER_JOURNEY_ENTRY_POINT', falcoName: 'reaction_user_journey_entry_point' }),
-            uiSurface: Object.freeze({ id: 7, type: 'enum', enum: 'TS_SURFACE', falcoName: 'ui_surface' }),
-            unifiedSessionId: Object.freeze({ id: 12, type: 'string', falcoName: 'unified_session_id' }),
-            userJourneyChatType: Object.freeze({ id: 8, type: 'enum', enum: 'USER_JOURNEY_CHAT_TYPE', falcoName: 'user_journey_chat_type' }),
-            userJourneyEventMs: Object.freeze({ id: 11, type: 'integer', falcoName: 'user_journey_event_ms' }),
-            userJourneyFunnelId: Object.freeze({ id: 9, type: 'string', falcoName: 'user_journey_funnel_id' })
-        })
-    }),
     ReceiptStanzaReceive: Object.freeze({
         id: 2496,
         falcoName: 'wam_receipt_stanza_receive',
@@ -31115,9 +31192,11 @@ const WA_WAM_EVENTS = Object.freeze({
             messageMediaType: Object.freeze({ id: 2, type: 'enum', enum: 'MEDIA_TYPE', falcoName: 'message_media_type' }),
             messageType: Object.freeze({ id: 3, type: 'enum', enum: 'MESSAGE_TYPE', falcoName: 'message_type' }),
             offline: Object.freeze({ id: 7, type: 'boolean', falcoName: 'offline' }),
+            rejected: Object.freeze({ id: 16, type: 'boolean', falcoName: 'rejected' }),
             reportingTokenValidationFailureReason: Object.freeze({ id: 4, type: 'enum', enum: 'REPORTING_TOKEN_VALIDATION_FAILURE_REASON', falcoName: 'reporting_token_validation_failure_reason' }),
             reportingTokenVersion: Object.freeze({ id: 9, type: 'integer', falcoName: 'reporting_token_version' }),
-            senderPlatform: Object.freeze({ id: 14, type: 'enum', enum: 'PLATFORM_TYPE', falcoName: 'sender_platform' })
+            senderPlatform: Object.freeze({ id: 14, type: 'enum', enum: 'PLATFORM_TYPE', falcoName: 'sender_platform' }),
+            validationPolicy: Object.freeze({ id: 17, type: 'string', falcoName: 'validation_policy' })
         })
     }),
     ReportingTokenValidationFailureSender: Object.freeze({
@@ -31143,9 +31222,11 @@ const WA_WAM_EVENTS = Object.freeze({
             messageMediaType: Object.freeze({ id: 7, type: 'enum', enum: 'MEDIA_TYPE', falcoName: 'message_media_type' }),
             messageType: Object.freeze({ id: 8, type: 'enum', enum: 'MESSAGE_TYPE', falcoName: 'message_type' }),
             offline: Object.freeze({ id: 9, type: 'boolean', falcoName: 'offline' }),
+            rejected: Object.freeze({ id: 17, type: 'boolean', falcoName: 'rejected' }),
             reportingTokenValidationFailureReason: Object.freeze({ id: 10, type: 'enum', enum: 'REPORTING_TOKEN_VALIDATION_FAILURE_REASON', falcoName: 'reporting_token_validation_failure_reason' }),
             reportingTokenVersion: Object.freeze({ id: 13, type: 'integer', falcoName: 'reporting_token_version' }),
-            senderJid: Object.freeze({ id: 11, type: 'string', falcoName: 'sender_jid' })
+            senderJid: Object.freeze({ id: 11, type: 'string', falcoName: 'sender_jid' }),
+            validationPolicy: Object.freeze({ id: 18, type: 'string', falcoName: 'validation_policy' })
         })
     }),
     RevokeMessageSend: Object.freeze({
