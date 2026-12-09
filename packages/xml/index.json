@@ -17653,7 +17653,7 @@
                 "type": "userJid"
               },
               "recipient_pn": {
-                "arg": "Ce",
+                "arg": "be",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17738,7 +17738,7 @@
                     "type": "string"
                   },
                   "native_flow_name": {
-                    "arg": "pe",
+                    "arg": "_e",
                     "direction": "out",
                     "type": "string"
                   }
@@ -36366,8 +36366,14 @@
                 "direction": "out",
                 "type": "int"
               },
+              "session_type": {
+                "direction": "out",
+                "optional": true,
+                "type": "literal",
+                "value": "pq"
+              },
               "type": {
-                "arg": "c",
+                "arg": "d",
                 "direction": "out",
                 "enumValues": [
                   "msg",
@@ -37466,7 +37472,7 @@
             "type": "userJid"
           },
           "recipient_pn": {
-            "arg": "Ce",
+            "arg": "be",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37551,7 +37557,7 @@
                 "type": "string"
               },
               "native_flow_name": {
-                "arg": "pe",
+                "arg": "_e",
                 "direction": "out",
                 "type": "string"
               }
@@ -41442,8 +41448,8 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "N",
                 "direction": "both",
+                "optional": true,
                 "type": "string"
               },
               "class": {
@@ -41503,6 +41509,7 @@
               },
               "t": {
                 "direction": "both",
+                "optional": true,
                 "type": "time"
               },
               "to": {
@@ -42119,8 +42126,8 @@
           "node": {
             "attrs": {
               "category": {
-                "arg": "N",
                 "direction": "both",
+                "optional": true,
                 "type": "string"
               },
               "class": {
@@ -42180,6 +42187,7 @@
               },
               "t": {
                 "direction": "both",
+                "optional": true,
                 "type": "time"
               },
               "to": {
@@ -42511,5 +42519,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1057913156"
+  "waVersion": "2.3000.1058136506"
 }

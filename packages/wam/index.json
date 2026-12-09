@@ -1861,6 +1861,7 @@
         "BANNED_SHOP": 17,
         "BUSINESS_BROADCAST": 25,
         "BUSINESS_DIRECTORY": 19,
+        "CALL_SUMMARIES": 29,
         "CATALOG": 2,
         "CONTENT_HUB": 28,
         "CONTINUE_PROMPT": 13,
@@ -2109,6 +2110,9 @@
         "META_AI_PARTICIPANT_NUX": 131,
         "META_AI_VIDEO_CALL_ERROR": 137,
         "MINIMIZE_CALL": 13,
+        "MINI_PLAYER_INLINE_CONTROLS_SHOWN": 158,
+        "MINI_PLAYER_RESIZE_NARROWER": 157,
+        "MINI_PLAYER_RESIZE_WIDER": 156,
         "MUTE_OTHER": 50,
         "MUTE_OTHER_FOCUS_VIEW": 36,
         "OPEN_AUDIO_DEVICE_OPTIONS": 84,
@@ -4767,6 +4771,7 @@
         "DEEP_LINK_DIRECTORY_DEEPER_CATEGORY_SELECTION": 34,
         "DEEP_LINK_DISAPPEARING_MODE": 25,
         "DEEP_LINK_DOWNLOAD_SOURCE_SFW": 129,
+        "DEEP_LINK_DPDP_VPC": 279,
         "DEEP_LINK_EDIT_AD": 82,
         "DEEP_LINK_EDIT_PROFILE_PIC": 47,
         "DEEP_LINK_EVENT": 230,
@@ -6113,6 +6118,7 @@
       "export": "EVENT_V2_HOST_ENTRY_POINT",
       "module": "WAWebWamEnumEventV2HostEntryPoint",
       "values": {
+        "BIZ_HOME_SCHEDULED_CALL_LIST": 9,
         "CALLS_TAB_UPCOMING_BANNER": 6,
         "EVENT_CREATION": 5,
         "EVENT_CREATION_IN_CHAT": 8,
@@ -6166,6 +6172,7 @@
       "export": "EVENT_V2_INVITEE_ENTRY_POINT",
       "module": "WAWebWamEnumEventV2InviteeEntryPoint",
       "values": {
+        "BIZ_HOME_SCHEDULED_CALL_LIST": 7,
         "CALLS_TAB_UPCOMING_BANNER": 5,
         "EVENT_LINK": 3,
         "EVENT_LIST": 1,
@@ -7404,6 +7411,12 @@
         "PERMISSION_CATEGORY_TAP": 161,
         "PERMISSION_DEFAULT_SELECTED": 160,
         "PERMISSION_UPDATE_ERROR": 165,
+        "PREAPPROVED_PURCHASES_IMPRESSION": 218,
+        "PREAPPROVED_PURCHASE_CANCEL_CONFIRM_TAP": 222,
+        "PREAPPROVED_PURCHASE_CANCEL_RESULT": 223,
+        "PREAPPROVED_PURCHASE_CANCEL_TAP": 221,
+        "PREAPPROVED_PURCHASE_DETAIL_IMPRESSION": 219,
+        "PREAPPROVED_PURCHASE_INSTRUCTIONS_IMPRESSION": 220,
         "RECOVERY_PIN_CHANGE": 169,
         "RECOVERY_PIN_CHANGE_CLICK": 168,
         "RECOVERY_PIN_VERIFIER_UPDATE": 170,
@@ -7450,6 +7463,7 @@
         "TAP_UNLINK_BUTTON": 2,
         "TAP_WA_READ_WRITE_ACCESS": 5,
         "UNLINK_SUCCESS": 3,
+        "WALLET_IMPRESSION": 217,
         "WA_READ_WRITE_ACCESS_IMPRESSION": 4,
         "WA_READ_WRITE_ACCESS_LINK_SUCCESS": 6
       }
@@ -9910,6 +9924,7 @@
         "HISTORY_SYNC_ILLEGAL_STATE_EXCEPTION": 20,
         "LTHASH_INCONSISTENCY_ON_DAILY_CHECK": 15,
         "LTHASH_INCONSISTENCY_ON_SNAPSHOT_MAC_MISMATCH": 16,
+        "MALFORMED_MUTATION_ON_APPLY": 24,
         "MALFORMED_PENDING_MUTATION": 12,
         "MESSAGE_RANGE_LAST_SYSTEM_MESSAGE_TIMESTAMP_SET": 2,
         "MESSAGE_RANGE_MESSAGES_CROSS_LIMIT": 5,
@@ -10703,6 +10718,7 @@
         "ERROR_UPLOAD": 7,
         "ERROR_UPLOAD_CANCELLED_AUTOMATIC": 19,
         "ERROR_UPLOAD_CANCELLED_MANUALLY": 18,
+        "INTEGRITY_DROP": 24,
         "MEDIA_UPLOAD_FAILED": 16,
         "OK": 1,
         "SERVER_ERROR": 14
@@ -11103,6 +11119,7 @@
         "CHANNEL_INFO": 32,
         "CHANNEL_LIST": 27,
         "CHAT": 39,
+        "CHAT_LIST": 58,
         "CHAT_PROFILE": 18,
         "CONTACT_SUPPORT": 6,
         "CONVERSATION_THREAD": 57,
@@ -11111,6 +11128,7 @@
         "EDIT_CHANNEL_DIALOG": 25,
         "EDIT_PROFILE_PICTURE_CONFIRMATION": 11,
         "FMX_NOT_META_VERIFIED_BOTTOM_SHEET": 44,
+        "GLOBAL_SEARCH": 59,
         "LINKED_DEVICES": 5,
         "LINKED_DEVICES_EDU_SCREEN": 30,
         "MESSAGE_CAPPING_INFO": 52,
@@ -17456,7 +17474,12 @@
         "BUSINESS_BROADCAST_AUDIENCE_SELECTION": 203,
         "BUSINESS_BROADCAST_CAMPAIGN_INSIGHTS": 204,
         "BUSINESS_BROADCAST_EDIT_CONTACT": 202,
+        "BUSINESS_BROADCAST_HOME": 300,
         "BUSINESS_BROADCAST_IMPORTED_CONTACT_WIZARD": 201,
+        "BUSINESS_BROADCAST_PREVIEW": 302,
+        "BUSINESS_BROADCAST_REVIEW": 303,
+        "BUSINESS_BROADCAST_SCHEDULE": 304,
+        "BUSINESS_BROADCAST_THREAD": 301,
         "BUSINESS_PROFILE_EDIT": 64,
         "BUSINESS_PROFILE_EDIT_ADDRESS": 70,
         "BUSINESS_PROFILE_EDIT_CATEGORIES": 66,
@@ -18072,6 +18095,7 @@
         "CLICK_FB_ALREADY_LINKED_CANCEL": 74,
         "CLICK_FB_ALREADY_LINKED_MANAGE_ACCOUNTS": 76,
         "CLICK_FB_CONNECT": 39,
+        "CLICK_GET_STARTED": 97,
         "CLICK_IG_CONNECT": 40,
         "CLICK_LEARN_MORE": 56,
         "CLICK_LINK_ERROR_UPSELL_USE_FB": 64,
@@ -18156,6 +18180,7 @@
         "IG_LINK_AND_RESERVE_USERNAME": 21,
         "PN_SHARING_SETTING": 22,
         "SMB_LINKING_BOTTOMSHEET": 18,
+        "USERNAME_ACTIVATION_BOTTOM_SHEET": 25,
         "USERNAME_COMPLETE": 6,
         "USERNAME_DELETE_DIALOG": 5,
         "USERNAME_EDIT": 3,
@@ -18187,6 +18212,7 @@
         "SMB_ACCOUNT_LINKING": 15,
         "SMB_FB_USERNAME_RESERVATION": 7,
         "USERNAME_ACTIVATION_BANNER": 4,
+        "USERNAME_ACTIVATION_PUSH_NOTIFICATION": 16,
         "USERNAME_KEY_UPSELL_PREACTIVATION_BANNER_WA": 13,
         "USERNAME_UPSELL": 1,
         "USERNAME_UPSELL_CREATION_BANNER_WA": 5,
@@ -19446,6 +19472,7 @@
       "values": {
         "CLICK": 1,
         "DISMISS": 2,
+        "PRICE_IMPRESSION": 5,
         "VIEW": 3
       }
     },
@@ -19503,6 +19530,17 @@
         "VIEW_ALL_PLANS": 34,
         "VIEW_STICKER_PACK": 14,
         "WHATSAPP_PLUS": 22
+      }
+    },
+    "WSUA_PRICE_BILLING_PERIOD": {
+      "export": "WSUA_PRICE_BILLING_PERIOD",
+      "module": "WAWebWamEnumWsuaPriceBillingPeriod",
+      "values": {
+        "DAY": 1,
+        "MINUTE": 5,
+        "MONTH": 3,
+        "WEEK": 2,
+        "YEAR": 4
       }
     },
     "WSUA_PRODUCT_TYPE": {
@@ -53269,6 +53307,11 @@
           "id": 17,
           "type": "integer"
         },
+        "stickerCutoutEligiblePhotoCount": {
+          "falcoName": "sticker_cutout_eligible_photo_count",
+          "id": 58,
+          "type": "integer"
+        },
         "transformCount": {
           "falcoName": "transform_count",
           "id": 52,
@@ -57775,6 +57818,41 @@
       "emittedByWorker": false,
       "falcoName": "wam_offline_resume_stage",
       "fields": {
+        "aeaOfflineCheckedMessageCount": {
+          "falcoName": "aea_offline_checked_message_count",
+          "id": 20,
+          "type": "integer"
+        },
+        "aeaOfflineFirstStateCount": {
+          "falcoName": "aea_offline_first_state_count",
+          "id": 21,
+          "type": "integer"
+        },
+        "aeaOfflineGossipEligibilityT": {
+          "falcoName": "aea_offline_gossip_eligibility_t",
+          "id": 22,
+          "type": "timer"
+        },
+        "aeaOfflineGossipIdentityT": {
+          "falcoName": "aea_offline_gossip_identity_t",
+          "id": 23,
+          "type": "timer"
+        },
+        "aeaOfflineGossipT": {
+          "falcoName": "aea_offline_gossip_t",
+          "id": 24,
+          "type": "timer"
+        },
+        "aeaOfflineGossipWriteT": {
+          "falcoName": "aea_offline_gossip_write_t",
+          "id": 25,
+          "type": "timer"
+        },
+        "aeaOfflineIdentityBaselineT": {
+          "falcoName": "aea_offline_identity_baseline_t",
+          "id": 26,
+          "type": "timer"
+        },
         "attemptId": {
           "falcoName": "attempt_id",
           "id": 13,
@@ -68613,6 +68691,42 @@
           "id": 13,
           "type": "string"
         },
+        "wsuaPriceAmountMinorUnits": {
+          "falcoName": "wsua_price_amount_minor_units",
+          "id": 17,
+          "type": "integer"
+        },
+        "wsuaPriceBillingLength": {
+          "falcoName": "wsua_price_billing_length",
+          "id": 18,
+          "type": "integer"
+        },
+        "wsuaPriceBillingPeriod": {
+          "enum": "WSUA_PRICE_BILLING_PERIOD",
+          "falcoName": "wsua_price_billing_period",
+          "id": 19,
+          "type": "enum"
+        },
+        "wsuaPriceCurrency": {
+          "falcoName": "wsua_price_currency",
+          "id": 20,
+          "type": "string"
+        },
+        "wsuaPriceDisplayedText": {
+          "falcoName": "wsua_price_displayed_text",
+          "id": 21,
+          "type": "string"
+        },
+        "wsuaPriceItemId": {
+          "falcoName": "wsua_price_item_id",
+          "id": 22,
+          "type": "string"
+        },
+        "wsuaPriceOfferId": {
+          "falcoName": "wsua_price_offer_id",
+          "id": 23,
+          "type": "string"
+        },
         "wsuaProductType": {
           "enum": "WSUA_PRODUCT_TYPE",
           "falcoName": "wsua_product_type",
@@ -76339,7 +76453,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1057913156",
+  "waVersion": "2.3000.1058136506",
   "wireFormat": {
     "markers": {
       "event": 1,

@@ -5104,201 +5104,6 @@
         "input": "string"
       }
     },
-    "EBMessageRangeQueryForThreads": {
-      "docId": "28919238594395137",
-      "operationKind": "query",
-      "originalName": "EBMessageRangeQueryForThreadsQuery",
-      "response": {
-        "viewer": {
-          "encrypted_backup": {
-            "id": "string",
-            "mailbox": {
-              "messages_from_selected_threads": [
-                {
-                  "backup_id": "string",
-                  "encrypted_messages": [
-                    {
-                      "attachment_data": [
-                        {
-                          "attachment_cdn_url": "string",
-                          "attachment_object_id": "string"
-                        }
-                      ],
-                      "echo_document": {
-                        "echo_document_string": "unknown",
-                        "encryption_version": "number",
-                        "epoch_anon_id": "string",
-                        "epoch_fingerprint": "unknown",
-                        "epoch_id": "string"
-                      },
-                      "otid": "unknown",
-                      "protobuf_stanzas": {
-                        "message_tags": [
-                          "string"
-                        ],
-                        "supplemental_protobufs": [
-                          {
-                            "encrypted_protobuf_stanza": "unknown",
-                            "encryption_version": "number",
-                            "epoch_anon_id": "string",
-                            "epoch_id": "string",
-                            "protobuf_timestamp_ms": "number",
-                            "sk_ciphertext": "string",
-                            "supplemental_key": "string",
-                            "supplemental_otid": "unknown"
-                          }
-                        ],
-                        "supplemental_protobufs_v2": [
-                          {
-                            "actor_token": "string",
-                            "encrypted_protobuf": "unknown",
-                            "franking_tag": "string",
-                            "mek_fbid": "string",
-                            "mek_id": "string",
-                            "message_encryption_version": "number",
-                            "message_metadata_version": "number",
-                            "protobuf_timestamp": "string",
-                            "reporting_tag": "string",
-                            "server_origin_content_type": "string",
-                            "supplemental_key": "string",
-                            "supplemental_otid": "unknown",
-                            "transport_sender_message_signature": "string",
-                            "transport_sender_signing_pk": "unknown"
-                          }
-                        ],
-                        "top_level_protobuf": {
-                          "encrypted_protobuf_stanza": "unknown",
-                          "encryption_version": "number",
-                          "epoch_anon_id": "string",
-                          "epoch_id": "string",
-                          "protobuf_timestamp_ms": "number",
-                          "sk_ciphertext": "string"
-                        },
-                        "top_level_protobuf_unencrypted": {
-                          "protobuf_timestamp_ms": "number",
-                          "unencrypted_protobuf": "unknown"
-                        },
-                        "top_level_protobuf_v2": {
-                          "actor_token": "string",
-                          "encrypted_protobuf": "unknown",
-                          "franking_tag": "string",
-                          "mek_fbid": "string",
-                          "mek_id": "string",
-                          "message_encryption_version": "number",
-                          "message_metadata_version": "number",
-                          "protobuf_timestamp": "string",
-                          "reporting_tag": "string",
-                          "server_origin_content_type": "string",
-                          "transport_sender_message_signature": "string",
-                          "transport_sender_signing_pk": "unknown"
-                        }
-                      }
-                    }
-                  ],
-                  "epoch_derivation_set": {
-                    "epoch_edges": [
-                      {
-                        "backward_edge": "unknown",
-                        "forward_edge": {
-                          "auth_public_key": "string",
-                          "encrypted_entropy": "unknown",
-                          "entropy_fingerprint": "unknown",
-                          "epoch_storage_public_key": "string",
-                          "psk_fingerprint": "unknown"
-                        },
-                        "from_epoch": {
-                          "epoch_anon_id": "string",
-                          "epoch_id": "string"
-                        },
-                        "from_epoch_fingerprint": "unknown",
-                        "to_epoch": {
-                          "epoch_anon_id": "string",
-                          "epoch_id": "string"
-                        },
-                        "to_epoch_fingerprint": "unknown"
-                      }
-                    ]
-                  },
-                  "exception_string": "unknown",
-                  "message_range_info": {
-                    "has_more_after": "boolean",
-                    "has_more_before": "boolean",
-                    "next_message_timestamp_ms_after": "unknown",
-                    "next_message_timestamp_ms_before": "unknown"
-                  },
-                  "minos_decryption_keys": [
-                    {
-                      "id": "string",
-                      "keys": {
-                        "mek_creator_info": {
-                          "mandrake_keys": {
-                            "encrypted_mek": "unknown",
-                            "mek_encryption_version": "number",
-                            "recipient_mailbox_head_hash": "string",
-                            "recipient_membership_proof": "string",
-                            "recipient_membership_proof_leaf_index": "number",
-                            "recipient_membership_proof_total_leaves": "unknown",
-                            "recipient_mmk_auth_pk": "unknown",
-                            "recipient_mmk_device_roster_hash": "string",
-                            "recipient_mmk_enc_pk": "unknown",
-                            "recipient_mmk_epoch_head": "unknown",
-                            "recipient_mmk_sequence_number": "unknown",
-                            "recipient_mmk_sig_pk": "unknown",
-                            "recipients_hash": "string",
-                            "sender_epoch_number": "unknown",
-                            "sender_mailbox_auth_pk": "unknown",
-                            "sender_mailbox_encryption_pk": "unknown",
-                            "sender_mailbox_signing_pk": "unknown",
-                            "sender_previous_epoch_head": "unknown",
-                            "sender_user_fbid": "string"
-                          },
-                          "minos_keys": {
-                            "sender_auth_pk": "unknown",
-                            "sender_epoch_head": "unknown"
-                          },
-                          "transport_keys": {
-                            "ephm_hpke_pk": "unknown",
-                            "ephm_signature": "string",
-                            "mek_creator_transport_signing_pk": "unknown"
-                          }
-                        },
-                        "mek_info": {
-                          "encrypted_mek": "unknown",
-                          "mek_creation_timestamp": "string",
-                          "mek_encryption_version": "number",
-                          "mek_id": "string",
-                          "roster_hash": "string"
-                        },
-                        "recipient_info": {
-                          "epoch_anon_id": "string",
-                          "epoch_fbid": "string",
-                          "epoch_head": "unknown"
-                        }
-                      }
-                    }
-                  ],
-                  "should_delete_mailbox": "boolean",
-                  "thread_not_found": "unknown",
-                  "thread_type": "string"
-                }
-              ]
-            }
-          }
-        }
-      },
-      "variables": [
-        "app_id",
-        "includeAttachmentData",
-        "restore_payload_strings",
-        "restore_type"
-      ],
-      "variablesShape": {
-        "app_id": "string",
-        "includeAttachmentData": "boolean",
-        "restore_payload_strings": "unknown",
-        "restore_type": "enum:INITIAL_RESTORE|RANGE_QUERY_RESTORE"
-      }
-    },
     "EBMinosFetchContactKeys": {
       "docId": "26531892553066563",
       "operationKind": "query",
@@ -7684,6 +7489,27 @@
       },
       "variables": [],
       "variablesShape": {}
+    },
+    "FetchOnlineOrLastStatus": {
+      "docId": "30009188932019998",
+      "operationKind": "query",
+      "originalName": "WAWebMexFetchOnlineOrLastStatusJobQuery",
+      "response": {
+        "xwa2_presence_data_platform_get_online_or_last_status": {
+          "presences": [
+            {
+              "last_seen": "string",
+              "user": "unknown"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
     },
     "FetchPhoneNumberSharingSettings": {
       "docId": "39968776652767233",
@@ -11383,7 +11209,7 @@
       }
     },
     "MAIBAChatNullStateContentContainer": {
-      "docId": "28729964673369515",
+      "docId": "30009054068702127",
       "operationKind": "query",
       "originalName": "MAIBAChatNullStateContentContainerQuery",
       "response": {
@@ -11413,8 +11239,10 @@
               },
               "prompt": "string",
               "recommendation_id": "string",
+              "recommendation_priority": "number",
               "slot": "number",
-              "title": "string"
+              "title": "string",
+              "waits_for_opening_message": "boolean"
             }
           ]
         }
@@ -11431,7 +11259,7 @@
       }
     },
     "MAIBAChatThread": {
-      "docId": "29517930767842973",
+      "docId": "29195573293398835",
       "operationKind": "query",
       "originalName": "MAIBAChatThreadQuery",
       "response": {
@@ -11585,6 +11413,7 @@
                                 "branch_condition": "unknown",
                                 "branch_description": "string",
                                 "brand_ig_user_id": "string",
+                                "brand_page_id": "string",
                                 "budget_and_duration_description": "string",
                                 "budget_recommendation_source": "string",
                                 "business_asset_ig_user_id": "string",
@@ -12131,6 +11960,11 @@
                                 "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                                 "single_apply_uses_template": "boolean",
                                 "sparkline_label": "string",
+                                "sparkline_object_ids": [
+                                  "string"
+                                ],
+                                "sparkline_object_name": "string",
+                                "sparkline_object_type": "string",
                                 "spec_type": "string",
                                 "special_ad_categories_description": "string",
                                 "specs": [
@@ -12251,6 +12085,7 @@
                   "message_id": "string",
                   "message_origin": "string",
                   "metadata": {
+                    "axon_agent": "string",
                     "entrypoint_qe_universes": "string",
                     "is_axon_routed": "boolean",
                     "is_maiba_unchained": "boolean",
@@ -13235,7 +13070,7 @@
       }
     },
     "MAIBAGraphQLSendMessageV2Query": {
-      "docId": "29251943887761769",
+      "docId": "28566278529714145",
       "operationKind": "mutation",
       "originalName": "MAIBAGraphQLSendMessageV2QueryMutation",
       "response": {},
@@ -13442,7 +13277,7 @@
       }
     },
     "MAIBAHoverHookCard": {
-      "docId": "41176212695303295",
+      "docId": "30492179990369703",
       "operationKind": "mutation",
       "originalName": "MAIBAHoverHookCardMutation",
       "response": {
@@ -13509,6 +13344,7 @@
                       "branch_condition": "unknown",
                       "branch_description": "string",
                       "brand_ig_user_id": "string",
+                      "brand_page_id": "string",
                       "budget_and_duration_description": "string",
                       "budget_recommendation_source": "string",
                       "business_asset_ig_user_id": "string",
@@ -14060,6 +13896,11 @@
                       "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                       "single_apply_uses_template": "boolean",
                       "sparkline_label": "string",
+                      "sparkline_object_ids": [
+                        "string"
+                      ],
+                      "sparkline_object_name": "string",
+                      "sparkline_object_type": "string",
                       "spec_type": "string",
                       "special_ad_categories_description": "string",
                       "specs": [
@@ -14732,7 +14573,7 @@
       }
     },
     "MAIBAMessageList": {
-      "docId": "29335629306092523",
+      "docId": "29614014234881756",
       "operationKind": "query",
       "originalName": "MAIBAMessageListQuery",
       "response": {
@@ -14873,6 +14714,7 @@
                                 "branch_condition": "unknown",
                                 "branch_description": "string",
                                 "brand_ig_user_id": "string",
+                                "brand_page_id": "string",
                                 "budget_and_duration_description": "string",
                                 "budget_recommendation_source": "string",
                                 "business_asset_ig_user_id": "string",
@@ -15425,6 +15267,11 @@
                                 "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                                 "single_apply_uses_template": "boolean",
                                 "sparkline_label": "string",
+                                "sparkline_object_ids": [
+                                  "string"
+                                ],
+                                "sparkline_object_name": "string",
+                                "sparkline_object_type": "string",
                                 "spec_type": "string",
                                 "special_ad_categories_description": "string",
                                 "specs": [
@@ -15545,6 +15392,7 @@
                   "message_id": "string",
                   "message_origin": "string",
                   "metadata": {
+                    "axon_agent": "string",
                     "entrypoint_qe_universes": "string",
                     "is_axon_routed": "boolean",
                     "is_maiba_unchained": "boolean",
@@ -15930,7 +15778,7 @@
       }
     },
     "MAIBAOrgmanInviteConfirmation": {
-      "docId": "28952478127787390",
+      "docId": "30109990535355728",
       "operationKind": "mutation",
       "originalName": "MAIBAOrgmanInviteConfirmationMutation",
       "response": {
@@ -16061,6 +15909,7 @@
                           "branch_condition": "unknown",
                           "branch_description": "string",
                           "brand_ig_user_id": "string",
+                          "brand_page_id": "string",
                           "budget_and_duration_description": "string",
                           "budget_recommendation_source": "string",
                           "business_asset_ig_user_id": "string",
@@ -16613,6 +16462,11 @@
                           "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                           "single_apply_uses_template": "boolean",
                           "sparkline_label": "string",
+                          "sparkline_object_ids": [
+                            "string"
+                          ],
+                          "sparkline_object_name": "string",
+                          "sparkline_object_type": "string",
                           "spec_type": "string",
                           "special_ad_categories_description": "string",
                           "specs": [
@@ -16733,6 +16587,7 @@
             "message_id": "string",
             "message_origin": "string",
             "metadata": {
+              "axon_agent": "string",
               "entrypoint_qe_universes": "string",
               "is_axon_routed": "boolean",
               "is_maiba_unchained": "boolean",
@@ -16927,6 +16782,7 @@
                           "branch_condition": "unknown",
                           "branch_description": "string",
                           "brand_ig_user_id": "string",
+                          "brand_page_id": "string",
                           "budget_and_duration_description": "string",
                           "budget_recommendation_source": "string",
                           "business_asset_ig_user_id": "string",
@@ -17479,6 +17335,11 @@
                           "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                           "single_apply_uses_template": "boolean",
                           "sparkline_label": "string",
+                          "sparkline_object_ids": [
+                            "string"
+                          ],
+                          "sparkline_object_name": "string",
+                          "sparkline_object_type": "string",
                           "spec_type": "string",
                           "special_ad_categories_description": "string",
                           "specs": [
@@ -17599,6 +17460,7 @@
             "message_id": "string",
             "message_origin": "string",
             "metadata": {
+              "axon_agent": "string",
               "entrypoint_qe_universes": "string",
               "is_axon_routed": "boolean",
               "is_maiba_unchained": "boolean",
@@ -17714,40 +17576,8 @@
         "task_id": "string"
       }
     },
-    "MAIBAPerformanceDiagnosisAccordionWidget": {
-      "docId": "29968875446080347",
-      "operationKind": "query",
-      "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetQuery",
-      "response": {
-        "perf_summary_fetch_insight_maiba": {
-          "bot_response_id": "string",
-          "external_conversation_id": "string",
-          "offline_threading_id": "string",
-          "results": [
-            {
-              "composed_explanation": {
-                "content": [
-                  {
-                    "__typename": "string"
-                  }
-                ]
-              },
-              "composed_explanation_v2": {},
-              "title": "string"
-            }
-          ],
-          "status": "enum:LLM_GATEWAY_ELIGIBLE"
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": {}
-      }
-    },
     "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP": {
-      "docId": "28955615050802014",
+      "docId": "30073148505602214",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPQuery",
       "response": {
@@ -17775,27 +17605,11 @@
       }
     },
     "MAIBAPerformanceDiagnosisEligibilityGate": {
-      "docId": "40788507510762805",
+      "docId": "40545678161714034",
       "operationKind": "query",
       "originalName": "MAIBAPerformanceDiagnosisEligibilityGateQuery",
       "response": {
         "perf_summary_fetch_insight_maiba": {
-          "bot_response_id": "string",
-          "external_conversation_id": "string",
-          "offline_threading_id": "string",
-          "results": [
-            {
-              "composed_explanation": {
-                "content": [
-                  {
-                    "__typename": "string"
-                  }
-                ]
-              },
-              "composed_explanation_v2": {},
-              "title": "string"
-            }
-          ],
           "status": "string"
         }
       },
@@ -21043,6 +20857,44 @@
         "input": {}
       }
     },
+    "MpsReceiverFetchGraphQLSticker": {
+      "docId": "27636200009321630",
+      "operationKind": "query",
+      "originalName": "MpsReceiverFetchGraphQLStickerQuery",
+      "response": {
+        "media_receiver_fetch_deidentified": {
+          "cdn_url": "string",
+          "expiration_timestamp_ms": "number",
+          "height": "number",
+          "mime_type": "string",
+          "receiver_fetch_id": "string",
+          "width": "number"
+        }
+      },
+      "variables": [
+        "receiverFetchId"
+      ],
+      "variablesShape": {
+        "receiverFetchId": "string"
+      }
+    },
+    "MpsReceiverFetchGraphQLXMA": {
+      "docId": "28682534378114191",
+      "operationKind": "query",
+      "originalName": "MpsReceiverFetchGraphQLXMAQuery",
+      "response": {
+        "msgr_xma_receiver_fetch_deidentified": {
+          "error_code": "number",
+          "xma_dataclass": "unknown"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "NativeMLModel": {
       "docId": "32743078615336512",
       "operationKind": "query",
@@ -21914,6 +21766,133 @@
           "name": "string",
           "org_id": "string",
           "secondary_member_tag_name": "string"
+        }
+      }
+    },
+    "OrgEmailVerificationJobSend": {
+      "docId": "29679185761768394",
+      "operationKind": "mutation",
+      "originalName": "WAWebOrgEmailVerificationJobSendMutation",
+      "response": {
+        "xwa2_org_send_email": {
+          "error_reason": "string",
+          "status": "enum:ALREADY_VERIFIED|SENT|VERIFIED"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "email": "string"
+        }
+      }
+    },
+    "OrgEmailVerificationJobVerify": {
+      "docId": "29031665229860698",
+      "operationKind": "mutation",
+      "originalName": "WAWebOrgEmailVerificationJobVerifyMutation",
+      "response": {
+        "xwa2_org_verify_email": {
+          "error_reason": "string",
+          "status": "enum:VERIFIED"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "code": "string",
+          "email": "string"
+        }
+      }
+    },
+    "OrgJoinGraphQLCheckDisplayName": {
+      "docId": "29470670905889854",
+      "operationKind": "query",
+      "originalName": "WAWebOrgJoinGraphQLCheckDisplayNameQuery",
+      "response": {
+        "xwa_org_check_display_name": {
+          "error_reason": "enum:INVALID_DISPLAY_NAME|INVITE_EXPIRED|NOT_FOUND_OR_UNAVAILABLE",
+          "normalized_name": "string",
+          "refusal_reason": "enum:EMOJI|LEADING_AT|NO_LETTER|STYLED_TEXT|SYMBOL|TOO_LONG",
+          "status": "enum:SUCCESS"
+        }
+      },
+      "variables": [
+        "displayName"
+      ],
+      "variablesShape": {
+        "displayName": "string"
+      }
+    },
+    "OrgJoinGraphQLCheckEmail": {
+      "docId": "29132312506423253",
+      "operationKind": "query",
+      "originalName": "WAWebOrgJoinGraphQLCheckEmailQuery",
+      "response": {
+        "xwa_org_check_email_eligibility": {
+          "error_reason": "enum:INVALID_DISPLAY_NAME|INVITE_EXPIRED|NOT_FOUND_OR_UNAVAILABLE",
+          "status": "enum:SUCCESS"
+        }
+      },
+      "variables": [
+        "email",
+        "linkToken"
+      ],
+      "variablesShape": {
+        "email": "string",
+        "linkToken": "string"
+      }
+    },
+    "OrgJoinGraphQLInvitePreview": {
+      "docId": "28812051068487846",
+      "operationKind": "query",
+      "originalName": "WAWebOrgJoinGraphQLInvitePreviewQuery",
+      "response": {
+        "xwa_org_invite_link_preview": {
+          "error_reason": "enum:INVITE_EXPIRED|NOT_FOUND_OR_UNAVAILABLE",
+          "org_id": "string",
+          "org_preview": {
+            "description": "string",
+            "icon_url": "string",
+            "member_count": "number",
+            "member_tag_name": "string",
+            "member_tag_options": "unknown",
+            "name": "string"
+          },
+          "status": "enum:SUCCESS"
+        }
+      },
+      "variables": [
+        "linkToken"
+      ],
+      "variablesShape": {
+        "linkToken": "string"
+      }
+    },
+    "OrgJoinGraphQLJoin": {
+      "docId": "39846647141649978",
+      "operationKind": "mutation",
+      "originalName": "WAWebOrgJoinGraphQLJoinMutation",
+      "response": {
+        "xwa_org_join": {
+          "error_reason": "enum:INVALID_DISPLAY_NAME|INVITE_EXPIRED|NOT_FOUND_OR_UNAVAILABLE",
+          "org_id": "string",
+          "status": "enum:SUCCESS"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "email": "string",
+          "link_token": "string",
+          "member_tag": "string",
+          "org_display_last_name": "string",
+          "org_display_name": "string"
         }
       }
     },
@@ -24223,6 +24202,90 @@
         "surface": "unknown"
       }
     },
+    "SmbAppointmentCreateService": {
+      "docId": "29391027857232918",
+      "operationKind": "mutation",
+      "originalName": "WAWebSmbAppointmentCreateServiceJobMutation",
+      "response": {
+        "xfb_wa_create_appointment_service": {
+          "service": {
+            "accept_mode": "string",
+            "availability": [
+              {
+                "day_of_week": "number",
+                "end_time_in_min": "number",
+                "start_time_in_min": "number"
+              }
+            ],
+            "booking_form_fields": [
+              {
+                "is_enabled": "boolean",
+                "key": "string",
+                "label": "string"
+              }
+            ],
+            "color": "string",
+            "custom_location_text": "string",
+            "duration_minutes": "number",
+            "id": "string",
+            "location": "unknown",
+            "location_types": "unknown",
+            "max_advance_days": "number",
+            "min_notice_minutes": "number",
+            "state": "string",
+            "timezone_id": "string",
+            "title": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
+    "SmbAppointmentServicesFetch": {
+      "docId": "30615918991331438",
+      "operationKind": "query",
+      "originalName": "WAWebSmbAppointmentServicesFetchJobQuery",
+      "response": {
+        "xfb_wa_appointment_services": {
+          "services": [
+            {
+              "accept_mode": "string",
+              "availability": [
+                {
+                  "day_of_week": "number",
+                  "end_time_in_min": "number",
+                  "start_time_in_min": "number"
+                }
+              ],
+              "booking_form_fields": [
+                {
+                  "is_enabled": "boolean",
+                  "key": "string",
+                  "label": "string"
+                }
+              ],
+              "color": "string",
+              "custom_location_text": "string",
+              "duration_minutes": "number",
+              "id": "string",
+              "location": "unknown",
+              "location_types": "unknown",
+              "max_advance_days": "number",
+              "min_notice_minutes": "number",
+              "state": "enum:ACTIVE|ARCHIVED",
+              "timezone_id": "string",
+              "title": "string"
+            }
+          ]
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "StartConversationTemplateReengagementWithCatalogSection": {
       "docId": "9481135698661663",
       "operationKind": "query",
@@ -25138,7 +25201,7 @@
       }
     },
     "WorkDirectoryFetchMemberProfile": {
-      "docId": "28322286044114661",
+      "docId": "30081847048087776",
       "operationKind": "query",
       "originalName": "WAWebWorkDirectoryFetchMemberProfileJobQuery",
       "response": {
@@ -25146,6 +25209,10 @@
           "company_name": "string",
           "designation": "string",
           "id": "string",
+          "silence_outside_work_hours": {
+            "calls": "boolean",
+            "messages": "boolean"
+          },
           "team": "string",
           "work_hours": {
             "intervals": [
@@ -25154,7 +25221,8 @@
                 "end_minute": "number",
                 "start_minute": "number"
               }
-            ]
+            ],
+            "timezone": "unknown"
           }
         }
       },
@@ -25198,6 +25266,22 @@
       "variablesShape": {
         "after": "string",
         "first": "number"
+      }
+    },
+    "WorkHoursSave": {
+      "docId": "29469556319332899",
+      "operationKind": "mutation",
+      "originalName": "WAWebWorkHoursSaveJobMutation",
+      "response": {
+        "xwa_whatsapp_for_work_update_profile": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
       }
     },
     "makeA2UIBusinessNameValidator": {
@@ -25256,7 +25340,7 @@
       }
     },
     "refetchMAIBAPendingMessages": {
-      "docId": "29306377938984360",
+      "docId": "29976927155244547",
       "operationKind": "query",
       "originalName": "refetchMAIBAPendingMessagesQuery",
       "response": {
@@ -25386,6 +25470,7 @@
                         "branch_condition": "unknown",
                         "branch_description": "string",
                         "brand_ig_user_id": "string",
+                        "brand_page_id": "string",
                         "budget_and_duration_description": "string",
                         "budget_recommendation_source": "string",
                         "business_asset_ig_user_id": "string",
@@ -25938,6 +26023,11 @@
                         "signals_action": "enum:COPY_PIXEL_CODE|CREATE_DATASET|ENABLE_AAM|ENABLE_AUTOMATIC_EVENTS|ENABLE_CAPIG|OPEN_PIXEL_HELPER",
                         "single_apply_uses_template": "boolean",
                         "sparkline_label": "string",
+                        "sparkline_object_ids": [
+                          "string"
+                        ],
+                        "sparkline_object_name": "string",
+                        "sparkline_object_type": "string",
                         "spec_type": "string",
                         "special_ad_categories_description": "string",
                         "specs": [
@@ -26062,6 +26152,7 @@
           "message_id": "string",
           "message_origin": "string",
           "metadata": {
+            "axon_agent": "string",
             "entrypoint_qe_universes": "string",
             "is_axon_routed": "boolean",
             "is_maiba_unchained": "boolean",
@@ -27797,6 +27888,29 @@
         "input": {}
       }
     },
+    "useMAIBASubmitFeedback": {
+      "docId": "27353641387598815",
+      "operationKind": "mutation",
+      "originalName": "useMAIBASubmitFeedbackMutation",
+      "response": {
+        "xfb_maiba_submit_feedback": {
+          "bot_feedback_kind": "enum:NEGATIVE_ACCURATE|NEGATIVE_GENERIC|NEGATIVE_HELPFUL|NEGATIVE_INTERESTING|NEGATIVE_NOT_CUSTOMIZABLE|NEGATIVE_NOT_ENTERTAINING|NEGATIVE_NOT_INTERESTING|NEGATIVE_NOT_RELEVANT_TO_TEXT|NEGATIVE_NOT_VISUALLY_APPEALING|NEGATIVE_OTHER|NEGATIVE_REFUSED|NEGATIVE_SAFE|POSITIVE",
+          "message_id": "string"
+        }
+      },
+      "variables": [
+        "bot_feedback_kind",
+        "external_conversation_id",
+        "freeform_feedback_text",
+        "message_id"
+      ],
+      "variablesShape": {
+        "bot_feedback_kind": "enum:NEGATIVE_ACCURATE|NEGATIVE_GENERIC|NEGATIVE_HELPFUL|NEGATIVE_INTERESTING|NEGATIVE_NOT_CUSTOMIZABLE|NEGATIVE_NOT_ENTERTAINING|NEGATIVE_NOT_INTERESTING|NEGATIVE_NOT_RELEVANT_TO_TEXT|NEGATIVE_NOT_VISUALLY_APPEALING|NEGATIVE_OTHER|NEGATIVE_REFUSED|NEGATIVE_SAFE|POSITIVE",
+        "external_conversation_id": "string",
+        "freeform_feedback_text": "string",
+        "message_id": "string"
+      }
+    },
     "useMAIBASummaryData": {
       "docId": "27518166864458128",
       "operationKind": "query",
@@ -27847,29 +27961,6 @@
       ],
       "variablesShape": {
         "input": {}
-      }
-    },
-    "useOptimalStartEligibility": {
-      "docId": "36012000338414015",
-      "operationKind": "query",
-      "originalName": "useOptimalStartEligibilityQuery",
-      "response": {
-        "ad_accounts": [
-          {
-            "id": "string",
-            "optimal_start_creation_eligible_objectives": [
-              {
-                "objective": "unknown"
-              }
-            ]
-          }
-        ]
-      },
-      "variables": [
-        "adAccountID"
-      ],
-      "variablesShape": {
-        "adAccountID": "string"
       }
     },
     "usePasskeyUpsellEligibilityCheck": {
@@ -28147,5 +28238,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1057913156"
+  "waVersion": "2.3000.1058136506"
 }

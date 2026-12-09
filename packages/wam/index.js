@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057913156
+// WhatsApp Version: 2.3000.1058136506
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -1915,6 +1915,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'BANNED_SHOP': 17,
         'BUSINESS_BROADCAST': 25,
         'BUSINESS_DIRECTORY': 19,
+        'CALL_SUMMARIES': 29,
         'CATALOG': 2,
         'CONTENT_HUB': 28,
         'CONTINUE_PROMPT': 13,
@@ -2163,6 +2164,9 @@ const WA_WAM_ENUMS = Object.freeze({
         'META_AI_PARTICIPANT_NUX': 131,
         'META_AI_VIDEO_CALL_ERROR': 137,
         'MINIMIZE_CALL': 13,
+        'MINI_PLAYER_INLINE_CONTROLS_SHOWN': 158,
+        'MINI_PLAYER_RESIZE_NARROWER': 157,
+        'MINI_PLAYER_RESIZE_WIDER': 156,
         'MUTE_OTHER': 50,
         'MUTE_OTHER_FOCUS_VIEW': 36,
         'OPEN_AUDIO_DEVICE_OPTIONS': 84,
@@ -4821,6 +4825,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'DEEP_LINK_DIRECTORY_DEEPER_CATEGORY_SELECTION': 34,
         'DEEP_LINK_DISAPPEARING_MODE': 25,
         'DEEP_LINK_DOWNLOAD_SOURCE_SFW': 129,
+        'DEEP_LINK_DPDP_VPC': 279,
         'DEEP_LINK_EDIT_AD': 82,
         'DEEP_LINK_EDIT_PROFILE_PIC': 47,
         'DEEP_LINK_EVENT': 230,
@@ -6167,6 +6172,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumEventV2HostEntryPoint',
         export: 'EVENT_V2_HOST_ENTRY_POINT',
         values: Object.freeze({
+        'BIZ_HOME_SCHEDULED_CALL_LIST': 9,
         'CALLS_TAB_UPCOMING_BANNER': 6,
         'EVENT_CREATION': 5,
         'EVENT_CREATION_IN_CHAT': 8,
@@ -6220,6 +6226,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumEventV2InviteeEntryPoint',
         export: 'EVENT_V2_INVITEE_ENTRY_POINT',
         values: Object.freeze({
+        'BIZ_HOME_SCHEDULED_CALL_LIST': 7,
         'CALLS_TAB_UPCOMING_BANNER': 5,
         'EVENT_LINK': 3,
         'EVENT_LIST': 1,
@@ -7458,6 +7465,12 @@ const WA_WAM_ENUMS = Object.freeze({
         'PERMISSION_CATEGORY_TAP': 161,
         'PERMISSION_DEFAULT_SELECTED': 160,
         'PERMISSION_UPDATE_ERROR': 165,
+        'PREAPPROVED_PURCHASES_IMPRESSION': 218,
+        'PREAPPROVED_PURCHASE_CANCEL_CONFIRM_TAP': 222,
+        'PREAPPROVED_PURCHASE_CANCEL_RESULT': 223,
+        'PREAPPROVED_PURCHASE_CANCEL_TAP': 221,
+        'PREAPPROVED_PURCHASE_DETAIL_IMPRESSION': 219,
+        'PREAPPROVED_PURCHASE_INSTRUCTIONS_IMPRESSION': 220,
         'RECOVERY_PIN_CHANGE': 169,
         'RECOVERY_PIN_CHANGE_CLICK': 168,
         'RECOVERY_PIN_VERIFIER_UPDATE': 170,
@@ -7504,6 +7517,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'TAP_UNLINK_BUTTON': 2,
         'TAP_WA_READ_WRITE_ACCESS': 5,
         'UNLINK_SUCCESS': 3,
+        'WALLET_IMPRESSION': 217,
         'WA_READ_WRITE_ACCESS_IMPRESSION': 4,
         'WA_READ_WRITE_ACCESS_LINK_SUCCESS': 6
         })
@@ -9964,6 +9978,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'HISTORY_SYNC_ILLEGAL_STATE_EXCEPTION': 20,
         'LTHASH_INCONSISTENCY_ON_DAILY_CHECK': 15,
         'LTHASH_INCONSISTENCY_ON_SNAPSHOT_MAC_MISMATCH': 16,
+        'MALFORMED_MUTATION_ON_APPLY': 24,
         'MALFORMED_PENDING_MUTATION': 12,
         'MESSAGE_RANGE_LAST_SYSTEM_MESSAGE_TIMESTAMP_SET': 2,
         'MESSAGE_RANGE_MESSAGES_CROSS_LIMIT': 5,
@@ -10757,6 +10772,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'ERROR_UPLOAD': 7,
         'ERROR_UPLOAD_CANCELLED_AUTOMATIC': 19,
         'ERROR_UPLOAD_CANCELLED_MANUALLY': 18,
+        'INTEGRITY_DROP': 24,
         'MEDIA_UPLOAD_FAILED': 16,
         'OK': 1,
         'SERVER_ERROR': 14
@@ -11157,6 +11173,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHANNEL_INFO': 32,
         'CHANNEL_LIST': 27,
         'CHAT': 39,
+        'CHAT_LIST': 58,
         'CHAT_PROFILE': 18,
         'CONTACT_SUPPORT': 6,
         'CONVERSATION_THREAD': 57,
@@ -11165,6 +11182,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'EDIT_CHANNEL_DIALOG': 25,
         'EDIT_PROFILE_PICTURE_CONFIRMATION': 11,
         'FMX_NOT_META_VERIFIED_BOTTOM_SHEET': 44,
+        'GLOBAL_SEARCH': 59,
         'LINKED_DEVICES': 5,
         'LINKED_DEVICES_EDU_SCREEN': 30,
         'MESSAGE_CAPPING_INFO': 52,
@@ -17510,7 +17528,12 @@ const WA_WAM_ENUMS = Object.freeze({
         'BUSINESS_BROADCAST_AUDIENCE_SELECTION': 203,
         'BUSINESS_BROADCAST_CAMPAIGN_INSIGHTS': 204,
         'BUSINESS_BROADCAST_EDIT_CONTACT': 202,
+        'BUSINESS_BROADCAST_HOME': 300,
         'BUSINESS_BROADCAST_IMPORTED_CONTACT_WIZARD': 201,
+        'BUSINESS_BROADCAST_PREVIEW': 302,
+        'BUSINESS_BROADCAST_REVIEW': 303,
+        'BUSINESS_BROADCAST_SCHEDULE': 304,
+        'BUSINESS_BROADCAST_THREAD': 301,
         'BUSINESS_PROFILE_EDIT': 64,
         'BUSINESS_PROFILE_EDIT_ADDRESS': 70,
         'BUSINESS_PROFILE_EDIT_CATEGORIES': 66,
@@ -18126,6 +18149,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CLICK_FB_ALREADY_LINKED_CANCEL': 74,
         'CLICK_FB_ALREADY_LINKED_MANAGE_ACCOUNTS': 76,
         'CLICK_FB_CONNECT': 39,
+        'CLICK_GET_STARTED': 97,
         'CLICK_IG_CONNECT': 40,
         'CLICK_LEARN_MORE': 56,
         'CLICK_LINK_ERROR_UPSELL_USE_FB': 64,
@@ -18210,6 +18234,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'IG_LINK_AND_RESERVE_USERNAME': 21,
         'PN_SHARING_SETTING': 22,
         'SMB_LINKING_BOTTOMSHEET': 18,
+        'USERNAME_ACTIVATION_BOTTOM_SHEET': 25,
         'USERNAME_COMPLETE': 6,
         'USERNAME_DELETE_DIALOG': 5,
         'USERNAME_EDIT': 3,
@@ -18241,6 +18266,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SMB_ACCOUNT_LINKING': 15,
         'SMB_FB_USERNAME_RESERVATION': 7,
         'USERNAME_ACTIVATION_BANNER': 4,
+        'USERNAME_ACTIVATION_PUSH_NOTIFICATION': 16,
         'USERNAME_KEY_UPSELL_PREACTIVATION_BANNER_WA': 13,
         'USERNAME_UPSELL': 1,
         'USERNAME_UPSELL_CREATION_BANNER_WA': 5,
@@ -19500,6 +19526,7 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'CLICK': 1,
         'DISMISS': 2,
+        'PRICE_IMPRESSION': 5,
         'VIEW': 3
         })
     }),
@@ -19557,6 +19584,17 @@ const WA_WAM_ENUMS = Object.freeze({
         'VIEW_ALL_PLANS': 34,
         'VIEW_STICKER_PACK': 14,
         'WHATSAPP_PLUS': 22
+        })
+    }),
+    WSUA_PRICE_BILLING_PERIOD: Object.freeze({
+        module: 'WAWebWamEnumWsuaPriceBillingPeriod',
+        export: 'WSUA_PRICE_BILLING_PERIOD',
+        values: Object.freeze({
+        'DAY': 1,
+        'MINUTE': 5,
+        'MONTH': 3,
+        'WEEK': 2,
+        'YEAR': 4
         })
     }),
     WSUA_PRODUCT_TYPE: Object.freeze({
@@ -28245,6 +28283,7 @@ const WA_WAM_EVENTS = Object.freeze({
             photoQualitySetting: Object.freeze({ id: 27, type: 'enum', enum: 'MEDIA_QUALITY', falcoName: 'photo_quality_setting' }),
             pickerSessionId: Object.freeze({ id: 30, type: 'integer', falcoName: 'picker_session_id' }),
             statusRecipients: Object.freeze({ id: 17, type: 'integer', falcoName: 'status_recipients' }),
+            stickerCutoutEligiblePhotoCount: Object.freeze({ id: 58, type: 'integer', falcoName: 'sticker_cutout_eligible_photo_count' }),
             transformCount: Object.freeze({ id: 52, type: 'integer', falcoName: 'transform_count' }),
             videoQualitySetting: Object.freeze({ id: 28, type: 'enum', enum: 'MEDIA_QUALITY', falcoName: 'video_quality_setting' })
         })
@@ -29440,6 +29479,13 @@ const WA_WAM_EVENTS = Object.freeze({
         requiredFields: Object.freeze([]),
         conditions: Object.freeze([]),
         fields: Object.freeze({
+            aeaOfflineCheckedMessageCount: Object.freeze({ id: 20, type: 'integer', falcoName: 'aea_offline_checked_message_count' }),
+            aeaOfflineFirstStateCount: Object.freeze({ id: 21, type: 'integer', falcoName: 'aea_offline_first_state_count' }),
+            aeaOfflineGossipEligibilityT: Object.freeze({ id: 22, type: 'timer', falcoName: 'aea_offline_gossip_eligibility_t' }),
+            aeaOfflineGossipIdentityT: Object.freeze({ id: 23, type: 'timer', falcoName: 'aea_offline_gossip_identity_t' }),
+            aeaOfflineGossipT: Object.freeze({ id: 24, type: 'timer', falcoName: 'aea_offline_gossip_t' }),
+            aeaOfflineGossipWriteT: Object.freeze({ id: 25, type: 'timer', falcoName: 'aea_offline_gossip_write_t' }),
+            aeaOfflineIdentityBaselineT: Object.freeze({ id: 26, type: 'timer', falcoName: 'aea_offline_identity_baseline_t' }),
             attemptId: Object.freeze({ id: 13, type: 'integer', falcoName: 'attempt_id' }),
             chatThreadCount: Object.freeze({ id: 4, type: 'integer', falcoName: 'chat_thread_count' }),
             currentOfflineStage: Object.freeze({ id: 1, type: 'enum', enum: 'OFFLINE_RESUME_STAGES', falcoName: 'current_offline_stage' }),
@@ -32499,6 +32545,13 @@ const WA_WAM_EVENTS = Object.freeze({
             wsuaBenefitGroup: Object.freeze({ id: 11, type: 'string', falcoName: 'wsua_benefit_group' }),
             wsuaBenefitsShown: Object.freeze({ id: 9, type: 'string', falcoName: 'wsua_benefits_shown' }),
             wsuaEligibleSubscriptions: Object.freeze({ id: 13, type: 'string', falcoName: 'wsua_eligible_subscriptions' }),
+            wsuaPriceAmountMinorUnits: Object.freeze({ id: 17, type: 'integer', falcoName: 'wsua_price_amount_minor_units' }),
+            wsuaPriceBillingLength: Object.freeze({ id: 18, type: 'integer', falcoName: 'wsua_price_billing_length' }),
+            wsuaPriceBillingPeriod: Object.freeze({ id: 19, type: 'enum', enum: 'WSUA_PRICE_BILLING_PERIOD', falcoName: 'wsua_price_billing_period' }),
+            wsuaPriceCurrency: Object.freeze({ id: 20, type: 'string', falcoName: 'wsua_price_currency' }),
+            wsuaPriceDisplayedText: Object.freeze({ id: 21, type: 'string', falcoName: 'wsua_price_displayed_text' }),
+            wsuaPriceItemId: Object.freeze({ id: 22, type: 'string', falcoName: 'wsua_price_item_id' }),
+            wsuaPriceOfferId: Object.freeze({ id: 23, type: 'string', falcoName: 'wsua_price_offer_id' }),
             wsuaProductType: Object.freeze({ id: 3, type: 'enum', enum: 'WSUA_PRODUCT_TYPE', falcoName: 'wsua_product_type' }),
             wsuaQuickPromotionId: Object.freeze({ id: 4, type: 'string', falcoName: 'wsua_quick_promotion_id' }),
             wsuaReferral: Object.freeze({ id: 5, type: 'enum', enum: 'WSUA_REFERRAL', falcoName: 'wsua_referral' }),

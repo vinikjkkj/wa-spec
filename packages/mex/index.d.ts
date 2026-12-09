@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057913156
+// WhatsApp Version: 2.3000.1058136506
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -151,7 +151,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly DirectSupportConsentCardContinue: WaMexPersistId
     readonly DirectSupportConsentCardDismiss: WaMexPersistId
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexPersistId
-    readonly EBMessageRangeQueryForThreads: WaMexPersistId
     readonly EBMinosFetchContactKeys: WaMexPersistId
     readonly EditBizProfile: WaMexPersistId
     readonly EmailInviteEligibility: WaMexPersistId
@@ -200,6 +199,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchNewslettersAdminCapabilities: WaMexPersistId
     readonly FetchOHAIKeyConfig: WaMexPersistId
     readonly FetchOIDCState: WaMexPersistId
+    readonly FetchOnlineOrLastStatus: WaMexPersistId
     readonly FetchPhoneNumberSharingSettings: WaMexPersistId
     readonly FetchPlaintextLinkPreview: WaMexPersistId
     readonly FetchQuickPromotions: WaMexPersistId
@@ -336,7 +336,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MAIBAOrgmanInviteConfirmation: WaMexPersistId
     readonly MAIBAPageReference: WaMexPersistId
     readonly MAIBAPauseAsyncTask: WaMexPersistId
-    readonly MAIBAPerformanceDiagnosisAccordionWidget: WaMexPersistId
     readonly MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP: WaMexPersistId
     readonly MAIBAPerformanceDiagnosisEligibilityGate: WaMexPersistId
     readonly MAIBAPlatformUserMessageAttachment: WaMexPersistId
@@ -383,6 +382,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MetaPayVaultLabyrinthDelete: WaMexPersistId
     readonly MetaPayVaultLabyrinthFetchAll: WaMexPersistId
     readonly MetaPayVaultLabyrinthSave: WaMexPersistId
+    readonly MpsReceiverFetchGraphQLSticker: WaMexPersistId
+    readonly MpsReceiverFetchGraphQLXMA: WaMexPersistId
     readonly NativeMLModel: WaMexPersistId
     readonly NewsletterAddPaidPartnershipLabel: WaMexPersistId
     readonly NewsletterBlockUser: WaMexPersistId
@@ -412,6 +413,12 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly OrgAdminGraphQLSetMemberRole: WaMexPersistId
     readonly OrgAdminGraphQLSubmitBulkGroupRequest: WaMexPersistId
     readonly OrgAdminGraphQLUpdateOrg: WaMexPersistId
+    readonly OrgEmailVerificationJobSend: WaMexPersistId
+    readonly OrgEmailVerificationJobVerify: WaMexPersistId
+    readonly OrgJoinGraphQLCheckDisplayName: WaMexPersistId
+    readonly OrgJoinGraphQLCheckEmail: WaMexPersistId
+    readonly OrgJoinGraphQLInvitePreview: WaMexPersistId
+    readonly OrgJoinGraphQLJoin: WaMexPersistId
     readonly OrgMemberUpdateNotificationHandler: WaMexPersistId
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexPersistId
     readonly PaymentsPasskeyHasCredential: WaMexPersistId
@@ -466,6 +473,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly SharableEventUpdateRsvp: WaMexPersistId
     readonly SignupMetadata: WaMexPersistId
     readonly SkipStoppedMessages: WaMexPersistId
+    readonly SmbAppointmentCreateService: WaMexPersistId
+    readonly SmbAppointmentServicesFetch: WaMexPersistId
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexPersistId
     readonly StartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegeneration: WaMexPersistId
     readonly StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlows: WaMexPersistId
@@ -505,6 +514,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexPersistId
     readonly WorkDirectoryFetchMemberProfile: WaMexPersistId
     readonly WorkDirectoryFetchMembers: WaMexPersistId
+    readonly WorkHoursSave: WaMexPersistId
     readonly makeA2UIBusinessNameValidator: WaMexPersistId
     readonly makeA2UIPageNameValidator: WaMexPersistId
     readonly markMAIBAFabRecommendationToastsRead: WaMexPersistId
@@ -567,10 +577,10 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useMAIBARecordRecommendationEngagement: WaMexPersistId
     readonly useMAIBASalesHandoffBookingUpdate: WaMexPersistId
     readonly useMAIBASpendingLimitServerUpdate: WaMexPersistId
+    readonly useMAIBASubmitFeedback: WaMexPersistId
     readonly useMAIBASummaryData: WaMexPersistId
     readonly useMAIBAViewAllRecsFromOSPill: WaMexPersistId
     readonly useMAIBAViewProactiveSummary: WaMexPersistId
-    readonly useOptimalStartEligibility: WaMexPersistId
     readonly usePasskeyUpsellEligibilityCheck: WaMexPersistId
     readonly usePreloadMAIBAChatOnReady: WaMexPersistId
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexPersistId
@@ -721,7 +731,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly DirectSupportConsentCardContinue: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
     readonly DirectSupportConsentCardDismiss: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly EBMessageRangeQueryForThreads: WaMexOperationSchema<'query', readonly ['app_id', 'includeAttachmentData', 'restore_payload_strings', 'restore_type']>
     readonly EBMinosFetchContactKeys: WaMexOperationSchema<'query', readonly ['input']>
     readonly EditBizProfile: WaMexOperationSchema<'mutation', readonly ['input', 'lid']>
     readonly EmailInviteEligibility: WaMexOperationSchema<'query', readonly []>
@@ -770,6 +779,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchNewslettersAdminCapabilities: WaMexOperationSchema<'query', readonly []>
     readonly FetchOHAIKeyConfig: WaMexOperationSchema<'query', readonly []>
     readonly FetchOIDCState: WaMexOperationSchema<'query', readonly []>
+    readonly FetchOnlineOrLastStatus: WaMexOperationSchema<'query', readonly ['input']>
     readonly FetchPhoneNumberSharingSettings: WaMexOperationSchema<'query', readonly ['input']>
     readonly FetchPlaintextLinkPreview: WaMexOperationSchema<'query', readonly ['input']>
     readonly FetchQuickPromotions: WaMexOperationSchema<'query', readonly ['nux_ids', 'trigger_context']>
@@ -906,7 +916,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MAIBAOrgmanInviteConfirmation: WaMexOperationSchema<'mutation', readonly ['input', 'shouldFetchMessageDebugInfo']>
     readonly MAIBAPageReference: WaMexOperationSchema<'query', readonly ['id']>
     readonly MAIBAPauseAsyncTask: WaMexOperationSchema<'mutation', readonly ['task_id']>
-    readonly MAIBAPerformanceDiagnosisAccordionWidget: WaMexOperationSchema<'query', readonly ['input']>
     readonly MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP: WaMexOperationSchema<'query', readonly ['input']>
     readonly MAIBAPerformanceDiagnosisEligibilityGate: WaMexOperationSchema<'query', readonly ['input']>
     readonly MAIBAPlatformUserMessageAttachment: WaMexOperationSchema<'query', readonly ['attachments', 'skipQuery']>
@@ -953,6 +962,8 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MetaPayVaultLabyrinthDelete: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MetaPayVaultLabyrinthFetchAll: WaMexOperationSchema<'query', readonly ['input']>
     readonly MetaPayVaultLabyrinthSave: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly MpsReceiverFetchGraphQLSticker: WaMexOperationSchema<'query', readonly ['receiverFetchId']>
+    readonly MpsReceiverFetchGraphQLXMA: WaMexOperationSchema<'query', readonly ['input']>
     readonly NativeMLModel: WaMexOperationSchema<'query', readonly ['client_capability_metadata', 'model_request_metadatas']>
     readonly NewsletterAddPaidPartnershipLabel: WaMexOperationSchema<'mutation', readonly ['message_type', 'newsletter_id', 'server_id']>
     readonly NewsletterBlockUser: WaMexOperationSchema<'mutation', readonly ['newsletter_id', 'response_server_id', 'server_id']>
@@ -982,6 +993,12 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly OrgAdminGraphQLSetMemberRole: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly OrgAdminGraphQLSubmitBulkGroupRequest: WaMexOperationSchema<'mutation', readonly ['createGroupsPlan', 'operation', 'orgID']>
     readonly OrgAdminGraphQLUpdateOrg: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly OrgEmailVerificationJobSend: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly OrgEmailVerificationJobVerify: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly OrgJoinGraphQLCheckDisplayName: WaMexOperationSchema<'query', readonly ['displayName']>
+    readonly OrgJoinGraphQLCheckEmail: WaMexOperationSchema<'query', readonly ['email', 'linkToken']>
+    readonly OrgJoinGraphQLInvitePreview: WaMexOperationSchema<'query', readonly ['linkToken']>
+    readonly OrgJoinGraphQLJoin: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly OrgMemberUpdateNotificationHandler: WaMexOperationSchema<'query', readonly []>
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOperationSchema<'query', readonly []>
     readonly PaymentsPasskeyHasCredential: WaMexOperationSchema<'query', readonly []>
@@ -1036,6 +1053,8 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly SharableEventUpdateRsvp: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly SignupMetadata: WaMexOperationSchema<'query', readonly ['phone_number', 'signup_id']>
     readonly SkipStoppedMessages: WaMexOperationSchema<'mutation', readonly ['external_conversation_id', 'linked_ad_account_id', 'offline_threading_id', 'surface']>
+    readonly SmbAppointmentCreateService: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly SmbAppointmentServicesFetch: WaMexOperationSchema<'query', readonly []>
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexOperationSchema<'query', readonly ['page_id']>
     readonly StartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegeneration: WaMexOperationSchema<'query', readonly ['ad_account_id', 'ad_caption', 'destination_type', 'page_id', 'post_id', 'skip']>
     readonly StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlows: WaMexOperationSchema<'query', readonly ['enableRTCRelay', 'input', 'rtcPageIDs', 'tooltipPageIDs']>
@@ -1075,6 +1094,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexOperationSchema<'query', readonly ['wabaId']>
     readonly WorkDirectoryFetchMemberProfile: WaMexOperationSchema<'query', readonly ['lid']>
     readonly WorkDirectoryFetchMembers: WaMexOperationSchema<'query', readonly ['after', 'first']>
+    readonly WorkHoursSave: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly makeA2UIBusinessNameValidator: WaMexOperationSchema<'query', readonly ['business_name']>
     readonly makeA2UIPageNameValidator: WaMexOperationSchema<'query', readonly ['input_name']>
     readonly markMAIBAFabRecommendationToastsRead: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1137,10 +1157,10 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useMAIBARecordRecommendationEngagement: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useMAIBASalesHandoffBookingUpdate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useMAIBASpendingLimitServerUpdate: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useMAIBASubmitFeedback: WaMexOperationSchema<'mutation', readonly ['bot_feedback_kind', 'external_conversation_id', 'freeform_feedback_text', 'message_id']>
     readonly useMAIBASummaryData: WaMexOperationSchema<'query', readonly ['adAccountId']>
     readonly useMAIBAViewAllRecsFromOSPill: WaMexOperationSchema<'query', readonly ['adAccountId']>
     readonly useMAIBAViewProactiveSummary: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly useOptimalStartEligibility: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly usePasskeyUpsellEligibilityCheck: WaMexOperationSchema<'mutation', readonly ['encryptedContext']>
     readonly usePreloadMAIBAChatOnReady: WaMexOperationSchema<'query', readonly ['count', 'current_ad_account_id']>
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexOperationSchema<'query', readonly ['currentPageID']>
@@ -1932,13 +1952,6 @@ export type WaMexE2EEMetadataMailboxFetchGroupInfoV4Variables = {
     readonly input?: string
 }
 
-export type WaMexEBMessageRangeQueryForThreadsVariables = {
-    readonly app_id?: string
-    readonly includeAttachmentData?: boolean
-    readonly restore_payload_strings?: unknown
-    readonly restore_type?: 'INITIAL_RESTORE' | 'RANGE_QUERY_RESTORE'
-}
-
 export type WaMexEBMinosFetchContactKeysVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -2241,6 +2254,10 @@ export type WaMexFetchNewslettersAdminCapabilitiesVariables = Readonly<Record<st
 export type WaMexFetchOHAIKeyConfigVariables = Readonly<Record<string, never>>
 
 export type WaMexFetchOIDCStateVariables = Readonly<Record<string, never>>
+
+export type WaMexFetchOnlineOrLastStatusVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
 
 export type WaMexFetchPhoneNumberSharingSettingsVariables = {
     readonly input?: {
@@ -3076,10 +3093,6 @@ export type WaMexMAIBAPauseAsyncTaskVariables = {
     readonly task_id?: string
 }
 
-export type WaMexMAIBAPerformanceDiagnosisAccordionWidgetVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
-}
-
 export type WaMexMAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -3324,6 +3337,14 @@ export type WaMexMetaPayVaultLabyrinthSaveVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexMpsReceiverFetchGraphQLStickerVariables = {
+    readonly receiverFetchId?: string
+}
+
+export type WaMexMpsReceiverFetchGraphQLXMAVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
 export type WaMexNativeMLModelVariables = {
     readonly client_capability_metadata?: string
     readonly model_request_metadatas?: string
@@ -3496,6 +3517,42 @@ export type WaMexOrgAdminGraphQLUpdateOrgVariables = {
         readonly name?: string
         readonly org_id?: string
         readonly secondary_member_tag_name?: string
+    }
+}
+
+export type WaMexOrgEmailVerificationJobSendVariables = {
+    readonly input?: {
+        readonly email?: string
+    }
+}
+
+export type WaMexOrgEmailVerificationJobVerifyVariables = {
+    readonly input?: {
+        readonly code?: string
+        readonly email?: string
+    }
+}
+
+export type WaMexOrgJoinGraphQLCheckDisplayNameVariables = {
+    readonly displayName?: string
+}
+
+export type WaMexOrgJoinGraphQLCheckEmailVariables = {
+    readonly email?: string
+    readonly linkToken?: string
+}
+
+export type WaMexOrgJoinGraphQLInvitePreviewVariables = {
+    readonly linkToken?: string
+}
+
+export type WaMexOrgJoinGraphQLJoinVariables = {
+    readonly input?: {
+        readonly email?: string
+        readonly link_token?: string
+        readonly member_tag?: string
+        readonly org_display_last_name?: string
+        readonly org_display_name?: string
     }
 }
 
@@ -3819,6 +3876,12 @@ export type WaMexSkipStoppedMessagesVariables = {
     readonly surface?: unknown
 }
 
+export type WaMexSmbAppointmentCreateServiceVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
+export type WaMexSmbAppointmentServicesFetchVariables = Readonly<Record<string, never>>
+
 export type WaMexStartConversationTemplateReengagementWithCatalogSectionVariables = {
     readonly page_id?: string
 }
@@ -4020,6 +4083,10 @@ export type WaMexWorkDirectoryFetchMemberProfileVariables = {
 export type WaMexWorkDirectoryFetchMembersVariables = {
     readonly after?: string
     readonly first?: number
+}
+
+export type WaMexWorkHoursSaveVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
 }
 
 export type WaMexmakeA2UIBusinessNameValidatorVariables = {
@@ -4326,6 +4393,13 @@ export type WaMexuseMAIBASpendingLimitServerUpdateVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexuseMAIBASubmitFeedbackVariables = {
+    readonly bot_feedback_kind?: 'NEGATIVE_ACCURATE' | 'NEGATIVE_GENERIC' | 'NEGATIVE_HELPFUL' | 'NEGATIVE_INTERESTING' | 'NEGATIVE_NOT_CUSTOMIZABLE' | 'NEGATIVE_NOT_ENTERTAINING' | 'NEGATIVE_NOT_INTERESTING' | 'NEGATIVE_NOT_RELEVANT_TO_TEXT' | 'NEGATIVE_NOT_VISUALLY_APPEALING' | 'NEGATIVE_OTHER' | 'NEGATIVE_REFUSED' | 'NEGATIVE_SAFE' | 'POSITIVE'
+    readonly external_conversation_id?: string
+    readonly freeform_feedback_text?: string
+    readonly message_id?: string
+}
+
 export type WaMexuseMAIBASummaryDataVariables = {
     readonly adAccountId?: string
 }
@@ -4336,10 +4410,6 @@ export type WaMexuseMAIBAViewAllRecsFromOSPillVariables = {
 
 export type WaMexuseMAIBAViewProactiveSummaryVariables = {
     readonly input?: Readonly<Record<string, unknown>>
-}
-
-export type WaMexuseOptimalStartEligibilityVariables = {
-    readonly adAccountID?: string
 }
 
 export type WaMexusePasskeyUpsellEligibilityCheckVariables = {
@@ -4539,7 +4609,6 @@ export interface WaMexOperationVariables {
     readonly DirectSupportConsentCardContinue: WaMexDirectSupportConsentCardContinueVariables
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissVariables
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Variables
-    readonly EBMessageRangeQueryForThreads: WaMexEBMessageRangeQueryForThreadsVariables
     readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysVariables
     readonly EditBizProfile: WaMexEditBizProfileVariables
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityVariables
@@ -4588,6 +4657,7 @@ export interface WaMexOperationVariables {
     readonly FetchNewslettersAdminCapabilities: WaMexFetchNewslettersAdminCapabilitiesVariables
     readonly FetchOHAIKeyConfig: WaMexFetchOHAIKeyConfigVariables
     readonly FetchOIDCState: WaMexFetchOIDCStateVariables
+    readonly FetchOnlineOrLastStatus: WaMexFetchOnlineOrLastStatusVariables
     readonly FetchPhoneNumberSharingSettings: WaMexFetchPhoneNumberSharingSettingsVariables
     readonly FetchPlaintextLinkPreview: WaMexFetchPlaintextLinkPreviewVariables
     readonly FetchQuickPromotions: WaMexFetchQuickPromotionsVariables
@@ -4724,7 +4794,6 @@ export interface WaMexOperationVariables {
     readonly MAIBAOrgmanInviteConfirmation: WaMexMAIBAOrgmanInviteConfirmationVariables
     readonly MAIBAPageReference: WaMexMAIBAPageReferenceVariables
     readonly MAIBAPauseAsyncTask: WaMexMAIBAPauseAsyncTaskVariables
-    readonly MAIBAPerformanceDiagnosisAccordionWidget: WaMexMAIBAPerformanceDiagnosisAccordionWidgetVariables
     readonly MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP: WaMexMAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPVariables
     readonly MAIBAPerformanceDiagnosisEligibilityGate: WaMexMAIBAPerformanceDiagnosisEligibilityGateVariables
     readonly MAIBAPlatformUserMessageAttachment: WaMexMAIBAPlatformUserMessageAttachmentVariables
@@ -4771,6 +4840,8 @@ export interface WaMexOperationVariables {
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteVariables
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllVariables
     readonly MetaPayVaultLabyrinthSave: WaMexMetaPayVaultLabyrinthSaveVariables
+    readonly MpsReceiverFetchGraphQLSticker: WaMexMpsReceiverFetchGraphQLStickerVariables
+    readonly MpsReceiverFetchGraphQLXMA: WaMexMpsReceiverFetchGraphQLXMAVariables
     readonly NativeMLModel: WaMexNativeMLModelVariables
     readonly NewsletterAddPaidPartnershipLabel: WaMexNewsletterAddPaidPartnershipLabelVariables
     readonly NewsletterBlockUser: WaMexNewsletterBlockUserVariables
@@ -4800,6 +4871,12 @@ export interface WaMexOperationVariables {
     readonly OrgAdminGraphQLSetMemberRole: WaMexOrgAdminGraphQLSetMemberRoleVariables
     readonly OrgAdminGraphQLSubmitBulkGroupRequest: WaMexOrgAdminGraphQLSubmitBulkGroupRequestVariables
     readonly OrgAdminGraphQLUpdateOrg: WaMexOrgAdminGraphQLUpdateOrgVariables
+    readonly OrgEmailVerificationJobSend: WaMexOrgEmailVerificationJobSendVariables
+    readonly OrgEmailVerificationJobVerify: WaMexOrgEmailVerificationJobVerifyVariables
+    readonly OrgJoinGraphQLCheckDisplayName: WaMexOrgJoinGraphQLCheckDisplayNameVariables
+    readonly OrgJoinGraphQLCheckEmail: WaMexOrgJoinGraphQLCheckEmailVariables
+    readonly OrgJoinGraphQLInvitePreview: WaMexOrgJoinGraphQLInvitePreviewVariables
+    readonly OrgJoinGraphQLJoin: WaMexOrgJoinGraphQLJoinVariables
     readonly OrgMemberUpdateNotificationHandler: WaMexOrgMemberUpdateNotificationHandlerVariables
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOrgMemberUpdateNotificationHandlerPnLidChangeVariables
     readonly PaymentsPasskeyHasCredential: WaMexPaymentsPasskeyHasCredentialVariables
@@ -4854,6 +4931,8 @@ export interface WaMexOperationVariables {
     readonly SharableEventUpdateRsvp: WaMexSharableEventUpdateRsvpVariables
     readonly SignupMetadata: WaMexSignupMetadataVariables
     readonly SkipStoppedMessages: WaMexSkipStoppedMessagesVariables
+    readonly SmbAppointmentCreateService: WaMexSmbAppointmentCreateServiceVariables
+    readonly SmbAppointmentServicesFetch: WaMexSmbAppointmentServicesFetchVariables
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexStartConversationTemplateReengagementWithCatalogSectionVariables
     readonly StartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegeneration: WaMexStartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegenerationVariables
     readonly StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlows: WaMexStartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlowsVariables
@@ -4893,6 +4972,7 @@ export interface WaMexOperationVariables {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsVariables
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileVariables
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersVariables
+    readonly WorkHoursSave: WaMexWorkHoursSaveVariables
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorVariables
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorVariables
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadVariables
@@ -4955,10 +5035,10 @@ export interface WaMexOperationVariables {
     readonly useMAIBARecordRecommendationEngagement: WaMexuseMAIBARecordRecommendationEngagementVariables
     readonly useMAIBASalesHandoffBookingUpdate: WaMexuseMAIBASalesHandoffBookingUpdateVariables
     readonly useMAIBASpendingLimitServerUpdate: WaMexuseMAIBASpendingLimitServerUpdateVariables
+    readonly useMAIBASubmitFeedback: WaMexuseMAIBASubmitFeedbackVariables
     readonly useMAIBASummaryData: WaMexuseMAIBASummaryDataVariables
     readonly useMAIBAViewAllRecsFromOSPill: WaMexuseMAIBAViewAllRecsFromOSPillVariables
     readonly useMAIBAViewProactiveSummary: WaMexuseMAIBAViewProactiveSummaryVariables
-    readonly useOptimalStartEligibility: WaMexuseOptimalStartEligibilityVariables
     readonly usePasskeyUpsellEligibilityCheck: WaMexusePasskeyUpsellEligibilityCheckVariables
     readonly usePreloadMAIBAChatOnReady: WaMexusePreloadMAIBAChatOnReadyVariables
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingVariables
@@ -7872,169 +7952,6 @@ export type WaMexE2EEMetadataMailboxFetchGroupInfoV4Response = {
     }
 }
 
-export type WaMexEBMessageRangeQueryForThreadsResponse = {
-    readonly viewer?: {
-        readonly encrypted_backup?: {
-            readonly id?: string
-            readonly mailbox?: {
-                readonly messages_from_selected_threads?: ReadonlyArray<{
-                    readonly backup_id?: string
-                    readonly encrypted_messages?: ReadonlyArray<{
-                        readonly attachment_data?: ReadonlyArray<{
-                            readonly attachment_cdn_url?: string
-                            readonly attachment_object_id?: string
-                        }>
-                        readonly echo_document?: {
-                            readonly echo_document_string?: unknown
-                            readonly encryption_version?: number
-                            readonly epoch_anon_id?: string
-                            readonly epoch_fingerprint?: unknown
-                            readonly epoch_id?: string
-                        }
-                        readonly otid?: unknown
-                        readonly protobuf_stanzas?: {
-                            readonly message_tags?: ReadonlyArray<string>
-                            readonly supplemental_protobufs?: ReadonlyArray<{
-                                readonly encrypted_protobuf_stanza?: unknown
-                                readonly encryption_version?: number
-                                readonly epoch_anon_id?: string
-                                readonly epoch_id?: string
-                                readonly protobuf_timestamp_ms?: number
-                                readonly sk_ciphertext?: string
-                                readonly supplemental_key?: string
-                                readonly supplemental_otid?: unknown
-                            }>
-                            readonly supplemental_protobufs_v2?: ReadonlyArray<{
-                                readonly actor_token?: string
-                                readonly encrypted_protobuf?: unknown
-                                readonly franking_tag?: string
-                                readonly mek_fbid?: string
-                                readonly mek_id?: string
-                                readonly message_encryption_version?: number
-                                readonly message_metadata_version?: number
-                                readonly protobuf_timestamp?: string
-                                readonly reporting_tag?: string
-                                readonly server_origin_content_type?: string
-                                readonly supplemental_key?: string
-                                readonly supplemental_otid?: unknown
-                                readonly transport_sender_message_signature?: string
-                                readonly transport_sender_signing_pk?: unknown
-                            }>
-                            readonly top_level_protobuf?: {
-                                readonly encrypted_protobuf_stanza?: unknown
-                                readonly encryption_version?: number
-                                readonly epoch_anon_id?: string
-                                readonly epoch_id?: string
-                                readonly protobuf_timestamp_ms?: number
-                                readonly sk_ciphertext?: string
-                            }
-                            readonly top_level_protobuf_unencrypted?: {
-                                readonly protobuf_timestamp_ms?: number
-                                readonly unencrypted_protobuf?: unknown
-                            }
-                            readonly top_level_protobuf_v2?: {
-                                readonly actor_token?: string
-                                readonly encrypted_protobuf?: unknown
-                                readonly franking_tag?: string
-                                readonly mek_fbid?: string
-                                readonly mek_id?: string
-                                readonly message_encryption_version?: number
-                                readonly message_metadata_version?: number
-                                readonly protobuf_timestamp?: string
-                                readonly reporting_tag?: string
-                                readonly server_origin_content_type?: string
-                                readonly transport_sender_message_signature?: string
-                                readonly transport_sender_signing_pk?: unknown
-                            }
-                        }
-                    }>
-                    readonly epoch_derivation_set?: {
-                        readonly epoch_edges?: ReadonlyArray<{
-                            readonly backward_edge?: unknown
-                            readonly forward_edge?: {
-                                readonly auth_public_key?: string
-                                readonly encrypted_entropy?: unknown
-                                readonly entropy_fingerprint?: unknown
-                                readonly epoch_storage_public_key?: string
-                                readonly psk_fingerprint?: unknown
-                            }
-                            readonly from_epoch?: {
-                                readonly epoch_anon_id?: string
-                                readonly epoch_id?: string
-                            }
-                            readonly from_epoch_fingerprint?: unknown
-                            readonly to_epoch?: {
-                                readonly epoch_anon_id?: string
-                                readonly epoch_id?: string
-                            }
-                            readonly to_epoch_fingerprint?: unknown
-                        }>
-                    }
-                    readonly exception_string?: unknown
-                    readonly message_range_info?: {
-                        readonly has_more_after?: boolean
-                        readonly has_more_before?: boolean
-                        readonly next_message_timestamp_ms_after?: unknown
-                        readonly next_message_timestamp_ms_before?: unknown
-                    }
-                    readonly minos_decryption_keys?: ReadonlyArray<{
-                        readonly id?: string
-                        readonly keys?: {
-                            readonly mek_creator_info?: {
-                                readonly mandrake_keys?: {
-                                    readonly encrypted_mek?: unknown
-                                    readonly mek_encryption_version?: number
-                                    readonly recipient_mailbox_head_hash?: string
-                                    readonly recipient_membership_proof?: string
-                                    readonly recipient_membership_proof_leaf_index?: number
-                                    readonly recipient_membership_proof_total_leaves?: unknown
-                                    readonly recipient_mmk_auth_pk?: unknown
-                                    readonly recipient_mmk_device_roster_hash?: string
-                                    readonly recipient_mmk_enc_pk?: unknown
-                                    readonly recipient_mmk_epoch_head?: unknown
-                                    readonly recipient_mmk_sequence_number?: unknown
-                                    readonly recipient_mmk_sig_pk?: unknown
-                                    readonly recipients_hash?: string
-                                    readonly sender_epoch_number?: unknown
-                                    readonly sender_mailbox_auth_pk?: unknown
-                                    readonly sender_mailbox_encryption_pk?: unknown
-                                    readonly sender_mailbox_signing_pk?: unknown
-                                    readonly sender_previous_epoch_head?: unknown
-                                    readonly sender_user_fbid?: string
-                                }
-                                readonly minos_keys?: {
-                                    readonly sender_auth_pk?: unknown
-                                    readonly sender_epoch_head?: unknown
-                                }
-                                readonly transport_keys?: {
-                                    readonly ephm_hpke_pk?: unknown
-                                    readonly ephm_signature?: string
-                                    readonly mek_creator_transport_signing_pk?: unknown
-                                }
-                            }
-                            readonly mek_info?: {
-                                readonly encrypted_mek?: unknown
-                                readonly mek_creation_timestamp?: string
-                                readonly mek_encryption_version?: number
-                                readonly mek_id?: string
-                                readonly roster_hash?: string
-                            }
-                            readonly recipient_info?: {
-                                readonly epoch_anon_id?: string
-                                readonly epoch_fbid?: string
-                                readonly epoch_head?: unknown
-                            }
-                        }
-                    }>
-                    readonly should_delete_mailbox?: boolean
-                    readonly thread_not_found?: unknown
-                    readonly thread_type?: string
-                }>
-            }
-        }
-    }
-}
-
 export type WaMexEBMinosFetchContactKeysResponse = {
     readonly xfb_minos_fetch_mailbox_public_keys?: {
         readonly __typename?: string
@@ -9659,6 +9576,15 @@ export type WaMexFetchOHAIKeyConfigResponse = {
 
 export type WaMexFetchOIDCStateResponse = {
     readonly xfb_wa_biz_get_oidc_state?: string
+}
+
+export type WaMexFetchOnlineOrLastStatusResponse = {
+    readonly xwa2_presence_data_platform_get_online_or_last_status?: {
+        readonly presences?: ReadonlyArray<{
+            readonly last_seen?: string
+            readonly user?: unknown
+        }>
+    }
 }
 
 export type WaMexFetchPhoneNumberSharingSettingsResponse = {
@@ -11971,8 +11897,10 @@ export type WaMexMAIBAChatNullStateContentContainerResponse = {
             }
             readonly prompt?: string
             readonly recommendation_id?: string
+            readonly recommendation_priority?: number
             readonly slot?: number
             readonly title?: string
+            readonly waits_for_opening_message?: boolean
         }>
     }
 }
@@ -12117,6 +12045,7 @@ export type WaMexMAIBAChatThreadResponse = {
                                         readonly branch_condition?: unknown
                                         readonly branch_description?: string
                                         readonly brand_ig_user_id?: string
+                                        readonly brand_page_id?: string
                                         readonly budget_and_duration_description?: string
                                         readonly budget_recommendation_source?: string
                                         readonly business_asset_ig_user_id?: string
@@ -12597,6 +12526,9 @@ export type WaMexMAIBAChatThreadResponse = {
                                         readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                                         readonly single_apply_uses_template?: boolean
                                         readonly sparkline_label?: string
+                                        readonly sparkline_object_ids?: ReadonlyArray<string>
+                                        readonly sparkline_object_name?: string
+                                        readonly sparkline_object_type?: string
                                         readonly spec_type?: string
                                         readonly special_ad_categories_description?: string
                                         readonly specs?: ReadonlyArray<{
@@ -12705,6 +12637,7 @@ export type WaMexMAIBAChatThreadResponse = {
                     readonly message_id?: string
                     readonly message_origin?: string
                     readonly metadata?: {
+                        readonly axon_agent?: string
                         readonly entrypoint_qe_universes?: string
                         readonly is_axon_routed?: boolean
                         readonly is_maiba_unchained?: boolean
@@ -13412,6 +13345,7 @@ export type WaMexMAIBAHoverHookCardResponse = {
                         readonly branch_condition?: unknown
                         readonly branch_description?: string
                         readonly brand_ig_user_id?: string
+                        readonly brand_page_id?: string
                         readonly budget_and_duration_description?: string
                         readonly budget_recommendation_source?: string
                         readonly business_asset_ig_user_id?: string
@@ -13891,6 +13825,9 @@ export type WaMexMAIBAHoverHookCardResponse = {
                         readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                         readonly single_apply_uses_template?: boolean
                         readonly sparkline_label?: string
+                        readonly sparkline_object_ids?: ReadonlyArray<string>
+                        readonly sparkline_object_name?: string
+                        readonly sparkline_object_type?: string
                         readonly spec_type?: string
                         readonly special_ad_categories_description?: string
                         readonly specs?: ReadonlyArray<{
@@ -14435,6 +14372,7 @@ export type WaMexMAIBAMessageListResponse = {
                                         readonly branch_condition?: unknown
                                         readonly branch_description?: string
                                         readonly brand_ig_user_id?: string
+                                        readonly brand_page_id?: string
                                         readonly budget_and_duration_description?: string
                                         readonly budget_recommendation_source?: string
                                         readonly business_asset_ig_user_id?: string
@@ -14915,6 +14853,9 @@ export type WaMexMAIBAMessageListResponse = {
                                         readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                                         readonly single_apply_uses_template?: boolean
                                         readonly sparkline_label?: string
+                                        readonly sparkline_object_ids?: ReadonlyArray<string>
+                                        readonly sparkline_object_name?: string
+                                        readonly sparkline_object_type?: string
                                         readonly spec_type?: string
                                         readonly special_ad_categories_description?: string
                                         readonly specs?: ReadonlyArray<{
@@ -15023,6 +14964,7 @@ export type WaMexMAIBAMessageListResponse = {
                     readonly message_id?: string
                     readonly message_origin?: string
                     readonly metadata?: {
+                        readonly axon_agent?: string
                         readonly entrypoint_qe_universes?: string
                         readonly is_axon_routed?: boolean
                         readonly is_maiba_unchained?: boolean
@@ -15370,6 +15312,7 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
                                 readonly branch_condition?: unknown
                                 readonly branch_description?: string
                                 readonly brand_ig_user_id?: string
+                                readonly brand_page_id?: string
                                 readonly budget_and_duration_description?: string
                                 readonly budget_recommendation_source?: string
                                 readonly business_asset_ig_user_id?: string
@@ -15850,6 +15793,9 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
                                 readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                                 readonly single_apply_uses_template?: boolean
                                 readonly sparkline_label?: string
+                                readonly sparkline_object_ids?: ReadonlyArray<string>
+                                readonly sparkline_object_name?: string
+                                readonly sparkline_object_type?: string
                                 readonly spec_type?: string
                                 readonly special_ad_categories_description?: string
                                 readonly specs?: ReadonlyArray<{
@@ -15958,6 +15904,7 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
             readonly message_id?: string
             readonly message_origin?: string
             readonly metadata?: {
+                readonly axon_agent?: string
                 readonly entrypoint_qe_universes?: string
                 readonly is_axon_routed?: boolean
                 readonly is_maiba_unchained?: boolean
@@ -16130,6 +16077,7 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
                                 readonly branch_condition?: unknown
                                 readonly branch_description?: string
                                 readonly brand_ig_user_id?: string
+                                readonly brand_page_id?: string
                                 readonly budget_and_duration_description?: string
                                 readonly budget_recommendation_source?: string
                                 readonly business_asset_ig_user_id?: string
@@ -16610,6 +16558,9 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
                                 readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                                 readonly single_apply_uses_template?: boolean
                                 readonly sparkline_label?: string
+                                readonly sparkline_object_ids?: ReadonlyArray<string>
+                                readonly sparkline_object_name?: string
+                                readonly sparkline_object_type?: string
                                 readonly spec_type?: string
                                 readonly special_ad_categories_description?: string
                                 readonly specs?: ReadonlyArray<{
@@ -16718,6 +16669,7 @@ export type WaMexMAIBAOrgmanInviteConfirmationResponse = {
             readonly message_id?: string
             readonly message_origin?: string
             readonly metadata?: {
+                readonly axon_agent?: string
                 readonly entrypoint_qe_universes?: string
                 readonly is_axon_routed?: boolean
                 readonly is_maiba_unchained?: boolean
@@ -16795,24 +16747,6 @@ export type WaMexMAIBAPauseAsyncTaskResponse = {
     }
 }
 
-export type WaMexMAIBAPerformanceDiagnosisAccordionWidgetResponse = {
-    readonly perf_summary_fetch_insight_maiba?: {
-        readonly bot_response_id?: string
-        readonly external_conversation_id?: string
-        readonly offline_threading_id?: string
-        readonly results?: ReadonlyArray<{
-            readonly composed_explanation?: {
-                readonly content?: ReadonlyArray<{
-                    readonly __typename?: string
-                }>
-            }
-            readonly composed_explanation_v2?: Readonly<Record<string, unknown>>
-            readonly title?: string
-        }>
-        readonly status?: 'LLM_GATEWAY_ELIGIBLE'
-    }
-}
-
 export type WaMexMAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPResponse = {
     readonly maiba_fetch_analyze_ep_insights?: {
         readonly insights?: ReadonlyArray<{
@@ -16829,18 +16763,6 @@ export type WaMexMAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPResponse = {
 
 export type WaMexMAIBAPerformanceDiagnosisEligibilityGateResponse = {
     readonly perf_summary_fetch_insight_maiba?: {
-        readonly bot_response_id?: string
-        readonly external_conversation_id?: string
-        readonly offline_threading_id?: string
-        readonly results?: ReadonlyArray<{
-            readonly composed_explanation?: {
-                readonly content?: ReadonlyArray<{
-                    readonly __typename?: string
-                }>
-            }
-            readonly composed_explanation_v2?: Readonly<Record<string, unknown>>
-            readonly title?: string
-        }>
         readonly status?: string
     }
 }
@@ -19138,6 +19060,24 @@ export type WaMexMetaPayVaultLabyrinthSaveResponse = {
     }
 }
 
+export type WaMexMpsReceiverFetchGraphQLStickerResponse = {
+    readonly media_receiver_fetch_deidentified?: {
+        readonly cdn_url?: string
+        readonly expiration_timestamp_ms?: number
+        readonly height?: number
+        readonly mime_type?: string
+        readonly receiver_fetch_id?: string
+        readonly width?: number
+    }
+}
+
+export type WaMexMpsReceiverFetchGraphQLXMAResponse = {
+    readonly msgr_xma_receiver_fetch_deidentified?: {
+        readonly error_code?: number
+        readonly xma_dataclass?: unknown
+    }
+}
+
 export type WaMexNativeMLModelResponse = {
     readonly aim_model_batched_manifest?: {
         readonly asset_count?: number
@@ -19581,6 +19521,60 @@ export type WaMexOrgAdminGraphQLUpdateOrgResponse = {
             readonly org_updated_ts_usec?: unknown
             readonly viewer_role?: string
         }
+        readonly status?: 'SUCCESS'
+    }
+}
+
+export type WaMexOrgEmailVerificationJobSendResponse = {
+    readonly xwa2_org_send_email?: {
+        readonly error_reason?: string
+        readonly status?: 'ALREADY_VERIFIED' | 'SENT' | 'VERIFIED'
+    }
+}
+
+export type WaMexOrgEmailVerificationJobVerifyResponse = {
+    readonly xwa2_org_verify_email?: {
+        readonly error_reason?: string
+        readonly status?: 'VERIFIED'
+    }
+}
+
+export type WaMexOrgJoinGraphQLCheckDisplayNameResponse = {
+    readonly xwa_org_check_display_name?: {
+        readonly error_reason?: 'INVALID_DISPLAY_NAME' | 'INVITE_EXPIRED' | 'NOT_FOUND_OR_UNAVAILABLE'
+        readonly normalized_name?: string
+        readonly refusal_reason?: 'EMOJI' | 'LEADING_AT' | 'NO_LETTER' | 'STYLED_TEXT' | 'SYMBOL' | 'TOO_LONG'
+        readonly status?: 'SUCCESS'
+    }
+}
+
+export type WaMexOrgJoinGraphQLCheckEmailResponse = {
+    readonly xwa_org_check_email_eligibility?: {
+        readonly error_reason?: 'INVALID_DISPLAY_NAME' | 'INVITE_EXPIRED' | 'NOT_FOUND_OR_UNAVAILABLE'
+        readonly status?: 'SUCCESS'
+    }
+}
+
+export type WaMexOrgJoinGraphQLInvitePreviewResponse = {
+    readonly xwa_org_invite_link_preview?: {
+        readonly error_reason?: 'INVITE_EXPIRED' | 'NOT_FOUND_OR_UNAVAILABLE'
+        readonly org_id?: string
+        readonly org_preview?: {
+            readonly description?: string
+            readonly icon_url?: string
+            readonly member_count?: number
+            readonly member_tag_name?: string
+            readonly member_tag_options?: unknown
+            readonly name?: string
+        }
+        readonly status?: 'SUCCESS'
+    }
+}
+
+export type WaMexOrgJoinGraphQLJoinResponse = {
+    readonly xwa_org_join?: {
+        readonly error_reason?: 'INVALID_DISPLAY_NAME' | 'INVITE_EXPIRED' | 'NOT_FOUND_OR_UNAVAILABLE'
+        readonly org_id?: string
         readonly status?: 'SUCCESS'
     }
 }
@@ -21078,6 +21072,64 @@ export type WaMexSkipStoppedMessagesResponse = {
     }
 }
 
+export type WaMexSmbAppointmentCreateServiceResponse = {
+    readonly xfb_wa_create_appointment_service?: {
+        readonly service?: {
+            readonly accept_mode?: string
+            readonly availability?: ReadonlyArray<{
+                readonly day_of_week?: number
+                readonly end_time_in_min?: number
+                readonly start_time_in_min?: number
+            }>
+            readonly booking_form_fields?: ReadonlyArray<{
+                readonly is_enabled?: boolean
+                readonly key?: string
+                readonly label?: string
+            }>
+            readonly color?: string
+            readonly custom_location_text?: string
+            readonly duration_minutes?: number
+            readonly id?: string
+            readonly location?: unknown
+            readonly location_types?: unknown
+            readonly max_advance_days?: number
+            readonly min_notice_minutes?: number
+            readonly state?: string
+            readonly timezone_id?: string
+            readonly title?: string
+        }
+    }
+}
+
+export type WaMexSmbAppointmentServicesFetchResponse = {
+    readonly xfb_wa_appointment_services?: {
+        readonly services?: ReadonlyArray<{
+            readonly accept_mode?: string
+            readonly availability?: ReadonlyArray<{
+                readonly day_of_week?: number
+                readonly end_time_in_min?: number
+                readonly start_time_in_min?: number
+            }>
+            readonly booking_form_fields?: ReadonlyArray<{
+                readonly is_enabled?: boolean
+                readonly key?: string
+                readonly label?: string
+            }>
+            readonly color?: string
+            readonly custom_location_text?: string
+            readonly duration_minutes?: number
+            readonly id?: string
+            readonly location?: unknown
+            readonly location_types?: unknown
+            readonly max_advance_days?: number
+            readonly min_notice_minutes?: number
+            readonly state?: 'ACTIVE' | 'ARCHIVED'
+            readonly timezone_id?: string
+            readonly title?: string
+        }>
+    }
+}
+
 export type WaMexStartConversationTemplateReengagementWithCatalogSectionResponse = {
     readonly page?: {
         readonly id?: string
@@ -21523,6 +21575,10 @@ export type WaMexWorkDirectoryFetchMemberProfileResponse = {
         readonly company_name?: string
         readonly designation?: string
         readonly id?: string
+        readonly silence_outside_work_hours?: {
+            readonly calls?: boolean
+            readonly messages?: boolean
+        }
         readonly team?: string
         readonly work_hours?: {
             readonly intervals?: ReadonlyArray<{
@@ -21530,6 +21586,7 @@ export type WaMexWorkDirectoryFetchMemberProfileResponse = {
                 readonly end_minute?: number
                 readonly start_minute?: number
             }>
+            readonly timezone?: unknown
         }
     }
 }
@@ -21552,6 +21609,12 @@ export type WaMexWorkDirectoryFetchMembersResponse = {
             readonly end_cursor?: string
             readonly has_next_page?: boolean
         }
+    }
+}
+
+export type WaMexWorkHoursSaveResponse = {
+    readonly xwa_whatsapp_for_work_update_profile?: {
+        readonly success?: boolean
     }
 }
 
@@ -21693,6 +21756,7 @@ export type WaMexrefetchMAIBAPendingMessagesResponse = {
                             readonly branch_condition?: unknown
                             readonly branch_description?: string
                             readonly brand_ig_user_id?: string
+                            readonly brand_page_id?: string
                             readonly budget_and_duration_description?: string
                             readonly budget_recommendation_source?: string
                             readonly business_asset_ig_user_id?: string
@@ -22173,6 +22237,9 @@ export type WaMexrefetchMAIBAPendingMessagesResponse = {
                             readonly signals_action?: 'COPY_PIXEL_CODE' | 'CREATE_DATASET' | 'ENABLE_AAM' | 'ENABLE_AUTOMATIC_EVENTS' | 'ENABLE_CAPIG' | 'OPEN_PIXEL_HELPER'
                             readonly single_apply_uses_template?: boolean
                             readonly sparkline_label?: string
+                            readonly sparkline_object_ids?: ReadonlyArray<string>
+                            readonly sparkline_object_name?: string
+                            readonly sparkline_object_type?: string
                             readonly spec_type?: string
                             readonly special_ad_categories_description?: string
                             readonly specs?: ReadonlyArray<{
@@ -22285,6 +22352,7 @@ export type WaMexrefetchMAIBAPendingMessagesResponse = {
         readonly message_id?: string
         readonly message_origin?: string
         readonly metadata?: {
+            readonly axon_agent?: string
             readonly entrypoint_qe_universes?: string
             readonly is_axon_routed?: boolean
             readonly is_maiba_unchained?: boolean
@@ -23192,6 +23260,13 @@ export type WaMexuseMAIBASpendingLimitServerUpdateResponse = {
     }
 }
 
+export type WaMexuseMAIBASubmitFeedbackResponse = {
+    readonly xfb_maiba_submit_feedback?: {
+        readonly bot_feedback_kind?: 'NEGATIVE_ACCURATE' | 'NEGATIVE_GENERIC' | 'NEGATIVE_HELPFUL' | 'NEGATIVE_INTERESTING' | 'NEGATIVE_NOT_CUSTOMIZABLE' | 'NEGATIVE_NOT_ENTERTAINING' | 'NEGATIVE_NOT_INTERESTING' | 'NEGATIVE_NOT_RELEVANT_TO_TEXT' | 'NEGATIVE_NOT_VISUALLY_APPEALING' | 'NEGATIVE_OTHER' | 'NEGATIVE_REFUSED' | 'NEGATIVE_SAFE' | 'POSITIVE'
+        readonly message_id?: string
+    }
+}
+
 export type WaMexuseMAIBASummaryDataResponse = {
     readonly maiba_proactive_summary_thread?: {
         readonly external_conversation_id?: string
@@ -23212,15 +23287,6 @@ export type WaMexuseMAIBAViewProactiveSummaryResponse = {
         readonly id?: string
         readonly thread_status?: string
     }
-}
-
-export type WaMexuseOptimalStartEligibilityResponse = {
-    readonly ad_accounts?: ReadonlyArray<{
-        readonly id?: string
-        readonly optimal_start_creation_eligible_objectives?: ReadonlyArray<{
-            readonly objective?: unknown
-        }>
-    }>
 }
 
 export type WaMexusePasskeyUpsellEligibilityCheckResponse = {
@@ -23480,7 +23546,6 @@ export interface WaMexOperationResponses {
     readonly DirectSupportConsentCardContinue: WaMexDirectSupportConsentCardContinueResponse
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissResponse
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Response
-    readonly EBMessageRangeQueryForThreads: WaMexEBMessageRangeQueryForThreadsResponse
     readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysResponse
     readonly EditBizProfile: WaMexEditBizProfileResponse
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityResponse
@@ -23529,6 +23594,7 @@ export interface WaMexOperationResponses {
     readonly FetchNewslettersAdminCapabilities: WaMexFetchNewslettersAdminCapabilitiesResponse
     readonly FetchOHAIKeyConfig: WaMexFetchOHAIKeyConfigResponse
     readonly FetchOIDCState: WaMexFetchOIDCStateResponse
+    readonly FetchOnlineOrLastStatus: WaMexFetchOnlineOrLastStatusResponse
     readonly FetchPhoneNumberSharingSettings: WaMexFetchPhoneNumberSharingSettingsResponse
     readonly FetchPlaintextLinkPreview: WaMexFetchPlaintextLinkPreviewResponse
     readonly FetchQuickPromotions: WaMexFetchQuickPromotionsResponse
@@ -23665,7 +23731,6 @@ export interface WaMexOperationResponses {
     readonly MAIBAOrgmanInviteConfirmation: WaMexMAIBAOrgmanInviteConfirmationResponse
     readonly MAIBAPageReference: WaMexMAIBAPageReferenceResponse
     readonly MAIBAPauseAsyncTask: WaMexMAIBAPauseAsyncTaskResponse
-    readonly MAIBAPerformanceDiagnosisAccordionWidget: WaMexMAIBAPerformanceDiagnosisAccordionWidgetResponse
     readonly MAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEP: WaMexMAIBAPerformanceDiagnosisAccordionWidgetAnalyzeEPResponse
     readonly MAIBAPerformanceDiagnosisEligibilityGate: WaMexMAIBAPerformanceDiagnosisEligibilityGateResponse
     readonly MAIBAPlatformUserMessageAttachment: WaMexMAIBAPlatformUserMessageAttachmentResponse
@@ -23712,6 +23777,8 @@ export interface WaMexOperationResponses {
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteResponse
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllResponse
     readonly MetaPayVaultLabyrinthSave: WaMexMetaPayVaultLabyrinthSaveResponse
+    readonly MpsReceiverFetchGraphQLSticker: WaMexMpsReceiverFetchGraphQLStickerResponse
+    readonly MpsReceiverFetchGraphQLXMA: WaMexMpsReceiverFetchGraphQLXMAResponse
     readonly NativeMLModel: WaMexNativeMLModelResponse
     readonly NewsletterAddPaidPartnershipLabel: WaMexNewsletterAddPaidPartnershipLabelResponse
     readonly NewsletterBlockUser: WaMexNewsletterBlockUserResponse
@@ -23741,6 +23808,12 @@ export interface WaMexOperationResponses {
     readonly OrgAdminGraphQLSetMemberRole: WaMexOrgAdminGraphQLSetMemberRoleResponse
     readonly OrgAdminGraphQLSubmitBulkGroupRequest: WaMexOrgAdminGraphQLSubmitBulkGroupRequestResponse
     readonly OrgAdminGraphQLUpdateOrg: WaMexOrgAdminGraphQLUpdateOrgResponse
+    readonly OrgEmailVerificationJobSend: WaMexOrgEmailVerificationJobSendResponse
+    readonly OrgEmailVerificationJobVerify: WaMexOrgEmailVerificationJobVerifyResponse
+    readonly OrgJoinGraphQLCheckDisplayName: WaMexOrgJoinGraphQLCheckDisplayNameResponse
+    readonly OrgJoinGraphQLCheckEmail: WaMexOrgJoinGraphQLCheckEmailResponse
+    readonly OrgJoinGraphQLInvitePreview: WaMexOrgJoinGraphQLInvitePreviewResponse
+    readonly OrgJoinGraphQLJoin: WaMexOrgJoinGraphQLJoinResponse
     readonly OrgMemberUpdateNotificationHandler: WaMexOrgMemberUpdateNotificationHandlerResponse
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOrgMemberUpdateNotificationHandlerPnLidChangeResponse
     readonly PaymentsPasskeyHasCredential: WaMexPaymentsPasskeyHasCredentialResponse
@@ -23795,6 +23868,8 @@ export interface WaMexOperationResponses {
     readonly SharableEventUpdateRsvp: WaMexSharableEventUpdateRsvpResponse
     readonly SignupMetadata: WaMexSignupMetadataResponse
     readonly SkipStoppedMessages: WaMexSkipStoppedMessagesResponse
+    readonly SmbAppointmentCreateService: WaMexSmbAppointmentCreateServiceResponse
+    readonly SmbAppointmentServicesFetch: WaMexSmbAppointmentServicesFetchResponse
     readonly StartConversationTemplateReengagementWithCatalogSection: WaMexStartConversationTemplateReengagementWithCatalogSectionResponse
     readonly StartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegeneration: WaMexStartConversationsTemplateCustomerActionsSectionIsEligibleForAIRegenerationResponse
     readonly StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlows: WaMexStartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlowsResponse
@@ -23834,6 +23909,7 @@ export interface WaMexOperationResponses {
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsResponse
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileResponse
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersResponse
+    readonly WorkHoursSave: WaMexWorkHoursSaveResponse
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorResponse
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorResponse
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadResponse
@@ -23896,10 +23972,10 @@ export interface WaMexOperationResponses {
     readonly useMAIBARecordRecommendationEngagement: WaMexuseMAIBARecordRecommendationEngagementResponse
     readonly useMAIBASalesHandoffBookingUpdate: WaMexuseMAIBASalesHandoffBookingUpdateResponse
     readonly useMAIBASpendingLimitServerUpdate: WaMexuseMAIBASpendingLimitServerUpdateResponse
+    readonly useMAIBASubmitFeedback: WaMexuseMAIBASubmitFeedbackResponse
     readonly useMAIBASummaryData: WaMexuseMAIBASummaryDataResponse
     readonly useMAIBAViewAllRecsFromOSPill: WaMexuseMAIBAViewAllRecsFromOSPillResponse
     readonly useMAIBAViewProactiveSummary: WaMexuseMAIBAViewProactiveSummaryResponse
-    readonly useOptimalStartEligibility: WaMexuseOptimalStartEligibilityResponse
     readonly usePasskeyUpsellEligibilityCheck: WaMexusePasskeyUpsellEligibilityCheckResponse
     readonly usePreloadMAIBAChatOnReady: WaMexusePreloadMAIBAChatOnReadyResponse
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingResponse

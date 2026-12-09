@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1057913156
+// WhatsApp Version: 2.3000.1058136506
 
 export interface WaXmlOperationSummary {
     readonly module: string
@@ -13391,6 +13391,7 @@ export interface WaXmlStanzas {
                     readonly tag: 'enc'
                     readonly attrs: {
                         readonly count: number
+                        readonly session_type?: 'pq'
                         readonly type: 'msg' | 'msmsg' | 'pkmsg' | 'skmsg'
                         readonly v: '2'
                     }
@@ -15017,7 +15018,7 @@ export interface WaXmlStanzas {
                 readonly node: {
                 readonly tag: 'receipt'
                 readonly attrs: {
-                    readonly category: string
+                    readonly category?: string
                     readonly class?: 'call' | 'message' | 'notification' | 'receipt' | 'status'
                     readonly from: string
                     readonly id: string
@@ -15028,7 +15029,7 @@ export interface WaXmlStanzas {
                     readonly recipient?: string
                     readonly sts?: string
                     readonly subtype: string
-                    readonly t: number
+                    readonly t?: number
                     readonly to: string
                     readonly type: 'enc_rekey_retry'
                 }
@@ -15242,7 +15243,7 @@ export interface WaXmlStanzas {
                 readonly node: {
                 readonly tag: 'receipt'
                 readonly attrs: {
-                    readonly category: string
+                    readonly category?: string
                     readonly class?: 'call' | 'message' | 'notification' | 'receipt' | 'status'
                     readonly from: string
                     readonly id: string
@@ -15253,7 +15254,7 @@ export interface WaXmlStanzas {
                     readonly recipient?: string
                     readonly sts?: string
                     readonly subtype: string
-                    readonly t: number
+                    readonly t?: number
                     readonly to: string
                     readonly type: 'retry'
                 }
