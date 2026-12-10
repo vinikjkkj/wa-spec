@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3210,
+  "propCount": 3222,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -760,6 +760,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_hatch_caller_transcript_receive_enabled": {
+      "code": 46284,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "ai_hatch_chat_avatar_animated_collapse_enabled": {
       "code": 38651,
       "debugDefaultValue": false,
@@ -1030,6 +1036,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_hatch_m2m_activation_notice_id": {
+      "code": 46552,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "ai_hatch_m2m_consent_enabled": {
       "code": 46299,
       "debugDefaultValue": true,
@@ -1275,6 +1287,12 @@
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "ai_infra_tee_test_request_interval_hours": {
+      "code": 42885,
+      "debugDefaultValue": 24,
+      "defaultValue": 24,
+      "type": "int"
     },
     "ai_learning_clear_chat_disable_empty_chats": {
       "code": 26745,
@@ -3448,6 +3466,18 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "business_folder_banner_content_version": {
+      "code": 46443,
+      "debugDefaultValue": 1,
+      "defaultValue": 1,
+      "type": "int"
+    },
+    "business_holdouts_client_version": {
+      "code": 46428,
+      "debugDefaultValue": 1,
+      "defaultValue": 1,
+      "type": "int"
+    },
     "business_tool_enhanced_logging": {
       "code": 4427,
       "debugDefaultValue": false,
@@ -3944,6 +3974,12 @@
       "code": 30155,
       "debugDefaultValue": false,
       "defaultValue": false,
+      "type": "bool"
+    },
+    "channel_status_viewer_forwarding_enabled": {
+      "code": 46358,
+      "debugDefaultValue": true,
+      "defaultValue": true,
       "type": "bool"
     },
     "channel_supported_message_types": {
@@ -5191,6 +5227,12 @@
     "contact_manager_sub_gating_enabled": {
       "code": 38023,
       "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "contact_sharing_name_edit_enabled": {
+      "code": 45103,
+      "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
     },
@@ -6886,6 +6928,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "enable_web_voip_webtransport_defer_fallback_during_reconnect": {
+      "code": 46422,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "enable_web_voip_webtransport_fallback": {
       "code": 33539,
       "debugDefaultValue": true,
@@ -6894,7 +6942,7 @@
     },
     "enable_web_voip_webtransport_fast_setup": {
       "code": 36550,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -7822,6 +7870,12 @@
       "defaultValue": 3,
       "type": "int"
     },
+    "group_membership_form_on_group_creation_enabled": {
+      "code": 45851,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "group_membership_form_question_max_length": {
       "code": 37163,
       "debugDefaultValue": 200,
@@ -7952,6 +8006,12 @@
       "code": 32497,
       "debugDefaultValue": true,
       "defaultValue": false,
+      "type": "bool"
+    },
+    "hatch_stream_read_receipt_after_last_enabled": {
+      "code": 46444,
+      "debugDefaultValue": true,
+      "defaultValue": true,
       "type": "bool"
     },
     "hd_video_definition_max_edge": {
@@ -8106,6 +8166,12 @@
     },
     "ignore_one_to_one_terminate_in_group_call": {
       "code": 10273,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "im_a2ui_allow_3p_biz_bot": {
+      "code": 46410,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -10368,13 +10434,13 @@
     },
     "payments_upr_hongkong_enabled": {
       "code": 31868,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
     "payments_upr_id_enabled": {
       "code": 32170,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10542,13 +10608,13 @@
     },
     "payments_upr_turkey_enabled": {
       "code": 31848,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
     "payments_upr_uae_enabled": {
       "code": 31860,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -11965,6 +12031,12 @@
     "smb_business_broadcast_send_web_smba_no_exp": {
       "code": 28139,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_call_summaries_onboarding_enabled": {
+      "code": 45731,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -16174,6 +16246,12 @@
       "defaultValue": true,
       "type": "bool"
     },
+    "wass_bot_single_prekey_stateless_session_web": {
+      "code": 46395,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "wavoip_enable_ml_namespace_v2": {
       "code": 26947,
       "debugDefaultValue": false,
@@ -17352,12 +17430,6 @@
     },
     "web_employee_commands_zero_click_enabled": {
       "code": 41095,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "web_employee_pending_actions_prod_enabled": {
-      "code": 45150,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -19048,12 +19120,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "win_hybrid_directshow_cameras": {
-      "code": 46173,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "win_hybrid_eager_device_watching": {
       "code": 37128,
       "debugDefaultValue": true,
@@ -19252,6 +19318,12 @@
       "defaultValue": 30,
       "type": "int"
     },
+    "windows_bug_bash_dev_web_switch_enabled": {
+      "code": 46348,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "windows_contacts_initial_sync_delay": {
       "code": 24883,
       "debugDefaultValue": 1,
@@ -19429,5 +19501,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1058136506"
+  "waVersion": "2.3000.1058371590"
 }

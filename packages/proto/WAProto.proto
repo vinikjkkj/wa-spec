@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1058136506
+/// WhatsApp Version: 2.3000.1058371590
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -585,6 +585,10 @@ enum SYNCD_MUTATION_SYNCD_OPERATION {
 enum SessionTransparencyType {
     UNKNOWN_TYPE = 0;
     NY_AI_SAFETY_DISCLAIMER = 1;
+}
+
+enum ShortcakeSuite {
+    XWING = 1;
 }
 
 enum SuggestedPromptAction {
@@ -2515,6 +2519,7 @@ message CompanionEphemeralIdentity {
     optional bytes publicKey = 1;
     optional DeviceProps.PlatformType deviceType = 2;
     optional string ref = 3;
+    optional ShortcakeSuite offeredSuite = 4;
 }
 
 message CompanionRecoverySession {
@@ -7934,6 +7939,13 @@ message PrepareAddPeerDeviceSuccess {
 message PrimaryEphemeralIdentity {
     optional bytes publicKey = 1;
     optional bytes nonce = 2;
+    optional ShortcakeSuite selectedSuite = 3;
+    optional bool handoffSkip = 4;
+}
+
+message PrimaryPayload {
+    optional bytes primaryEphemeralIdentity = 16;
+    optional bytes shortcakeMessage2 = 17;
 }
 
 message ProcessedVideo {
@@ -7956,6 +7968,7 @@ message ProcessedVideo {
 message ProloguePayload {
     optional bytes companionEphemeralIdentity = 1;
     optional CompanionCommitment commitment = 2;
+    optional bytes shortcakeMessage1 = 3;
 }
 
 message ProtocolMsgId {
@@ -8648,7 +8661,7 @@ message SyncActionValue {
         optional BusinessFolderChatPreference preference = 1;
         enum BusinessFolderChatPreference {
             BUSINESS_FOLDER_CHAT_PREFERENCE_UNKNOWN = 0;
-            BUSINESS_FOLDER_CHAT_PREFERENCE_AUTOMATIC = 1;
+            BUSINESS_FOLDER_CHAT_PREFERENCE_NONE = 1;
             BUSINESS_FOLDER_CHAT_PREFERENCE_INBOX = 2;
             BUSINESS_FOLDER_CHAT_PREFERENCE_BUSINESS = 3;
         }
@@ -9901,6 +9914,7 @@ message UserDataAccessProvisioningRequest {
     optional string userJid = 1;
     optional TEELabyrinthReadBundle labyrinthReadBundle = 2;
     optional bytes userRootKey = 3;
+    optional IdentityToken identityToken = 4;
 }
 
 message UserDataAccessProvisioningResponse {

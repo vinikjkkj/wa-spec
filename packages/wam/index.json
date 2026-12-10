@@ -531,16 +531,6 @@
         "PDF": 2
       }
     },
-    "AI_CHAT_ORIGINS_TYPE": {
-      "export": "AI_CHAT_ORIGINS_TYPE",
-      "module": "WAWebWamEnumAiChatOriginsType",
-      "values": {
-        "AI_HOME": 1,
-        "AI_TAB_TEXT": 2,
-        "AI_TAB_VOICE": 3,
-        "UNKNOWN": 0
-      }
-    },
     "AI_FETCH_MEDIA_TYPE": {
       "export": "AI_FETCH_MEDIA_TYPE",
       "module": "WAWebWamEnumAiFetchMediaType",
@@ -1149,6 +1139,8 @@
         "BUSINESS_ACCOUNT_SYSTEM_MESSAGE": 14,
         "CHANNELS_MIGRATION": 128,
         "CHANNEL_ADMIN_PROFILES_ADOPTION": 122,
+        "CHAT_LIST_ADD_CONTACT_BADGE": 148,
+        "CHAT_LIST_SWIPE_ADD_CONTACT": 149,
         "COLOR_REFRESH_NUX_BANNER": 56,
         "CONVERSATION_STARTER": 93,
         "CROSS_SELL_CHATS_BANNER": 13,
@@ -1165,6 +1157,7 @@
         "GOOGLE_STORAGE_90_PERCENT_FULL": 64,
         "GOOGLE_STORAGE_FULL": 138,
         "GROUP": 1,
+        "GROUP_SENDER_ADD_CONTACT_LINK": 151,
         "INTEGRITY_SCAM_ALERT_UPSELL": 115,
         "MAGIC_CUE_USER_EDUCATION": 139,
         "MANAGE_GOOGLE_STORAGE_BUTTON": 62,
@@ -1194,6 +1187,7 @@
         "PAYMENTS_MERCHANT_ONBOARDING_BANNER": 29,
         "PAYMENTS_ONBOARD_BANNER": 16,
         "PAYMENTS_PIX_ONBOARDING_BANNER": 66,
+        "PINNED_CONTACT_CARD": 150,
         "PRIORITY_INBOX_BANNER": 43,
         "PRIVACY_CHECKUP": 49,
         "QP_BANNER_CALL_LIST": 74,
@@ -1304,14 +1298,6 @@
         "SUCCESS": 0
       }
     },
-    "BIZ_CATALOG_TYPE": {
-      "export": "BIZ_CATALOG_TYPE",
-      "module": "WAWebWamEnumBizCatalogType",
-      "values": {
-        "NATIVE": 1,
-        "SHOPS": 0
-      }
-    },
     "BIZ_OPT_OUT_CATEGORY": {
       "export": "BIZ_OPT_OUT_CATEGORY",
       "module": "WAWebWamEnumBizOptOutCategory",
@@ -1412,20 +1398,6 @@
       "values": {
         "BLOCK": 0,
         "UNBLOCK": 1
-      }
-    },
-    "BLOCK_REASON": {
-      "export": "BLOCK_REASON",
-      "module": "WAWebWamEnumBlockReason",
-      "values": {
-        "DONT_RECOGNIZE": 7,
-        "NO_LONGER_NEEDED": 1,
-        "NO_SIGN_UP": 2,
-        "OFFENSIVE_MESSAGES": 4,
-        "OTHER": 0,
-        "OTP_DID_NOT_REQUEST": 5,
-        "SCAM_OR_FRAUD": 6,
-        "SPAM": 3
       }
     },
     "BOOTSTRAP_APP_STATE_DATA_STAGE_CODE": {
@@ -2921,6 +2893,34 @@
         "ACTION_WATCH_PRODUCT_VIDEO": 50
       }
     },
+    "CA_APP_INSTALL": {
+      "export": "CA_APP_INSTALL",
+      "module": "WAWebWamEnumCaAppInstall",
+      "values": {
+        "FB": 1,
+        "FB_IG": 3,
+        "IG": 2,
+        "NONE": 4
+      }
+    },
+    "CA_ENTRY_POINT": {
+      "export": "CA_ENTRY_POINT",
+      "module": "WAWebWamEnumCaEntryPoint",
+      "values": {
+        "ADS_MEDIA": 7,
+        "BUSINESS_HOME": 1,
+        "BUSINESS_PROFILE": 2,
+        "CONTENT_HUB": 11,
+        "DEEPLINK": 3,
+        "MEDIA_PICKER": 12,
+        "ONBOARDING": 9,
+        "PROFILE_NUX": 10,
+        "PROFILE_PHOTO": 6,
+        "SETTINGS": 5,
+        "STATUS_CROSSPOSTING": 8,
+        "USERNAME": 4
+      }
+    },
     "CERT_VERIFICATION_RESULT_TYPE": {
       "export": "CERT_VERIFICATION_RESULT_TYPE",
       "module": "WAWebWamEnumCertVerificationResultType",
@@ -3755,15 +3755,6 @@
         "USE_SECRET_CODE_AUTH": 17
       }
     },
-    "CHAT_MUTED_TYPE": {
-      "export": "CHAT_MUTED_TYPE",
-      "module": "WAWebWamEnumChatMutedType",
-      "values": {
-        "MUTED_NO_NOTIFICATIONS": 2,
-        "MUTED_SILENT_NOTIFICATIONS": 3,
-        "NOT_MUTED": 1
-      }
-    },
     "CHAT_MUTE_NOTIFICATION_CHOICE": {
       "export": "CHAT_MUTE_NOTIFICATION_CHOICE",
       "module": "WAWebWamEnumChatMuteNotificationChoice",
@@ -4089,6 +4080,7 @@
         "PEOPLE": 11,
         "PEOPLE_SAVE_SUGGESTION": 12,
         "PHONE_NUMBER_DIALER": 4,
+        "PHONE_NUMBER_HYPERLINK": 13,
         "SUSPICIOUS_CHAT_BANNER": 10,
         "VCARD": 1
       }
@@ -4144,6 +4136,112 @@
       "values": {
         "IN_NETWORK": 0,
         "OUT_OF_NETWORK": 1
+      }
+    },
+    "CONNECTED_ACCOUNTS_AUTH_METHOD": {
+      "export": "CONNECTED_ACCOUNTS_AUTH_METHOD",
+      "module": "WAWebWamEnumConnectedAccountsAuthMethod",
+      "values": {
+        "IAB": 1,
+        "NATIVE_AUTH": 2
+      }
+    },
+    "CONNECTED_ACCOUNTS_SCREEN_ACTION": {
+      "export": "CONNECTED_ACCOUNTS_SCREEN_ACTION",
+      "module": "WAWebWamEnumConnectedAccountsScreenAction",
+      "values": {
+        "ACTION_BACK": 2,
+        "ACTION_DISMISS_DURING_LINKING": 58,
+        "ACTION_ERROR_LINKING_IG_ACCOUNT": 31,
+        "ACTION_FB_CONNECT_DIALOG_CANCEL": 28,
+        "ACTION_FB_CONNECT_DIALOG_CONTINUE": 27,
+        "ACTION_FB_CONSENT_SUCCESS": 10,
+        "ACTION_FB_CONSENT_VIEW": 8,
+        "ACTION_FB_LOGIN_VIEW": 9,
+        "ACTION_FB_ONE_CLICK_PREPARATION_ERROR": 55,
+        "ACTION_FB_ONE_CLICK_PREPARATION_TIMEOUT": 56,
+        "ACTION_FB_SSO_ERROR": 39,
+        "ACTION_IAB_CANCEL": 32,
+        "ACTION_IG_ACCOUNT_FETCH_ERROR": 48,
+        "ACTION_IG_ACCOUNT_FETCH_STARTED": 46,
+        "ACTION_IG_ACCOUNT_FETCH_SUCCESS": 47,
+        "ACTION_IG_CONNECT_DIALOG_CANCEL": 30,
+        "ACTION_IG_CONNECT_DIALOG_CONTINUE": 29,
+        "ACTION_IG_NATIVE_AUTH_CANCELLED": 44,
+        "ACTION_IG_NATIVE_AUTH_ERROR": 43,
+        "ACTION_IG_NATIVE_AUTH_STARTED": 41,
+        "ACTION_IG_NATIVE_AUTH_SUCCESS": 42,
+        "ACTION_LINK_FB_API_TRIGGERED": 23,
+        "ACTION_LINK_FB_SUCCESS": 12,
+        "ACTION_LINK_IG_API_TRIGGERED": 25,
+        "ACTION_LINK_IG_SUCCESS": 22,
+        "ACTION_NONCE_FETCH_ERROR": 40,
+        "ACTION_NONCE_FETCH_STARTED": 33,
+        "ACTION_NONCE_FETCH_SUCCESS": 34,
+        "ACTION_OPEN_FB_APP": 35,
+        "ACTION_OPEN_FB_IN_APP_BROWSER": 36,
+        "ACTION_REMOVE_LINK": 19,
+        "ACTION_RESERVE_USERNAME": 50,
+        "ACTION_RESERVE_USERNAME_FAILED": 51,
+        "ACTION_RESERVE_USERNAME_SUCCESS": 52,
+        "ACTION_SELECT_FB_PAGE": 11,
+        "ACTION_SELECT_IG_ACCOUNT": 45,
+        "ACTION_TAP_ADD_FB": 3,
+        "ACTION_TAP_ADD_IG": 4,
+        "ACTION_TAP_CONNECT_FB_PAGE": 57,
+        "ACTION_TAP_CONTINUE_IN_FB": 17,
+        "ACTION_TAP_DISABLE_SHOW_IN_PROFILE": 21,
+        "ACTION_TAP_DISABLE_WA_IG_BUTTON": 54,
+        "ACTION_TAP_ENABLE_SHOW_IN_PROFILE": 20,
+        "ACTION_TAP_ENABLE_WA_IG_BUTTON": 53,
+        "ACTION_TAP_FB_LINK": 5,
+        "ACTION_TAP_IG_LINK": 6,
+        "ACTION_TAP_NEXT": 7,
+        "ACTION_TAP_NOT_YOU": 49,
+        "ACTION_TAP_RETRY": 16,
+        "ACTION_TOGGLE_USE_FB_PAGE_FOR_ADS": 18,
+        "ACTION_UNLINK_FB_API_TRIGGERED": 24,
+        "ACTION_UNLINK_IG_API_TRIGGERED": 26,
+        "ACTION_UPDATE_LINKING_STATUS_ERROR": 38,
+        "ACTION_UPDATE_LINKING_STATUS_SUCCESS": 37,
+        "ACTION_VIEW": 1,
+        "ACTION_VIEW_ERROR_LINKING_FB_PAGE": 15,
+        "ACTION_VIEW_ERROR_LOADING_FB_PAGES": 13,
+        "ACTION_VIEW_NO_FB_PAGES": 14
+      }
+    },
+    "CONNECTED_ACCOUNTS_SCREEN_TYPE": {
+      "export": "CONNECTED_ACCOUNTS_SCREEN_TYPE",
+      "module": "WAWebWamEnumConnectedAccountsScreenType",
+      "values": {
+        "CONNECTED_ACCOUNTS_HOME": 1,
+        "DISCONNECT_DIALOG": 11,
+        "FB_CONNECT_DIALOG": 12,
+        "FB_LINKING_ENTRY_POINT": 6,
+        "FB_LINKING_NUX": 4,
+        "FB_LINK_AND_RESERVE_USERNAME": 17,
+        "FB_ONE_CLICK_CONFIRMATION": 16,
+        "FB_PAGE_SELECTION": 5,
+        "FB_UNLINK_BOTTOM_SHEET": 14,
+        "IG_CONNECT_DIALOG": 8,
+        "IG_LINKING_ENTRY_POINT": 7,
+        "IG_LINKING_NUX": 9,
+        "IG_LINK_AND_RESERVE_USERNAME": 13,
+        "IG_NATIVE_AUTH_ACCOUNT_PICKER": 10,
+        "IG_UNLINK_BOTTOM_SHEET": 15,
+        "LINKED_FB_PAGE": 2,
+        "LINKED_IG_ACCOUNT": 3,
+        "ONBOARDING_DETOUR_BLOCK": 18
+      }
+    },
+    "CONNECTED_ACCOUNTS_UNLINK_REASON": {
+      "export": "CONNECTED_ACCOUNTS_UNLINK_REASON",
+      "module": "WAWebWamEnumConnectedAccountsUnlinkReason",
+      "values": {
+        "NOT_USEFUL": 3,
+        "OTHER": 4,
+        "SWITCHING_ACCOUNTS": 2,
+        "TEMPORARY": 1
       }
     },
     "CONNECTION_ORIGIN_TYPE": {
@@ -6249,6 +6347,7 @@
         "CALLS_TAB_UPCOMING_BANNER_MORE": 3,
         "COMMUNITY": 8,
         "CONTACT_INFO": 6,
+        "DEEP_LINK": 12,
         "EVENT_CANCELED_PUSH_NOTIFICATION": 4,
         "EVENT_CREATION_NUX": 5,
         "GROUP_INFO": 7,
@@ -6621,15 +6720,6 @@
         "FULL": 1,
         "NONE": 3,
         "PARTIAL": 2
-      }
-    },
-    "GA_STATUS": {
-      "export": "GA_STATUS",
-      "module": "WAWebWamEnumGaStatus",
-      "values": {
-        "NEW": 0,
-        "RESURRECTED": 2,
-        "RETAINED": 1
       }
     },
     "GC_INITIATION_TYPE": {
@@ -7059,6 +7149,7 @@
       "module": "WAWebWamEnumGroupMemberTagEntryPointType",
       "values": {
         "CONTACT_CARD": 3,
+        "MEMBERSHIP_FORM": 6,
         "MEMBER_LIST": 1,
         "NEW_MEMBER_PROMPT": 2,
         "OTHER": 5,
@@ -7118,6 +7209,16 @@
         "TAP_ACTION_ITEM_UPLOAD_PHOTO": 5,
         "TAP_ACTION_ITEM_VIEW_PHOTO": 3,
         "TAP_ACTION_ITEM_WEB_SEARCH": 7
+      }
+    },
+    "GROUP_PROXIMITY_SCORE_BACKFILL_STATE_TYPE": {
+      "export": "GROUP_PROXIMITY_SCORE_BACKFILL_STATE_TYPE",
+      "module": "WAWebWamEnumGroupProximityScoreBackfillStateType",
+      "values": {
+        "FRESH": 2,
+        "PENDING": 1,
+        "STALE": 3,
+        "UNAVAILABLE": 4
       }
     },
     "GROUP_ROLE_TYPE": {
@@ -9123,6 +9224,7 @@
         "LWI_ACTION_CREATE_ADS_TAPPED": 3,
         "LWI_ACTION_CREATE_AD_TAPPED": 43,
         "LWI_ACTION_CREATE_NEW_AD_CLICKED": 326,
+        "LWI_ACTION_CREATION_FIX_TRIGGER": 604,
         "LWI_ACTION_CROP_IMAGE_DONE": 58,
         "LWI_ACTION_CROP_MEDIA_CANCELLED": 236,
         "LWI_ACTION_CROP_MEDIA_CLICKED": 234,
@@ -10566,6 +10668,7 @@
       "values": {
         "ADD_STICKER_TO_FAVORITES": 42,
         "ADD_TO_CALENDAR": 16,
+        "ADD_TO_CONTACTS": 44,
         "ADD_TO_NOTE": 34,
         "ASK_META_AI": 28,
         "BOT_FEEDBACK": 29,
@@ -11517,6 +11620,7 @@
         "MESSAGE_SENDER": 7,
         "NEW_CHAT_SEARCH": 17,
         "NEW_CONTACT": 1,
+        "PHONE_NUMBER_HYPERLINK": 25,
         "PRODUCT": 15,
         "SHARED_CONTACT": 4,
         "SPAM_PROMPT": 8,
@@ -12494,6 +12598,7 @@
         "FORM_CONTENT_BOX": 288,
         "GET_HELP_BUTTON": 120,
         "GET_STARTED": 36,
+        "GIFT_ICON": 430,
         "GO_TO_BANK_WEBSITE_BUTTON": 8,
         "GO_TO_MOBILE_POSTPAID": 420,
         "GO_TO_PAYMENTS": 390,
@@ -13096,6 +13201,8 @@
         "TEST": 9,
         "UNKNOWN": 10,
         "WAIL": 70,
+        "WAIL_ALEXA": 75,
+        "WAIL_WAI": 76,
         "WAIL_WINDOWS": 74,
         "WAMETA_REPL": 49,
         "WASG": 68,
@@ -13242,6 +13349,7 @@
         "AEA_SEND_TIME_RECONCILATION": 15,
         "BACK_OFF": 9,
         "CALL_PEER_E2E_FAIL": 7,
+        "DEVICE_ADD_NOTIFICATION": 19,
         "GET_VNAME_CERTIFICATE": 2,
         "IDENTITY_CHANGE_NOTIFICATION": 8,
         "MULTI_DEVICE_CALL": 6,
@@ -14044,6 +14152,7 @@
       "export": "PTT_SOURCE_TYPE",
       "module": "WAWebWamEnumPttSourceType",
       "values": {
+        "FROM_CALL_SCREENING": 2,
         "FROM_CONVERSATION": 0,
         "FROM_VOICEMAIL": 1
       }
@@ -15407,6 +15516,7 @@
         "BUSINESS_PROFILE": 6,
         "BUSINESS_TOOLS_HOME": 4,
         "BUSINESS_TOOLS_REC_CARD": 19,
+        "CALL_SUMMARIES": 27,
         "CATALOG": 5,
         "CONNECTED_MEDIA": 24,
         "CONSUMER_DOWNGRADE": 16,
@@ -19487,6 +19597,7 @@
         "CANCEL_SUBSCRIPTION": 48,
         "CHANGE_SUBSCRIPTION": 47,
         "CHAT_PIN": 15,
+        "CHAT_PIN_MENU_ITEM": 52,
         "CONTINUE_BUTTON": 21,
         "CUSTOM_REACTIONS_LIST_ITEM": 40,
         "DEFAULT_REACTION_SLOT": 42,
@@ -19494,6 +19605,7 @@
         "EDIT_DEFAULT_REACTIONS": 41,
         "EXPLORE_BENEFITS": 10,
         "EXPLORE_BENEFITS_BUTTON": 12,
+        "FOCUS_SCHEDULES_LIST_ITEM": 51,
         "GET_META_ONE_BUSINESS": 39,
         "GET_MORE_FOR_LESS": 33,
         "GET_MORE_WITH_ONE_SUB": 32,
@@ -19530,6 +19642,50 @@
         "VIEW_ALL_PLANS": 34,
         "VIEW_STICKER_PACK": 14,
         "WHATSAPP_PLUS": 22
+      }
+    },
+    "WSUA_ENTRY_POINT": {
+      "export": "WSUA_ENTRY_POINT",
+      "module": "WAWebWamEnumWsuaEntryPoint",
+      "values": {
+        "APPEARANCE_SETTINGS_APP_ICON": 4,
+        "APPEARANCE_SETTINGS_APP_THEME": 5,
+        "APPEARANCE_SETTINGS_FOOTER": 6,
+        "APP_ICON_SETTINGS": 1,
+        "APP_THEME_SETTINGS": 2,
+        "BACKUP_NUX_PROVIDER_SELECTION": 39,
+        "BACKUP_SETTINGS_PROVIDER_SELECTION": 7,
+        "CHAT_BACKUP_BOTTOMSHEET": 8,
+        "CHAT_BACKUP_SETTINGS_STORAGE_CARD": 40,
+        "CHAT_NOTIFICATION_SETTINGS_FOOTER": 9,
+        "CHAT_NOTIFICATION_SETTINGS_RINGTONE": 34,
+        "CHAT_PIN": 10,
+        "CHAT_RINGTONE": 11,
+        "CHAT_SETTINGS_DEFAULT_REACTIONS": 12,
+        "CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF": 36,
+        "CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF": 37,
+        "CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF": 35,
+        "CUSTOM_REACTIONS_SETTINGS": 13,
+        "DEFAULT_NOTIFICATION_SETTINGS_FOCUS_SCHEDULES": 14,
+        "DEFAULT_NOTIFICATION_SETTINGS_FOOTER": 15,
+        "DEFAULT_NOTIFICATION_SETTINGS_RINGTONE": 16,
+        "DEFAULT_RINGTONE": 17,
+        "FOCUS_LISTS": 18,
+        "GROUP_CUSTOM_REACTIONS_SETTINGS": 20,
+        "LIST_ALERT_TONE": 21,
+        "LIST_FOCUS_SCHEDULES": 22,
+        "LIST_MUTE_BOTTOMSHEET_FOOTER": 38,
+        "LIST_RINGTONE": 23,
+        "LIST_SETTINGS_FOOTER": 24,
+        "LIST_THEME": 25,
+        "MEDIA_PICKER_QUALITY": 33,
+        "PHOTO_DETAILS_QUALITY": 32,
+        "REACTION_KEYBOARD": 26,
+        "SETTINGS": 27,
+        "SETTINGS_SEARCH": 28,
+        "STICKER_RECEIVED": 29,
+        "STICKER_TRAY": 30,
+        "UPLOAD_QUALITY_SETTINGS": 31
       }
     },
     "WSUA_PRICE_BILLING_PERIOD": {
@@ -19575,19 +19731,27 @@
         "BUSINESS_TOOLS": 10,
         "CALLS_TAB": 11,
         "CHAT_LIST": 32,
+        "CHAT_NOTIFICATION_SETTINGS": 51,
         "CHAT_PIN": 9,
         "CHAT_RINGTONE": 6,
+        "CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF": 47,
+        "CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF": 48,
+        "CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF": 46,
         "CONVERSATION_THREAD": 13,
         "CUSTOMER_MANAGER": 39,
         "CUSTOM_REACTIONS_SETTINGS": 37,
         "CUSTOM_URL": 16,
+        "DEFAULT_NOTIFICATION_SETTINGS": 50,
+        "DEFAULT_NOTIFICATION_SETTINGS_FOCUS_SCHEDULES": 53,
         "DEFAULT_RINGTONE": 5,
         "FOCUS_LISTS": 38,
         "GROUP_CUSTOM_REACTIONS_SETTINGS": 43,
         "IMAGINE_INTENTS": 35,
         "LINKED_DEVICES": 17,
         "LIST_ALERT_TONE": 19,
+        "LIST_MUTE_BOTTOMSHEET_FOOTER": 49,
         "LIST_RINGTONE": 20,
+        "LIST_SETTINGS": 52,
         "LIST_THEME": 18,
         "META_AI_IMAGINE": 22,
         "META_AI_SETTINGS": 24,
@@ -19651,9 +19815,14 @@
         "CHAT_THREAD_IMAGINE": 37,
         "CHAT_THREAD_THINKING": 36,
         "CHAT_THREAD_VIDEO": 38,
+        "CONSUMER_SUBS_CANCELLATION_NOTIF": 118,
         "CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF": 96,
+        "CONSUMER_SUBS_EXPIRATION_NOTIF": 120,
         "CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF": 99,
         "CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF": 92,
+        "CONSUMER_SUBS_PAYMENT_FAILURE_NOTIF": 122,
+        "CONSUMER_SUBS_RENEWAL_NOTIF": 121,
+        "CONSUMER_SUBS_REVOCATION_NOTIF": 119,
         "CONTACT_INFO": 115,
         "CUSTOMER_LEAD_GEN": 51,
         "CUSTOMER_MANAGER": 101,
@@ -19706,6 +19875,7 @@
         "NCT_SECOND_WARNING": 77,
         "NOTIFICATIONS": 29,
         "ON_WAITLIST_BOTTOMSHEET": 2,
+        "ORIGINAL_MEDIA": 123,
         "PAYMENT_CHECKOUT": 53,
         "PRIVACY_INTERSTITIAL": 22,
         "PROMO_BOTTOMSHEET": 8,
@@ -19749,10 +19919,12 @@
         "BIZ_AI_USAGE_CARD": 42,
         "CALL_RINGTONE_LIST_ITEM": 9,
         "CHAT_PIN": 10,
+        "CHAT_PIN_MENU_ITEM": 44,
         "CUSTOM_REACTIONS_LIST_ITEM": 34,
         "EDIT_DEFAULT_REACTIONS": 35,
         "EDUCATION_CARD": 12,
         "EXPLORE_BENEFITS": 7,
+        "FOCUS_SCHEDULES_LIST_ITEM": 43,
         "GET_MORE_FOR_LESS": 23,
         "GET_MORE_WITH_ONE_SUB": 22,
         "GET_WHATSAPP_PLUS_BUTTON": 8,
@@ -40733,6 +40905,89 @@
         "gkx26259": 1
       }
     },
+    "ConnectedAccounts": {
+      "channel": "regular",
+      "conditions": [],
+      "emittedByWorker": false,
+      "falcoName": "wam_connected_accounts",
+      "fields": {
+        "caAction": {
+          "enum": "CONNECTED_ACCOUNTS_SCREEN_ACTION",
+          "falcoName": "ca_action",
+          "id": 1,
+          "type": "enum"
+        },
+        "caAppInstall": {
+          "enum": "CA_APP_INSTALL",
+          "falcoName": "ca_app_install",
+          "id": 7,
+          "type": "enum"
+        },
+        "caAuthMethod": {
+          "enum": "CONNECTED_ACCOUNTS_AUTH_METHOD",
+          "falcoName": "ca_auth_method",
+          "id": 9,
+          "type": "enum"
+        },
+        "caCampaignId": {
+          "falcoName": "ca_campaign_id",
+          "id": 11,
+          "type": "string"
+        },
+        "caEntryPoint": {
+          "enum": "CA_ENTRY_POINT",
+          "falcoName": "ca_entry_point",
+          "id": 4,
+          "type": "enum"
+        },
+        "caError": {
+          "falcoName": "ca_error",
+          "id": 2,
+          "type": "string"
+        },
+        "caExtra": {
+          "falcoName": "ca_extra",
+          "id": 10,
+          "type": "string"
+        },
+        "caFlowId": {
+          "falcoName": "ca_flow_id",
+          "id": 6,
+          "type": "string"
+        },
+        "caScreen": {
+          "enum": "CONNECTED_ACCOUNTS_SCREEN_TYPE",
+          "falcoName": "ca_screen",
+          "id": 3,
+          "type": "enum"
+        },
+        "caUnlinkReason": {
+          "enum": "CONNECTED_ACCOUNTS_UNLINK_REASON",
+          "falcoName": "ca_unlink_reason",
+          "id": 13,
+          "type": "enum"
+        },
+        "dedupKey": {
+          "falcoName": "dedup_key",
+          "id": 12,
+          "type": "integer"
+        },
+        "sequenceId": {
+          "falcoName": "sequence_id",
+          "id": 8,
+          "type": "integer"
+        }
+      },
+      "id": 5458,
+      "module": "WAWebConnectedAccountsWamEvent",
+      "privateStatsIdInt": null,
+      "requiredFields": [],
+      "weight": {
+        "default": 1,
+        "gkx26258": 1,
+        "gkx26259": 1
+      }
+    },
     "ConsumerBizInteractionJourney": {
       "channel": "private",
       "conditions": [],
@@ -42429,6 +42684,12 @@
           "enum": "GALLERY_PERMISSION_STATE",
           "falcoName": "gallery_permission",
           "id": 164,
+          "type": "enum"
+        },
+        "groupProximityScoreBackfillState": {
+          "enum": "GROUP_PROXIMITY_SCORE_BACKFILL_STATE_TYPE",
+          "falcoName": "group_proximity_score_backfill_state",
+          "id": 380,
           "type": "enum"
         },
         "hasTextstatusEmojiModified24h": {
@@ -68691,6 +68952,12 @@
           "id": 13,
           "type": "string"
         },
+        "wsuaEntryPoint": {
+          "enum": "WSUA_ENTRY_POINT",
+          "falcoName": "wsua_entry_point",
+          "id": 24,
+          "type": "enum"
+        },
         "wsuaPriceAmountMinorUnits": {
           "falcoName": "wsua_price_amount_minor_units",
           "id": 17,
@@ -69118,1768 +69385,6 @@
       },
       "id": 5404,
       "module": "WAWebTextMessageUserJourneyWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataAi": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_ai",
-      "fields": {
-        "aiChatOrigins": {
-          "enum": "AI_CHAT_ORIGINS_TYPE",
-          "falcoName": "ai_chat_origins",
-          "id": 1,
-          "type": "enum"
-        },
-        "aiDiscoveryTab": {
-          "falcoName": "ai_discovery_tab",
-          "id": 29,
-          "type": "string"
-        },
-        "bottomSheetAnimatedSent": {
-          "falcoName": "bottom_sheet_animated_sent",
-          "id": 2,
-          "type": "integer"
-        },
-        "bottomSheetEditedAnimatedSent": {
-          "falcoName": "bottom_sheet_edited_animated_sent",
-          "id": 3,
-          "type": "integer"
-        },
-        "bottomSheetEditedSent": {
-          "falcoName": "bottom_sheet_edited_sent",
-          "id": 4,
-          "type": "integer"
-        },
-        "bottomSheetImagesGenerated": {
-          "falcoName": "bottom_sheet_images_generated",
-          "id": 5,
-          "type": "integer"
-        },
-        "bottomSheetMemuInitiated": {
-          "falcoName": "bottom_sheet_memu_initiated",
-          "id": 6,
-          "type": "integer"
-        },
-        "bottomSheetMemuMessagesSent": {
-          "falcoName": "bottom_sheet_memu_messages_sent",
-          "id": 7,
-          "type": "integer"
-        },
-        "bottomSheetMessagesSent": {
-          "falcoName": "bottom_sheet_messages_sent",
-          "id": 8,
-          "type": "integer"
-        },
-        "bottomSheetPromptsInitiated": {
-          "falcoName": "bottom_sheet_prompts_initiated",
-          "id": 9,
-          "type": "integer"
-        },
-        "bottomSheetRegeneratedSent": {
-          "falcoName": "bottom_sheet_regenerated_sent",
-          "id": 10,
-          "type": "integer"
-        },
-        "commandSheetShow": {
-          "falcoName": "command_sheet_show",
-          "id": 11,
-          "type": "integer"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 30,
-          "type": "integer"
-        },
-        "imagineCommandClick": {
-          "falcoName": "imagine_command_click",
-          "id": 14,
-          "type": "integer"
-        },
-        "imagineMeMessagesSent": {
-          "falcoName": "imagine_me_messages_sent",
-          "id": 15,
-          "type": "integer"
-        },
-        "imagineMePromptsInitiatedCount": {
-          "falcoName": "imagine_me_prompts_initiated_count",
-          "id": 16,
-          "type": "integer"
-        },
-        "imagineMediaEdit": {
-          "falcoName": "imagine_media_edit",
-          "id": 31,
-          "type": "boolean"
-        },
-        "metaAiMentionClick": {
-          "falcoName": "meta_ai_mention_click",
-          "id": 19,
-          "type": "integer"
-        },
-        "metaAiMentionShow": {
-          "falcoName": "meta_ai_mention_show",
-          "id": 20,
-          "type": "integer"
-        },
-        "suggestionPromptsClick": {
-          "falcoName": "suggestion_prompts_click",
-          "id": 21,
-          "type": "integer"
-        },
-        "suggestionPromptsShow": {
-          "falcoName": "suggestion_prompts_show",
-          "id": 22,
-          "type": "integer"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 28,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 17,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 26,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 27,
-          "type": "string"
-        },
-        "totalMessageFromAgentCnt": {
-          "falcoName": "total_message_from_agent_cnt",
-          "id": 24,
-          "type": "integer"
-        },
-        "totalMessageToAgentCnt": {
-          "falcoName": "total_message_to_agent_cnt",
-          "id": 25,
-          "type": "integer"
-        }
-      },
-      "id": 6410,
-      "module": "WAWebThreadInteractionDataAiWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataBiz": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_biz",
-      "fields": {
-        "autoReplyFromIcebreakerSent": {
-          "falcoName": "auto_reply_from_icebreaker_sent",
-          "id": 51,
-          "type": "integer"
-        },
-        "awayMsgsSent": {
-          "falcoName": "away_msgs_sent",
-          "id": 1,
-          "type": "integer"
-        },
-        "bizAiSuggestedRepliesSeen": {
-          "falcoName": "biz_ai_suggested_replies_seen",
-          "id": 52,
-          "type": "integer"
-        },
-        "bizAiSuggestedRepliesSentWithEdits": {
-          "falcoName": "biz_ai_suggested_replies_sent_with_edits",
-          "id": 53,
-          "type": "integer"
-        },
-        "bizAiSuggestedRepliesSentWithoutEdits": {
-          "falcoName": "biz_ai_suggested_replies_sent_without_edits",
-          "id": 54,
-          "type": "integer"
-        },
-        "bizCatalogType": {
-          "enum": "BIZ_CATALOG_TYPE",
-          "falcoName": "biz_catalog_type",
-          "id": 2,
-          "type": "enum"
-        },
-        "bizConversationDepth": {
-          "falcoName": "biz_conversation_depth",
-          "id": 3,
-          "type": "integer"
-        },
-        "cartViews": {
-          "falcoName": "cart_views",
-          "id": 4,
-          "type": "integer"
-        },
-        "chatOrigins": {
-          "enum": "CHAT_ORIGINS_TYPE",
-          "falcoName": "chat_origins",
-          "id": 5,
-          "type": "enum"
-        },
-        "collectionInquiriesSent": {
-          "falcoName": "collection_inquiries_sent",
-          "id": 6,
-          "type": "integer"
-        },
-        "commerceMsgsReceived": {
-          "falcoName": "commerce_msgs_received",
-          "id": 7,
-          "type": "integer"
-        },
-        "commerceMsgsSent": {
-          "falcoName": "commerce_msgs_sent",
-          "id": 8,
-          "type": "integer"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 55,
-          "type": "integer"
-        },
-        "entryPointConversionApp": {
-          "falcoName": "entry_point_conversion_app",
-          "id": 9,
-          "type": "string"
-        },
-        "entryPointConversionSource": {
-          "falcoName": "entry_point_conversion_source",
-          "id": 10,
-          "type": "string"
-        },
-        "firstResponseTime": {
-          "falcoName": "first_response_time",
-          "id": 11,
-          "type": "integer"
-        },
-        "fmxNotMvBottomSheetDismissedCount": {
-          "falcoName": "fmx_not_mv_bottom_sheet_dismissed_count",
-          "id": 41,
-          "type": "integer"
-        },
-        "fmxNotMvBottomSheetGetMvButtonClicks": {
-          "falcoName": "fmx_not_mv_bottom_sheet_get_mv_button_clicks",
-          "id": 42,
-          "type": "integer"
-        },
-        "fmxNotMvBottomSheetGetMvButtonImpressions": {
-          "falcoName": "fmx_not_mv_bottom_sheet_get_mv_button_impressions",
-          "id": 43,
-          "type": "integer"
-        },
-        "fmxNotMvBottomSheetImpressions": {
-          "falcoName": "fmx_not_mv_bottom_sheet_impressions",
-          "id": 44,
-          "type": "integer"
-        },
-        "fmxNotMvBottomSheetLearnMoreButtonClicks": {
-          "falcoName": "fmx_not_mv_bottom_sheet_learn_more_button_clicks",
-          "id": 45,
-          "type": "integer"
-        },
-        "fmxNotMvClicks": {
-          "falcoName": "fmx_not_mv_clicks",
-          "id": 46,
-          "type": "integer"
-        },
-        "groupContainsBiz": {
-          "falcoName": "group_contains_biz",
-          "id": 13,
-          "type": "boolean"
-        },
-        "isBizMvFrictionEligible": {
-          "falcoName": "is_biz_mv_friction_eligible",
-          "id": 47,
-          "type": "boolean"
-        },
-        "isCommerceViewed": {
-          "falcoName": "is_commerce_viewed",
-          "id": 14,
-          "type": "boolean"
-        },
-        "isCtaOnPdpClicked": {
-          "falcoName": "is_cta_on_pdp_clicked",
-          "id": 15,
-          "type": "boolean"
-        },
-        "isLabelled": {
-          "falcoName": "is_labelled",
-          "id": 16,
-          "type": "boolean"
-        },
-        "isOppositePartyInitiated": {
-          "falcoName": "is_opposite_party_initiated",
-          "id": 36,
-          "type": "boolean"
-        },
-        "isUser1pBizBotChat": {
-          "falcoName": "is_user1p_biz_bot_chat",
-          "id": 17,
-          "type": "boolean"
-        },
-        "isUser3pBotChat": {
-          "falcoName": "is_user3p_bot_chat",
-          "id": 18,
-          "type": "boolean"
-        },
-        "isUserAgent": {
-          "falcoName": "is_user_agent",
-          "id": 19,
-          "type": "boolean"
-        },
-        "isUserCreatedAgent": {
-          "falcoName": "is_user_created_agent",
-          "id": 20,
-          "type": "boolean"
-        },
-        "labelledMsgs": {
-          "falcoName": "labelled_msgs",
-          "id": 21,
-          "type": "integer"
-        },
-        "locationsSent": {
-          "falcoName": "locations_sent",
-          "id": 37,
-          "type": "integer"
-        },
-        "matchedMessagesMarkedAsReadWithDeltaTime": {
-          "falcoName": "matched_messages_marked_as_read_with_delta_time",
-          "id": 49,
-          "type": "string"
-        },
-        "matchedMessagesReadWithDeltaTime": {
-          "falcoName": "matched_messages_read_with_delta_time",
-          "id": 50,
-          "type": "string"
-        },
-        "notMvImpressions": {
-          "falcoName": "not_mv_impressions",
-          "id": 48,
-          "type": "integer"
-        },
-        "oppositePartyHasBadge": {
-          "falcoName": "opposite_party_has_badge",
-          "id": 40,
-          "type": "boolean"
-        },
-        "oppositePartyHasBusinessIntent": {
-          "falcoName": "opposite_party_has_business_intent",
-          "id": 22,
-          "type": "boolean"
-        },
-        "ordersSent": {
-          "falcoName": "orders_sent",
-          "id": 23,
-          "type": "integer"
-        },
-        "pdpInquiriesSent": {
-          "falcoName": "pdp_inquiries_sent",
-          "id": 24,
-          "type": "integer"
-        },
-        "pdpViews": {
-          "falcoName": "pdp_views",
-          "id": 25,
-          "type": "integer"
-        },
-        "quickRepliesSent": {
-          "falcoName": "quick_replies_sent",
-          "id": 26,
-          "type": "integer"
-        },
-        "smbMarketingMessagesReactionsSent": {
-          "falcoName": "smb_marketing_messages_reactions_sent",
-          "id": 27,
-          "type": "integer"
-        },
-        "smbMarketingMessagesRepliesSent": {
-          "falcoName": "smb_marketing_messages_replies_sent",
-          "id": 28,
-          "type": "integer"
-        },
-        "smbMarketingMessagesSpamReports": {
-          "falcoName": "smb_marketing_messages_spam_reports",
-          "id": 29,
-          "type": "integer"
-        },
-        "smbMarketingMsgsReceived": {
-          "falcoName": "smb_marketing_msgs_received",
-          "id": 30,
-          "type": "integer"
-        },
-        "smbMarketingMsgsSent": {
-          "falcoName": "smb_marketing_msgs_sent",
-          "id": 31,
-          "type": "integer"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 39,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 32,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 33,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 38,
-          "type": "string"
-        },
-        "userHasBusinessIntent": {
-          "falcoName": "user_has_business_intent",
-          "id": 35,
-          "type": "boolean"
-        }
-      },
-      "id": 6464,
-      "module": "WAWebThreadInteractionDataBizWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataCoreConsumer": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_core_consumer",
-      "fields": {
-        "acpVersion": {
-          "enum": "ACP_VERSION_TYPE",
-          "falcoName": "acp_version",
-          "id": 160,
-          "type": "enum"
-        },
-        "afterReadDuration": {
-          "falcoName": "after_read_duration",
-          "id": 138,
-          "type": "integer"
-        },
-        "afterReadMessagesExpired": {
-          "falcoName": "after_read_messages_expired",
-          "id": 139,
-          "type": "integer"
-        },
-        "afterReadMessagesReceived": {
-          "falcoName": "after_read_messages_received",
-          "id": 144,
-          "type": "integer"
-        },
-        "afterReadMessagesSent": {
-          "falcoName": "after_read_messages_sent",
-          "id": 140,
-          "type": "integer"
-        },
-        "afterReadMessagesUnreadExpired": {
-          "falcoName": "after_read_messages_unread_expired",
-          "id": 141,
-          "type": "integer"
-        },
-        "afterReadTurnedOff": {
-          "falcoName": "after_read_turned_off",
-          "id": 142,
-          "type": "boolean"
-        },
-        "afterReadTurnedOn": {
-          "falcoName": "after_read_turned_on",
-          "id": 143,
-          "type": "boolean"
-        },
-        "ar12hMediaMessagesExpired": {
-          "falcoName": "ar12h_media_messages_expired",
-          "id": 163,
-          "type": "integer"
-        },
-        "ar12hMediaMessagesReceived": {
-          "falcoName": "ar12h_media_messages_received",
-          "id": 164,
-          "type": "integer"
-        },
-        "ar12hMediaMessagesSent": {
-          "falcoName": "ar12h_media_messages_sent",
-          "id": 165,
-          "type": "integer"
-        },
-        "ar12hMediaMessagesUnreadExpired": {
-          "falcoName": "ar12h_media_messages_unread_expired",
-          "id": 166,
-          "type": "integer"
-        },
-        "ar12hTextMessagesExpired": {
-          "falcoName": "ar12h_text_messages_expired",
-          "id": 167,
-          "type": "integer"
-        },
-        "ar12hTextMessagesReceived": {
-          "falcoName": "ar12h_text_messages_received",
-          "id": 168,
-          "type": "integer"
-        },
-        "ar12hTextMessagesSent": {
-          "falcoName": "ar12h_text_messages_sent",
-          "id": 169,
-          "type": "integer"
-        },
-        "ar12hTextMessagesUnreadExpired": {
-          "falcoName": "ar12h_text_messages_unread_expired",
-          "id": 170,
-          "type": "integer"
-        },
-        "ar6hMediaMessagesExpired": {
-          "falcoName": "ar6h_media_messages_expired",
-          "id": 171,
-          "type": "integer"
-        },
-        "ar6hMediaMessagesReceived": {
-          "falcoName": "ar6h_media_messages_received",
-          "id": 172,
-          "type": "integer"
-        },
-        "ar6hMediaMessagesSent": {
-          "falcoName": "ar6h_media_messages_sent",
-          "id": 173,
-          "type": "integer"
-        },
-        "ar6hMediaMessagesUnreadExpired": {
-          "falcoName": "ar6h_media_messages_unread_expired",
-          "id": 174,
-          "type": "integer"
-        },
-        "ar6hTextMessagesExpired": {
-          "falcoName": "ar6h_text_messages_expired",
-          "id": 175,
-          "type": "integer"
-        },
-        "ar6hTextMessagesReceived": {
-          "falcoName": "ar6h_text_messages_received",
-          "id": 176,
-          "type": "integer"
-        },
-        "ar6hTextMessagesSent": {
-          "falcoName": "ar6h_text_messages_sent",
-          "id": 177,
-          "type": "integer"
-        },
-        "ar6hTextMessagesUnreadExpired": {
-          "falcoName": "ar6h_text_messages_unread_expired",
-          "id": 178,
-          "type": "integer"
-        },
-        "audioMessagesReceived": {
-          "falcoName": "audio_messages_received",
-          "id": 1,
-          "type": "integer"
-        },
-        "audioMessagesSent": {
-          "falcoName": "audio_messages_sent",
-          "id": 2,
-          "type": "integer"
-        },
-        "broadcastMsgsReceived": {
-          "falcoName": "broadcast_msgs_received",
-          "id": 3,
-          "type": "integer"
-        },
-        "broadcastMsgsSent": {
-          "falcoName": "broadcast_msgs_sent",
-          "id": 4,
-          "type": "integer"
-        },
-        "chatEphemeralityDuration": {
-          "falcoName": "chat_ephemerality_duration",
-          "id": 6,
-          "type": "integer"
-        },
-        "chatMuted": {
-          "enum": "CHAT_MUTED_TYPE",
-          "falcoName": "chat_muted",
-          "id": 7,
-          "type": "enum"
-        },
-        "chatOverflowClicks": {
-          "falcoName": "chat_overflow_clicks",
-          "id": 8,
-          "type": "integer"
-        },
-        "chatTypeInd": {
-          "enum": "CHAT_TYPE",
-          "falcoName": "chat_type_ind",
-          "id": 9,
-          "type": "enum"
-        },
-        "commentsReceived": {
-          "falcoName": "comments_received",
-          "id": 10,
-          "type": "integer"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 159,
-          "type": "integer"
-        },
-        "dm24hMediaMessagesExpired": {
-          "falcoName": "dm24h_media_messages_expired",
-          "id": 179,
-          "type": "integer"
-        },
-        "dm24hMediaMessagesReceived": {
-          "falcoName": "dm24h_media_messages_received",
-          "id": 180,
-          "type": "integer"
-        },
-        "dm24hMediaMessagesSent": {
-          "falcoName": "dm24h_media_messages_sent",
-          "id": 181,
-          "type": "integer"
-        },
-        "dm24hMediaMessagesUnreadExpired": {
-          "falcoName": "dm24h_media_messages_unread_expired",
-          "id": 182,
-          "type": "integer"
-        },
-        "dm24hTextMessagesExpired": {
-          "falcoName": "dm24h_text_messages_expired",
-          "id": 183,
-          "type": "integer"
-        },
-        "dm24hTextMessagesReceived": {
-          "falcoName": "dm24h_text_messages_received",
-          "id": 184,
-          "type": "integer"
-        },
-        "dm24hTextMessagesSent": {
-          "falcoName": "dm24h_text_messages_sent",
-          "id": 185,
-          "type": "integer"
-        },
-        "dm24hTextMessagesUnreadExpired": {
-          "falcoName": "dm24h_text_messages_unread_expired",
-          "id": 186,
-          "type": "integer"
-        },
-        "dm7dMediaMessagesExpired": {
-          "falcoName": "dm7d_media_messages_expired",
-          "id": 187,
-          "type": "integer"
-        },
-        "dm7dMediaMessagesReceived": {
-          "falcoName": "dm7d_media_messages_received",
-          "id": 188,
-          "type": "integer"
-        },
-        "dm7dMediaMessagesSent": {
-          "falcoName": "dm7d_media_messages_sent",
-          "id": 189,
-          "type": "integer"
-        },
-        "dm7dMediaMessagesUnreadExpired": {
-          "falcoName": "dm7d_media_messages_unread_expired",
-          "id": 190,
-          "type": "integer"
-        },
-        "dm7dTextMessagesExpired": {
-          "falcoName": "dm7d_text_messages_expired",
-          "id": 191,
-          "type": "integer"
-        },
-        "dm7dTextMessagesReceived": {
-          "falcoName": "dm7d_text_messages_received",
-          "id": 192,
-          "type": "integer"
-        },
-        "dm7dTextMessagesSent": {
-          "falcoName": "dm7d_text_messages_sent",
-          "id": 193,
-          "type": "integer"
-        },
-        "dm7dTextMessagesUnreadExpired": {
-          "falcoName": "dm7d_text_messages_unread_expired",
-          "id": 194,
-          "type": "integer"
-        },
-        "dm90dMediaMessagesExpired": {
-          "falcoName": "dm90d_media_messages_expired",
-          "id": 195,
-          "type": "integer"
-        },
-        "dm90dMediaMessagesReceived": {
-          "falcoName": "dm90d_media_messages_received",
-          "id": 196,
-          "type": "integer"
-        },
-        "dm90dMediaMessagesSent": {
-          "falcoName": "dm90d_media_messages_sent",
-          "id": 197,
-          "type": "integer"
-        },
-        "dm90dMediaMessagesUnreadExpired": {
-          "falcoName": "dm90d_media_messages_unread_expired",
-          "id": 198,
-          "type": "integer"
-        },
-        "dm90dTextMessagesExpired": {
-          "falcoName": "dm90d_text_messages_expired",
-          "id": 199,
-          "type": "integer"
-        },
-        "dm90dTextMessagesReceived": {
-          "falcoName": "dm90d_text_messages_received",
-          "id": 200,
-          "type": "integer"
-        },
-        "dm90dTextMessagesSent": {
-          "falcoName": "dm90d_text_messages_sent",
-          "id": 201,
-          "type": "integer"
-        },
-        "dm90dTextMessagesUnreadExpired": {
-          "falcoName": "dm90d_text_messages_unread_expired",
-          "id": 202,
-          "type": "integer"
-        },
-        "dmSettingChangeCount": {
-          "falcoName": "dm_setting_change_count",
-          "id": 162,
-          "type": "integer"
-        },
-        "documentMessagesReceived": {
-          "falcoName": "document_messages_received",
-          "id": 13,
-          "type": "integer"
-        },
-        "documentMessagesSent": {
-          "falcoName": "document_messages_sent",
-          "id": 14,
-          "type": "integer"
-        },
-        "editedMsgsSent": {
-          "falcoName": "edited_msgs_sent",
-          "id": 15,
-          "type": "integer"
-        },
-        "ephemeralMessagesExpired": {
-          "falcoName": "ephemeral_messages_expired",
-          "id": 110,
-          "type": "integer"
-        },
-        "ephemeralMessagesReceived": {
-          "falcoName": "ephemeral_messages_received",
-          "id": 16,
-          "type": "integer"
-        },
-        "ephemeralMessagesSent": {
-          "falcoName": "ephemeral_messages_sent",
-          "id": 17,
-          "type": "integer"
-        },
-        "ephemeralMessagesUnreadExpired": {
-          "falcoName": "ephemeral_messages_unread_expired",
-          "id": 18,
-          "type": "integer"
-        },
-        "ephemeralityInitiator": {
-          "enum": "EPHEMERALITY_INITIATOR_TYPE",
-          "falcoName": "ephemerality_initiator",
-          "id": 19,
-          "type": "enum"
-        },
-        "ephemeralityTriggerAction": {
-          "enum": "EPHEMERALITY_TRIGGER_ACTION_TYPE",
-          "falcoName": "ephemerality_trigger_action",
-          "id": 20,
-          "type": "enum"
-        },
-        "eventCreationMessagesReceived": {
-          "falcoName": "event_creation_messages_received",
-          "id": 21,
-          "type": "integer"
-        },
-        "eventCreationMessagesSent": {
-          "falcoName": "event_creation_messages_sent",
-          "id": 22,
-          "type": "integer"
-        },
-        "eventResponseMessagesReceived": {
-          "falcoName": "event_response_messages_received",
-          "id": 23,
-          "type": "integer"
-        },
-        "eventResponseMessagesSent": {
-          "falcoName": "event_response_messages_sent",
-          "id": 24,
-          "type": "integer"
-        },
-        "forwardAudioMessagesReceived": {
-          "falcoName": "forward_audio_messages_received",
-          "id": 25,
-          "type": "integer"
-        },
-        "forwardAudioMessagesSent": {
-          "falcoName": "forward_audio_messages_sent",
-          "id": 26,
-          "type": "integer"
-        },
-        "forwardDocumentMessagesReceived": {
-          "falcoName": "forward_document_messages_received",
-          "id": 27,
-          "type": "integer"
-        },
-        "forwardDocumentMessagesSent": {
-          "falcoName": "forward_document_messages_sent",
-          "id": 28,
-          "type": "integer"
-        },
-        "forwardGifMessagesReceived": {
-          "falcoName": "forward_gif_messages_received",
-          "id": 29,
-          "type": "integer"
-        },
-        "forwardGifMessagesSent": {
-          "falcoName": "forward_gif_messages_sent",
-          "id": 30,
-          "type": "integer"
-        },
-        "forwardMessagesReceived": {
-          "falcoName": "forward_messages_received",
-          "id": 31,
-          "type": "integer"
-        },
-        "forwardMessagesSent": {
-          "falcoName": "forward_messages_sent",
-          "id": 32,
-          "type": "integer"
-        },
-        "forwardPhotoMessagesReceived": {
-          "falcoName": "forward_photo_messages_received",
-          "id": 33,
-          "type": "integer"
-        },
-        "forwardPhotoMessagesSent": {
-          "falcoName": "forward_photo_messages_sent",
-          "id": 34,
-          "type": "integer"
-        },
-        "forwardPtvMessagesReceived": {
-          "falcoName": "forward_ptv_messages_received",
-          "id": 134,
-          "type": "integer"
-        },
-        "forwardPtvMessagesSent": {
-          "falcoName": "forward_ptv_messages_sent",
-          "id": 135,
-          "type": "integer"
-        },
-        "forwardStickerMessagesReceived": {
-          "falcoName": "forward_sticker_messages_received",
-          "id": 35,
-          "type": "integer"
-        },
-        "forwardStickerMessagesSent": {
-          "falcoName": "forward_sticker_messages_sent",
-          "id": 36,
-          "type": "integer"
-        },
-        "forwardTextMessagesReceived": {
-          "falcoName": "forward_text_messages_received",
-          "id": 37,
-          "type": "integer"
-        },
-        "forwardTextMessagesSent": {
-          "falcoName": "forward_text_messages_sent",
-          "id": 38,
-          "type": "integer"
-        },
-        "forwardUrlMessagesReceived": {
-          "falcoName": "forward_url_messages_received",
-          "id": 39,
-          "type": "integer"
-        },
-        "forwardUrlMessagesSent": {
-          "falcoName": "forward_url_messages_sent",
-          "id": 40,
-          "type": "integer"
-        },
-        "forwardVideoMessagesReceived": {
-          "falcoName": "forward_video_messages_received",
-          "id": 41,
-          "type": "integer"
-        },
-        "forwardVideoMessagesSent": {
-          "falcoName": "forward_video_messages_sent",
-          "id": 42,
-          "type": "integer"
-        },
-        "gaStatus": {
-          "enum": "GA_STATUS",
-          "falcoName": "ga_status",
-          "id": 43,
-          "type": "enum"
-        },
-        "gifMessagesReceived": {
-          "falcoName": "gif_messages_received",
-          "id": 44,
-          "type": "integer"
-        },
-        "gifMessagesSent": {
-          "falcoName": "gif_messages_sent",
-          "id": 45,
-          "type": "integer"
-        },
-        "groupMembershipReplies": {
-          "falcoName": "group_membership_replies",
-          "id": 47,
-          "type": "integer"
-        },
-        "groupPrivateReplies": {
-          "falcoName": "group_private_replies",
-          "id": 48,
-          "type": "integer"
-        },
-        "groupSize": {
-          "falcoName": "group_size",
-          "id": 49,
-          "type": "integer"
-        },
-        "groupStatusLikesOthersToOthers": {
-          "falcoName": "group_status_likes_others_to_others",
-          "id": 113,
-          "type": "integer"
-        },
-        "groupStatusLikesOthersToOwn": {
-          "falcoName": "group_status_likes_others_to_own",
-          "id": 114,
-          "type": "integer"
-        },
-        "groupStatusLikesOwnToOthers": {
-          "falcoName": "group_status_likes_own_to_others",
-          "id": 115,
-          "type": "integer"
-        },
-        "groupStatusLikesOwnToOwn": {
-          "falcoName": "group_status_likes_own_to_own",
-          "id": 116,
-          "type": "integer"
-        },
-        "groupStatusRepliesOthersToOthers": {
-          "falcoName": "group_status_replies_others_to_others",
-          "id": 117,
-          "type": "integer"
-        },
-        "groupStatusRepliesOthersToOwn": {
-          "falcoName": "group_status_replies_others_to_own",
-          "id": 118,
-          "type": "integer"
-        },
-        "groupStatusRepliesOwnToOthers": {
-          "falcoName": "group_status_replies_own_to_others",
-          "id": 119,
-          "type": "integer"
-        },
-        "groupStatusRepliesOwnToOwn": {
-          "falcoName": "group_status_replies_own_to_own",
-          "id": 120,
-          "type": "integer"
-        },
-        "hasReplied1On1": {
-          "falcoName": "has_replied1_on1",
-          "id": 145,
-          "type": "boolean"
-        },
-        "hasUsername": {
-          "falcoName": "has_username",
-          "id": 50,
-          "type": "boolean"
-        },
-        "hasUsernamePin": {
-          "falcoName": "has_username_pin",
-          "id": 51,
-          "type": "boolean"
-        },
-        "isAContact": {
-          "falcoName": "is_a_contact",
-          "id": 52,
-          "type": "boolean"
-        },
-        "isAContactAtThreadCreation": {
-          "falcoName": "is_a_contact_at_thread_creation",
-          "id": 53,
-          "type": "boolean"
-        },
-        "isAGroup": {
-          "falcoName": "is_a_group",
-          "id": 54,
-          "type": "boolean"
-        },
-        "isArchived": {
-          "falcoName": "is_archived",
-          "id": 55,
-          "type": "boolean"
-        },
-        "isDeleted": {
-          "falcoName": "is_deleted",
-          "id": 57,
-          "type": "boolean"
-        },
-        "isGuestThread": {
-          "falcoName": "is_guest_thread",
-          "id": 112,
-          "type": "boolean"
-        },
-        "isInviteCreatedThread": {
-          "falcoName": "is_invite_created_thread",
-          "id": 58,
-          "type": "boolean"
-        },
-        "isManagedAccount": {
-          "falcoName": "is_managed_account",
-          "id": 121,
-          "type": "boolean"
-        },
-        "isMessageYourself": {
-          "falcoName": "is_message_yourself",
-          "id": 136,
-          "type": "boolean"
-        },
-        "isMetaAiAssistant": {
-          "falcoName": "is_meta_ai_assistant",
-          "id": 59,
-          "type": "boolean"
-        },
-        "isNewManagedAccountEmIgnored": {
-          "falcoName": "is_new_managed_account_em_ignored",
-          "id": 122,
-          "type": "boolean"
-        },
-        "isPinned": {
-          "falcoName": "is_pinned",
-          "id": 60,
-          "type": "boolean"
-        },
-        "isPnhEnabledChat": {
-          "falcoName": "is_pnh_enabled_chat",
-          "id": 61,
-          "type": "boolean"
-        },
-        "isUsernameThread": {
-          "falcoName": "is_username_thread",
-          "id": 123,
-          "type": "boolean"
-        },
-        "isUsernameThreadAtCreation": {
-          "falcoName": "is_username_thread_at_creation",
-          "id": 137,
-          "type": "boolean"
-        },
-        "limitSharingOption": {
-          "falcoName": "limit_sharing_option",
-          "id": 124,
-          "type": "boolean"
-        },
-        "markedReadCnt": {
-          "falcoName": "marked_read_cnt",
-          "id": 62,
-          "type": "integer"
-        },
-        "markedReadMessageCnt": {
-          "falcoName": "marked_read_message_cnt",
-          "id": 63,
-          "type": "integer"
-        },
-        "matchedMessagesMarkedAsReadWithDeltaTime": {
-          "falcoName": "matched_messages_marked_as_read_with_delta_time",
-          "id": 131,
-          "type": "string"
-        },
-        "matchedMessagesReadWithDeltaTime": {
-          "falcoName": "matched_messages_read_with_delta_time",
-          "id": 132,
-          "type": "string"
-        },
-        "messagesRead": {
-          "falcoName": "messages_read",
-          "id": 64,
-          "type": "integer"
-        },
-        "messagesReceived": {
-          "falcoName": "messages_received",
-          "id": 65,
-          "type": "integer"
-        },
-        "messagesReceivedWithEnabledReadReceipt": {
-          "falcoName": "messages_received_with_enabled_read_receipt",
-          "id": 133,
-          "type": "integer"
-        },
-        "messagesSent": {
-          "falcoName": "messages_sent",
-          "id": 66,
-          "type": "integer"
-        },
-        "messagesUnread": {
-          "falcoName": "messages_unread",
-          "id": 68,
-          "type": "integer"
-        },
-        "mutedUnreadMsgCount": {
-          "falcoName": "muted_unread_msg_count",
-          "id": 203,
-          "type": "integer"
-        },
-        "mutedUnreadThreadCount": {
-          "falcoName": "muted_unread_thread_count",
-          "id": 204,
-          "type": "integer"
-        },
-        "oppositePartyHasProfilePhoto": {
-          "falcoName": "opposite_party_has_profile_photo",
-          "id": 146,
-          "type": "boolean"
-        },
-        "oppositePartyLimitSharingOption": {
-          "falcoName": "opposite_party_limit_sharing_option",
-          "id": 125,
-          "type": "boolean"
-        },
-        "oppositeVisibleIdentification": {
-          "enum": "OPPOSITE_VISIBLE_IDENTIFICATION_TYPE",
-          "falcoName": "opposite_visible_identification",
-          "id": 69,
-          "type": "enum"
-        },
-        "photoMessagesReceived": {
-          "falcoName": "photo_messages_received",
-          "id": 70,
-          "type": "integer"
-        },
-        "photoMessagesSent": {
-          "falcoName": "photo_messages_sent",
-          "id": 71,
-          "type": "integer"
-        },
-        "pollCreationMessagesReceived": {
-          "falcoName": "poll_creation_messages_received",
-          "id": 72,
-          "type": "integer"
-        },
-        "pollCreationMessagesSent": {
-          "falcoName": "poll_creation_messages_sent",
-          "id": 73,
-          "type": "integer"
-        },
-        "pollUpdateMessagesReceived": {
-          "falcoName": "poll_update_messages_received",
-          "id": 74,
-          "type": "integer"
-        },
-        "pollUpdateMessagesSent": {
-          "falcoName": "poll_update_messages_sent",
-          "id": 75,
-          "type": "integer"
-        },
-        "profileReplies": {
-          "falcoName": "profile_replies",
-          "id": 76,
-          "type": "integer"
-        },
-        "profileViews": {
-          "falcoName": "profile_views",
-          "id": 77,
-          "type": "integer"
-        },
-        "pttMessagesReceived": {
-          "falcoName": "ptt_messages_received",
-          "id": 78,
-          "type": "integer"
-        },
-        "pttMessagesSent": {
-          "falcoName": "ptt_messages_sent",
-          "id": 79,
-          "type": "integer"
-        },
-        "ptvMessagesReceived": {
-          "falcoName": "ptv_messages_received",
-          "id": 80,
-          "type": "integer"
-        },
-        "ptvMessagesSent": {
-          "falcoName": "ptv_messages_sent",
-          "id": 81,
-          "type": "integer"
-        },
-        "reactionsReceived": {
-          "falcoName": "reactions_received",
-          "id": 82,
-          "type": "integer"
-        },
-        "reactionsSent": {
-          "falcoName": "reactions_sent",
-          "id": 83,
-          "type": "integer"
-        },
-        "repliesSent": {
-          "falcoName": "replies_sent",
-          "id": 85,
-          "type": "integer"
-        },
-        "requestedPhoneNumber": {
-          "falcoName": "requested_phone_number",
-          "id": 86,
-          "type": "boolean"
-        },
-        "seenMaskedPhoneNumber": {
-          "falcoName": "seen_masked_phone_number",
-          "id": 87,
-          "type": "boolean"
-        },
-        "sharedPhoneNumber": {
-          "falcoName": "shared_phone_number",
-          "id": 89,
-          "type": "boolean"
-        },
-        "sharesCommonGroup": {
-          "falcoName": "shares_common_group",
-          "id": 107,
-          "type": "boolean"
-        },
-        "statusReactionsReceived": {
-          "falcoName": "status_reactions_received",
-          "id": 90,
-          "type": "integer"
-        },
-        "statusReactionsSent": {
-          "falcoName": "status_reactions_sent",
-          "id": 126,
-          "type": "integer"
-        },
-        "statusReplies": {
-          "falcoName": "status_replies",
-          "id": 91,
-          "type": "integer"
-        },
-        "statusReplyMessagesReceived": {
-          "falcoName": "status_reply_messages_received",
-          "id": 127,
-          "type": "integer"
-        },
-        "statusViews": {
-          "falcoName": "status_views",
-          "id": 92,
-          "type": "integer"
-        },
-        "stickerMessagesReceived": {
-          "falcoName": "sticker_messages_received",
-          "id": 93,
-          "type": "integer"
-        },
-        "stickerMessagesSent": {
-          "falcoName": "sticker_messages_sent",
-          "id": 94,
-          "type": "integer"
-        },
-        "textMessagesReceived": {
-          "falcoName": "text_messages_received",
-          "id": 95,
-          "type": "integer"
-        },
-        "textMessagesSent": {
-          "falcoName": "text_messages_sent",
-          "id": 96,
-          "type": "integer"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 111,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 97,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 98,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 109,
-          "type": "string"
-        },
-        "threadType": {
-          "enum": "THREAD_TYPE",
-          "falcoName": "thread_type",
-          "id": 161,
-          "type": "enum"
-        },
-        "tombstoneAiFutureproofedMessagesReceived": {
-          "falcoName": "tombstone_ai_futureproofed_messages_received",
-          "id": 130,
-          "type": "integer"
-        },
-        "tombstoneEphemeralMessagesReceived": {
-          "falcoName": "tombstone_ephemeral_messages_received",
-          "id": 128,
-          "type": "integer"
-        },
-        "tombstoneViewOnceMessagesReceived": {
-          "falcoName": "tombstone_view_once_messages_received",
-          "id": 129,
-          "type": "integer"
-        },
-        "totalUnreadMsgCount": {
-          "falcoName": "total_unread_msg_count",
-          "id": 205,
-          "type": "integer"
-        },
-        "totalUnreadThreadCount": {
-          "falcoName": "total_unread_thread_count",
-          "id": 206,
-          "type": "integer"
-        },
-        "typeOfGroup": {
-          "enum": "TYPE_OF_GROUP_ENUM",
-          "falcoName": "type_of_group",
-          "id": 108,
-          "type": "enum"
-        },
-        "urlMessagesReceived": {
-          "falcoName": "url_messages_received",
-          "id": 99,
-          "type": "integer"
-        },
-        "urlMessagesSent": {
-          "falcoName": "url_messages_sent",
-          "id": 100,
-          "type": "integer"
-        },
-        "videoMessagesReceived": {
-          "falcoName": "video_messages_received",
-          "id": 102,
-          "type": "integer"
-        },
-        "videoMessagesSent": {
-          "falcoName": "video_messages_sent",
-          "id": 103,
-          "type": "integer"
-        },
-        "viewOnceAudioMessagesOpened": {
-          "falcoName": "view_once_audio_messages_opened",
-          "id": 150,
-          "type": "integer"
-        },
-        "viewOnceAudioMessagesReceived": {
-          "falcoName": "view_once_audio_messages_received",
-          "id": 151,
-          "type": "integer"
-        },
-        "viewOnceAudioMessagesSent": {
-          "falcoName": "view_once_audio_messages_sent",
-          "id": 152,
-          "type": "integer"
-        },
-        "viewOnceImageMessagesOpened": {
-          "falcoName": "view_once_image_messages_opened",
-          "id": 153,
-          "type": "integer"
-        },
-        "viewOnceImageMessagesReceived": {
-          "falcoName": "view_once_image_messages_received",
-          "id": 154,
-          "type": "integer"
-        },
-        "viewOnceImageMessagesSent": {
-          "falcoName": "view_once_image_messages_sent",
-          "id": 155,
-          "type": "integer"
-        },
-        "viewOnceMessagesOpened": {
-          "falcoName": "view_once_messages_opened",
-          "id": 104,
-          "type": "integer"
-        },
-        "viewOnceMessagesReceived": {
-          "falcoName": "view_once_messages_received",
-          "id": 105,
-          "type": "integer"
-        },
-        "viewOnceMessagesSent": {
-          "falcoName": "view_once_messages_sent",
-          "id": 106,
-          "type": "integer"
-        },
-        "viewOnceTextMessagesOpened": {
-          "falcoName": "view_once_text_messages_opened",
-          "id": 147,
-          "type": "integer"
-        },
-        "viewOnceTextMessagesReceived": {
-          "falcoName": "view_once_text_messages_received",
-          "id": 148,
-          "type": "integer"
-        },
-        "viewOnceTextMessagesSent": {
-          "falcoName": "view_once_text_messages_sent",
-          "id": 149,
-          "type": "integer"
-        },
-        "viewOnceVideoMessagesOpened": {
-          "falcoName": "view_once_video_messages_opened",
-          "id": 156,
-          "type": "integer"
-        },
-        "viewOnceVideoMessagesReceived": {
-          "falcoName": "view_once_video_messages_received",
-          "id": 157,
-          "type": "integer"
-        },
-        "viewOnceVideoMessagesSent": {
-          "falcoName": "view_once_video_messages_sent",
-          "id": 158,
-          "type": "integer"
-        }
-      },
-      "id": 6466,
-      "module": "WAWebThreadInteractionDataCoreConsumerWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataIntegrity": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_integrity",
-      "fields": {
-        "blockReason": {
-          "enum": "BLOCK_REASON",
-          "falcoName": "block_reason",
-          "id": 1,
-          "type": "enum"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 10,
-          "type": "integer"
-        },
-        "isBlocked": {
-          "falcoName": "is_blocked",
-          "id": 2,
-          "type": "boolean"
-        },
-        "isReported": {
-          "falcoName": "is_reported",
-          "id": 3,
-          "type": "boolean"
-        },
-        "smbMarketingMessagesSpamReports": {
-          "falcoName": "smb_marketing_messages_spam_reports",
-          "id": 4,
-          "type": "integer"
-        },
-        "spamReports": {
-          "falcoName": "spam_reports",
-          "id": 5,
-          "type": "integer"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 9,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 6,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 7,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 8,
-          "type": "string"
-        }
-      },
-      "id": 6468,
-      "module": "WAWebThreadInteractionDataIntegrityWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataNotification": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_notification",
-      "fields": {
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 27,
-          "type": "integer"
-        },
-        "groupSizeBucket": {
-          "enum": "CLIENT_GROUP_SIZE_BUCKET",
-          "falcoName": "group_size_bucket",
-          "id": 1,
-          "type": "enum"
-        },
-        "groupTypeClient": {
-          "enum": "GROUP_TYPE_CLIENT",
-          "falcoName": "group_type_client",
-          "id": 2,
-          "type": "enum"
-        },
-        "isAGroup": {
-          "falcoName": "is_a_group",
-          "id": 3,
-          "type": "boolean"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 26,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 4,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 24,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 25,
-          "type": "string"
-        },
-        "totalLinkReshareMessageNotifShown": {
-          "falcoName": "total_link_reshare_message_notif_shown",
-          "id": 6,
-          "type": "integer"
-        },
-        "totalLinkReshareMessageNotifShownFb": {
-          "falcoName": "total_link_reshare_message_notif_shown_fb",
-          "id": 7,
-          "type": "integer"
-        },
-        "totalLinkReshareMessageNotifShownIg": {
-          "falcoName": "total_link_reshare_message_notif_shown_ig",
-          "id": 8,
-          "type": "integer"
-        },
-        "totalLinkReshareMessageNotifTapToOpen": {
-          "falcoName": "total_link_reshare_message_notif_tap_to_open",
-          "id": 9,
-          "type": "integer"
-        },
-        "totalLinkReshareMessageNotifTapToOpenFb": {
-          "falcoName": "total_link_reshare_message_notif_tap_to_open_fb",
-          "id": 10,
-          "type": "integer"
-        },
-        "totalLinkReshareMessageNotifTapToOpenIg": {
-          "falcoName": "total_link_reshare_message_notif_tap_to_open_ig",
-          "id": 11,
-          "type": "integer"
-        },
-        "totalMessageReminderNotifShown": {
-          "falcoName": "total_message_reminder_notif_shown",
-          "id": 12,
-          "type": "integer"
-        },
-        "totalMessageReminderNotifTapToOpen": {
-          "falcoName": "total_message_reminder_notif_tap_to_open",
-          "id": 13,
-          "type": "integer"
-        },
-        "totalNotifMarkAsRead": {
-          "falcoName": "total_notif_mark_as_read",
-          "id": 14,
-          "type": "integer"
-        },
-        "totalNotifMissedCallVoipCallback": {
-          "falcoName": "total_notif_missed_call_voip_callback",
-          "id": 15,
-          "type": "integer"
-        },
-        "totalNotifMissedCallVoipMessage": {
-          "falcoName": "total_notif_missed_call_voip_message",
-          "id": 16,
-          "type": "integer"
-        },
-        "totalNotifOthers": {
-          "falcoName": "total_notif_others",
-          "id": 17,
-          "type": "integer"
-        },
-        "totalNotifReply": {
-          "falcoName": "total_notif_reply",
-          "id": 18,
-          "type": "integer"
-        },
-        "totalNotifRtcVoipAccept": {
-          "falcoName": "total_notif_rtc_voip_accept",
-          "id": 19,
-          "type": "integer"
-        },
-        "totalNotifRtcVoipDecline": {
-          "falcoName": "total_notif_rtc_voip_decline",
-          "id": 20,
-          "type": "integer"
-        },
-        "totalNotifShowPreview": {
-          "falcoName": "total_notif_show_preview",
-          "id": 21,
-          "type": "integer"
-        },
-        "totalNotifShown": {
-          "falcoName": "total_notif_shown",
-          "id": 22,
-          "type": "integer"
-        },
-        "totalNotifTapToOpen": {
-          "falcoName": "total_notif_tap_to_open",
-          "id": 23,
-          "type": "integer"
-        }
-      },
-      "id": 6412,
-      "module": "WAWebThreadInteractionDataNotificationWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
-    "ThreadInteractionDataVoip": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_thread_interaction_data_voip",
-      "fields": {
-        "callOffersReceived": {
-          "falcoName": "call_offers_received",
-          "id": 1,
-          "type": "integer"
-        },
-        "callOffersSent": {
-          "falcoName": "call_offers_sent",
-          "id": 2,
-          "type": "integer"
-        },
-        "callsResultBusy": {
-          "falcoName": "calls_result_busy",
-          "id": 3,
-          "type": "integer"
-        },
-        "callsResultCancelled": {
-          "falcoName": "calls_result_cancelled",
-          "id": 4,
-          "type": "integer"
-        },
-        "callsResultConnected": {
-          "falcoName": "calls_result_connected",
-          "id": 5,
-          "type": "integer"
-        },
-        "callsResultError": {
-          "falcoName": "calls_result_error",
-          "id": 6,
-          "type": "integer"
-        },
-        "callsResultMissed": {
-          "falcoName": "calls_result_missed",
-          "id": 7,
-          "type": "integer"
-        },
-        "callsResultRejected": {
-          "falcoName": "calls_result_rejected",
-          "id": 8,
-          "type": "integer"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 17,
-          "type": "integer"
-        },
-        "threadCreationDate": {
-          "falcoName": "thread_creation_date",
-          "id": 16,
-          "type": "string"
-        },
-        "threadDs": {
-          "falcoName": "thread_ds",
-          "id": 9,
-          "type": "string"
-        },
-        "threadId": {
-          "falcoName": "thread_id",
-          "id": 14,
-          "type": "string"
-        },
-        "threadIdByLid": {
-          "falcoName": "thread_id_by_lid",
-          "id": 15,
-          "type": "string"
-        },
-        "totalCallDuration": {
-          "falcoName": "total_call_duration",
-          "id": 11,
-          "type": "integer"
-        },
-        "videoCallsOffered": {
-          "falcoName": "video_calls_offered",
-          "id": 12,
-          "type": "integer"
-        },
-        "voiceCallsOffered": {
-          "falcoName": "voice_calls_offered",
-          "id": 13,
-          "type": "integer"
-        }
-      },
-      "id": 6362,
-      "module": "WAWebThreadInteractionDataVoipWamEvent",
       "privateStatsIdInt": null,
       "requiredFields": [],
       "weight": {
@@ -76453,7 +74958,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1058136506",
+  "waVersion": "2.3000.1058371590",
   "wireFormat": {
     "markers": {
       "event": 1,

@@ -1422,7 +1422,7 @@
                   {
                     "cell_id": "string",
                     "conversions": "number",
-                    "cost_per_result": "unknown",
+                    "cost_per_result": "number",
                     "ctr": "number",
                     "impressions": "number",
                     "reach": "number"
@@ -1559,7 +1559,7 @@
                 "cell_metrics": [
                   {
                     "cell_id": "string",
-                    "cost_per_result": "unknown"
+                    "cost_per_result": "number"
                   }
                 ]
               },
@@ -3596,6 +3596,47 @@
         "id": "string"
       }
     },
+    "ClientEdgeQuery_PerformanceSummaryBudgetCPAGuidanceCardImpl_Query_selected_ad_account_server_ref": {
+      "docId": "29469531129347735",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_PerformanceSummaryBudgetCPAGuidanceCardImpl_Query_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "__typename": "string",
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "id"
+      ],
+      "variablesShape": {
+        "id": "string"
+      }
+    },
+    "ClientEdgeQuery_PerformanceSummaryShopsAdsROASCardChartContainerImpl_Query_selected_ad_account_server_ref": {
+      "docId": "29846502578267652",
+      "operationKind": "query",
+      "originalName": "ClientEdgeQuery_PerformanceSummaryShopsAdsROASCardChartContainerImpl_Query_selected_ad_account_server_ref",
+      "response": {
+        "fetch__AdAccountRef": {
+          "ad_account": {
+            "__typename": "string",
+            "currency": "string",
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "id"
+      ],
+      "variablesShape": {
+        "id": "string"
+      }
+    },
     "CloseTheLoopChartImpactLoader_": {
       "docId": "38629111573354775",
       "operationKind": "query",
@@ -3956,7 +3997,7 @@
       }
     },
     "ContactManagerCustomerProfile": {
-      "docId": "30278669621736340",
+      "docId": "29749686194657661",
       "operationKind": "query",
       "originalName": "WAWebContactManagerCustomerProfileQuery",
       "response": {
@@ -3967,9 +4008,16 @@
           "confirmed_appointment_date": "string",
           "custom_field_values": [
             {
+              "boolean_value": "unknown",
               "custom_field_definition": {
                 "currency": "string",
-                "currency_decimal_places": "number",
+                "currency_decimal_places": "unknown",
+                "default_boolean_value": "unknown",
+                "default_date_value": "unknown",
+                "default_enum_option_key": "string",
+                "default_money_amount": "number",
+                "default_numeric_value": "unknown",
+                "default_text_value": "unknown",
                 "enum_option_keys": [
                   "string"
                 ],
@@ -3978,6 +4026,7 @@
                 ],
                 "field_type": "string",
                 "id": "string",
+                "is_required": "boolean",
                 "name": "string"
               },
               "date_value": "string",
@@ -4059,7 +4108,7 @@
       }
     },
     "ContactManagerCustomerProfiles": {
-      "docId": "28775371678832024",
+      "docId": "29230646196554453",
       "operationKind": "query",
       "originalName": "WAWebContactManagerCustomerProfilesQuery",
       "response": {
@@ -4071,9 +4120,16 @@
               "address": "string",
               "custom_field_values": [
                 {
+                  "boolean_value": "unknown",
                   "custom_field_definition": {
                     "currency": "string",
-                    "currency_decimal_places": "number",
+                    "currency_decimal_places": "unknown",
+                    "default_boolean_value": "unknown",
+                    "default_date_value": "unknown",
+                    "default_enum_option_key": "string",
+                    "default_money_amount": "number",
+                    "default_numeric_value": "unknown",
+                    "default_text_value": "unknown",
                     "enum_option_keys": [
                       "string"
                     ],
@@ -4082,6 +4138,7 @@
                     ],
                     "field_type": "string",
                     "id": "string",
+                    "is_required": "boolean",
                     "name": "string"
                   },
                   "date_value": "string",
@@ -4120,6 +4177,7 @@
           "cursor": "string",
           "custom_field_filters": [
             {
+              "boolean_value": "unknown",
               "custom_field_id": "string",
               "date_value": "string",
               "enum_option_key": "string",
@@ -4455,7 +4513,7 @@
       "variablesShape": {}
     },
     "CustomerManagerCustomerProfileCustomFieldCreate": {
-      "docId": "29247696401505705",
+      "docId": "29215056524791646",
       "operationKind": "mutation",
       "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldCreateMutation",
       "response": {
@@ -4463,6 +4521,12 @@
           "wa_customer_profile_custom_field": {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4471,6 +4535,7 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         }
@@ -4501,7 +4566,7 @@
       }
     },
     "CustomerManagerCustomerProfileCustomFieldEnumOptionAdd": {
-      "docId": "28005247625818095",
+      "docId": "29350968064528594",
       "operationKind": "mutation",
       "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionAddMutation",
       "response": {
@@ -4509,6 +4574,12 @@
           "wa_customer_profile_custom_field": {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4517,6 +4588,7 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         }
@@ -4532,7 +4604,7 @@
       }
     },
     "CustomerManagerCustomerProfileCustomFieldEnumOptionRemove": {
-      "docId": "39747304711581722",
+      "docId": "39925322467082250",
       "operationKind": "mutation",
       "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionRemoveMutation",
       "response": {
@@ -4540,6 +4612,12 @@
           "wa_customer_profile_custom_field": {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4548,6 +4626,7 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         }
@@ -4563,7 +4642,7 @@
       }
     },
     "CustomerManagerCustomerProfileCustomFieldEnumOptionRename": {
-      "docId": "29012268771717348",
+      "docId": "28989478114046550",
       "operationKind": "mutation",
       "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldEnumOptionRenameMutation",
       "response": {
@@ -4571,6 +4650,12 @@
           "wa_customer_profile_custom_field": {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4579,6 +4664,7 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         }
@@ -4594,15 +4680,21 @@
         }
       }
     },
-    "CustomerManagerCustomerProfileCustomFieldUpdate": {
-      "docId": "28729901733379634",
+    "CustomerManagerCustomerProfileCustomFieldSetRequired": {
+      "docId": "29065214999839322",
       "operationKind": "mutation",
-      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldUpdateMutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldSetRequiredMutation",
       "response": {
-        "xfb_wa_update_customer_profile_custom_field": {
+        "xfb_wa_set_customer_profile_custom_field_required": {
           "wa_customer_profile_custom_field": {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4611,6 +4703,51 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "default_boolean_value": "unknown",
+          "default_date_value": "unknown",
+          "default_enum_option_key": "string",
+          "default_money_amount": "number",
+          "default_numeric_value": "unknown",
+          "default_text_value": "unknown",
+          "is_required": "boolean",
+          "wa_customer_profile_custom_field_id": "string"
+        }
+      }
+    },
+    "CustomerManagerCustomerProfileCustomFieldUpdate": {
+      "docId": "39914979341481629",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldUpdateMutation",
+      "response": {
+        "xfb_wa_update_customer_profile_custom_field": {
+          "wa_customer_profile_custom_field": {
+            "currency": "string",
+            "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
+            "enum_option_keys": [
+              "string"
+            ],
+            "enum_values": [
+              "string"
+            ],
+            "field_type": "string",
+            "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         }
@@ -4626,7 +4763,7 @@
       }
     },
     "CustomerManagerCustomerProfileCustomFields": {
-      "docId": "40768059849451341",
+      "docId": "30026958383559154",
       "operationKind": "query",
       "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldsQuery",
       "response": {
@@ -4634,6 +4771,12 @@
           {
             "currency": "string",
             "currency_decimal_places": "number",
+            "default_boolean_value": "unknown",
+            "default_date_value": "unknown",
+            "default_enum_option_key": "string",
+            "default_money_amount": "number",
+            "default_numeric_value": "unknown",
+            "default_text_value": "unknown",
             "enum_option_keys": [
               "string"
             ],
@@ -4642,6 +4785,7 @@
             ],
             "field_type": "string",
             "id": "string",
+            "is_required": "boolean",
             "name": "string"
           }
         ]
@@ -5213,6 +5357,25 @@
       ],
       "variablesShape": {
         "input": {}
+      }
+    },
+    "FB4BSupportHomeNewReachExposure": {
+      "docId": "29046346915047689",
+      "operationKind": "query",
+      "originalName": "FB4BSupportHomeNewReachExposureQuery",
+      "response": {
+        "ad_account": {
+          "id": "string",
+          "qe_check": {
+            "bool": "unknown"
+          }
+        }
+      },
+      "variables": [
+        "legacyAccountID"
+      ],
+      "variablesShape": {
+        "legacyAccountID": "string"
       }
     },
     "FetchAllNewslettersMetadata": {
@@ -8090,7 +8253,7 @@
       }
     },
     "FetchWassBotListProfilesGQL": {
-      "docId": "39261984743449137",
+      "docId": "28113338961676436",
       "operationKind": "query",
       "originalName": "WAWebFetchWassBotListProfilesGQLQuery",
       "response": {
@@ -8104,6 +8267,7 @@
             "name": "string",
             "product": "enum:MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
             "profile_pic_full_url": "string",
+            "profile_pic_state": "string",
             "profile_pic_thumb_url": "string"
           }
         ]
@@ -8112,7 +8276,7 @@
       "variablesShape": {}
     },
     "FetchWassBotProfileGQL": {
-      "docId": "29031553939815852",
+      "docId": "41340907555496495",
       "operationKind": "query",
       "originalName": "WAWebFetchWassBotProfileGQLQuery",
       "response": {
@@ -8124,6 +8288,7 @@
           "name": "string",
           "product": "enum:MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
           "profile_pic_full_url": "string",
+          "profile_pic_state": "string",
           "profile_pic_thumb_url": "string",
           "tos": {
             "group": [
@@ -10329,53 +10494,6 @@
         "query": "string"
       }
     },
-    "MAIBAAudienceInterestTokenizerBrowseRoots": {
-      "docId": "39931039883210460",
-      "operationKind": "query",
-      "originalName": "MAIBAAudienceInterestTokenizerBrowseRootsQuery",
-      "response": {
-        "detailed_targeting_browse": [
-          {
-            "id": "string",
-            "name": "string"
-          }
-        ]
-      },
-      "variables": [
-        "accountID"
-      ],
-      "variablesShape": {
-        "accountID": "string"
-      }
-    },
-    "MAIBAAudienceInterestTokenizerBrowseSubtree": {
-      "docId": "29241439895476126",
-      "operationKind": "query",
-      "originalName": "MAIBAAudienceInterestTokenizerBrowseSubtreeQuery",
-      "response": {
-        "detailed_targeting_browse": [
-          {
-            "audience_size": "number",
-            "audience_size_lower_bound": "number",
-            "audience_size_upper_bound": "number",
-            "description": "string",
-            "id": "string",
-            "name": "string",
-            "path": "string",
-            "raw_name": "string",
-            "target_type": "string"
-          }
-        ]
-      },
-      "variables": [
-        "accountID",
-        "audiencePath"
-      ],
-      "variablesShape": {
-        "accountID": "string",
-        "audiencePath": "string"
-      }
-    },
     "MAIBAAudienceInterestTokenizerInterests": {
       "docId": "28800189669653585",
       "operationKind": "query",
@@ -12237,33 +12355,6 @@
         "tool": "enum:Instagram|MBS"
       }
     },
-    "MAIBAContextAdsTypeaheadEntriesCampaignGroup": {
-      "docId": "29607488932189180",
-      "operationKind": "query",
-      "originalName": "MAIBAContextAdsTypeaheadEntriesCampaignGroupQuery",
-      "response": {
-        "ad_account": {
-          "ad_campaign_groups_typeahead": {
-            "nodes": [
-              {
-                "id": "string",
-                "name": "string",
-                "objective": "unknown"
-              }
-            ]
-          },
-          "id": "string"
-        }
-      },
-      "variables": [
-        "accountID",
-        "searchTerm"
-      ],
-      "variablesShape": {
-        "accountID": "string",
-        "searchTerm": "unknown"
-      }
-    },
     "MAIBAConversionAppEventPicker": {
       "docId": "28824555107216340",
       "operationKind": "query",
@@ -12682,7 +12773,7 @@
       }
     },
     "MAIBAGeoChatThread": {
-      "docId": "28987757174257295",
+      "docId": "29233242599709692",
       "operationKind": "query",
       "originalName": "MAIBAGeoChatThreadQuery",
       "response": {
@@ -12755,6 +12846,10 @@
                             {
                               "data": {
                                 "__typename": "string"
+                              },
+                              "inline_block": {
+                                "__typename": "string",
+                                "block_type": "string"
                               },
                               "length": "number",
                               "offset": "number"
@@ -21575,13 +21670,17 @@
       }
     },
     "OrgAdminGraphQLOrgs": {
-      "docId": "28528010626842072",
+      "docId": "30364450349823367",
       "operationKind": "query",
       "originalName": "WAWebOrgAdminGraphQLOrgsQuery",
       "response": {
         "xwa_org_list": {
           "orgs": [
             {
+              "cover_photo": {
+                "handle": "string",
+                "uri": "string"
+              },
               "description": "string",
               "icon_large": {
                 "uri": "string"
@@ -21725,13 +21824,17 @@
       }
     },
     "OrgAdminGraphQLUpdateOrg": {
-      "docId": "26730170143346991",
+      "docId": "40337961169185523",
       "operationKind": "mutation",
       "originalName": "WAWebOrgAdminGraphQLUpdateOrgMutation",
       "response": {
         "xwa_org_update": {
           "error_reason": "enum:INVALID_EMAIL_BATCH|STALE_ROSTER_VERSION",
           "org": {
+            "cover_photo": {
+              "handle": "string",
+              "uri": "string"
+            },
             "description": "string",
             "icon_large": {
               "uri": "string"
@@ -21759,6 +21862,7 @@
       ],
       "variablesShape": {
         "input": {
+          "cover_photo_blob": "unknown",
           "description": "string",
           "icon_blob": "unknown",
           "member_tag_name": "string",
@@ -24202,6 +24306,44 @@
         "surface": "unknown"
       }
     },
+    "SmbAppointmentBook": {
+      "docId": "29087759367589478",
+      "operationKind": "mutation",
+      "originalName": "WAWebSmbAppointmentBookJobMutation",
+      "response": {
+        "xfb_wa_create_appointment": {
+          "appointment": {
+            "booked_by": "unknown",
+            "booking_form_answers_json": "unknown",
+            "business_note": "string",
+            "custom_location_text": "string",
+            "customer_lid": "string",
+            "customer_note": "string",
+            "end": "string",
+            "id": "string",
+            "kind": "enum:BOOKING",
+            "location": "unknown",
+            "location_type": "string",
+            "service": {
+              "color": "string",
+              "id": "string",
+              "title": "string"
+            },
+            "start": "string",
+            "status": "enum:CONFIRMED",
+            "timezone_id": "string",
+            "title": "string",
+            "update_time": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "SmbAppointmentCreateService": {
       "docId": "29391027857232918",
       "operationKind": "mutation",
@@ -24285,6 +24427,80 @@
       },
       "variables": [],
       "variablesShape": {}
+    },
+    "SmbAppointmentSlotsFetch": {
+      "docId": "29317278831274594",
+      "operationKind": "query",
+      "originalName": "WAWebSmbAppointmentSlotsFetchJobQuery",
+      "response": {
+        "xfb_wa_appointment_slots": {
+          "slots_by_date": [
+            {
+              "slots": [
+                {
+                  "end": "string",
+                  "start": "string"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "variables": [
+        "days",
+        "service_id",
+        "start_date"
+      ],
+      "variablesShape": {
+        "days": "unknown",
+        "service_id": "string",
+        "start_date": "string"
+      }
+    },
+    "SmbAppointmentsFetch": {
+      "docId": "29530746999920725",
+      "operationKind": "query",
+      "originalName": "WAWebSmbAppointmentsFetchJobQuery",
+      "response": {
+        "xfb_wa_appointments": {
+          "appointments": [
+            {
+              "booked_by": "unknown",
+              "booking_form_answers_json": "unknown",
+              "business_note": "string",
+              "custom_location_text": "string",
+              "customer_lid": "string",
+              "customer_note": "string",
+              "end": "string",
+              "id": "string",
+              "kind": "enum:BOOKING",
+              "location": "unknown",
+              "location_type": "string",
+              "service": {
+                "color": "string",
+                "id": "string",
+                "title": "string"
+              },
+              "start": "string",
+              "status": "enum:CONFIRMED|REQUESTED",
+              "timezone_id": "string",
+              "title": "string",
+              "update_time": "string"
+            }
+          ],
+          "next_cursor": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "after": "string",
+          "first": "number",
+          "updated_since": "unknown"
+        }
+      }
     },
     "StartConversationTemplateReengagementWithCatalogSection": {
       "docId": "9481135698661663",
@@ -24514,42 +24730,6 @@
       ],
       "variablesShape": {
         "input": {}
-      }
-    },
-    "TeamLinkAcceptInvitation": {
-      "docId": "39666240356356581",
-      "operationKind": "mutation",
-      "originalName": "WAWebTeamLinkAcceptInvitationMutation",
-      "response": {
-        "whatsapp_teamlink_agent_accept_invitation": {
-          "authorized_agent_flag_set": "unknown"
-        }
-      },
-      "variables": [
-        "nonce",
-        "providerId"
-      ],
-      "variablesShape": {
-        "nonce": "string",
-        "providerId": "string"
-      }
-    },
-    "TeamLinkBusinessInfo": {
-      "docId": "29280034578301579",
-      "operationKind": "query",
-      "originalName": "WAWebTeamLinkBusinessInfoQuery",
-      "response": {
-        "whatsapp_teamlink_business_info": {
-          "has_joined_team": "boolean",
-          "name": "string",
-          "owner_profile_picture_url": "string"
-        }
-      },
-      "variables": [
-        "providerId"
-      ],
-      "variablesShape": {
-        "providerId": "string"
       }
     },
     "TeamLinkCreateInvitation": {
@@ -26231,7 +26411,7 @@
       }
     },
     "refetchMAIBAPlatformPendingMessages": {
-      "docId": "30471082745813735",
+      "docId": "30666188596315712",
       "operationKind": "query",
       "originalName": "refetchMAIBAPlatformPendingMessagesQuery",
       "response": {
@@ -26265,6 +26445,10 @@
                     {
                       "data": {
                         "__typename": "string"
+                      },
+                      "inline_block": {
+                        "__typename": "string",
+                        "block_type": "string"
                       },
                       "length": "number",
                       "offset": "number"
@@ -26670,30 +26854,6 @@
         "input": {}
       }
     },
-    "useMAIBAAsyncNotification": {
-      "docId": "29822215690748664",
-      "operationKind": "mutation",
-      "originalName": "useMAIBAAsyncNotificationMutation",
-      "response": {
-        "xfb_maiba_update_thread_unread_status": {
-          "conversation": {
-            "__typename": "string",
-            "id": "string"
-          },
-          "support_completion_outcome": "enum:DISABLED|UNREAD_NOT_SAVED|UNREAD_SAVED"
-        }
-      },
-      "variables": [
-        "external_conversation_id",
-        "include_support_completion_result",
-        "support_completion_surface"
-      ],
-      "variablesShape": {
-        "external_conversation_id": "string",
-        "include_support_completion_result": "boolean",
-        "support_completion_surface": "unknown"
-      }
-    },
     "useMAIBABudgetInsightV2": {
       "docId": "28163382956671908",
       "operationKind": "mutation",
@@ -26939,7 +27099,7 @@
       }
     },
     "useMAIBAContextAssetSearchCatalog": {
-      "docId": "40025806157065077",
+      "docId": "28972244189124084",
       "operationKind": "query",
       "originalName": "useMAIBAContextAssetSearchCatalogQuery",
       "response": {
@@ -26948,7 +27108,11 @@
           "maiba_eligible_product_catalogs": [
             {
               "id": "string",
-              "name": "string"
+              "name": "string",
+              "owner_business": {
+                "id": "string",
+                "name": "string"
+              }
             }
           ]
         }
@@ -27090,7 +27254,7 @@
       }
     },
     "useMAIBAConversationSubscription": {
-      "docId": "29870119009341168",
+      "docId": "29506024905672777",
       "operationKind": "subscription",
       "originalName": "useMAIBAConversationSubscription",
       "response": {
@@ -27119,6 +27283,10 @@
                     {
                       "data": {
                         "__typename": "string"
+                      },
+                      "inline_block": {
+                        "__typename": "string",
+                        "block_type": "string"
                       },
                       "length": "number",
                       "offset": "number"
@@ -27183,7 +27351,7 @@
       }
     },
     "useMAIBAConversationUpdateMutation": {
-      "docId": "29760715296914203",
+      "docId": "28758169773861870",
       "operationKind": "mutation",
       "originalName": "useMAIBAConversationUpdateMutationMutation",
       "response": {},
@@ -27381,7 +27549,7 @@
       }
     },
     "useMAIBAGenerateAdImageRegen": {
-      "docId": "27047349821602377",
+      "docId": "29317582277853454",
       "operationKind": "mutation",
       "originalName": "useMAIBAGenerateAdImageRegenMutation",
       "response": {
@@ -27393,11 +27561,15 @@
       },
       "variables": [
         "input",
-        "otid"
+        "otid",
+        "variant_operation_id",
+        "variant_path"
       ],
       "variablesShape": {
         "input": {},
-        "otid": "unknown"
+        "otid": "unknown",
+        "variant_operation_id": "string",
+        "variant_path": "unknown"
       }
     },
     "useMAIBAGenerateSearchSettings": {
@@ -27871,6 +28043,46 @@
         "input": "string"
       }
     },
+    "useMAIBASalesHandoffCancel": {
+      "docId": "29184203521278756",
+      "operationKind": "mutation",
+      "originalName": "useMAIBASalesHandoffCancelMutation",
+      "response": {
+        "sbg_engagement_connection_cancel": {
+          "connection": {
+            "id": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useMAIBASimpleCreateDeferredValidationFollowup": {
+      "docId": "40663568749923940",
+      "operationKind": "mutation",
+      "originalName": "useMAIBASimpleCreateDeferredValidationFollowupMutation",
+      "response": {
+        "xfb_ad_draft_fragment_validate_deferred": {
+          "field_errors": [
+            {
+              "ad_object_id": "string",
+              "error_code": "string",
+              "error_description": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "useMAIBASpendingLimitServerUpdate": {
       "docId": "40047641131548608",
       "operationKind": "mutation",
@@ -28238,5 +28450,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1058136506"
+  "waVersion": "2.3000.1058371590"
 }
