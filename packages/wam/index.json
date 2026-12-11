@@ -1251,6 +1251,8 @@
         "STORAGE_SETUP": 147,
         "WEB_CALLING_ACTIVATION_BANNER": 125,
         "WEB_META_AI_GLASSES_CTA_BANNER": 97,
+        "WEB_SHARABLE_EVENTS_ACTIVATION_BANNER": 152,
+        "WEB_SHARABLE_EVENTS_NAV_NUX": 153,
         "WHATSAPP_BACKUP_FIX_ENCRYPTION": 134,
         "WHATSAPP_BACKUP_MUCH_SMALLER": 146,
         "WHATSAPP_BACKUP_RESTORE_INCOMPLETE": 135,
@@ -1702,6 +1704,14 @@
         "SUBMIT_BUG_WITHOUT_FAILED_MEDIA_CLICK": 16,
         "SUBMIT_CLICK": 6,
         "SUCCESS_VIEW_IMPRESSION": 7
+      }
+    },
+    "BUNDLE_RECIPIENT_TYPE": {
+      "export": "BUNDLE_RECIPIENT_TYPE",
+      "module": "WAWebWamEnumBundleRecipientType",
+      "values": {
+        "MUSE_AGENT": 2,
+        "PEOPLE": 1
       }
     },
     "BUNDLE_SEND_SOURCE": {
@@ -6123,6 +6133,8 @@
         "GROUP_CHAT_DATE_DETECTOR": 6,
         "INDIVIDUAL_CHAT_ATTACHMENT_TRAY": 2,
         "INDIVIDUAL_CHAT_DATE_DETECTOR": 5,
+        "INTRO_PANEL_CARD": 14,
+        "INTRO_PANEL_TILE": 15,
         "NEW_CHAT": 4,
         "SCHEDULED_CALL_CALLS_TAB_H_SCROLL": 8,
         "SCHEDULED_CALL_GROUP_CHAT": 10,
@@ -6345,6 +6357,7 @@
       "values": {
         "CALLS_TAB_MORE_MENU": 2,
         "CALLS_TAB_UPCOMING_BANNER_MORE": 3,
+        "CHAT_LIST_BANNER": 13,
         "COMMUNITY": 8,
         "CONTACT_INFO": 6,
         "DEEP_LINK": 12,
@@ -7138,6 +7151,7 @@
       "export": "GROUP_MEMBER_ADDING_MEMBER_TYPE",
       "module": "WAWebWamEnumGroupMemberAddingMemberType",
       "values": {
+        "MUSE_AGENT": 4,
         "NON_WA_USER": 3,
         "OPEN_META_AI": 0,
         "TEE_BOT": 1,
@@ -7502,6 +7516,12 @@
         "IMPORT_SEE_FULL_PROMPT_TAP": 129,
         "IMPORT_UPLOAD_DATA_FILES_TAP": 130,
         "IMPORT_UPLOAD_TAP": 131,
+        "MUSE_GROUP_ADDED_MESSAGE_IMPRESSION": 225,
+        "MUSE_GROUP_INVITE_CARD_IMPRESSION": 226,
+        "MUSE_GROUP_MEMBER_CARD_IMPRESSION": 224,
+        "MUSE_GROUP_OWNER_NAME_TAP": 228,
+        "MUSE_GROUP_REMOVE_TAP": 227,
+        "MUSE_GROUP_SEND_HISTORY_TAP": 229,
         "MUSE_LIBRARY_ARTIFACT_TAB_IMPRESSION": 74,
         "MUSE_LIBRARY_ARTIFACT_TAB_TAP": 73,
         "MUSE_LIBRARY_MEDIA_TAB_IMPRESSION": 72,
@@ -13869,6 +13889,52 @@
         "UNBLOCK_FROM_PRIVACY_SETTINGS": 5
       }
     },
+    "PSI_CALL_FLAG": {
+      "export": "PSI_CALL_FLAG",
+      "module": "WAWebWamEnumPsiCallFlag",
+      "values": {
+        "ANSWER": 3,
+        "FIRST_PLANNING": 1,
+        "FOLLOW_UP": 4,
+        "FURTHER_PLANNING": 2
+      }
+    },
+    "PSI_SEARCH_ORIGIN": {
+      "export": "PSI_SEARCH_ORIGIN",
+      "module": "WAWebWamEnumPsiSearchOrigin",
+      "values": {
+        "META_AI_CHAT": 3,
+        "PRIVATE_SEARCH_CHAT": 2,
+        "SEARCH_PSI_ROW": 1
+      }
+    },
+    "PSI_START_KIND": {
+      "export": "PSI_START_KIND",
+      "module": "WAWebWamEnumPsiStartKind",
+      "values": {
+        "AUTOMATIC": 2,
+        "CHOSEN": 1
+      }
+    },
+    "PSI_TERMINAL_STATE": {
+      "export": "PSI_TERMINAL_STATE",
+      "module": "WAWebWamEnumPsiTerminalState",
+      "values": {
+        "ANSWER": 1,
+        "CANCEL": 5,
+        "FAILURE": 3,
+        "NOTHING_FOUND": 2,
+        "TIMEOUT": 4
+      }
+    },
+    "PSI_TURN_KIND": {
+      "export": "PSI_TURN_KIND",
+      "module": "WAWebWamEnumPsiTurnKind",
+      "values": {
+        "FIRST_ANSWER": 1,
+        "FOLLOW_UP": 2
+      }
+    },
     "PS_BUFFER_UPLOAD_RESULT": {
       "export": "PS_BUFFER_UPLOAD_RESULT",
       "module": "WAWebWamEnumPsBufferUploadResult",
@@ -14987,6 +15053,7 @@
       "module": "WAWebWamEnumSessionScopeType",
       "values": {
         "DEFAULT": 0,
+        "HIGHLIGHT": 2,
         "STATUS": 1
       }
     },
@@ -16897,6 +16964,7 @@
         "BANNER_FROM_EXISTING_BCL": 28,
         "BANNER_FROM_NEW_BCL": 29,
         "BB_ADD_BUTTON_BOTTOM_SHEET": 152,
+        "BB_AFTER_PARTY": 357,
         "BB_AUDIENCE_INFO_DRAWER": 231,
         "BB_BAN_WARNING": 162,
         "BB_BROADCAST_INFO_DRAWER": 232,
@@ -17299,6 +17367,106 @@
         "OVERFLOW_MENU": 1
       }
     },
+    "TEE_CHAT_TYPE": {
+      "export": "TEE_CHAT_TYPE",
+      "module": "WAWebWamEnumTeeChatType",
+      "values": {
+        "CHANNEL": 3,
+        "GROUP": 2,
+        "INDIVIDUAL": 1
+      }
+    },
+    "TEE_CONNECTION_FLOW": {
+      "export": "TEE_CONNECTION_FLOW",
+      "module": "WAWebWamEnumTeeConnectionFlow",
+      "values": {
+        "DIRECT_OHAI": 1,
+        "NON_ANONYMOUS": 2
+      }
+    },
+    "TEE_OHAI_RELAY": {
+      "export": "TEE_OHAI_RELAY",
+      "module": "WAWebWamEnumTeeOhaiRelay",
+      "values": {
+        "CLOUDFLARE": 2,
+        "FASTLY": 1
+      }
+    },
+    "TEE_REQUEST_TYPE": {
+      "export": "TEE_REQUEST_TYPE",
+      "module": "WAWebWamEnumTeeRequestType",
+      "values": {
+        "FEDERATED_ANALYTICS": 13,
+        "GROUP_PARTICIPATION": 9,
+        "GROUP_WELCOME_MESSAGE": 12,
+        "INCOGNITO": 5,
+        "LIVE_DICTATION": 14,
+        "PSI": 3,
+        "PSI_SEARCH": 6,
+        "QUICK_RECAP": 4,
+        "SIDE_CHAT": 7,
+        "SIDE_CHAT_SUGGESTED_PROMPTS": 8,
+        "SIGNAL_KEY_FETCH": 11,
+        "SUMMARIZATION": 1,
+        "TEST_REQUEST": 10,
+        "WRITE_WITH_AI": 2
+      }
+    },
+    "TEE_RESPONSE_RESULT": {
+      "export": "TEE_RESPONSE_RESULT",
+      "module": "WAWebWamEnumTeeResponseResult",
+      "values": {
+        "FAILURE_ACS_FAILED": 2,
+        "FAILURE_ACS_NETWORK_ERROR": 27,
+        "FAILURE_CHIP_ID_MISMATCH": 36,
+        "FAILURE_CLUSTER_ROUTING_REJECTED": 37,
+        "FAILURE_HANDSHAKE_FAILED": 3,
+        "FAILURE_HANDSHAKE_RESPONSE_TOO_LARGE": 19,
+        "FAILURE_HANDSHAKE_TIMEOUT": 30,
+        "FAILURE_INCOMPLETE_RESPONSE": 8,
+        "FAILURE_INCOMPLETE_RESPONSE_TIMEOUT": 31,
+        "FAILURE_INVALID_PROTO": 6,
+        "FAILURE_KEEP_ALIVE_TIMEOUT": 28,
+        "FAILURE_MALFORMED_RESPONSE_PROTO": 29,
+        "FAILURE_NETWORK_ERROR": 23,
+        "FAILURE_NODE_TOKEN_EXPIRED": 34,
+        "FAILURE_NODE_TOKEN_FETCH_FAILED": 33,
+        "FAILURE_NODE_TOKEN_INVALID": 35,
+        "FAILURE_NO_RESPONSE": 4,
+        "FAILURE_NO_RESPONSE_TIMEOUT": 32,
+        "FAILURE_OHAI_CONNECTION_SSL_ERROR": 12,
+        "FAILURE_OHAI_DECODED_HTTP_RESPONSE_STATUS_CODE_ERROR": 25,
+        "FAILURE_OHAI_DECODING_ERROR": 11,
+        "FAILURE_OHTTP_RELAY_HTTP_RESPONSE_STATUS_CODE_ERROR": 24,
+        "FAILURE_OTHER_REASON": 9,
+        "FAILURE_PREQUISITES_ERROR": 20,
+        "FAILURE_PUBLIC_KEY_CONFIG_ERROR": 10,
+        "FAILURE_SETUP_ERROR": 15,
+        "FAILURE_TEE_HTTP_RESPONSE_STATUS_CODE_ERROR": 26,
+        "FAILURE_TEE_RESPONSE_STATUS_FAILED": 7,
+        "FAILURE_TLS_DECAPSULATION_ERROR": 14,
+        "FAILURE_TLS_ENCAPSULATION_ERROR": 13,
+        "FAILURE_UNEXPECTED_MNS_COMPLETION": 16,
+        "SUCCESS": 1
+      }
+    },
+    "TEE_RESPONSE_RESULT_SUBTYPE": {
+      "export": "TEE_RESPONSE_RESULT_SUBTYPE",
+      "module": "WAWebWamEnumTeeResponseResultSubtype",
+      "values": {
+        "BOT_RESPONSE_DECLINED": 2,
+        "BOT_RESPONSE_EXPECTED": 1,
+        "UNKNOWN": 3
+      }
+    },
+    "TEE_SERVICE_BACKEND": {
+      "export": "TEE_SERVICE_BACKEND",
+      "module": "WAWebWamEnumTeeServiceBackend",
+      "values": {
+        "GAIA": 2,
+        "THEIA": 1
+      }
+    },
     "TEXT_MESSAGE_USER_JOURNEY_ACTION": {
       "export": "TEXT_MESSAGE_USER_JOURNEY_ACTION",
       "module": "WAWebWamEnumTextMessageUserJourneyAction",
@@ -17325,6 +17493,7 @@
       "export": "THREAD_ACTION_ENTRY_POINT",
       "module": "WAWebWamEnumThreadActionEntryPoint",
       "values": {
+        "BIZ_3P_ICEBREAKER": 19,
         "BIZ_AI_ICEBREAKER": 17,
         "BIZ_AI_REPLY_PILLS": 18,
         "CALLBACK_SYSTEM_MESSAGE": 9,
@@ -17397,6 +17566,8 @@
       "values": {
         "ADD_TO_CONTACT": 45,
         "ARCHIVE": 0,
+        "BIZ_3P_ICEBREAKER_PROMPT_TAP": 57,
+        "BIZ_3P_ICEBREAKER_TRAY_IMPRESSION": 56,
         "BLOCK": 6,
         "CALL": 44,
         "CALL_PERMISSION_APPROVE": 13,
@@ -19089,6 +19260,8 @@
         "COMMUNITY_SETTINGS": 7,
         "COMPANION_DISCOVERY": 19,
         "CREATE_CHANNEL": 3,
+        "CREATE_EVENT": 21,
+        "CREATE_EVENT_CARD": 20,
         "CREATE_GROUP": 18,
         "FIND_CHANNELS": 4,
         "GO_TO_CALLS": 14,
@@ -47127,6 +47300,12 @@
           "id": 21,
           "type": "string"
         },
+        "bundleRecipientType": {
+          "enum": "BUNDLE_RECIPIENT_TYPE",
+          "falcoName": "bundle_recipient_type",
+          "id": 31,
+          "type": "enum"
+        },
         "bundleSendSource": {
           "enum": "BUNDLE_SEND_SOURCE",
           "falcoName": "bundle_send_source",
@@ -63674,7 +63853,9 @@
     "QbmThreadLevelAction": {
       "channel": "regular",
       "conditions": [
-        "fmx_subtitle_index > 0"
+        "fmx_subtitle_index > 0",
+        "thread_action_entry_point == thread_action_entry_point.biz_3p_icebreaker",
+        "biz_suggestion_position > 0"
       ],
       "emittedByWorker": false,
       "falcoName": "wam_qbm_thread_level_action",
@@ -64054,7 +64235,9 @@
       "module": "WAWebQbmThreadLevelActionWamEvent",
       "privateStatsIdInt": null,
       "requiredFields": [
-        "fmxSubtitleIndex"
+        "fmxSubtitleIndex",
+        "threadActionEntryPoint",
+        "bizSuggestionPosition"
       ],
       "weight": {
         "default": 1,
@@ -69194,6 +69377,264 @@
       },
       "id": 5082,
       "module": "WAWebSystemMessageClickWamEvent",
+      "privateStatsIdInt": null,
+      "requiredFields": [],
+      "weight": {
+        "default": 1,
+        "gkx26258": 1,
+        "gkx26259": 1
+      }
+    },
+    "TeeRequest": {
+      "channel": "regular",
+      "conditions": [],
+      "emittedByWorker": false,
+      "falcoName": "wam_tee_request",
+      "fields": {
+        "aiSessionId": {
+          "falcoName": "ai_session_id",
+          "id": 26,
+          "type": "string"
+        },
+        "dedupKey": {
+          "falcoName": "dedup_key",
+          "id": 41,
+          "type": "integer"
+        },
+        "fbid": {
+          "falcoName": "fbid",
+          "id": 12,
+          "type": "string"
+        },
+        "hasNetwork": {
+          "falcoName": "has_network",
+          "id": 19,
+          "type": "boolean"
+        },
+        "psiCallFlag": {
+          "enum": "PSI_CALL_FLAG",
+          "falcoName": "psi_call_flag",
+          "id": 43,
+          "type": "enum"
+        },
+        "psiRoundIndex": {
+          "falcoName": "psi_round_index",
+          "id": 44,
+          "type": "integer"
+        },
+        "psiSearchOrigin": {
+          "enum": "PSI_SEARCH_ORIGIN",
+          "falcoName": "psi_search_origin",
+          "id": 45,
+          "type": "enum"
+        },
+        "psiStartKind": {
+          "enum": "PSI_START_KIND",
+          "falcoName": "psi_start_kind",
+          "id": 46,
+          "type": "enum"
+        },
+        "psiTerminalState": {
+          "enum": "PSI_TERMINAL_STATE",
+          "falcoName": "psi_terminal_state",
+          "id": 47,
+          "type": "enum"
+        },
+        "psiTurnKind": {
+          "enum": "PSI_TURN_KIND",
+          "falcoName": "psi_turn_kind",
+          "id": 48,
+          "type": "enum"
+        },
+        "responseHasToolRequest": {
+          "falcoName": "response_has_tool_request",
+          "id": 13,
+          "type": "boolean"
+        },
+        "teeChatType": {
+          "enum": "TEE_CHAT_TYPE",
+          "falcoName": "tee_chat_type",
+          "id": 9,
+          "type": "enum"
+        },
+        "teeClusterId": {
+          "falcoName": "tee_cluster_id",
+          "id": 42,
+          "type": "string"
+        },
+        "teeConnectionFlow": {
+          "enum": "TEE_CONNECTION_FLOW",
+          "falcoName": "tee_connection_flow",
+          "id": 31,
+          "type": "enum"
+        },
+        "teeGroupId": {
+          "falcoName": "tee_group_id",
+          "id": 29,
+          "type": "string"
+        },
+        "teeGroupSize": {
+          "falcoName": "tee_group_size",
+          "id": 10,
+          "type": "integer"
+        },
+        "teeHasMiKvSecret": {
+          "falcoName": "tee_has_mi_kv_secret",
+          "id": 34,
+          "type": "boolean"
+        },
+        "teeMediaTotalSize": {
+          "falcoName": "tee_media_total_size",
+          "id": 35,
+          "type": "integer"
+        },
+        "teeMediaTypeCount": {
+          "falcoName": "tee_media_type_count",
+          "id": 36,
+          "type": "string"
+        },
+        "teeMessageCount": {
+          "falcoName": "tee_message_count",
+          "id": 1,
+          "type": "integer"
+        },
+        "teeMessageTypeCount": {
+          "falcoName": "tee_message_type_count",
+          "id": 2,
+          "type": "string"
+        },
+        "teeNodeTokenAge": {
+          "falcoName": "tee_node_token_age",
+          "id": 32,
+          "type": "timer"
+        },
+        "teeOhaiDecapAtEdge": {
+          "falcoName": "tee_ohai_decap_at_edge",
+          "id": 40,
+          "type": "boolean"
+        },
+        "teeOhaiHttpResponseStatusCode": {
+          "falcoName": "tee_ohai_http_response_status_code",
+          "id": 38,
+          "type": "integer"
+        },
+        "teeOhaiRelay": {
+          "enum": "TEE_OHAI_RELAY",
+          "falcoName": "tee_ohai_relay",
+          "id": 18,
+          "type": "enum"
+        },
+        "teeRatlsHttpResponseStatusCode": {
+          "falcoName": "tee_ratls_http_response_status_code",
+          "id": 39,
+          "type": "integer"
+        },
+        "teeRelayPreferenceRates": {
+          "falcoName": "tee_relay_preference_rates",
+          "id": 30,
+          "type": "string"
+        },
+        "teeRequestId": {
+          "falcoName": "tee_request_id",
+          "id": 27,
+          "type": "string"
+        },
+        "teeRequestMessageType": {
+          "enum": "MEDIA_TYPE",
+          "falcoName": "tee_request_message_type",
+          "id": 37,
+          "type": "enum"
+        },
+        "teeRequestSize": {
+          "falcoName": "tee_request_size",
+          "id": 3,
+          "type": "integer"
+        },
+        "teeRequestTone": {
+          "falcoName": "tee_request_tone",
+          "id": 11,
+          "type": "string"
+        },
+        "teeRequestType": {
+          "enum": "TEE_REQUEST_TYPE",
+          "falcoName": "tee_request_type",
+          "id": 4,
+          "type": "enum"
+        },
+        "teeResponseCount": {
+          "falcoName": "tee_response_count",
+          "id": 23,
+          "type": "integer"
+        },
+        "teeResponseResult": {
+          "enum": "TEE_RESPONSE_RESULT",
+          "falcoName": "tee_response_result",
+          "id": 5,
+          "type": "enum"
+        },
+        "teeResponseResultAttempt1": {
+          "enum": "TEE_RESPONSE_RESULT",
+          "falcoName": "tee_response_result_attempt1",
+          "id": 15,
+          "type": "enum"
+        },
+        "teeResponseResultAttempt2": {
+          "enum": "TEE_RESPONSE_RESULT",
+          "falcoName": "tee_response_result_attempt2",
+          "id": 16,
+          "type": "enum"
+        },
+        "teeResponseResultAttempt3": {
+          "enum": "TEE_RESPONSE_RESULT",
+          "falcoName": "tee_response_result_attempt3",
+          "id": 17,
+          "type": "enum"
+        },
+        "teeResponseResultSubtype": {
+          "enum": "TEE_RESPONSE_RESULT_SUBTYPE",
+          "falcoName": "tee_response_result_subtype",
+          "id": 28,
+          "type": "enum"
+        },
+        "teeResponseSize": {
+          "falcoName": "tee_response_size",
+          "id": 6,
+          "type": "integer"
+        },
+        "teeRetryCount": {
+          "falcoName": "tee_retry_count",
+          "id": 14,
+          "type": "integer"
+        },
+        "teeServiceBackend": {
+          "enum": "TEE_SERVICE_BACKEND",
+          "falcoName": "tee_service_backend",
+          "id": 33,
+          "type": "enum"
+        },
+        "teeTimeToFirstToken": {
+          "falcoName": "tee_time_to_first_token",
+          "id": 7,
+          "type": "timer"
+        },
+        "teeTimeToLastToken": {
+          "falcoName": "tee_time_to_last_token",
+          "id": 8,
+          "type": "timer"
+        },
+        "teeTtitMsArray": {
+          "falcoName": "tee_ttit_ms_array",
+          "id": 24,
+          "type": "string"
+        },
+        "webSearchPerformed": {
+          "falcoName": "web_search_performed",
+          "id": 20,
+          "type": "boolean"
+        }
+      },
+      "id": 6220,
+      "module": "WAWebTeeRequestWamEvent",
       "privateStatsIdInt": null,
       "requiredFields": [],
       "weight": {
@@ -74958,7 +75399,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1058371590",
+  "waVersion": "2.3000.1058599857",
   "wireFormat": {
     "markers": {
       "event": 1,

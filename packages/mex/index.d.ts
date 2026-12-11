@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058371590
+// WhatsApp Version: 2.3000.1058599857
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -80,6 +80,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BPAccessTokenAndSessionCookies: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexPersistId
+    readonly BillingContextFactoryRefetch: WaMexPersistId
     readonly BizCreateOrder: WaMexPersistId
     readonly BizGetCategories: WaMexPersistId
     readonly BizGetCategoriesV2: WaMexPersistId
@@ -527,6 +528,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useAuthenticityIXTA2UINext: WaMexPersistId
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexPersistId
     readonly useBMSupportIsAIChatSession: WaMexPersistId
+    readonly useBillingAdsManagerAppUpsell: WaMexPersistId
     readonly useBillingNextAvailableActions: WaMexPersistId
     readonly useDisableComposerBeforeMAIBAResponds: WaMexPersistId
     readonly useFlowJSONValidationLibrary: WaMexPersistId
@@ -551,7 +553,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useMAIBAConversationSubscription: WaMexPersistId
     readonly useMAIBAConversationTrajectoryModal: WaMexPersistId
     readonly useMAIBAConversationUpdateMutation: WaMexPersistId
-    readonly useMAIBACreativeCompassSourceAd: WaMexPersistId
     readonly useMAIBADismissProactiveSummary: WaMexPersistId
     readonly useMAIBADraftStatus: WaMexPersistId
     readonly useMAIBAExistingTaskCadences: WaMexPersistId
@@ -660,9 +661,10 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly Auto2CreativeIdentityUtilsDefaultIGForPage: WaMexOperationSchema<'query', readonly ['pageIds']>
     readonly Auto2CreativeIdentityUtilsIGAccounts: WaMexOperationSchema<'query', readonly ['pageIds']>
     readonly Auto2CreativeIdentityUtilsPages: WaMexOperationSchema<'query', readonly ['filter', 'limit', 'userId']>
-    readonly BPAccessTokenAndSessionCookies: WaMexOperationSchema<'mutation', readonly ['application_id', 'code']>
+    readonly BPAccessTokenAndSessionCookies: WaMexOperationSchema<'mutation', readonly ['application_id', 'code', 'includeSessionCookies']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexOperationSchema<'query', readonly ['issueContextEnsureRecheck', 'shouldQueryDetectedSupportIssues']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly BillingContextFactoryRefetch: WaMexOperationSchema<'query', readonly ['hasInitCheckBusinessIds', 'hasPaymentAccount', 'initCheckBusinessIds', 'paymentAccountID']>
     readonly BizCreateOrder: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BizGetCategories: WaMexOperationSchema<'query', readonly ['query_params']>
     readonly BizGetCategoriesV2: WaMexOperationSchema<'query', readonly ['query_params']>
@@ -1110,6 +1112,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useAuthenticityIXTA2UINext: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexOperationSchema<'mutation', readonly ['input', 'submission_id']>
     readonly useBMSupportIsAIChatSession: WaMexOperationSchema<'query', readonly ['external_conversation_id', 'skip_query']>
+    readonly useBillingAdsManagerAppUpsell: WaMexOperationSchema<'mutation', readonly ['ad_account_id', 'expose_nux', 'expose_qe']>
     readonly useBillingNextAvailableActions: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentUsabilityIntent', 'surface', 'uplLoggingData']>
     readonly useDisableComposerBeforeMAIBAResponds: WaMexOperationSchema<'query', readonly ['otid', 'threadKey']>
     readonly useFlowJSONValidationLibrary: WaMexOperationSchema<'query', readonly ['skipRequest', 'version', 'wabaID']>
@@ -1134,7 +1137,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useMAIBAConversationSubscription: WaMexOperationSchema<'subscription', readonly ['surface']>
     readonly useMAIBAConversationTrajectoryModal: WaMexOperationSchema<'query', readonly ['conversationId', 'endTime', 'startTime']>
     readonly useMAIBAConversationUpdateMutation: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly useMAIBACreativeCompassSourceAd: WaMexOperationSchema<'query', readonly ['adgroupID', 'withDetails']>
     readonly useMAIBADismissProactiveSummary: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useMAIBADraftStatus: WaMexOperationSchema<'query', readonly ['campaignGroupId', 'id']>
     readonly useMAIBAExistingTaskCadences: WaMexOperationSchema<'query', readonly ['currentAdAccountID', 'includeUnreadTaskResults', 'includeUpcomingTasks', 'unreadTaskResultCount']>
@@ -1528,6 +1530,7 @@ export type WaMexAuto2CreativeIdentityUtilsPagesVariables = {
 export type WaMexBPAccessTokenAndSessionCookiesVariables = {
     readonly application_id?: number
     readonly code?: string
+    readonly includeSessionCookies?: boolean
 }
 
 export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariables = {
@@ -1537,6 +1540,13 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariable
 
 export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariables = {
     readonly input?: Readonly<Record<string, unknown>>
+}
+
+export type WaMexBillingContextFactoryRefetchVariables = {
+    readonly hasInitCheckBusinessIds?: ReadonlyArray<string>
+    readonly hasPaymentAccount?: unknown
+    readonly initCheckBusinessIds?: ReadonlyArray<string>
+    readonly paymentAccountID?: string
 }
 
 export type WaMexBizCreateOrderVariables = {
@@ -1773,9 +1783,15 @@ export type WaMexContactManagerCustomerProfilesVariables = {
         readonly custom_field_filters?: ReadonlyArray<{
             readonly boolean_value?: unknown
             readonly custom_field_id?: string
+            readonly date_max?: number
+            readonly date_min?: number
             readonly date_value?: string
             readonly enum_option_key?: string
             readonly money_amount?: number
+            readonly money_amount_max?: number
+            readonly money_amount_min?: number
+            readonly numeric_max?: number
+            readonly numeric_min?: number
             readonly numeric_value?: unknown
             readonly text_value?: string
         }>
@@ -4166,6 +4182,12 @@ export type WaMexuseBMSupportIsAIChatSessionVariables = {
     readonly skip_query?: boolean
 }
 
+export type WaMexuseBillingAdsManagerAppUpsellVariables = {
+    readonly ad_account_id?: string
+    readonly expose_nux?: boolean
+    readonly expose_qe?: boolean
+}
+
 export type WaMexuseBillingNextAvailableActionsVariables = {
     readonly paymentAccountID?: string
     readonly paymentUsabilityIntent?: unknown
@@ -4278,11 +4300,6 @@ export type WaMexuseMAIBAConversationTrajectoryModalVariables = {
 
 export type WaMexuseMAIBAConversationUpdateMutationVariables = {
     readonly input?: Readonly<Record<string, unknown>>
-}
-
-export type WaMexuseMAIBACreativeCompassSourceAdVariables = {
-    readonly adgroupID?: string
-    readonly withDetails?: unknown
 }
 
 export type WaMexuseMAIBADismissProactiveSummaryVariables = {
@@ -4570,6 +4587,7 @@ export interface WaMexOperationVariables {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariables
+    readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchVariables
     readonly BizCreateOrder: WaMexBizCreateOrderVariables
     readonly BizGetCategories: WaMexBizGetCategoriesVariables
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Variables
@@ -5017,6 +5035,7 @@ export interface WaMexOperationVariables {
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextVariables
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexuseAuthenticityIXTA2UITempFileUploadVariables
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionVariables
+    readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellVariables
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsVariables
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsVariables
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryVariables
@@ -5041,7 +5060,6 @@ export interface WaMexOperationVariables {
     readonly useMAIBAConversationSubscription: WaMexuseMAIBAConversationSubscriptionVariables
     readonly useMAIBAConversationTrajectoryModal: WaMexuseMAIBAConversationTrajectoryModalVariables
     readonly useMAIBAConversationUpdateMutation: WaMexuseMAIBAConversationUpdateMutationVariables
-    readonly useMAIBACreativeCompassSourceAd: WaMexuseMAIBACreativeCompassSourceAdVariables
     readonly useMAIBADismissProactiveSummary: WaMexuseMAIBADismissProactiveSummaryVariables
     readonly useMAIBADraftStatus: WaMexuseMAIBADraftStatusVariables
     readonly useMAIBAExistingTaskCadences: WaMexuseMAIBAExistingTaskCadencesVariables
@@ -6642,6 +6660,55 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
     }
 }
 
+export type WaMexBillingContextFactoryRefetchResponse = {
+    readonly pay_billable_account_by_asset_id?: {
+        readonly __typename?: string
+        readonly application_type?: string
+        readonly id?: string
+    }
+    readonly pay_billing_gk_fetch_all?: {
+        readonly results?: ReadonlyArray<{
+            readonly business_id?: string
+            readonly gk_results?: ReadonlyArray<{
+                readonly name?: string
+                readonly value?: string
+            }>
+            readonly payment_account_id?: string
+        }>
+    }
+    readonly pay_billing_qe_fetch_all?: {
+        readonly results?: ReadonlyArray<{
+            readonly business_id?: string
+            readonly payment_account_id?: string
+            readonly qe_results?: ReadonlyArray<{
+                readonly holdout?: boolean
+                readonly params?: ReadonlyArray<{
+                    readonly param_name?: string
+                    readonly value?: string
+                }>
+                readonly universe_name?: string
+            }>
+        }>
+    }
+    readonly pay_is_eligible_for_ads_manager_app_payment_hub_upsell?: {
+        readonly enabled?: boolean
+    }
+    readonly qeInitCheckByBusiness?: {
+        readonly results?: ReadonlyArray<{
+            readonly business_id?: string
+            readonly payment_account_id?: string
+            readonly qe_results?: ReadonlyArray<{
+                readonly holdout?: boolean
+                readonly params?: ReadonlyArray<{
+                    readonly param_name?: string
+                    readonly value?: string
+                }>
+                readonly universe_name?: string
+            }>
+        }>
+    }
+}
+
 export type WaMexBizCreateOrderResponse = {
     readonly xwa_checkout_place_order?: {
         readonly order?: {
@@ -6914,12 +6981,21 @@ export type WaMexBizProfileLinkedFacebookPageResponse = {
     readonly xfb_wa_biz_linked_accounts?: {
         readonly linked_accounts?: {
             readonly fb_page?: {
+                readonly ad_status?: {
+                    readonly has_created_ad?: boolean
+                }
                 readonly display_name?: string
                 readonly id?: string
                 readonly profile_picture?: {
                     readonly url?: string
                 }
                 readonly shown_on_profile?: unknown
+            }
+            readonly wa_ad_identity?: {
+                readonly ad_status?: {
+                    readonly has_created_ad?: boolean
+                }
+                readonly id?: string
             }
         }
     }
@@ -10103,7 +10179,7 @@ export type WaMexFetchWassBotListProfilesGQLResponse = {
         readonly hca_entrypoint_id?: string
         readonly is_deprecated?: boolean
         readonly name?: string
-        readonly product?: 'MANUS' | 'META_AI_THREAD' | 'MUSE' | 'THIRD_PARTY'
+        readonly product?: 'GROUP_MUSE' | 'MANUS' | 'META_AI_THREAD' | 'MUSE' | 'THIRD_PARTY'
         readonly profile_pic_full_url?: string
         readonly profile_pic_state?: string
         readonly profile_pic_thumb_url?: string
@@ -10117,7 +10193,7 @@ export type WaMexFetchWassBotProfileGQLResponse = {
         readonly hca_entrypoint_id?: string
         readonly is_deprecated?: boolean
         readonly name?: string
-        readonly product?: 'MANUS' | 'META_AI_THREAD' | 'MUSE' | 'THIRD_PARTY'
+        readonly product?: 'GROUP_MUSE' | 'MANUS' | 'META_AI_THREAD' | 'MUSE' | 'THIRD_PARTY'
         readonly profile_pic_full_url?: string
         readonly profile_pic_state?: string
         readonly profile_pic_thumb_url?: string
@@ -21349,6 +21425,8 @@ export type WaMexStartConversationsTemplateDialogContainerBodyGraphQLWelcomeMess
             readonly automation_id?: string
             readonly eligible_faq_response_pairs?: ReadonlyArray<{
                 readonly __typename?: string
+                readonly custom_question?: string
+                readonly saved_response?: string
             }>
             readonly skipped_faq_with_media_or_button?: boolean
         }
@@ -22733,6 +22811,10 @@ export type WaMexuseBMSupportIsAIChatSessionResponse = {
     readonly bm_support_is_ai_chat_session?: boolean
 }
 
+export type WaMexuseBillingAdsManagerAppUpsellResponse = {
+    readonly xfb_ads_manager_app_payment_hub_upsell_exposure?: unknown
+}
+
 export type WaMexuseBillingNextAvailableActionsResponse = {
     readonly pay_payment_account?: {
         readonly __typename?: string
@@ -23103,24 +23185,6 @@ export type WaMexuseMAIBAConversationTrajectoryModalResponse = {
 }
 
 export type WaMexuseMAIBAConversationUpdateMutationResponse = Readonly<Record<string, unknown>>
-
-export type WaMexuseMAIBACreativeCompassSourceAdResponse = {
-    readonly maiba_adgroup?: {
-        readonly ad_set_name?: string
-        readonly creative?: {
-            readonly preview_url?: string
-            readonly thumbnail_url?: string
-        }
-        readonly delivery_status_info?: {
-            readonly status?: string
-            readonly substatuses?: ReadonlyArray<{
-                readonly id?: string
-            }>
-        }
-        readonly id?: string
-        readonly name?: string
-    }
-}
 
 export type WaMexuseMAIBADismissProactiveSummaryResponse = {
     readonly xfb_maiba_view_proactive_summary?: {
@@ -23673,6 +23737,7 @@ export interface WaMexOperationResponses {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
+    readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchResponse
     readonly BizCreateOrder: WaMexBizCreateOrderResponse
     readonly BizGetCategories: WaMexBizGetCategoriesResponse
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Response
@@ -24120,6 +24185,7 @@ export interface WaMexOperationResponses {
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextResponse
     readonly useAuthenticityIXTA2UITempFileUpload: WaMexuseAuthenticityIXTA2UITempFileUploadResponse
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionResponse
+    readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellResponse
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsResponse
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsResponse
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryResponse
@@ -24144,7 +24210,6 @@ export interface WaMexOperationResponses {
     readonly useMAIBAConversationSubscription: WaMexuseMAIBAConversationSubscriptionResponse
     readonly useMAIBAConversationTrajectoryModal: WaMexuseMAIBAConversationTrajectoryModalResponse
     readonly useMAIBAConversationUpdateMutation: WaMexuseMAIBAConversationUpdateMutationResponse
-    readonly useMAIBACreativeCompassSourceAd: WaMexuseMAIBACreativeCompassSourceAdResponse
     readonly useMAIBADismissProactiveSummary: WaMexuseMAIBADismissProactiveSummaryResponse
     readonly useMAIBADraftStatus: WaMexuseMAIBADraftStatusResponse
     readonly useMAIBAExistingTaskCadences: WaMexuseMAIBAExistingTaskCadencesResponse

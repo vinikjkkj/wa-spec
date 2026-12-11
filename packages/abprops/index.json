@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3222,
+  "propCount": 3230,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -778,6 +778,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_hatch_connections_ai_disclosure_enabled": {
+      "code": 46665,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "ai_hatch_connections_contacts_muse_status_enabled": {
       "code": 44309,
       "debugDefaultValue": false,
@@ -789,6 +795,12 @@
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "ai_hatch_connections_learn_more_url": {
+      "code": 46608,
+      "debugDefaultValue": "https://faq.whatsapp.com/1111412106858632?helpref=faq_content",
+      "defaultValue": "https://faq.whatsapp.com/1111412106858632?helpref=faq_content",
+      "type": "string"
     },
     "ai_hatch_connectors_enabled": {
       "code": 37227,
@@ -2800,6 +2812,12 @@
       "defaultValue": 5,
       "type": "int"
     },
+    "biz_ai_agent_chat_voice_button_enabled": {
+      "code": 40073,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "biz_ai_agent_demo_mode_v2_enabled": {
       "code": 37865,
       "debugDefaultValue": false,
@@ -3523,12 +3541,6 @@
     "call_info_optimizations_version": {
       "code": 27483,
       "debugDefaultValue": 0,
-      "defaultValue": 0,
-      "type": "int"
-    },
-    "call_offer_failed_soft_landing_screen_version": {
-      "code": 10559,
-      "debugDefaultValue": 1,
       "defaultValue": 0,
       "type": "int"
     },
@@ -5218,6 +5230,12 @@
       "defaultValue": 1320,
       "type": "int"
     },
+    "consumer_work_identity_card_enabled": {
+      "code": 40716,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "contact_manager_mvp_enabled": {
       "code": 37166,
       "debugDefaultValue": false,
@@ -6148,6 +6166,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "enable_1on1_call_transfer_entry_point_recovery": {
+      "code": 46683,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "enable_1on1_call_transfer_switchable": {
       "code": 39975,
       "debugDefaultValue": false,
@@ -6968,12 +6992,6 @@
       "code": 42895,
       "debugDefaultValue": false,
       "defaultValue": false,
-      "type": "bool"
-    },
-    "enable_web_voip_worker_pool_reclaim_on_rejoin": {
-      "code": 33597,
-      "debugDefaultValue": true,
-      "defaultValue": true,
       "type": "bool"
     },
     "enable_webcodec_av1_decode": {
@@ -7836,6 +7854,12 @@
     },
     "group_member_updates_usernames_ui_enabled": {
       "code": 24585,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "group_membership_form_drop_answers_on_invalid_reporting_token": {
+      "code": 46292,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -9180,6 +9204,12 @@
     },
     "mex_group_join": {
       "code": 39621,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "mex_group_query_linked_groups_participants": {
+      "code": 46607,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -12580,6 +12610,12 @@
       "defaultValue": 256,
       "type": "int"
     },
+    "smbw_bb_move_tos_to_review_screen": {
+      "code": 46606,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "smbw_bb_send_to_more_audiences_enabled": {
       "code": 46062,
       "debugDefaultValue": true,
@@ -14842,6 +14878,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "wa_web_biz_use_linked_fb_page_for_ads_enabled": {
+      "code": 46625,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "wa_web_bot_orphan_logic_enabled": {
       "code": 29753,
       "debugDefaultValue": true,
@@ -15354,12 +15396,6 @@
     },
     "wa_web_important_msg_notification": {
       "code": 27614,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "wa_web_inline_message_edit": {
-      "code": 33334,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -18760,6 +18796,18 @@
       "defaultValue": 0,
       "type": "int"
     },
+    "web_voip_missed_callback_button_dismiss": {
+      "code": 46597,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_voip_missed_callback_button_dismiss_on_chat_open": {
+      "code": 46641,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_voip_missing_device_audio_fallback_mode": {
       "code": 41191,
       "debugDefaultValue": 0,
@@ -19501,5 +19549,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1058371590"
+  "waVersion": "2.3000.1058599857"
 }

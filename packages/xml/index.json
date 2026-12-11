@@ -36062,12 +36062,12 @@
             "type": "int"
           },
           "id": {
-            "arg": "i",
+            "arg": "l",
             "direction": "out",
             "type": "stanzaId"
           },
           "participant": {
-            "arg": "l",
+            "arg": "s",
             "direction": "out",
             "optional": true,
             "type": "jid"
@@ -36079,7 +36079,7 @@
             "type": "userJid"
           },
           "to": {
-            "arg": "n",
+            "arg": "a",
             "direction": "out",
             "optional": true,
             "type": "jid"
@@ -42519,5 +42519,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1058371590"
+  "waVersion": "2.3000.1058599857"
 }

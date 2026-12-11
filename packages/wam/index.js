@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058371590
+// WhatsApp Version: 2.3000.1058599857
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -1305,6 +1305,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'STORAGE_SETUP': 147,
         'WEB_CALLING_ACTIVATION_BANNER': 125,
         'WEB_META_AI_GLASSES_CTA_BANNER': 97,
+        'WEB_SHARABLE_EVENTS_ACTIVATION_BANNER': 152,
+        'WEB_SHARABLE_EVENTS_NAV_NUX': 153,
         'WHATSAPP_BACKUP_FIX_ENCRYPTION': 134,
         'WHATSAPP_BACKUP_MUCH_SMALLER': 146,
         'WHATSAPP_BACKUP_RESTORE_INCOMPLETE': 135,
@@ -1756,6 +1758,14 @@ const WA_WAM_ENUMS = Object.freeze({
         'SUBMIT_BUG_WITHOUT_FAILED_MEDIA_CLICK': 16,
         'SUBMIT_CLICK': 6,
         'SUCCESS_VIEW_IMPRESSION': 7
+        })
+    }),
+    BUNDLE_RECIPIENT_TYPE: Object.freeze({
+        module: 'WAWebWamEnumBundleRecipientType',
+        export: 'BUNDLE_RECIPIENT_TYPE',
+        values: Object.freeze({
+        'MUSE_AGENT': 2,
+        'PEOPLE': 1
         })
     }),
     BUNDLE_SEND_SOURCE: Object.freeze({
@@ -6177,6 +6187,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'GROUP_CHAT_DATE_DETECTOR': 6,
         'INDIVIDUAL_CHAT_ATTACHMENT_TRAY': 2,
         'INDIVIDUAL_CHAT_DATE_DETECTOR': 5,
+        'INTRO_PANEL_CARD': 14,
+        'INTRO_PANEL_TILE': 15,
         'NEW_CHAT': 4,
         'SCHEDULED_CALL_CALLS_TAB_H_SCROLL': 8,
         'SCHEDULED_CALL_GROUP_CHAT': 10,
@@ -6399,6 +6411,7 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'CALLS_TAB_MORE_MENU': 2,
         'CALLS_TAB_UPCOMING_BANNER_MORE': 3,
+        'CHAT_LIST_BANNER': 13,
         'COMMUNITY': 8,
         'CONTACT_INFO': 6,
         'DEEP_LINK': 12,
@@ -7192,6 +7205,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumGroupMemberAddingMemberType',
         export: 'GROUP_MEMBER_ADDING_MEMBER_TYPE',
         values: Object.freeze({
+        'MUSE_AGENT': 4,
         'NON_WA_USER': 3,
         'OPEN_META_AI': 0,
         'TEE_BOT': 1,
@@ -7556,6 +7570,12 @@ const WA_WAM_ENUMS = Object.freeze({
         'IMPORT_SEE_FULL_PROMPT_TAP': 129,
         'IMPORT_UPLOAD_DATA_FILES_TAP': 130,
         'IMPORT_UPLOAD_TAP': 131,
+        'MUSE_GROUP_ADDED_MESSAGE_IMPRESSION': 225,
+        'MUSE_GROUP_INVITE_CARD_IMPRESSION': 226,
+        'MUSE_GROUP_MEMBER_CARD_IMPRESSION': 224,
+        'MUSE_GROUP_OWNER_NAME_TAP': 228,
+        'MUSE_GROUP_REMOVE_TAP': 227,
+        'MUSE_GROUP_SEND_HISTORY_TAP': 229,
         'MUSE_LIBRARY_ARTIFACT_TAB_IMPRESSION': 74,
         'MUSE_LIBRARY_ARTIFACT_TAB_TAP': 73,
         'MUSE_LIBRARY_MEDIA_TAB_IMPRESSION': 72,
@@ -13923,6 +13943,52 @@ const WA_WAM_ENUMS = Object.freeze({
         'UNBLOCK_FROM_PRIVACY_SETTINGS': 5
         })
     }),
+    PSI_CALL_FLAG: Object.freeze({
+        module: 'WAWebWamEnumPsiCallFlag',
+        export: 'PSI_CALL_FLAG',
+        values: Object.freeze({
+        'ANSWER': 3,
+        'FIRST_PLANNING': 1,
+        'FOLLOW_UP': 4,
+        'FURTHER_PLANNING': 2
+        })
+    }),
+    PSI_SEARCH_ORIGIN: Object.freeze({
+        module: 'WAWebWamEnumPsiSearchOrigin',
+        export: 'PSI_SEARCH_ORIGIN',
+        values: Object.freeze({
+        'META_AI_CHAT': 3,
+        'PRIVATE_SEARCH_CHAT': 2,
+        'SEARCH_PSI_ROW': 1
+        })
+    }),
+    PSI_START_KIND: Object.freeze({
+        module: 'WAWebWamEnumPsiStartKind',
+        export: 'PSI_START_KIND',
+        values: Object.freeze({
+        'AUTOMATIC': 2,
+        'CHOSEN': 1
+        })
+    }),
+    PSI_TERMINAL_STATE: Object.freeze({
+        module: 'WAWebWamEnumPsiTerminalState',
+        export: 'PSI_TERMINAL_STATE',
+        values: Object.freeze({
+        'ANSWER': 1,
+        'CANCEL': 5,
+        'FAILURE': 3,
+        'NOTHING_FOUND': 2,
+        'TIMEOUT': 4
+        })
+    }),
+    PSI_TURN_KIND: Object.freeze({
+        module: 'WAWebWamEnumPsiTurnKind',
+        export: 'PSI_TURN_KIND',
+        values: Object.freeze({
+        'FIRST_ANSWER': 1,
+        'FOLLOW_UP': 2
+        })
+    }),
     PS_BUFFER_UPLOAD_RESULT: Object.freeze({
         module: 'WAWebWamEnumPsBufferUploadResult',
         export: 'PS_BUFFER_UPLOAD_RESULT',
@@ -15041,6 +15107,7 @@ const WA_WAM_ENUMS = Object.freeze({
         export: 'SESSION_SCOPE_TYPE',
         values: Object.freeze({
         'DEFAULT': 0,
+        'HIGHLIGHT': 2,
         'STATUS': 1
         })
     }),
@@ -16951,6 +17018,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'BANNER_FROM_EXISTING_BCL': 28,
         'BANNER_FROM_NEW_BCL': 29,
         'BB_ADD_BUTTON_BOTTOM_SHEET': 152,
+        'BB_AFTER_PARTY': 357,
         'BB_AUDIENCE_INFO_DRAWER': 231,
         'BB_BAN_WARNING': 162,
         'BB_BROADCAST_INFO_DRAWER': 232,
@@ -17353,6 +17421,106 @@ const WA_WAM_ENUMS = Object.freeze({
         'OVERFLOW_MENU': 1
         })
     }),
+    TEE_CHAT_TYPE: Object.freeze({
+        module: 'WAWebWamEnumTeeChatType',
+        export: 'TEE_CHAT_TYPE',
+        values: Object.freeze({
+        'CHANNEL': 3,
+        'GROUP': 2,
+        'INDIVIDUAL': 1
+        })
+    }),
+    TEE_CONNECTION_FLOW: Object.freeze({
+        module: 'WAWebWamEnumTeeConnectionFlow',
+        export: 'TEE_CONNECTION_FLOW',
+        values: Object.freeze({
+        'DIRECT_OHAI': 1,
+        'NON_ANONYMOUS': 2
+        })
+    }),
+    TEE_OHAI_RELAY: Object.freeze({
+        module: 'WAWebWamEnumTeeOhaiRelay',
+        export: 'TEE_OHAI_RELAY',
+        values: Object.freeze({
+        'CLOUDFLARE': 2,
+        'FASTLY': 1
+        })
+    }),
+    TEE_REQUEST_TYPE: Object.freeze({
+        module: 'WAWebWamEnumTeeRequestType',
+        export: 'TEE_REQUEST_TYPE',
+        values: Object.freeze({
+        'FEDERATED_ANALYTICS': 13,
+        'GROUP_PARTICIPATION': 9,
+        'GROUP_WELCOME_MESSAGE': 12,
+        'INCOGNITO': 5,
+        'LIVE_DICTATION': 14,
+        'PSI': 3,
+        'PSI_SEARCH': 6,
+        'QUICK_RECAP': 4,
+        'SIDE_CHAT': 7,
+        'SIDE_CHAT_SUGGESTED_PROMPTS': 8,
+        'SIGNAL_KEY_FETCH': 11,
+        'SUMMARIZATION': 1,
+        'TEST_REQUEST': 10,
+        'WRITE_WITH_AI': 2
+        })
+    }),
+    TEE_RESPONSE_RESULT: Object.freeze({
+        module: 'WAWebWamEnumTeeResponseResult',
+        export: 'TEE_RESPONSE_RESULT',
+        values: Object.freeze({
+        'FAILURE_ACS_FAILED': 2,
+        'FAILURE_ACS_NETWORK_ERROR': 27,
+        'FAILURE_CHIP_ID_MISMATCH': 36,
+        'FAILURE_CLUSTER_ROUTING_REJECTED': 37,
+        'FAILURE_HANDSHAKE_FAILED': 3,
+        'FAILURE_HANDSHAKE_RESPONSE_TOO_LARGE': 19,
+        'FAILURE_HANDSHAKE_TIMEOUT': 30,
+        'FAILURE_INCOMPLETE_RESPONSE': 8,
+        'FAILURE_INCOMPLETE_RESPONSE_TIMEOUT': 31,
+        'FAILURE_INVALID_PROTO': 6,
+        'FAILURE_KEEP_ALIVE_TIMEOUT': 28,
+        'FAILURE_MALFORMED_RESPONSE_PROTO': 29,
+        'FAILURE_NETWORK_ERROR': 23,
+        'FAILURE_NODE_TOKEN_EXPIRED': 34,
+        'FAILURE_NODE_TOKEN_FETCH_FAILED': 33,
+        'FAILURE_NODE_TOKEN_INVALID': 35,
+        'FAILURE_NO_RESPONSE': 4,
+        'FAILURE_NO_RESPONSE_TIMEOUT': 32,
+        'FAILURE_OHAI_CONNECTION_SSL_ERROR': 12,
+        'FAILURE_OHAI_DECODED_HTTP_RESPONSE_STATUS_CODE_ERROR': 25,
+        'FAILURE_OHAI_DECODING_ERROR': 11,
+        'FAILURE_OHTTP_RELAY_HTTP_RESPONSE_STATUS_CODE_ERROR': 24,
+        'FAILURE_OTHER_REASON': 9,
+        'FAILURE_PREQUISITES_ERROR': 20,
+        'FAILURE_PUBLIC_KEY_CONFIG_ERROR': 10,
+        'FAILURE_SETUP_ERROR': 15,
+        'FAILURE_TEE_HTTP_RESPONSE_STATUS_CODE_ERROR': 26,
+        'FAILURE_TEE_RESPONSE_STATUS_FAILED': 7,
+        'FAILURE_TLS_DECAPSULATION_ERROR': 14,
+        'FAILURE_TLS_ENCAPSULATION_ERROR': 13,
+        'FAILURE_UNEXPECTED_MNS_COMPLETION': 16,
+        'SUCCESS': 1
+        })
+    }),
+    TEE_RESPONSE_RESULT_SUBTYPE: Object.freeze({
+        module: 'WAWebWamEnumTeeResponseResultSubtype',
+        export: 'TEE_RESPONSE_RESULT_SUBTYPE',
+        values: Object.freeze({
+        'BOT_RESPONSE_DECLINED': 2,
+        'BOT_RESPONSE_EXPECTED': 1,
+        'UNKNOWN': 3
+        })
+    }),
+    TEE_SERVICE_BACKEND: Object.freeze({
+        module: 'WAWebWamEnumTeeServiceBackend',
+        export: 'TEE_SERVICE_BACKEND',
+        values: Object.freeze({
+        'GAIA': 2,
+        'THEIA': 1
+        })
+    }),
     TEXT_MESSAGE_USER_JOURNEY_ACTION: Object.freeze({
         module: 'WAWebWamEnumTextMessageUserJourneyAction',
         export: 'TEXT_MESSAGE_USER_JOURNEY_ACTION',
@@ -17379,6 +17547,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumThreadActionEntryPoint',
         export: 'THREAD_ACTION_ENTRY_POINT',
         values: Object.freeze({
+        'BIZ_3P_ICEBREAKER': 19,
         'BIZ_AI_ICEBREAKER': 17,
         'BIZ_AI_REPLY_PILLS': 18,
         'CALLBACK_SYSTEM_MESSAGE': 9,
@@ -17451,6 +17620,8 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'ADD_TO_CONTACT': 45,
         'ARCHIVE': 0,
+        'BIZ_3P_ICEBREAKER_PROMPT_TAP': 57,
+        'BIZ_3P_ICEBREAKER_TRAY_IMPRESSION': 56,
         'BLOCK': 6,
         'CALL': 44,
         'CALL_PERMISSION_APPROVE': 13,
@@ -19143,6 +19314,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'COMMUNITY_SETTINGS': 7,
         'COMPANION_DISCOVERY': 19,
         'CREATE_CHANNEL': 3,
+        'CREATE_EVENT': 21,
+        'CREATE_EVENT_CARD': 20,
         'CREATE_GROUP': 18,
         'FIND_CHANNELS': 4,
         'GO_TO_CALLS': 14,
@@ -26676,6 +26849,7 @@ const WA_WAM_EVENTS = Object.freeze({
         conditions: Object.freeze([]),
         fields: Object.freeze({
             appSessionId: Object.freeze({ id: 21, type: 'string', falcoName: 'app_session_id' }),
+            bundleRecipientType: Object.freeze({ id: 31, type: 'enum', enum: 'BUNDLE_RECIPIENT_TYPE', falcoName: 'bundle_recipient_type' }),
             bundleSendSource: Object.freeze({ id: 1, type: 'enum', enum: 'BUNDLE_SEND_SOURCE', falcoName: 'bundle_send_source' }),
             dedupKey: Object.freeze({ id: 22, type: 'integer', falcoName: 'dedup_key' }),
             groupAddMemberEntryPoint: Object.freeze({ id: 17, type: 'enum', enum: 'ADD_MEMBERS_ENTRYPOINT_TYPE', falcoName: 'group_add_member_entry_point' }),
@@ -31201,8 +31375,8 @@ const WA_WAM_EVENTS = Object.freeze({
         privateStatsIdInt: null,
         emittedByWorker: false,
         weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
-        requiredFields: Object.freeze(['fmxSubtitleIndex']),
-        conditions: Object.freeze(['fmx_subtitle_index > 0']),
+        requiredFields: Object.freeze(['fmxSubtitleIndex', 'threadActionEntryPoint', 'bizSuggestionPosition']),
+        conditions: Object.freeze(['fmx_subtitle_index > 0', 'thread_action_entry_point == thread_action_entry_point.biz_3p_icebreaker', 'biz_suggestion_position > 0']),
         fields: Object.freeze({
             apiDailyThreadCount7d: Object.freeze({ id: 17, type: 'integer', falcoName: 'api_daily_thread_count7d' }),
             apiMessageCount1d: Object.freeze({ id: 18, type: 'integer', falcoName: 'api_message_count1d' }),
@@ -32822,6 +32996,63 @@ const WA_WAM_EVENTS = Object.freeze({
             isANewThread: Object.freeze({ id: 2, type: 'boolean', falcoName: 'is_a_new_thread' }),
             systemMessageCategory: Object.freeze({ id: 3, type: 'enum', enum: 'SYSTEM_MESSAGE_CATEGORY_TYPE', falcoName: 'system_message_category' }),
             systemMessageType: Object.freeze({ id: 4, type: 'enum', enum: 'SYSTEM_MESSAGE_TYPE_TYPE', falcoName: 'system_message_type' })
+        })
+    }),
+    TeeRequest: Object.freeze({
+        id: 6220,
+        falcoName: 'wam_tee_request',
+        channel: 'regular',
+        privateStatsIdInt: null,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            aiSessionId: Object.freeze({ id: 26, type: 'string', falcoName: 'ai_session_id' }),
+            dedupKey: Object.freeze({ id: 41, type: 'integer', falcoName: 'dedup_key' }),
+            fbid: Object.freeze({ id: 12, type: 'string', falcoName: 'fbid' }),
+            hasNetwork: Object.freeze({ id: 19, type: 'boolean', falcoName: 'has_network' }),
+            psiCallFlag: Object.freeze({ id: 43, type: 'enum', enum: 'PSI_CALL_FLAG', falcoName: 'psi_call_flag' }),
+            psiRoundIndex: Object.freeze({ id: 44, type: 'integer', falcoName: 'psi_round_index' }),
+            psiSearchOrigin: Object.freeze({ id: 45, type: 'enum', enum: 'PSI_SEARCH_ORIGIN', falcoName: 'psi_search_origin' }),
+            psiStartKind: Object.freeze({ id: 46, type: 'enum', enum: 'PSI_START_KIND', falcoName: 'psi_start_kind' }),
+            psiTerminalState: Object.freeze({ id: 47, type: 'enum', enum: 'PSI_TERMINAL_STATE', falcoName: 'psi_terminal_state' }),
+            psiTurnKind: Object.freeze({ id: 48, type: 'enum', enum: 'PSI_TURN_KIND', falcoName: 'psi_turn_kind' }),
+            responseHasToolRequest: Object.freeze({ id: 13, type: 'boolean', falcoName: 'response_has_tool_request' }),
+            teeChatType: Object.freeze({ id: 9, type: 'enum', enum: 'TEE_CHAT_TYPE', falcoName: 'tee_chat_type' }),
+            teeClusterId: Object.freeze({ id: 42, type: 'string', falcoName: 'tee_cluster_id' }),
+            teeConnectionFlow: Object.freeze({ id: 31, type: 'enum', enum: 'TEE_CONNECTION_FLOW', falcoName: 'tee_connection_flow' }),
+            teeGroupId: Object.freeze({ id: 29, type: 'string', falcoName: 'tee_group_id' }),
+            teeGroupSize: Object.freeze({ id: 10, type: 'integer', falcoName: 'tee_group_size' }),
+            teeHasMiKvSecret: Object.freeze({ id: 34, type: 'boolean', falcoName: 'tee_has_mi_kv_secret' }),
+            teeMediaTotalSize: Object.freeze({ id: 35, type: 'integer', falcoName: 'tee_media_total_size' }),
+            teeMediaTypeCount: Object.freeze({ id: 36, type: 'string', falcoName: 'tee_media_type_count' }),
+            teeMessageCount: Object.freeze({ id: 1, type: 'integer', falcoName: 'tee_message_count' }),
+            teeMessageTypeCount: Object.freeze({ id: 2, type: 'string', falcoName: 'tee_message_type_count' }),
+            teeNodeTokenAge: Object.freeze({ id: 32, type: 'timer', falcoName: 'tee_node_token_age' }),
+            teeOhaiDecapAtEdge: Object.freeze({ id: 40, type: 'boolean', falcoName: 'tee_ohai_decap_at_edge' }),
+            teeOhaiHttpResponseStatusCode: Object.freeze({ id: 38, type: 'integer', falcoName: 'tee_ohai_http_response_status_code' }),
+            teeOhaiRelay: Object.freeze({ id: 18, type: 'enum', enum: 'TEE_OHAI_RELAY', falcoName: 'tee_ohai_relay' }),
+            teeRatlsHttpResponseStatusCode: Object.freeze({ id: 39, type: 'integer', falcoName: 'tee_ratls_http_response_status_code' }),
+            teeRelayPreferenceRates: Object.freeze({ id: 30, type: 'string', falcoName: 'tee_relay_preference_rates' }),
+            teeRequestId: Object.freeze({ id: 27, type: 'string', falcoName: 'tee_request_id' }),
+            teeRequestMessageType: Object.freeze({ id: 37, type: 'enum', enum: 'MEDIA_TYPE', falcoName: 'tee_request_message_type' }),
+            teeRequestSize: Object.freeze({ id: 3, type: 'integer', falcoName: 'tee_request_size' }),
+            teeRequestTone: Object.freeze({ id: 11, type: 'string', falcoName: 'tee_request_tone' }),
+            teeRequestType: Object.freeze({ id: 4, type: 'enum', enum: 'TEE_REQUEST_TYPE', falcoName: 'tee_request_type' }),
+            teeResponseCount: Object.freeze({ id: 23, type: 'integer', falcoName: 'tee_response_count' }),
+            teeResponseResult: Object.freeze({ id: 5, type: 'enum', enum: 'TEE_RESPONSE_RESULT', falcoName: 'tee_response_result' }),
+            teeResponseResultAttempt1: Object.freeze({ id: 15, type: 'enum', enum: 'TEE_RESPONSE_RESULT', falcoName: 'tee_response_result_attempt1' }),
+            teeResponseResultAttempt2: Object.freeze({ id: 16, type: 'enum', enum: 'TEE_RESPONSE_RESULT', falcoName: 'tee_response_result_attempt2' }),
+            teeResponseResultAttempt3: Object.freeze({ id: 17, type: 'enum', enum: 'TEE_RESPONSE_RESULT', falcoName: 'tee_response_result_attempt3' }),
+            teeResponseResultSubtype: Object.freeze({ id: 28, type: 'enum', enum: 'TEE_RESPONSE_RESULT_SUBTYPE', falcoName: 'tee_response_result_subtype' }),
+            teeResponseSize: Object.freeze({ id: 6, type: 'integer', falcoName: 'tee_response_size' }),
+            teeRetryCount: Object.freeze({ id: 14, type: 'integer', falcoName: 'tee_retry_count' }),
+            teeServiceBackend: Object.freeze({ id: 33, type: 'enum', enum: 'TEE_SERVICE_BACKEND', falcoName: 'tee_service_backend' }),
+            teeTimeToFirstToken: Object.freeze({ id: 7, type: 'timer', falcoName: 'tee_time_to_first_token' }),
+            teeTimeToLastToken: Object.freeze({ id: 8, type: 'timer', falcoName: 'tee_time_to_last_token' }),
+            teeTtitMsArray: Object.freeze({ id: 24, type: 'string', falcoName: 'tee_ttit_ms_array' }),
+            webSearchPerformed: Object.freeze({ id: 20, type: 'boolean', falcoName: 'web_search_performed' })
         })
     }),
     TestAnonymousDaily: Object.freeze({

@@ -2596,7 +2596,7 @@
       }
     },
     "BPAccessTokenAndSessionCookies": {
-      "docId": "26756198580685447",
+      "docId": "30183296477929478",
       "operationKind": "mutation",
       "originalName": "WAWebBPAccessTokenAndSessionCookiesMutation",
       "response": {
@@ -2611,11 +2611,13 @@
       },
       "variables": [
         "application_id",
-        "code"
+        "code",
+        "includeSessionCookies"
       ],
       "variablesShape": {
         "application_id": "number",
-        "code": "string"
+        "code": "string",
+        "includeSessionCookies": "boolean"
       }
     },
     "BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch": {
@@ -2676,6 +2678,91 @@
       ],
       "variablesShape": {
         "input": {}
+      }
+    },
+    "BillingContextFactoryRefetch": {
+      "docId": "30023600143996023",
+      "operationKind": "query",
+      "originalName": "BillingContextFactoryRefetch",
+      "response": {
+        "pay_billable_account_by_asset_id": {
+          "__typename": "string",
+          "application_type": "string",
+          "id": "string"
+        },
+        "pay_billing_gk_fetch_all": {
+          "results": [
+            {
+              "business_id": "string",
+              "gk_results": [
+                {
+                  "name": "string",
+                  "value": "string"
+                }
+              ],
+              "payment_account_id": "string"
+            }
+          ]
+        },
+        "pay_billing_qe_fetch_all": {
+          "results": [
+            {
+              "business_id": "string",
+              "payment_account_id": "string",
+              "qe_results": [
+                {
+                  "holdout": "boolean",
+                  "params": [
+                    {
+                      "param_name": "string",
+                      "value": "string"
+                    }
+                  ],
+                  "universe_name": "string"
+                }
+              ]
+            }
+          ]
+        },
+        "pay_is_eligible_for_ads_manager_app_payment_hub_upsell": {
+          "enabled": "boolean"
+        },
+        "qeInitCheckByBusiness": {
+          "results": [
+            {
+              "business_id": "string",
+              "payment_account_id": "string",
+              "qe_results": [
+                {
+                  "holdout": "boolean",
+                  "params": [
+                    {
+                      "param_name": "string",
+                      "value": "string"
+                    }
+                  ],
+                  "universe_name": "string"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "variables": [
+        "hasInitCheckBusinessIds",
+        "hasPaymentAccount",
+        "initCheckBusinessIds",
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "hasInitCheckBusinessIds": [
+          "string"
+        ],
+        "hasPaymentAccount": "unknown",
+        "initCheckBusinessIds": [
+          "string"
+        ],
+        "paymentAccountID": "string"
       }
     },
     "BizCreateOrder": {
@@ -3150,19 +3237,28 @@
       }
     },
     "BizProfileLinkedFacebookPage": {
-      "docId": "30030585929877696",
+      "docId": "30500569736210881",
       "operationKind": "query",
       "originalName": "WAWebBizProfileLinkedFacebookPageJobQuery",
       "response": {
         "xfb_wa_biz_linked_accounts": {
           "linked_accounts": {
             "fb_page": {
+              "ad_status": {
+                "has_created_ad": "boolean"
+              },
               "display_name": "string",
               "id": "string",
               "profile_picture": {
                 "url": "string"
               },
               "shown_on_profile": "unknown"
+            },
+            "wa_ad_identity": {
+              "ad_status": {
+                "has_created_ad": "boolean"
+              },
+              "id": "string"
             }
           }
         }
@@ -4179,9 +4275,15 @@
             {
               "boolean_value": "unknown",
               "custom_field_id": "string",
+              "date_max": "number",
+              "date_min": "number",
               "date_value": "string",
               "enum_option_key": "string",
               "money_amount": "number",
+              "money_amount_max": "number",
+              "money_amount_min": "number",
+              "numeric_max": "number",
+              "numeric_min": "number",
               "numeric_value": "unknown",
               "text_value": "string"
             }
@@ -8265,7 +8367,7 @@
             "hca_entrypoint_id": "string",
             "is_deprecated": "boolean",
             "name": "string",
-            "product": "enum:MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
+            "product": "enum:GROUP_MUSE|MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
             "profile_pic_full_url": "string",
             "profile_pic_state": "string",
             "profile_pic_thumb_url": "string"
@@ -8286,7 +8388,7 @@
           "hca_entrypoint_id": "string",
           "is_deprecated": "boolean",
           "name": "string",
-          "product": "enum:MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
+          "product": "enum:GROUP_MUSE|MANUS|META_AI_THREAD|MUSE|THIRD_PARTY",
           "profile_pic_full_url": "string",
           "profile_pic_state": "string",
           "profile_pic_thumb_url": "string",
@@ -13165,7 +13267,7 @@
       }
     },
     "MAIBAGraphQLSendMessageV2Query": {
-      "docId": "28566278529714145",
+      "docId": "29446855874972127",
       "operationKind": "mutation",
       "originalName": "MAIBAGraphQLSendMessageV2QueryMutation",
       "response": {},
@@ -24552,7 +24654,7 @@
       }
     },
     "StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlows": {
-      "docId": "40219639840982900",
+      "docId": "30193265000281626",
       "operationKind": "query",
       "originalName": "StartConversationsTemplateDialogContainerBodyGraphQLWelcomeMessageFlowsQuery",
       "response": {
@@ -24564,7 +24666,9 @@
               "automation_id": "string",
               "eligible_faq_response_pairs": [
                 {
-                  "__typename": "string"
+                  "__typename": "string",
+                  "custom_question": "string",
+                  "saved_response": "string"
                 }
               ],
               "skipped_faq_with_media_or_button": "boolean"
@@ -26653,6 +26757,24 @@
         "skip_query": "boolean"
       }
     },
+    "useBillingAdsManagerAppUpsell": {
+      "docId": "25362615860107623",
+      "operationKind": "mutation",
+      "originalName": "useBillingAdsManagerAppUpsellMutation",
+      "response": {
+        "xfb_ads_manager_app_payment_hub_upsell_exposure": "unknown"
+      },
+      "variables": [
+        "ad_account_id",
+        "expose_nux",
+        "expose_qe"
+      ],
+      "variablesShape": {
+        "ad_account_id": "string",
+        "expose_nux": "boolean",
+        "expose_qe": "boolean"
+      }
+    },
     "useBillingNextAvailableActions": {
       "docId": "29095380040142741",
       "operationKind": "query",
@@ -27360,38 +27482,6 @@
       ],
       "variablesShape": {
         "input": {}
-      }
-    },
-    "useMAIBACreativeCompassSourceAd": {
-      "docId": "29654550567515177",
-      "operationKind": "query",
-      "originalName": "useMAIBACreativeCompassSourceAdQuery",
-      "response": {
-        "maiba_adgroup": {
-          "ad_set_name": "string",
-          "creative": {
-            "preview_url": "string",
-            "thumbnail_url": "string"
-          },
-          "delivery_status_info": {
-            "status": "string",
-            "substatuses": [
-              {
-                "id": "string"
-              }
-            ]
-          },
-          "id": "string",
-          "name": "string"
-        }
-      },
-      "variables": [
-        "adgroupID",
-        "withDetails"
-      ],
-      "variablesShape": {
-        "adgroupID": "string",
-        "withDetails": "unknown"
       }
     },
     "useMAIBADismissProactiveSummary": {
@@ -28450,5 +28540,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1058371590"
+  "waVersion": "2.3000.1058599857"
 }
