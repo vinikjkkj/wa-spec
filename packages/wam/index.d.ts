@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058599857
+// WhatsApp Version: 2.3000.1058759696
 
 export type WaWamChannel = 'private' | 'realtime' | 'regular'
 

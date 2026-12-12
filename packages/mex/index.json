@@ -8778,12 +8778,7 @@
         "input"
       ],
       "variablesShape": {
-        "input": {
-          "emails": [
-            "string"
-          ],
-          "group_jid": "string"
-        }
+        "input": {}
       }
     },
     "GroupEmailInvitesJobRemind": {
@@ -8806,9 +8801,6 @@
       ],
       "variablesShape": {
         "input": {
-          "emails": [
-            "string"
-          ],
           "group_jid": "string"
         }
       }
@@ -11479,7 +11471,7 @@
       }
     },
     "MAIBAChatThread": {
-      "docId": "29195573293398835",
+      "docId": "29854696707500339",
       "operationKind": "query",
       "originalName": "MAIBAChatThreadQuery",
       "response": {
@@ -11675,7 +11667,7 @@
                                 "caption": "string",
                                 "card_data": "unknown",
                                 "card_state_json": "unknown",
-                                "card_variant": "enum:ig_boost_goal_confirmation|subtitle_outcome_lift",
+                                "card_variant": "string",
                                 "case_id": "string",
                                 "cdn_url": "string",
                                 "challenge_id": "string",
@@ -12307,6 +12299,7 @@
                   "metadata": {
                     "axon_agent": "string",
                     "entrypoint_qe_universes": "string",
+                    "ig_boost_active_goal_request_id": "string",
                     "is_axon_routed": "boolean",
                     "is_maiba_unchained": "boolean",
                     "is_out_of_turn_notice": "boolean",
@@ -12326,6 +12319,7 @@
                   "role": "string",
                   "selected_assets": [
                     {
+                      "__typename": "string",
                       "asset_id": "string",
                       "asset_name": "string",
                       "asset_type": "string"
@@ -12356,6 +12350,7 @@
                   ],
                   "user_media_attachments": [
                     {
+                      "__typename": "string",
                       "account_id": "string",
                       "attachment_id": "string",
                       "file_metadata": {
@@ -13267,7 +13262,7 @@
       }
     },
     "MAIBAGraphQLSendMessageV2Query": {
-      "docId": "29446855874972127",
+      "docId": "29900361256269689",
       "operationKind": "mutation",
       "originalName": "MAIBAGraphQLSendMessageV2QueryMutation",
       "response": {},
@@ -14021,7 +14016,7 @@
                           "string"
                         ],
                         "state": "string",
-                        "tooltip": "string"
+                        "tooltip": "unknown"
                       },
                       "publish_status": "string",
                       "quarter": "unknown",
@@ -14125,7 +14120,7 @@
                       "tool_name": "string",
                       "tool_result": "string",
                       "tool_status": "string",
-                      "tooltip": "string",
+                      "tooltip": "unknown",
                       "tooltip_text": "string",
                       "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                       "total_budget": "string",
@@ -14770,7 +14765,7 @@
       }
     },
     "MAIBAMessageList": {
-      "docId": "29614014234881756",
+      "docId": "29993430353627684",
       "operationKind": "query",
       "originalName": "MAIBAMessageListQuery",
       "response": {
@@ -14953,7 +14948,7 @@
                                 "caption": "string",
                                 "card_data": "unknown",
                                 "card_state_json": "unknown",
-                                "card_variant": "enum:ig_boost_goal_confirmation|subtitle_outcome_lift",
+                                "card_variant": "string",
                                 "case_id": "string",
                                 "cdn_url": "string",
                                 "challenge_id": "string",
@@ -15392,7 +15387,7 @@
                                     "string"
                                   ],
                                   "state": "string",
-                                  "tooltip": "string"
+                                  "tooltip": "unknown"
                                 },
                                 "publish_status": "string",
                                 "quarter": "unknown",
@@ -15496,7 +15491,7 @@
                                 "tool_name": "string",
                                 "tool_result": "string",
                                 "tool_status": "string",
-                                "tooltip": "string",
+                                "tooltip": "unknown",
                                 "tooltip_text": "string",
                                 "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                                 "total_budget": "string",
@@ -15591,6 +15586,7 @@
                   "metadata": {
                     "axon_agent": "string",
                     "entrypoint_qe_universes": "string",
+                    "ig_boost_active_goal_request_id": "string",
                     "is_axon_routed": "boolean",
                     "is_maiba_unchained": "boolean",
                     "is_out_of_turn_notice": "boolean",
@@ -15610,6 +15606,7 @@
                   "role": "enum:ASSISTANT|USER",
                   "selected_assets": [
                     {
+                      "__typename": "string",
                       "asset_id": "string",
                       "asset_name": "string",
                       "asset_type": "string"
@@ -15640,6 +15637,7 @@
                   ],
                   "user_media_attachments": [
                     {
+                      "__typename": "string",
                       "account_id": "string",
                       "attachment_id": "string",
                       "file_metadata": {
@@ -15975,7 +15973,7 @@
       }
     },
     "MAIBAOrgmanInviteConfirmation": {
-      "docId": "30109990535355728",
+      "docId": "29490394403932375",
       "operationKind": "mutation",
       "originalName": "MAIBAOrgmanInviteConfirmationMutation",
       "response": {
@@ -16587,7 +16585,7 @@
                               "string"
                             ],
                             "state": "string",
-                            "tooltip": "string"
+                            "tooltip": "unknown"
                           },
                           "publish_status": "string",
                           "quarter": "unknown",
@@ -16691,7 +16689,7 @@
                           "tool_name": "string",
                           "tool_result": "string",
                           "tool_status": "string",
-                          "tooltip": "string",
+                          "tooltip": "unknown",
                           "tooltip_text": "string",
                           "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
@@ -16786,6 +16784,7 @@
             "metadata": {
               "axon_agent": "string",
               "entrypoint_qe_universes": "string",
+              "ig_boost_active_goal_request_id": "string",
               "is_axon_routed": "boolean",
               "is_maiba_unchained": "boolean",
               "is_out_of_turn_notice": "boolean",
@@ -16805,6 +16804,7 @@
             "role": "string",
             "selected_assets": [
               {
+                "__typename": "string",
                 "asset_id": "string",
                 "asset_name": "string",
                 "asset_type": "string"
@@ -16835,6 +16835,7 @@
             ],
             "user_media_attachments": [
               {
+                "__typename": "string",
                 "account_id": "string",
                 "attachment_id": "string",
                 "file_metadata": {
@@ -17460,7 +17461,7 @@
                               "string"
                             ],
                             "state": "string",
-                            "tooltip": "string"
+                            "tooltip": "unknown"
                           },
                           "publish_status": "string",
                           "quarter": "unknown",
@@ -17564,7 +17565,7 @@
                           "tool_name": "string",
                           "tool_result": "string",
                           "tool_status": "string",
-                          "tooltip": "string",
+                          "tooltip": "unknown",
                           "tooltip_text": "string",
                           "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
@@ -17659,6 +17660,7 @@
             "metadata": {
               "axon_agent": "string",
               "entrypoint_qe_universes": "string",
+              "ig_boost_active_goal_request_id": "string",
               "is_axon_routed": "boolean",
               "is_maiba_unchained": "boolean",
               "is_out_of_turn_notice": "boolean",
@@ -17678,6 +17680,7 @@
             "role": "string",
             "selected_assets": [
               {
+                "__typename": "string",
                 "asset_id": "string",
                 "asset_name": "string",
                 "asset_type": "string"
@@ -17708,6 +17711,7 @@
             ],
             "user_media_attachments": [
               {
+                "__typename": "string",
                 "account_id": "string",
                 "attachment_id": "string",
                 "file_metadata": {
@@ -25338,6 +25342,35 @@
         "skipRequest": "boolean"
       }
     },
+    "WAMFlowsCTWAEditorModalContextual": {
+      "docId": "40540068912273569",
+      "operationKind": "query",
+      "originalName": "WAMFlowsCTWAEditorModalContextualQuery",
+      "response": {
+        "flow": {
+          "id": "string",
+          "status": "string",
+          "welj": "unknown"
+        },
+        "flowJSON": "unknown"
+      },
+      "variables": [
+        "adAccountID",
+        "adObjective",
+        "businessName",
+        "flowId",
+        "pageID",
+        "skipRequest"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "adObjective": "unknown",
+        "businessName": "string",
+        "flowId": "string",
+        "pageID": "string",
+        "skipRequest": "boolean"
+      }
+    },
     "WAMFlowsCTWAFlowPreview": {
       "docId": "27840918535579934",
       "operationKind": "query",
@@ -25361,6 +25394,36 @@
         "businessName": "string",
         "defaultCtaToGetStarted": "boolean",
         "flowId": "string",
+        "skipRequest": "boolean"
+      }
+    },
+    "WAMFlowsCTWAFlowPreviewContextual": {
+      "docId": "29766322712953111",
+      "operationKind": "query",
+      "originalName": "WAMFlowsCTWAFlowPreviewContextualQuery",
+      "response": {
+        "flow": {
+          "id": "string",
+          "welj": "string"
+        },
+        "flowJSON": "unknown"
+      },
+      "variables": [
+        "adAccountID",
+        "adObjective",
+        "businessName",
+        "defaultCtaToGetStarted",
+        "flowId",
+        "pageID",
+        "skipRequest"
+      ],
+      "variablesShape": {
+        "adAccountID": "string",
+        "adObjective": "unknown",
+        "businessName": "string",
+        "defaultCtaToGetStarted": "boolean",
+        "flowId": "string",
+        "pageID": "string",
         "skipRequest": "boolean"
       }
     },
@@ -25623,8 +25686,26 @@
         "input": {}
       }
     },
+    "prepareMAIBARecommendationOpeningPrompt": {
+      "docId": "29341993705469418",
+      "operationKind": "mutation",
+      "originalName": "prepareMAIBARecommendationOpeningPromptMutation",
+      "response": {
+        "xfb_maiba_open_recommendation_thread": {
+          "card_title": "string",
+          "recommendation_text": "string",
+          "should_send_opening_prompt": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "refetchMAIBAPendingMessages": {
-      "docId": "29976927155244547",
+      "docId": "29468717786116795",
       "operationKind": "query",
       "originalName": "refetchMAIBAPendingMessagesQuery",
       "response": {
@@ -25796,7 +25877,7 @@
                         "caption": "string",
                         "card_data": "unknown",
                         "card_state_json": "unknown",
-                        "card_variant": "enum:ig_boost_goal_confirmation|subtitle_outcome_lift",
+                        "card_variant": "string",
                         "case_id": "string",
                         "cdn_url": "string",
                         "challenge_id": "string",
@@ -26235,7 +26316,7 @@
                             "string"
                           ],
                           "state": "string",
-                          "tooltip": "string"
+                          "tooltip": "unknown"
                         },
                         "publish_status": "string",
                         "quarter": "unknown",
@@ -26339,7 +26420,7 @@
                         "tool_name": "string",
                         "tool_result": "string",
                         "tool_status": "string",
-                        "tooltip": "string",
+                        "tooltip": "unknown",
                         "tooltip_text": "string",
                         "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                         "total_budget": "string",
@@ -26438,6 +26519,7 @@
           "metadata": {
             "axon_agent": "string",
             "entrypoint_qe_universes": "string",
+            "ig_boost_active_goal_request_id": "string",
             "is_axon_routed": "boolean",
             "is_maiba_unchained": "boolean",
             "is_out_of_turn_notice": "boolean",
@@ -26457,6 +26539,7 @@
           "role": "enum:ASSISTANT",
           "selected_assets": [
             {
+              "__typename": "string",
               "asset_id": "string",
               "asset_name": "string",
               "asset_type": "string"
@@ -26487,6 +26570,7 @@
           ],
           "user_media_attachments": [
             {
+              "__typename": "string",
               "account_id": "string",
               "attachment_id": "string",
               "file_metadata": {
@@ -27246,30 +27330,6 @@
       "variablesShape": {
         "accountID": "string",
         "query": "string"
-      }
-    },
-    "useMAIBAContextForms": {
-      "docId": "28895776450064618",
-      "operationKind": "query",
-      "originalName": "useMAIBAContextFormsQuery",
-      "response": {
-        "page": {
-          "id": "string",
-          "lead_gen_forms": {
-            "nodes": [
-              {
-                "id": "string",
-                "name": "string"
-              }
-            ]
-          }
-        }
-      },
-      "variables": [
-        "pageID"
-      ],
-      "variablesShape": {
-        "pageID": "string"
       }
     },
     "useMAIBAContextWebsites": {
@@ -28540,5 +28600,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1058599857"
+  "waVersion": "2.3000.1058759696"
 }

@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3230,
+  "propCount": 3237,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -138,8 +138,8 @@
     },
     "a2ui_supported_elements": {
       "code": 32276,
-      "debugDefaultValue": "info_card, list_card, choices, confirmation, steps",
-      "defaultValue": "info_card, list_card, choices, confirmation, steps",
+      "debugDefaultValue": "info_card, list_card, choices, confirmation",
+      "defaultValue": "info_card, list_card, choices, confirmation",
       "type": "string"
     },
     "acp2_enabled": {
@@ -1060,6 +1060,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_hatch_m2m_feature_specific_consent_enabled": {
+      "code": 46791,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "ai_hatch_m2m_notice_id": {
       "code": 46301,
       "debugDefaultValue": 0,
@@ -1911,6 +1917,18 @@
       "debugDefaultValue": -1,
       "defaultValue": -1,
       "type": "int"
+    },
+    "ai_tee_chatd_message_send_enabled": {
+      "code": 32908,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "ai_tee_cluster_enabled": {
+      "code": 37424,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
     },
     "ai_ugc_hide_enabled": {
       "code": 20041,
@@ -9682,6 +9700,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "non_anonymous_test_request_enable": {
+      "code": 30700,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "non_wa_contact_invite_cta_enabled": {
       "code": 27217,
       "debugDefaultValue": -1,
@@ -10693,6 +10717,12 @@
     "pinned_message_banner_notch_animation_enabled": {
       "code": 34369,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "pinned_messages_group_sender_limit_enabled": {
+      "code": 46685,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -17224,6 +17254,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_chat_row_functional": {
+      "code": 46748,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_chatlist_fts_listener_cleanup": {
       "code": 33181,
       "debugDefaultValue": true,
@@ -17347,6 +17383,12 @@
     "web_conversation_cleanup_temp_collection": {
       "code": 30829,
       "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_conversation_msgs_hoc_free": {
+      "code": 46747,
+      "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
     },
@@ -17547,12 +17589,6 @@
       "debugDefaultValue": true,
       "defaultValue": true,
       "type": "bool"
-    },
-    "web_frequently_contacted_enabled": {
-      "code": 29063,
-      "debugDefaultValue": -1,
-      "defaultValue": -1,
-      "type": "int"
     },
     "web_get_msg_exist_optmise": {
       "code": 29880,
@@ -18808,6 +18844,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_voip_missed_callback_button_placement": {
+      "code": 46825,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "web_voip_missing_device_audio_fallback_mode": {
       "code": 41191,
       "debugDefaultValue": 0,
@@ -19549,5 +19591,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1058599857"
+  "waVersion": "2.3000.1058759696"
 }

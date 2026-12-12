@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058599857
+// WhatsApp Version: 2.3000.1058759696
 
 export interface WaXmlOperationSummary {
     readonly module: string
@@ -13299,7 +13299,7 @@ export interface WaXmlStanzas {
                 readonly participant?: string
                 readonly recipient?: string
                 readonly to?: string
-                readonly type: 'account_sync' | 'business' | 'companion_reg_refresh' | 'contacts' | 'digital_commerce_subscription' | 'disappearing_mode' | 'mediaretry' | 'mex' | 'offer_notice' | 'pay' | 'picture' | 'privacy_token' | 'psa' | 'registration' | 'retry' | 'server' | 'server_sync' | 'status' | 'text' | 'w:gp2'
+                readonly type: 'account_sync' | 'business' | 'companion_reg_refresh' | 'contacts' | 'digital_commerce_subscription' | 'disappearing_mode' | 'mediaretry' | 'mex' | 'offer_notice' | 'pay' | 'picture' | 'privacy_token' | 'psa' | 'registration' | 'server' | 'server_sync' | 'status' | 'text' | 'w:gp2'
             }
             readonly children: {
                 readonly meta: {
@@ -15040,6 +15040,14 @@ export interface WaXmlStanzas {
                             readonly client_received_ms: number
                         }
                     } | undefined
+                    readonly enc_rekey: {
+                        readonly tag: 'enc_rekey'
+                        readonly attrs: {
+                            readonly 'call-creator': string
+                            readonly 'call-id': string
+                            readonly count?: number
+                        }
+                    }
                     readonly keys: {
                         readonly tag: 'keys'
                         readonly children: {
@@ -15265,6 +15273,14 @@ export interface WaXmlStanzas {
                             readonly client_received_ms: number
                         }
                     } | undefined
+                    readonly enc_rekey: {
+                        readonly tag: 'enc_rekey'
+                        readonly attrs: {
+                            readonly 'call-creator': string
+                            readonly 'call-id': string
+                            readonly count?: number
+                        }
+                    }
                     readonly keys: {
                         readonly tag: 'keys'
                         readonly children: {

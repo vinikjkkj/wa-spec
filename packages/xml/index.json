@@ -36101,7 +36101,6 @@
               "privacy_token",
               "psa",
               "registration",
-              "retry",
               "server",
               "server_sync",
               "status",
@@ -41538,6 +41537,29 @@
                 "tag": "biz"
               },
               {
+                "attrs": {
+                  "call-creator": {
+                    "arg": "t.call_creator",
+                    "direction": "out",
+                    "type": "deviceJid"
+                  },
+                  "call-id": {
+                    "direction": "both",
+                    "type": "string"
+                  },
+                  "count": {
+                    "direction": "both",
+                    "optional": true,
+                    "type": "int"
+                  }
+                },
+                "children": [],
+                "content": null,
+                "max": 1,
+                "min": 1,
+                "tag": "enc_rekey"
+              },
+              {
                 "attrs": {},
                 "children": [
                   {
@@ -42216,6 +42238,29 @@
                 "tag": "biz"
               },
               {
+                "attrs": {
+                  "call-creator": {
+                    "arg": "t.call_creator",
+                    "direction": "out",
+                    "type": "deviceJid"
+                  },
+                  "call-id": {
+                    "direction": "both",
+                    "type": "string"
+                  },
+                  "count": {
+                    "direction": "both",
+                    "optional": true,
+                    "type": "int"
+                  }
+                },
+                "children": [],
+                "content": null,
+                "max": 1,
+                "min": 1,
+                "tag": "enc_rekey"
+              },
+              {
                 "attrs": {},
                 "children": [
                   {
@@ -42519,5 +42564,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1058599857"
+  "waVersion": "2.3000.1058759696"
 }
