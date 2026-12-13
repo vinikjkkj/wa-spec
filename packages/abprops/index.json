@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3237,
+  "propCount": 3242,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -10452,7 +10452,7 @@
     },
     "payments_upr_egypt_enabled": {
       "code": 31870,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -16750,6 +16750,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_admin_hub_channels_and_events": {
+      "code": 46940,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_adv_logout_on_self_device_list_expired": {
       "code": 11011,
       "debugDefaultValue": false,
@@ -17556,6 +17562,12 @@
     },
     "web_encryption_page_visit_logging": {
       "code": 41248,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
+    "web_ephemeral_setting_server_reply_check_enabled": {
+      "code": 46907,
       "debugDefaultValue": true,
       "defaultValue": true,
       "type": "bool"
@@ -18754,6 +18766,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_voip_direct_join_mode": {
+      "code": 46927,
+      "debugDefaultValue": 2,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "web_voip_dtls_cert_cache_mode": {
       "code": 37058,
       "debugDefaultValue": 0,
@@ -18768,6 +18786,12 @@
     },
     "web_voip_dynamic_video_codec": {
       "code": 45266,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_voip_ended_call_join_guard": {
+      "code": 46926,
       "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
@@ -18855,6 +18879,12 @@
       "debugDefaultValue": 0,
       "defaultValue": 0,
       "type": "int"
+    },
+    "web_voip_ml_check_model_file_exists": {
+      "code": 46850,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
     },
     "web_voip_ml_disable_threadpool": {
       "code": 39699,
@@ -19591,5 +19621,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1058759696"
+  "waVersion": "2.3000.1058845298"
 }

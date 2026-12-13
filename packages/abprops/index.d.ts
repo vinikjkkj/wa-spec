@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058759696
+// WhatsApp Version: 2.3000.1058845298
 
 // Wire type of a config value. The server always sends `configValue` as a
 // string; the client decodes it with this type
@@ -1746,7 +1746,7 @@ export declare const WA_ABPROPS: {
     readonly payments_upr_dominican_republic_enabled: { readonly code: 36353; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_dr_congo_enabled: { readonly code: 35059; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_ecuador_enabled: { readonly code: 36354; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
-    readonly payments_upr_egypt_enabled: { readonly code: 31870; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly payments_upr_egypt_enabled: { readonly code: 31870; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_upr_el_salvador_enabled: { readonly code: 35061; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_ethiopia_enabled: { readonly code: 33892; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_ghana_enabled: { readonly code: 33891; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -2796,6 +2796,7 @@ export declare const WA_ABPROPS: {
     readonly web_add_member_smart_suggestions_enabled: { readonly code: 39512; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_addon_delete_batched_parent_lookup: { readonly code: 45110; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_admin_hub: { readonly code: 43224; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly web_admin_hub_channels_and_events: { readonly code: 46940; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_adv_logout_on_self_device_list_expired: { readonly code: 11011; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_ai_group_open_support: { readonly code: 23530; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_ai_sticker_emission_enabled: { readonly code: 36294; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -2931,6 +2932,7 @@ export declare const WA_ABPROPS: {
     readonly web_enable_improved_bulk_merge: { readonly code: 19854; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_enable_profile_pic_thumb_db_caching: { readonly code: 2018; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_encryption_page_visit_logging: { readonly code: 41248; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
+    readonly web_ephemeral_setting_server_reply_check_enabled: { readonly code: 46907; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly web_evict_thumbnail_hq_on_inactive: { readonly code: 32702; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_evolve_about_send_enabled: { readonly code: 5347; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_filtered_contacts_coalesce_recompute: { readonly code: 42190; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -3130,9 +3132,11 @@ export declare const WA_ABPROPS: {
     readonly web_voip_deferred_boot_init_max_delay_ms: { readonly code: 34924; readonly type: "int"; readonly defaultValue: 120000; readonly debugDefaultValue: 120000 }
     readonly web_voip_deferred_boot_recent_caller_eager_days: { readonly code: 41300; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_device_access_recovery_enabled: { readonly code: 38393; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly web_voip_direct_join_mode: { readonly code: 46927; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 2 }
     readonly web_voip_dtls_cert_cache_mode: { readonly code: 37058; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_dynamic_thread_preallocate_count: { readonly code: 23789; readonly type: "int"; readonly defaultValue: 6; readonly debugDefaultValue: 6 }
     readonly web_voip_dynamic_video_codec: { readonly code: 45266; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly web_voip_ended_call_join_guard: { readonly code: 46926; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_voip_icce_bubble_voice_and_video_enabled: { readonly code: 39981; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_voip_incoming_offer_init_freshness_ms: { readonly code: 34925; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_incoming_stanza_from_heap: { readonly code: 41822; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -3147,6 +3151,7 @@ export declare const WA_ABPROPS: {
     readonly web_voip_missed_callback_button_dismiss_on_chat_open: { readonly code: 46641; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_voip_missed_callback_button_placement: { readonly code: 46825; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_missing_device_audio_fallback_mode: { readonly code: 41191; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
+    readonly web_voip_ml_check_model_file_exists: { readonly code: 46850; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_voip_ml_disable_threadpool: { readonly code: 39699; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_voip_outgoing_call_setup_latency_mode: { readonly code: 33122; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_pin_worker_glue_to_wasm: { readonly code: 36184; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -6527,6 +6532,11 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 46748: "web_chat_row_functional"
     readonly 46791: "ai_hatch_m2m_feature_specific_consent_enabled"
     readonly 46825: "web_voip_missed_callback_button_placement"
+    readonly 46850: "web_voip_ml_check_model_file_exists"
+    readonly 46907: "web_ephemeral_setting_server_reply_check_enabled"
+    readonly 46926: "web_voip_ended_call_join_guard"
+    readonly 46927: "web_voip_direct_join_mode"
+    readonly 46940: "web_admin_hub_channels_and_events"
 }
 
 export declare const WA_GROUP_ABPROPS_BY_CODE: {

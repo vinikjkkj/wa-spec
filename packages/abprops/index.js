@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058759696
+// WhatsApp Version: 2.3000.1058845298
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -1727,7 +1727,7 @@ const WA_ABPROPS = Object.freeze({
     payments_upr_dominican_republic_enabled: Object.freeze({ code: 36353, type: "bool", defaultValue: false, debugDefaultValue: true }),
     payments_upr_dr_congo_enabled: Object.freeze({ code: 35059, type: "bool", defaultValue: false, debugDefaultValue: true }),
     payments_upr_ecuador_enabled: Object.freeze({ code: 36354, type: "bool", defaultValue: false, debugDefaultValue: true }),
-    payments_upr_egypt_enabled: Object.freeze({ code: 31870, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    payments_upr_egypt_enabled: Object.freeze({ code: 31870, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_upr_el_salvador_enabled: Object.freeze({ code: 35061, type: "bool", defaultValue: false, debugDefaultValue: true }),
     payments_upr_ethiopia_enabled: Object.freeze({ code: 33892, type: "bool", defaultValue: false, debugDefaultValue: true }),
     payments_upr_ghana_enabled: Object.freeze({ code: 33891, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -2777,6 +2777,7 @@ const WA_ABPROPS = Object.freeze({
     web_add_member_smart_suggestions_enabled: Object.freeze({ code: 39512, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_addon_delete_batched_parent_lookup: Object.freeze({ code: 45110, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_admin_hub: Object.freeze({ code: 43224, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_admin_hub_channels_and_events: Object.freeze({ code: 46940, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_adv_logout_on_self_device_list_expired: Object.freeze({ code: 11011, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_ai_group_open_support: Object.freeze({ code: 23530, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_ai_sticker_emission_enabled: Object.freeze({ code: 36294, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -2912,6 +2913,7 @@ const WA_ABPROPS = Object.freeze({
     web_enable_improved_bulk_merge: Object.freeze({ code: 19854, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_enable_profile_pic_thumb_db_caching: Object.freeze({ code: 2018, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_encryption_page_visit_logging: Object.freeze({ code: 41248, type: "bool", defaultValue: true, debugDefaultValue: true }),
+    web_ephemeral_setting_server_reply_check_enabled: Object.freeze({ code: 46907, type: "bool", defaultValue: true, debugDefaultValue: true }),
     web_evict_thumbnail_hq_on_inactive: Object.freeze({ code: 32702, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_evolve_about_send_enabled: Object.freeze({ code: 5347, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_filtered_contacts_coalesce_recompute: Object.freeze({ code: 42190, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -3111,9 +3113,11 @@ const WA_ABPROPS = Object.freeze({
     web_voip_deferred_boot_init_max_delay_ms: Object.freeze({ code: 34924, type: "int", defaultValue: 120000, debugDefaultValue: 120000 }),
     web_voip_deferred_boot_recent_caller_eager_days: Object.freeze({ code: 41300, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     web_voip_device_access_recovery_enabled: Object.freeze({ code: 38393, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_voip_direct_join_mode: Object.freeze({ code: 46927, type: "int", defaultValue: 0, debugDefaultValue: 2 }),
     web_voip_dtls_cert_cache_mode: Object.freeze({ code: 37058, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     web_voip_dynamic_thread_preallocate_count: Object.freeze({ code: 23789, type: "int", defaultValue: 6, debugDefaultValue: 6 }),
     web_voip_dynamic_video_codec: Object.freeze({ code: 45266, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    web_voip_ended_call_join_guard: Object.freeze({ code: 46926, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_voip_icce_bubble_voice_and_video_enabled: Object.freeze({ code: 39981, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_voip_incoming_offer_init_freshness_ms: Object.freeze({ code: 34925, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     web_voip_incoming_stanza_from_heap: Object.freeze({ code: 41822, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -3128,6 +3132,7 @@ const WA_ABPROPS = Object.freeze({
     web_voip_missed_callback_button_dismiss_on_chat_open: Object.freeze({ code: 46641, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_voip_missed_callback_button_placement: Object.freeze({ code: 46825, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     web_voip_missing_device_audio_fallback_mode: Object.freeze({ code: 41191, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
+    web_voip_ml_check_model_file_exists: Object.freeze({ code: 46850, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_voip_ml_disable_threadpool: Object.freeze({ code: 39699, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_voip_outgoing_call_setup_latency_mode: Object.freeze({ code: 33122, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     web_voip_pin_worker_glue_to_wasm: Object.freeze({ code: 36184, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -6510,7 +6515,12 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     46747: "web_conversation_msgs_hoc_free",
     46748: "web_chat_row_functional",
     46791: "ai_hatch_m2m_feature_specific_consent_enabled",
-    46825: "web_voip_missed_callback_button_placement"
+    46825: "web_voip_missed_callback_button_placement",
+    46850: "web_voip_ml_check_model_file_exists",
+    46907: "web_ephemeral_setting_server_reply_check_enabled",
+    46926: "web_voip_ended_call_join_guard",
+    46927: "web_voip_direct_join_mode",
+    46940: "web_admin_hub_channels_and_events"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({
