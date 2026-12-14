@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058845298
+// WhatsApp Version: 2.3000.1058925602
 
 export interface WaXmlOperationSummary {
     readonly module: string

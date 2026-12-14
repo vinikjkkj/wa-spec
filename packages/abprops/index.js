@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058845298
+// WhatsApp Version: 2.3000.1058925602
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -1993,6 +1993,7 @@ const WA_ABPROPS = Object.freeze({
     smb_business_broadcast_pro_enabled: Object.freeze({ code: 29033, type: "bool", defaultValue: false, debugDefaultValue: true }),
     smb_business_broadcast_pro_enabled_no_exp: Object.freeze({ code: 38999, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_business_broadcast_pro_enabled_with_exposure: Object.freeze({ code: 40264, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    smb_business_broadcast_pro_home_redesign_enabled: Object.freeze({ code: 46942, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_business_broadcast_pro_min_audience_recipients: Object.freeze({ code: 37761, type: "int", defaultValue: 100, debugDefaultValue: 5 }),
     smb_business_broadcast_pro_scheduled_sends_enabled: Object.freeze({ code: 40893, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_business_broadcast_pro_smart_audiences_enabled: Object.freeze({ code: 40699, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -2209,6 +2210,7 @@ const WA_ABPROPS = Object.freeze({
     unified_response_markdown_links_enabled: Object.freeze({ code: 30330, type: "bool", defaultValue: false, debugDefaultValue: false }),
     unified_session_log_call_event: Object.freeze({ code: 8582, type: "bool", defaultValue: false, debugDefaultValue: false }),
     unify_end_call_events: Object.freeze({ code: 2856, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    unknown_user_mention_recovery_enabled: Object.freeze({ code: 46943, type: "bool", defaultValue: true, debugDefaultValue: true }),
     unknown_user_persistence_logging_enabled: Object.freeze({ code: 34465, type: "bool", defaultValue: true, debugDefaultValue: true }),
     unknown_user_recovery_enabled: Object.freeze({ code: 35321, type: "bool", defaultValue: false, debugDefaultValue: false }),
     unknown_user_target_rid_logging: Object.freeze({ code: 34232, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -2758,7 +2760,6 @@ const WA_ABPROPS = Object.freeze({
     wds_web_composer_toolbar_v2: Object.freeze({ code: 26773, type: "bool", defaultValue: false, debugDefaultValue: true }),
     wds_web_dialog: Object.freeze({ code: 28557, type: "bool", defaultValue: false, debugDefaultValue: true }),
     wds_web_expressions_panel: Object.freeze({ code: 25144, type: "bool", defaultValue: false, debugDefaultValue: false }),
-    wds_web_profile_photo: Object.freeze({ code: 27954, type: "bool", defaultValue: false, debugDefaultValue: true }),
     wds_web_rich_text_field: Object.freeze({ code: 27264, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wds_web_submenus: Object.freeze({ code: 25351, type: "bool", defaultValue: false, debugDefaultValue: true }),
     wds_web_text_layout: Object.freeze({ code: 31789, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -4806,7 +4807,6 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     27942: "giphy_pma_shutoff_enabled",
     27946: "aura_premium_stickers_killswitch",
     27947: "wa_web_chatlist_render_chat_open",
-    27954: "wds_web_profile_photo",
     27958: "web_show_to_hide_enabled",
     27959: "p2p_pills_enabled",
     27975: "backfill_supports_coex_companion",
@@ -6520,7 +6520,9 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     46907: "web_ephemeral_setting_server_reply_check_enabled",
     46926: "web_voip_ended_call_join_guard",
     46927: "web_voip_direct_join_mode",
-    46940: "web_admin_hub_channels_and_events"
+    46940: "web_admin_hub_channels_and_events",
+    46942: "smb_business_broadcast_pro_home_redesign_enabled",
+    46943: "unknown_user_mention_recovery_enabled"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({

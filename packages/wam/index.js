@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058845298
+// WhatsApp Version: 2.3000.1058925602
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -8724,6 +8724,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CALL_TRANSFER_PUSH_NOTIFICATION': 40,
         'CHAT_EMPTY_STATE': 42,
         'CHAT_HEADER': 9,
+        'CHAT_LIST_JOIN_BUTTON': 46,
         'ERROR': 0,
         'EVENT_GROUP_CHAT': 25,
         'EVENT_INDIVIDUAL_CHAT': 24,

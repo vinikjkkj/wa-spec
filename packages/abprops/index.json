@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3242,
+  "propCount": 3243,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -12046,6 +12046,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "smb_business_broadcast_pro_home_redesign_enabled": {
+      "code": 46942,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "smb_business_broadcast_pro_min_audience_recipients": {
       "code": 37761,
       "debugDefaultValue": 5,
@@ -13340,6 +13346,12 @@
       "code": 2856,
       "debugDefaultValue": false,
       "defaultValue": false,
+      "type": "bool"
+    },
+    "unknown_user_mention_recovery_enabled": {
+      "code": 46943,
+      "debugDefaultValue": true,
+      "defaultValue": true,
       "type": "bool"
     },
     "unknown_user_persistence_logging_enabled": {
@@ -16636,12 +16648,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "wds_web_profile_photo": {
-      "code": 27954,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "wds_web_rich_text_field": {
       "code": 27264,
       "debugDefaultValue": false,
@@ -19621,5 +19627,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1058845298"
+  "waVersion": "2.3000.1058925602"
 }

@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1058845298
+/// WhatsApp Version: 2.3000.1058925602
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -599,6 +599,11 @@ enum SuggestedPromptAction {
     SUGGESTED_PROMPT_ACTION_SEARCH = 3;
 }
 
+enum TEEAdmissionRefusalReason {
+    TEE_ADMISSION_REFUSAL_REASON_UNSPECIFIED = 0;
+    TEE_ADMISSION_REFUSAL_REASON_ROOT_NOT_PROVISIONED = 1;
+}
+
 enum TEEClientSurface {
     TEE_CLIENT_UNKNOWN = 0;
     TEE_CLIENT_WA = 1;
@@ -1026,6 +1031,25 @@ message AddDeviceSyncEpochInput {
     optional bytes encryptedEpochKey = 3;
     optional bytes senderAuthPubKey = 4;
     optional uint64 nextEpochId = 5;
+}
+
+message AgentStateRootProvisioningRequest {
+    optional bytes agentStateRootKey = 1;
+    optional IdentityToken identityToken = 2;
+}
+
+message AgentStateRootProvisioningResponse {
+    optional Status status = 1;
+    enum Status {
+        STATUS_UNSPECIFIED = 0;
+        STATUS_STORED = 2;
+        STATUS_INVALID_REQUEST = 3;
+        STATUS_AUTH_REQUIRED = 4;
+        STATUS_INVALID_PROOF = 6;
+        STATUS_NO_CLUSTER = 8;
+        STATUS_CONFLICT = 9;
+        STATUS_RETRY = 10;
+    }
 }
 
 message AggregationData {
@@ -1807,6 +1831,7 @@ message BotMetadata {
     optional bool responseStoppedByUser = 44;
     optional BotInterjectionMetadata interjectionMetadata = 45;
     optional BotResponsePartMetadata responsePartMetadata = 46;
+    optional BotPromptTemplateMetadata promptTemplateMetadata = 47;
     optional bytes internalMetadata = 999;
 }
 
@@ -1933,6 +1958,10 @@ message BotPromptSuggestion {
 
 message BotPromptSuggestions {
     repeated BotPromptSuggestion suggestions = 1;
+}
+
+message BotPromptTemplateMetadata {
+    optional string promptKey = 1;
 }
 
 message BotPttPromptMetadata {
@@ -9674,6 +9703,7 @@ message TEEResponseMetadata {
     optional ViolationSignal violationSignal = 6;
     optional TEETelemetry telemetry = 7;
     optional bool isLastChunk = 8;
+    optional TEEAdmissionRefusalReason admissionRefusalReason = 9;
 }
 
 message TEERoutingRT2DispatchPayload {
@@ -9972,10 +10002,12 @@ message UserDataAccessProvisioningRequest {
     optional TEELabyrinthReadBundle labyrinthReadBundle = 2;
     optional bytes userRootKey = 3;
     optional IdentityToken identityToken = 4;
+    optional AgentStateRootProvisioningRequest agentStateRootEnrollment = 5;
 }
 
 message UserDataAccessProvisioningResponse {
     optional Status status = 1;
+    optional AgentStateRootProvisioningResponse agentStateRootEnrollment = 2;
     enum Status {
         STATUS_UNKNOWN = 0;
         STORED = 1;

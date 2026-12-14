@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058845298
+// WhatsApp Version: 2.3000.1058925602
 
 // Wire type of a config value. The server always sends `configValue` as a
 // string; the client decodes it with this type
@@ -2012,6 +2012,7 @@ export declare const WA_ABPROPS: {
     readonly smb_business_broadcast_pro_enabled: { readonly code: 29033; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly smb_business_broadcast_pro_enabled_no_exp: { readonly code: 38999; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_business_broadcast_pro_enabled_with_exposure: { readonly code: 40264; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly smb_business_broadcast_pro_home_redesign_enabled: { readonly code: 46942; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_business_broadcast_pro_min_audience_recipients: { readonly code: 37761; readonly type: "int"; readonly defaultValue: 100; readonly debugDefaultValue: 5 }
     readonly smb_business_broadcast_pro_scheduled_sends_enabled: { readonly code: 40893; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_business_broadcast_pro_smart_audiences_enabled: { readonly code: 40699; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -2228,6 +2229,7 @@ export declare const WA_ABPROPS: {
     readonly unified_response_markdown_links_enabled: { readonly code: 30330; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly unified_session_log_call_event: { readonly code: 8582; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly unify_end_call_events: { readonly code: 2856; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly unknown_user_mention_recovery_enabled: { readonly code: 46943; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly unknown_user_persistence_logging_enabled: { readonly code: 34465; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly unknown_user_recovery_enabled: { readonly code: 35321; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly unknown_user_target_rid_logging: { readonly code: 34232; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -2777,7 +2779,6 @@ export declare const WA_ABPROPS: {
     readonly wds_web_composer_toolbar_v2: { readonly code: 26773; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly wds_web_dialog: { readonly code: 28557; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly wds_web_expressions_panel: { readonly code: 25144; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
-    readonly wds_web_profile_photo: { readonly code: 27954; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly wds_web_rich_text_field: { readonly code: 27264; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly wds_web_submenus: { readonly code: 25351; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly wds_web_text_layout: { readonly code: 31789; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -4822,7 +4823,6 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 27942: "giphy_pma_shutoff_enabled"
     readonly 27946: "aura_premium_stickers_killswitch"
     readonly 27947: "wa_web_chatlist_render_chat_open"
-    readonly 27954: "wds_web_profile_photo"
     readonly 27958: "web_show_to_hide_enabled"
     readonly 27959: "p2p_pills_enabled"
     readonly 27975: "backfill_supports_coex_companion"
@@ -6537,6 +6537,8 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 46926: "web_voip_ended_call_join_guard"
     readonly 46927: "web_voip_direct_join_mode"
     readonly 46940: "web_admin_hub_channels_and_events"
+    readonly 46942: "smb_business_broadcast_pro_home_redesign_enabled"
+    readonly 46943: "unknown_user_mention_recovery_enabled"
 }
 
 export declare const WA_GROUP_ABPROPS_BY_CODE: {

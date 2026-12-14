@@ -8670,6 +8670,7 @@
         "CALL_TRANSFER_PUSH_NOTIFICATION": 40,
         "CHAT_EMPTY_STATE": 42,
         "CHAT_HEADER": 9,
+        "CHAT_LIST_JOIN_BUTTON": 46,
         "ERROR": 0,
         "EVENT_GROUP_CHAT": 25,
         "EVENT_INDIVIDUAL_CHAT": 24,
@@ -75399,7 +75400,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1058845298",
+  "waVersion": "2.3000.1058925602",
   "wireFormat": {
     "markers": {
       "event": 1,
