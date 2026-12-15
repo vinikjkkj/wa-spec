@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058925602
+// WhatsApp Version: 2.3000.1059214681
 'use strict'
 
 const WA_APPSTATE_COLLECTIONS = Object.freeze(['regular', 'regular_low', 'regular_high', 'critical_block', 'critical_unblock_low'])
@@ -41,20 +41,6 @@ const WA_APPSTATE_SCHEMAS = Object.freeze({
         valueEnumFields: null,
         indexParts: Object.freeze([
             Object.freeze({ type: 'literal', value: 'ai_thread_delete' }),
-            Object.freeze({ type: 'jid', name: 'chatJid' }),
-            Object.freeze({ type: 'string', name: 'id' })
-        ])
-    }),
-    AiThreadPin: Object.freeze({
-        name: 'thread_pin',
-        collection: 'regular_low',
-        version: 7,
-        scope: 'chat',
-        valueField: 'threadPinAction',
-        valueProtoType: 'SyncActionValue.ThreadPinAction',
-        valueEnumFields: null,
-        indexParts: Object.freeze([
-            Object.freeze({ type: 'literal', value: 'thread_pin' }),
             Object.freeze({ type: 'jid', name: 'chatJid' }),
             Object.freeze({ type: 'string', name: 'id' })
         ])
@@ -200,6 +186,19 @@ const WA_APPSTATE_SCHEMAS = Object.freeze({
             Object.freeze({ type: 'string', name: 'key1' }),
             Object.freeze({ type: 'string', name: 'callId' }),
             Object.freeze({ type: 'string', name: 'key3' })
+        ])
+    }),
+    ChannelsFolderChatPreference: Object.freeze({
+        name: 'channels_folder_chat_preference',
+        collection: 'regular_low',
+        version: 1,
+        scope: 'chat',
+        valueField: 'channelsFolderChatPreferenceAction',
+        valueProtoType: 'SyncActionValue.ChannelsFolderChatPreferenceAction',
+        valueEnumFields: Object.freeze({ 'preference': 'ChannelsFolderChatPreferenceAction.ChannelsFolderChatPreference' }),
+        indexParts: Object.freeze([
+            Object.freeze({ type: 'literal', value: 'channels_folder_chat_preference' }),
+            Object.freeze({ type: 'jid', name: 'chatJid' })
         ])
     }),
     ChatAssignment: Object.freeze({

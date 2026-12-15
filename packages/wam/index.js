@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058925602
+// WhatsApp Version: 2.3000.1059214681
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -1302,6 +1302,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SMB_UPDATE_CATEGORY_BANNER': 34,
         'SMB_WELCOME': 2,
         'STATUS_OPT_IN_UPSELL_BANNER': 126,
+        'STICKER_REACTION_SHEET_NUX': 154,
         'STORAGE_SETUP': 147,
         'WEB_CALLING_ACTIVATION_BANNER': 125,
         'WEB_META_AI_GLASSES_CTA_BANNER': 97,
@@ -7464,6 +7465,13 @@ const WA_WAM_ENUMS = Object.freeze({
         'BROWSER_STOP_TASK_CONFIRM_CANCEL': 106,
         'BROWSER_STOP_TASK_TAP': 104,
         'BROWSER_TAKE_CONTROL_TAP': 102,
+        'CHANNEL_CONSENT_ALLOW_TAP': 232,
+        'CHANNEL_CONSENT_BACK_TAP': 234,
+        'CHANNEL_CONSENT_IMPRESSION': 231,
+        'CHANNEL_CONSENT_LINK_TAP': 235,
+        'CHANNEL_CONSENT_LOAD_FAILED': 236,
+        'CHANNEL_CONSENT_NOT_NOW_TAP': 233,
+        'CHANNEL_CONSENT_OPEN': 230,
         'CONNECTIONS_PAGE_IMPRESSION': 182,
         'CONNECTIONS_REFRESH_RESULT': 185,
         'CONNECTIONS_REFRESH_TAP': 184,
@@ -8614,14 +8622,6 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'OPPOSITE_PARTY_INITIATED': 0,
         'SELF_INITIATED': 1
-        })
-    }),
-    LID_MIGRATION_SOURCE_TYPE: Object.freeze({
-        module: 'WAWebWamEnumLidMigrationSourceType',
-        export: 'LID_MIGRATION_SOURCE_TYPE',
-        values: Object.freeze({
-        'HISTORY': 2,
-        'PEER': 1
         })
     }),
     LID_MIGRATION_STAGE_ENUM: Object.freeze({
@@ -10003,7 +10003,10 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumMdChatAssignmentSecondaryActionType',
         export: 'MD_CHAT_ASSIGNMENT_SECONDARY_ACTION_TYPE',
         values: Object.freeze({
+        'ACTION_ASSIGNMENT_ATTEMPTED': 6,
+        'ACTION_ASSIGNMENT_FAILED': 7,
         'ACTION_CHAT_STATUS_TICKER_SHOWN': 3,
+        'ACTION_ENTRY_POINT_SHOWN': 5,
         'ACTION_SYSTEM_MESSAGE_ADDED_TO_CHAT_HISTORY': 0,
         'ACTION_SYSTEM_MESSAGE_CREATION_ERROR': 1,
         'ACTION_SYSTEM_MESSAGE_RENDERED': 2,
@@ -17965,6 +17968,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'MUSE_ARTIFACT_SHARE': 294,
         'MUSE_ARTIFACT_VIEWER': 293,
         'MUSE_BROWSER': 295,
+        'MUSE_CHANNEL_CONSENT': 305,
         'MUSE_CHAT': 289,
         'MUSE_CHAT_INFO': 291,
         'MUSE_LIBRARY': 292,
@@ -18439,8 +18443,10 @@ const WA_WAM_ENUMS = Object.freeze({
         'CLICK_LINK_ERROR_UPSELL_USE_IG': 65,
         'CLICK_LINK_ERROR_UPSELL_USE_SMB': 67,
         'CLICK_NEXT': 96,
+        'CLICK_NOT_NOW': 98,
         'CLICK_NOT_YOU': 93,
         'CLICK_OK': 59,
+        'CLICK_PHONE_NUMBER_PRIVACY': 99,
         'CLICK_SAVE_PIN': 19,
         'CLICK_SAVE_USERNAME': 9,
         'CLICK_SEE_ALL_ACCOUNTS': 63,
@@ -19827,6 +19833,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHAT_PIN': 15,
         'CHAT_PIN_MENU_ITEM': 52,
         'CONTINUE_BUTTON': 21,
+        'CREATE_SCHEDULE_LIST_ITEM': 54,
         'CUSTOM_REACTIONS_LIST_ITEM': 40,
         'DEFAULT_REACTION_SLOT': 42,
         'DISMISS_BUTTON': 19,
@@ -19854,6 +19861,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'MUSE_UPGRADE_TOS': 50,
         'NOT_NOW_BUTTON': 2,
         'OK_BUTTON': 1,
+        'ORIGINAL_QUALITY_OPTION': 53,
         'PREMIUM_STICKER': 30,
         'PREMIUM_STICKER_PACK': 29,
         'QUICK_PROMOTION_DEEPLINK': 27,
@@ -19876,11 +19884,13 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumWsuaEntryPoint',
         export: 'WSUA_ENTRY_POINT',
         values: Object.freeze({
+        'ACCOUNTS_CENTER': 47,
         'APPEARANCE_SETTINGS_APP_ICON': 4,
         'APPEARANCE_SETTINGS_APP_THEME': 5,
         'APPEARANCE_SETTINGS_FOOTER': 6,
         'APP_ICON_SETTINGS': 1,
         'APP_THEME_SETTINGS': 2,
+        'AUTO_DOWNLOAD_QUALITY_SETTINGS': 42,
         'BACKUP_NUX_PROVIDER_SELECTION': 39,
         'BACKUP_SETTINGS_PROVIDER_SELECTION': 7,
         'CHAT_BACKUP_BOTTOMSHEET': 8,
@@ -19890,9 +19900,12 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHAT_PIN': 10,
         'CHAT_RINGTONE': 11,
         'CHAT_SETTINGS_DEFAULT_REACTIONS': 12,
+        'CONSUMER_SUBS_CANCELLATION_NOTIF': 46,
         'CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF': 36,
+        'CONSUMER_SUBS_EXPIRATION_NOTIF': 45,
         'CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF': 37,
         'CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF': 35,
+        'CONSUMER_SUBS_PAYMENT_FAILURE_NOTIF': 44,
         'CUSTOM_REACTIONS_SETTINGS': 13,
         'DEFAULT_NOTIFICATION_SETTINGS_FOCUS_SCHEDULES': 14,
         'DEFAULT_NOTIFICATION_SETTINGS_FOOTER': 15,
@@ -19906,13 +19919,16 @@ const WA_WAM_ENUMS = Object.freeze({
         'LIST_RINGTONE': 23,
         'LIST_SETTINGS_FOOTER': 24,
         'LIST_THEME': 25,
+        'MEDIA_EDITOR_QUALITY': 43,
         'MEDIA_PICKER_QUALITY': 33,
         'PHOTO_DETAILS_QUALITY': 32,
+        'PROFILE_BADGE': 41,
         'REACTION_KEYBOARD': 26,
         'SETTINGS': 27,
         'SETTINGS_SEARCH': 28,
         'STICKER_RECEIVED': 29,
         'STICKER_TRAY': 30,
+        'SUBSCRIPTIONS_DEEP_LINK': 48,
         'UPLOAD_QUALITY_SETTINGS': 31
         })
     }),
@@ -19944,6 +19960,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumWsuaReferral',
         export: 'WSUA_REFERRAL',
         values: Object.freeze({
+        'ACCOUNTS_CENTER': 57,
         'AI_MEDIA_EDITOR': 36,
         'APPEARANCE_SETTINGS': 2,
         'APP_ICON_SETTINGS': 3,
@@ -19962,9 +19979,12 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHAT_NOTIFICATION_SETTINGS': 51,
         'CHAT_PIN': 9,
         'CHAT_RINGTONE': 6,
+        'CONSUMER_SUBS_CANCELLATION_NOTIF': 56,
         'CONSUMER_SUBS_CHURNED_USER_REMINDER_NOTIF': 47,
+        'CONSUMER_SUBS_EXPIRATION_NOTIF': 55,
         'CONSUMER_SUBS_EXPIRATION_REMINDER_NOTIF': 48,
         'CONSUMER_SUBS_PAYMENT_ABANDONMENT_NOTIF': 46,
+        'CONSUMER_SUBS_PAYMENT_FAILURE_NOTIF': 54,
         'CONVERSATION_THREAD': 13,
         'CUSTOMER_MANAGER': 39,
         'CUSTOM_REACTIONS_SETTINGS': 37,
@@ -19996,6 +20016,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SETTINGS': 1,
         'STICKER_RECEIVED': 8,
         'STICKER_TRAY': 7,
+        'SUBSCRIPTIONS_DEEP_LINK': 58,
         'VALUE_SCREEN': 25
         })
     }),
@@ -20003,6 +20024,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumWsuaScreen',
         export: 'WSUA_SCREEN',
         values: Object.freeze({
+        'ACCOUNTS_CENTER': 125,
         'AI_HANDOFF': 49,
         'AI_REPLY': 84,
         'AI_RESPONSES': 54,
@@ -20061,6 +20083,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'DEFAULT_RINGTONE': 10,
         'EDIT_PROFILE': 24,
         'EDUCATION': 30,
+        'FOCUS_LISTS': 124,
         'GROUP_CUSTOM_REACTIONS_SETTINGS': 113,
         'IMAGINE_INTENTS_ANIMATE': 60,
         'IMAGINE_INTENTS_BOTTOM_SHEET': 55,
@@ -20117,6 +20140,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'STICKER_RECEIVED': 14,
         'STICKER_TRAY': 13,
         'STORAGE_WARNING_NOTIF': 98,
+        'SUBSCRIPTIONS_DEEP_LINK': 126,
         'SUBSCRIPTION_MANAGEMENT': 20,
         'SUBSCRIPTION_MOBILE_HANDOFF': 117,
         'SUB_HUB': 32,
@@ -20149,6 +20173,10 @@ const WA_WAM_ENUMS = Object.freeze({
         'CHAT_PIN': 10,
         'CHAT_PIN_MENU_ITEM': 44,
         'CUSTOM_REACTIONS_LIST_ITEM': 34,
+        'DEEP_LINK_EXTERNAL': 46,
+        'DEEP_LINK_IN_APP': 47,
+        'DEEP_LINK_NOTIFICATION': 49,
+        'DEEP_LINK_QR_CODE': 48,
         'EDIT_DEFAULT_REACTIONS': 35,
         'EDUCATION_CARD': 12,
         'EXPLORE_BENEFITS': 7,
@@ -20163,6 +20191,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'LIST_RINGTONE': 16,
         'LIST_THEME': 14,
         'META_ONE_BENEFITS': 19,
+        'ORIGINAL_QUALITY_OPTION': 45,
         'PREMIUM_STICKER': 21,
         'PREMIUM_STICKER_PACK': 20,
         'QP_BANNER': 1,
@@ -27475,7 +27504,6 @@ const WA_WAM_EVENTS = Object.freeze({
         fields: Object.freeze({
             completedMigrations: Object.freeze({ id: 1, type: 'string', falcoName: 'completed_migrations' }),
             dedupKey: Object.freeze({ id: 24, type: 'integer', falcoName: 'dedup_key' }),
-            lidMigrationSource: Object.freeze({ id: 7, type: 'enum', enum: 'LID_MIGRATION_SOURCE_TYPE', falcoName: 'lid_migration_source' }),
             numberOfCagGroups: Object.freeze({ id: 15, type: 'integer', falcoName: 'number_of_cag_groups' }),
             numberOfCagLidGroups: Object.freeze({ id: 16, type: 'integer', falcoName: 'number_of_cag_lid_groups' }),
             numberOfChatsWithClientAssignedLid: Object.freeze({ id: 8, type: 'integer', falcoName: 'number_of_chats_with_client_assigned_lid' }),
@@ -28155,6 +28183,7 @@ const WA_WAM_EVENTS = Object.freeze({
             mdChatAssignmentSecondaryActionAssignmentType: Object.freeze({ id: 8, type: 'enum', enum: 'MD_CHAT_ASSIGNMENT_ASSIGNMENT_TYPE', falcoName: 'md_chat_assignment_secondary_action_assignment_type' }),
             mdChatAssignmentSecondaryActionBrowserId: Object.freeze({ id: 2, type: 'string', falcoName: 'md_chat_assignment_secondary_action_browser_id' }),
             mdChatAssignmentSecondaryActionChatType: Object.freeze({ id: 3, type: 'enum', enum: 'MD_CHAT_ASSIGNMENT_CHAT_TYPE', falcoName: 'md_chat_assignment_secondary_action_chat_type' }),
+            mdChatAssignmentSecondaryActionEntryPoint: Object.freeze({ id: 10, type: 'enum', enum: 'CHAT_ASSIGNMENT_ENTRY_POINT_TYPE', falcoName: 'md_chat_assignment_secondary_action_entry_point' }),
             mdChatAssignmentSecondaryActionError: Object.freeze({ id: 4, type: 'enum', enum: 'ERROR_TYPE', falcoName: 'md_chat_assignment_secondary_action_error' }),
             mdChatAssignmentSecondaryActionMdId: Object.freeze({ id: 5, type: 'integer', falcoName: 'md_chat_assignment_secondary_action_md_id' }),
             mdChatAssignmentSecondaryActionSource: Object.freeze({ id: 6, type: 'enum', enum: 'MD_CHAT_ASSIGNMENT_SOURCE_TYPE', falcoName: 'md_chat_assignment_secondary_action_source' }),

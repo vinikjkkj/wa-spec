@@ -1067,7 +1067,7 @@
       }
     },
     "AdsManagerLiveDataCampaign": {
-      "docId": "29309119062070750",
+      "docId": "29274351662187557",
       "operationKind": "query",
       "originalName": "AdsManagerLiveDataCampaignQuery",
       "response": {
@@ -1090,7 +1090,7 @@
       }
     },
     "AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecs": {
-      "docId": "40496516383327972",
+      "docId": "28735832536090322",
       "operationKind": "query",
       "originalName": "AdsManagerLiveDataCampaignQueryPreloadingConfigNoSpecsQuery",
       "response": {
@@ -4176,7 +4176,7 @@
       }
     },
     "ContactManagerCustomerProfileUpsert": {
-      "docId": "29102382062699337",
+      "docId": "30301278239474612",
       "operationKind": "mutation",
       "originalName": "WAWebContactManagerCustomerProfileUpsertMutation",
       "response": {
@@ -4188,6 +4188,11 @@
           ],
           "profiles": [
             {
+              "last_updates": [
+                {
+                  "ts": "unknown"
+                }
+              ],
               "lid_jid": "string"
             }
           ],
@@ -8296,7 +8301,7 @@
       }
     },
     "FetchSubscriptions": {
-      "docId": "29102521762691581",
+      "docId": "29428373566771312",
       "operationKind": "query",
       "originalName": "WAWebFetchSubscriptionsQuery",
       "response": {
@@ -8315,7 +8320,7 @@
               "id": "string",
               "source": "string",
               "start_time": "string",
-              "status": "enum:ACTIVE|CANCELED",
+              "status": "string",
               "tier": "string"
             }
           ]
@@ -8727,6 +8732,66 @@
             "direct_connection_encrypted_info": "string"
           }
         }
+      }
+    },
+    "GroupCreate": {
+      "docId": "29652146351081768",
+      "operationKind": "mutation",
+      "originalName": "WAWebMexGroupCreateJobMutation",
+      "response": {
+        "xwa2_group_create": {
+          "group": {
+            "__typename": "string",
+            "creation_time": "string",
+            "creator": {
+              "id": "string",
+              "jid": "string"
+            },
+            "id": "string",
+            "jid": "string",
+            "subject": {
+              "value": "string"
+            }
+          },
+          "participant_responses": [
+            {
+              "__typename": "string",
+              "add_request_info": {
+                "addressable": "boolean",
+                "code": "string",
+                "expiration_time_in_sec": "number"
+              },
+              "error_code": "number",
+              "join_time": "string",
+              "participant": {
+                "__typename": "string",
+                "bot_jid": "string",
+                "id": "string",
+                "jid": "string",
+                "pn": "string",
+                "username_info": {
+                  "__typename": "string",
+                  "username": "string"
+                }
+              },
+              "role": "string"
+            }
+          ],
+          "rate_limited": {
+            "backoff": "unknown",
+            "error_code": "number",
+            "participant_limit": "number",
+            "rate_limit_type": "string"
+          }
+        }
+      },
+      "variables": [
+        "include_username",
+        "input"
+      ],
+      "variablesShape": {
+        "include_username": "boolean",
+        "input": {}
       }
     },
     "GroupEmailInvites": {
@@ -11421,7 +11486,7 @@
       }
     },
     "MAIBAChatNullStateContentContainer": {
-      "docId": "30009054068702127",
+      "docId": "41938936555704897",
       "operationKind": "query",
       "originalName": "MAIBAChatNullStateContentContainerQuery",
       "response": {
@@ -11433,7 +11498,7 @@
           },
           "items": [
             {
-              "action_type": "enum:OPEN_CONVERSATION",
+              "action_type": "string",
               "ad_objects": [
                 {
                   "ad_object_id": "string",
@@ -11445,16 +11510,13 @@
               "display_type": "string",
               "insight_id": "string",
               "metadata": {
-                "async_task_execution_id": "string",
-                "external_conversation_id": "string",
-                "type": "enum:ASYNC_TASK_ACTION_NEEDED"
+                "external_conversation_id": "string"
               },
               "prompt": "string",
               "recommendation_id": "string",
               "recommendation_priority": "number",
               "slot": "number",
-              "title": "string",
-              "waits_for_opening_message": "boolean"
+              "title": "string"
             }
           ]
         }
@@ -12870,7 +12932,7 @@
       }
     },
     "MAIBAGeoChatThread": {
-      "docId": "29233242599709692",
+      "docId": "30245204661739292",
       "operationKind": "query",
       "originalName": "MAIBAGeoChatThreadQuery",
       "response": {
@@ -12949,6 +13011,11 @@
                                 "block_type": "string"
                               },
                               "length": "number",
+                              "lwi_inline_block": {
+                                "__typename": "string",
+                                "block_type": "string",
+                                "properties_json": "string"
+                              },
                               "offset": "number"
                             }
                           ],
@@ -13073,7 +13140,7 @@
       }
     },
     "MAIBAGovernedActionCard": {
-      "docId": "29972155422445288",
+      "docId": "31144874341767750",
       "operationKind": "query",
       "originalName": "MAIBAGovernedActionCardQuery",
       "response": {
@@ -13138,6 +13205,10 @@
               "applied_title": "string",
               "applying_status": "string",
               "applying_title": "string",
+              "confirmation_link": {
+                "label": "string",
+                "url": "string"
+              },
               "confirmation_text": "string",
               "confirmation_title": "string",
               "outcome_unknown": "boolean",
@@ -13148,6 +13219,17 @@
             "policy": {
               "ack": "string",
               "copy": "string",
+              "legal_lines": [
+                {
+                  "links": [
+                    {
+                      "label": "string",
+                      "url": "string"
+                    }
+                  ],
+                  "text": "string"
+                }
+              ],
               "tier": "string"
             },
             "recipe": "enum:CHOICE|RESOLUTION"
@@ -13298,7 +13380,7 @@
         "contextChips": "unknown",
         "displayMessage": "unknown",
         "entrypoint": "string",
-        "externalConversationId": "string",
+        "externalConversationId": "number",
         "hideUserMessage": "boolean",
         "includeEntryPointClaimState": "boolean",
         "isInsituPregeneration": "boolean",
@@ -13361,7 +13443,7 @@
         "contextChips": "unknown",
         "displayMessage": "unknown",
         "entrypoint": "string",
-        "externalConversationId": "string",
+        "externalConversationId": "number",
         "hideUserMessage": "boolean",
         "includeEntryPointClaimState": "boolean",
         "isInsituPregeneration": "unknown",
@@ -14578,7 +14660,7 @@
       }
     },
     "MAIBAL4AdAccountSelectorQueryPagination": {
-      "docId": "28689014087366522",
+      "docId": "39425319650446453",
       "operationKind": "query",
       "originalName": "MAIBAL4AdAccountSelectorQueryPagination",
       "response": {
@@ -18736,7 +18818,7 @@
       }
     },
     "MAIBAUgpRecommendationsGraphQL": {
-      "docId": "29148636651471705",
+      "docId": "29023576343991967",
       "operationKind": "query",
       "originalName": "MAIBAUgpRecommendationsGraphQLQuery",
       "response": {
@@ -19363,11 +19445,6 @@
                           ]
                         }
                       ]
-                    },
-                    "auto_cat_selection_enhancement": {
-                      "catalog_id": "string",
-                      "catalog_name": "string",
-                      "external_catalog_url": "string"
                     },
                     "autobid_to_manual_bid_mfr": {
                       "autobid_to_manual_bid_mapping": [
@@ -23399,7 +23476,7 @@
                   "agent_message": "string",
                   "buttons": [
                     {
-                      "action": "enum:EDIT_PANE|OPPORTUNITY_SCORE",
+                      "action": "enum:EDIT_PANE|OPPORTUNITY_SCORE|POSTBACK",
                       "agent_message": "string",
                       "label": "string",
                       "objects": [
@@ -24412,6 +24489,49 @@
         "surface": "unknown"
       }
     },
+    "SmbAppointmentArchiveService": {
+      "docId": "41345186348412973",
+      "operationKind": "mutation",
+      "originalName": "WAWebSmbAppointmentArchiveServiceJobMutation",
+      "response": {
+        "xfb_wa_archive_appointment_service": {
+          "service": {
+            "accept_mode": "string",
+            "availability": [
+              {
+                "day_of_week": "number",
+                "end_time_in_min": "number",
+                "start_time_in_min": "number"
+              }
+            ],
+            "booking_form_fields": [
+              {
+                "is_enabled": "boolean",
+                "key": "string",
+                "label": "string"
+              }
+            ],
+            "color": "string",
+            "custom_location_text": "string",
+            "duration_minutes": "number",
+            "id": "string",
+            "location": "unknown",
+            "location_types": "unknown",
+            "max_advance_days": "number",
+            "min_notice_minutes": "number",
+            "state": "string",
+            "timezone_id": "string",
+            "title": "string"
+          }
+        }
+      },
+      "variables": [
+        "service_id"
+      ],
+      "variablesShape": {
+        "service_id": "string"
+      }
+    },
     "SmbAppointmentBook": {
       "docId": "29087759367589478",
       "operationKind": "mutation",
@@ -24561,6 +24681,49 @@
         "days": "unknown",
         "service_id": "string",
         "start_date": "string"
+      }
+    },
+    "SmbAppointmentUpdateService": {
+      "docId": "30378980165123520",
+      "operationKind": "mutation",
+      "originalName": "WAWebSmbAppointmentUpdateServiceJobMutation",
+      "response": {
+        "xfb_wa_update_appointment_service": {
+          "service": {
+            "accept_mode": "string",
+            "availability": [
+              {
+                "day_of_week": "number",
+                "end_time_in_min": "number",
+                "start_time_in_min": "number"
+              }
+            ],
+            "booking_form_fields": [
+              {
+                "is_enabled": "boolean",
+                "key": "string",
+                "label": "string"
+              }
+            ],
+            "color": "string",
+            "custom_location_text": "string",
+            "duration_minutes": "number",
+            "id": "string",
+            "location": "unknown",
+            "location_types": "unknown",
+            "max_advance_days": "number",
+            "min_notice_minutes": "number",
+            "state": "enum:ACTIVE",
+            "timezone_id": "string",
+            "title": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
       }
     },
     "SmbAppointmentsFetch": {
@@ -25687,12 +25850,20 @@
       }
     },
     "prepareMAIBARecommendationOpeningPrompt": {
-      "docId": "29341993705469418",
+      "docId": "40716559671292438",
       "operationKind": "mutation",
       "originalName": "prepareMAIBARecommendationOpeningPromptMutation",
       "response": {
         "xfb_maiba_open_recommendation_thread": {
+          "ad_objects": [
+            {
+              "id": "string",
+              "name": "string"
+            }
+          ],
+          "card_body": "string",
           "card_title": "string",
+          "conversation_id": "enum:ACCOUNT_PERFORMANCE|ANOMALY|ASYNC_TASK_RESULT_ACTION_NEEDED|ASYNC_TASK_RESULT_READ_ONLY|ERRORS|LLM_RECOMMENDATION|LOW_PERFORMER|MFR_RECOMMENDATION|SAVED_ANALYSIS_REPORT",
           "recommendation_text": "string",
           "should_send_opening_prompt": "boolean"
         }
@@ -26599,7 +26770,7 @@
       }
     },
     "refetchMAIBAPlatformPendingMessages": {
-      "docId": "30666188596315712",
+      "docId": "29177354958632492",
       "operationKind": "query",
       "originalName": "refetchMAIBAPlatformPendingMessagesQuery",
       "response": {
@@ -26639,6 +26810,11 @@
                         "block_type": "string"
                       },
                       "length": "number",
+                      "lwi_inline_block": {
+                        "__typename": "string",
+                        "block_type": "string",
+                        "properties_json": "string"
+                      },
                       "offset": "number"
                     }
                   ],
@@ -26785,7 +26961,7 @@
       }
     },
     "useAuthenticityIXTA2UINext": {
-      "docId": "27462018060091664",
+      "docId": "30060945380177279",
       "operationKind": "mutation",
       "originalName": "useAuthenticityIXTA2UINextMutation",
       "response": {
@@ -26807,7 +26983,7 @@
       }
     },
     "useAuthenticityIXTA2UITempFileUpload": {
-      "docId": "27789052317373009",
+      "docId": "29720687310899521",
       "operationKind": "mutation",
       "originalName": "useAuthenticityIXTA2UITempFileUploadMutation",
       "response": {
@@ -27002,6 +27178,29 @@
       ],
       "variablesShape": {
         "page_id": "string"
+      }
+    },
+    "useMAIBAAcknowledgeActionNeededExecution": {
+      "docId": "27859257690394792",
+      "operationKind": "mutation",
+      "originalName": "useMAIBAAcknowledgeActionNeededExecutionMutation",
+      "response": {
+        "maiba_async_task_execution_acknowledge_action_needed": {
+          "execution": {
+            "action_needed": "boolean",
+            "id": "string"
+          },
+          "task": {
+            "action_needed": "boolean",
+            "id": "string"
+          }
+        }
+      },
+      "variables": [
+        "executionID"
+      ],
+      "variablesShape": {
+        "executionID": "string"
       }
     },
     "useMAIBAAnomalyInsight": {
@@ -27436,7 +27635,7 @@
       }
     },
     "useMAIBAConversationSubscription": {
-      "docId": "29506024905672777",
+      "docId": "29081935024822260",
       "operationKind": "subscription",
       "originalName": "useMAIBAConversationSubscription",
       "response": {
@@ -27471,6 +27670,11 @@
                         "block_type": "string"
                       },
                       "length": "number",
+                      "lwi_inline_block": {
+                        "__typename": "string",
+                        "block_type": "string",
+                        "properties_json": "string"
+                      },
                       "offset": "number"
                     }
                   ],
@@ -27533,7 +27737,7 @@
       }
     },
     "useMAIBAConversationUpdateMutation": {
-      "docId": "28758169773861870",
+      "docId": "29278844035119325",
       "operationKind": "mutation",
       "originalName": "useMAIBAConversationUpdateMutationMutation",
       "response": {},
@@ -28600,5 +28804,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1058925602"
+  "waVersion": "2.3000.1059214681"
 }

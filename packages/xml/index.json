@@ -17528,7 +17528,7 @@
           "node": {
             "attrs": {
               "addressing_mode": {
-                "arg": "re",
+                "arg": "ye",
                 "direction": "both",
                 "enumValues": [
                   "lid",
@@ -17653,7 +17653,7 @@
                 "type": "userJid"
               },
               "recipient_pn": {
-                "arg": "be",
+                "arg": "Le",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17738,7 +17738,7 @@
                     "type": "string"
                   },
                   "native_flow_name": {
-                    "arg": "_e",
+                    "arg": "ye",
                     "direction": "out",
                     "type": "string"
                   }
@@ -17761,7 +17761,7 @@
                   "agent_engagement_type": {
                     "direction": "both",
                     "optional": true,
-                    "raw": "I(i||C,a,s)",
+                    "raw": "A(i||C,a,s)",
                     "type": "string"
                   },
                   "client_thread_id": {
@@ -37346,7 +37346,7 @@
       "node": {
         "attrs": {
           "addressing_mode": {
-            "arg": "re",
+            "arg": "ye",
             "direction": "both",
             "enumValues": [
               "lid",
@@ -37471,7 +37471,7 @@
             "type": "userJid"
           },
           "recipient_pn": {
-            "arg": "be",
+            "arg": "Le",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37556,7 +37556,7 @@
                 "type": "string"
               },
               "native_flow_name": {
-                "arg": "_e",
+                "arg": "ye",
                 "direction": "out",
                 "type": "string"
               }
@@ -37579,7 +37579,7 @@
               "agent_engagement_type": {
                 "direction": "both",
                 "optional": true,
-                "raw": "I(i||C,a,s)",
+                "raw": "A(i||C,a,s)",
                 "type": "string"
               },
               "client_thread_id": {
@@ -39234,7 +39234,7 @@
                 ],
                 "content": null,
                 "max": 1,
-                "min": 1,
+                "min": 0,
                 "tag": "feature_flags"
               },
               {
@@ -39284,7 +39284,7 @@
                 ],
                 "content": null,
                 "max": 1,
-                "min": 1,
+                "min": 0,
                 "tag": "subscriptions"
               }
             ],
@@ -42564,5 +42564,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1058925602"
+  "waVersion": "2.3000.1059214681"
 }

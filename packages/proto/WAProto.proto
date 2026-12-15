@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1058925602
+/// WhatsApp Version: 2.3000.1059214681
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -556,6 +556,7 @@ enum MutationProps {
     HATCH_CVM_SECRET_ACTION = 101;
     BUSINESS_FOLDER_CHAT_PREFERENCE_ACTION = 102;
     TEE_CLUSTER_ASSIGNMENT_ACTION = 103;
+    CHANNELS_FOLDER_CHAT_PREFERENCE_ACTION = 104;
     SHARE_OWN_PN = 10001;
     BUSINESS_BROADCAST_ACTION = 10002;
     AI_THREAD_DELETE_ACTION = 10003;
@@ -3434,6 +3435,7 @@ message DeviceCapabilities {
         optional bool effectiveMigrated = 1;
         optional int64 countdownEndsAt = 2;
         optional bool rolledBack = 3;
+        optional bool channelsFolder = 4;
     }
     message ReverseHistorySync {
         repeated Product enabledProducts = 1 [packed=false];
@@ -8689,6 +8691,7 @@ message SyncActionValue {
     optional HatchCVMSecretAction hatchCvmSecretAction = 101;
     optional BusinessFolderChatPreferenceAction businessFolderChatPreferenceAction = 102;
     optional TeeClusterAssignmentAction teeClusterAssignmentAction = 103;
+    optional ChannelsFolderChatPreferenceAction channelsFolderChatPreferenceAction = 104;
     enum BusinessBroadcastCampaignBBProStatus {
         BB_PRO_ACTIVE = 1;
         BB_PRO_COMPLETED = 2;
@@ -8718,6 +8721,14 @@ message SyncActionValue {
     }
     message BBProPendingCustomerBaseAction {
         optional bool pending = 1;
+    }
+    message ChannelsFolderChatPreferenceAction {
+        optional ChannelsFolderChatPreference preference = 1;
+        enum ChannelsFolderChatPreference {
+            CHANNELS_FOLDER_CHAT_PREFERENCE_UNKNOWN = 0;
+            CHANNELS_FOLDER_CHAT_PREFERENCE_FOLDER_ONLY = 1;
+            CHANNELS_FOLDER_CHAT_PREFERENCE_ALL_CHATS = 2;
+        }
     }
     message TeeClusterAssignmentAction {
         optional bytes clusterId = 1;
@@ -9704,6 +9715,7 @@ message TEEResponseMetadata {
     optional TEETelemetry telemetry = 7;
     optional bool isLastChunk = 8;
     optional TEEAdmissionRefusalReason admissionRefusalReason = 9;
+    optional AgentStateRootProvisioningResponse.Status agentStateRootStatus = 10;
 }
 
 message TEERoutingRT2DispatchPayload {
@@ -9777,6 +9789,7 @@ message TeeChatRequest {
     repeated TEEClientToolResponse clientToolResponses = 8;
     optional PersonalizationInfo personalizationInfo = 9;
     optional TEEPrefixCacheContext prefixCacheContext = 18;
+    optional bytes agentStateRootKey = 20;
 }
 
 message TeeChatResponse {

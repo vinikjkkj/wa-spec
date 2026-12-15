@@ -70,32 +70,6 @@
       "valueProtoType": null,
       "version": 7
     },
-    "AiThreadPin": {
-      "baseClass": "ChatSyncdActionBase",
-      "chatJidIndex": 1,
-      "collection": "regular_low",
-      "indexParts": [
-        {
-          "type": "literal",
-          "value": "thread_pin"
-        },
-        {
-          "name": "chatJid",
-          "type": "jid"
-        },
-        {
-          "name": "id",
-          "type": "string"
-        }
-      ],
-      "module": "WAWebAiThreadPinSync",
-      "name": "thread_pin",
-      "scope": "chat",
-      "valueEnumFields": null,
-      "valueField": "threadPinAction",
-      "valueProtoType": "SyncActionValue.ThreadPinAction",
-      "version": 7
-    },
     "AiThreadRename": {
       "baseClass": "ChatSyncdActionBase",
       "chatJidIndex": 1,
@@ -346,6 +320,30 @@
       },
       "valueField": "callLogAction",
       "valueProtoType": "SyncActionValue.CallLogAction",
+      "version": 1
+    },
+    "ChannelsFolderChatPreference": {
+      "baseClass": "ChatSyncdActionBase",
+      "chatJidIndex": 1,
+      "collection": "regular_low",
+      "indexParts": [
+        {
+          "type": "literal",
+          "value": "channels_folder_chat_preference"
+        },
+        {
+          "name": "chatJid",
+          "type": "jid"
+        }
+      ],
+      "module": "WAWebChannelsFolderChatPreferenceSync",
+      "name": "channels_folder_chat_preference",
+      "scope": "chat",
+      "valueEnumFields": {
+        "preference": "ChannelsFolderChatPreferenceAction.ChannelsFolderChatPreference"
+      },
+      "valueField": "channelsFolderChatPreferenceAction",
+      "valueProtoType": "SyncActionValue.ChannelsFolderChatPreferenceAction",
       "version": 1
     },
     "ChatAssignment": {
@@ -1610,5 +1608,5 @@
     "critical_block",
     "critical_unblock_low"
   ],
-  "waVersion": "2.3000.1058925602"
+  "waVersion": "2.3000.1059214681"
 }

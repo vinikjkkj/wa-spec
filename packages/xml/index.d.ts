@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1058925602
+// WhatsApp Version: 2.3000.1059214681
 
 export interface WaXmlOperationSummary {
     readonly module: string
@@ -14347,7 +14347,7 @@ export interface WaXmlStanzas {
                                 }
                             }>
                         }
-                    }
+                    } | undefined
                     readonly subscriptions: {
                         readonly tag: 'subscriptions'
                         readonly children: {
@@ -14364,7 +14364,7 @@ export interface WaXmlStanzas {
                                 }
                             }>
                         }
-                    }
+                    } | undefined
                 }
             }
             }
