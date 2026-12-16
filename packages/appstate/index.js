@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059214681
+// WhatsApp Version: 2.3000.1059363560
 'use strict'
 
 const WA_APPSTATE_COLLECTIONS = Object.freeze(['regular', 'regular_low', 'regular_high', 'critical_block', 'critical_unblock_low'])
@@ -41,20 +41,6 @@ const WA_APPSTATE_SCHEMAS = Object.freeze({
         valueEnumFields: null,
         indexParts: Object.freeze([
             Object.freeze({ type: 'literal', value: 'ai_thread_delete' }),
-            Object.freeze({ type: 'jid', name: 'chatJid' }),
-            Object.freeze({ type: 'string', name: 'id' })
-        ])
-    }),
-    AiThreadRename: Object.freeze({
-        name: 'ai_thread_rename',
-        collection: 'regular_low',
-        version: 7,
-        scope: 'chat',
-        valueField: 'aiThreadRenameAction',
-        valueProtoType: 'SyncActionValue.AiThreadRenameAction',
-        valueEnumFields: null,
-        indexParts: Object.freeze([
-            Object.freeze({ type: 'literal', value: 'ai_thread_rename' }),
             Object.freeze({ type: 'jid', name: 'chatJid' }),
             Object.freeze({ type: 'string', name: 'id' })
         ])

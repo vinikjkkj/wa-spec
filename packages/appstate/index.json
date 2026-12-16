@@ -70,32 +70,6 @@
       "valueProtoType": null,
       "version": 7
     },
-    "AiThreadRename": {
-      "baseClass": "ChatSyncdActionBase",
-      "chatJidIndex": 1,
-      "collection": "regular_low",
-      "indexParts": [
-        {
-          "type": "literal",
-          "value": "ai_thread_rename"
-        },
-        {
-          "name": "chatJid",
-          "type": "jid"
-        },
-        {
-          "name": "id",
-          "type": "string"
-        }
-      ],
-      "module": "WAWebAiThreadRenameSync",
-      "name": "ai_thread_rename",
-      "scope": "chat",
-      "valueEnumFields": null,
-      "valueField": "aiThreadRenameAction",
-      "valueProtoType": "SyncActionValue.AiThreadRenameAction",
-      "version": 7
-    },
     "AndroidUnsupportedActions": {
       "baseClass": "AccountSyncdActionBase",
       "chatJidIndex": null,
@@ -1608,5 +1582,5 @@
     "critical_block",
     "critical_unblock_low"
   ],
-  "waVersion": "2.3000.1059214681"
+  "waVersion": "2.3000.1059363560"
 }

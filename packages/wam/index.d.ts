@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059214681
+// WhatsApp Version: 2.3000.1059363560
 
 export type WaWamChannel = 'private' | 'realtime' | 'regular'
 
@@ -589,6 +589,7 @@ export declare const WA_WAM_ENUMS: {
             readonly 'SEND_RECONCILATION_SUCCESS': 16;
             readonly 'SEND_REJECT': 7;
             readonly 'STATE_ACCEPT_IMPLICIT_DOWNGRADE': 8;
+            readonly 'STATE_REJECT_SAME_KEY_TRANSITION': 18;
             readonly 'STATE_UPDATE': 14;
             readonly 'USYNC_AEA_THREAD_UPDATE': 12;
             readonly 'USYNC_IGNORED_DURING_COOLDOWN': 11;

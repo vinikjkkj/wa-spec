@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059214681
+// WhatsApp Version: 2.3000.1059363560
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -166,6 +166,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchBotCertificateRevocationList: WaMexPersistId
     readonly FetchBotProfilesGQL: WaMexPersistId
     readonly FetchBotTasks: WaMexPersistId
+    readonly FetchBusinessHoldouts: WaMexPersistId
     readonly FetchDynamicAIModes: WaMexPersistId
     readonly FetchGroupInfo: WaMexPersistId
     readonly FetchGroupInfoIncludBots: WaMexPersistId
@@ -756,6 +757,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchBotCertificateRevocationList: WaMexOperationSchema<'query', readonly ['crl_name']>
     readonly FetchBotProfilesGQL: WaMexOperationSchema<'query', readonly ['ids']>
     readonly FetchBotTasks: WaMexOperationSchema<'query', readonly ['first', 'statuses', 'suggestedLimit', 'surface']>
+    readonly FetchBusinessHoldouts: WaMexOperationSchema<'query', readonly ['holdouts_input', 'input']>
     readonly FetchDynamicAIModes: WaMexOperationSchema<'query', readonly []>
     readonly FetchGroupInfo: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
     readonly FetchGroupInfoIncludBots: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
@@ -2062,6 +2064,18 @@ export type WaMexFetchBotTasksVariables = {
     readonly statuses?: unknown
     readonly suggestedLimit?: number
     readonly surface?: unknown
+}
+
+export type WaMexFetchBusinessHoldoutsVariables = {
+    readonly holdouts_input?: unknown
+    readonly input?: {
+        readonly query_input?: ReadonlyArray<{
+            readonly jid?: string
+        }>
+        readonly telemetry?: {
+            readonly context?: 'INTERACTIVE'
+        }
+    }
 }
 
 export type WaMexFetchDynamicAIModesVariables = Readonly<Record<string, never>>
@@ -4717,6 +4731,7 @@ export interface WaMexOperationVariables {
     readonly FetchBotCertificateRevocationList: WaMexFetchBotCertificateRevocationListVariables
     readonly FetchBotProfilesGQL: WaMexFetchBotProfilesGQLVariables
     readonly FetchBotTasks: WaMexFetchBotTasksVariables
+    readonly FetchBusinessHoldouts: WaMexFetchBusinessHoldoutsVariables
     readonly FetchDynamicAIModes: WaMexFetchDynamicAIModesVariables
     readonly FetchGroupInfo: WaMexFetchGroupInfoVariables
     readonly FetchGroupInfoIncludBots: WaMexFetchGroupInfoIncludBotsVariables
@@ -5908,6 +5923,7 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
             }
             readonly ad_account?: {
                 readonly id?: string
+                readonly legacy_account_id?: string
                 readonly timezone_info?: {
                     readonly timezone_id?: string
                 }
@@ -7521,6 +7537,7 @@ export type WaMexContactDiscoveryResponse = {
             }
             readonly failed?: boolean
             readonly lid?: string
+            readonly non_e2ee_account_type?: string
         }>
         readonly retry_after_seconds?: number
     }
@@ -8414,6 +8431,22 @@ export type WaMexFetchBotTasksResponse = {
             readonly subtitle?: string
         }>
     }
+}
+
+export type WaMexFetchBusinessHoldoutsResponse = {
+    readonly xwa2_fetch_wa_users?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly business_holdouts_info?: {
+            readonly __typename?: string
+            readonly assignments?: ReadonlyArray<{
+                readonly arm?: unknown
+                readonly name?: string
+                readonly version?: number
+            }>
+        }
+        readonly id?: string
+        readonly jid?: string
+    }>
 }
 
 export type WaMexFetchDynamicAIModesResponse = {
@@ -13500,17 +13533,17 @@ export type WaMexMAIBAGovernedActionCardResponse = {
                 }>
                 readonly tier?: string
             }
-            readonly recipe?: 'CHOICE' | 'RESOLUTION'
+            readonly recipe?: 'OUTCOME'
         }
         readonly credential?: {
-            readonly kind?: string
+            readonly kind?: 'VERIFICATION_CODE'
             readonly subject_id?: string
         }
         readonly digest?: string
         readonly error?: boolean
         readonly expires_at?: string
         readonly state_revision?: number
-        readonly status?: string
+        readonly status?: 'PREPARED'
     }
 }
 
@@ -13524,7 +13557,7 @@ export type WaMexMAIBAGovernedActionCardApproveResponse = {
             }
             readonly error?: boolean
             readonly state_revision?: number
-            readonly status?: boolean
+            readonly status?: 'PREPARED'
         }
         readonly error_message?: string
     }
@@ -13540,7 +13573,7 @@ export type WaMexMAIBAGovernedActionCardApproveInInstagramZoneResponse = {
             }
             readonly error?: boolean
             readonly state_revision?: number
-            readonly status?: boolean
+            readonly status?: 'PREPARED'
         }
         readonly error_message?: string
     }
@@ -13551,7 +13584,7 @@ export type WaMexMAIBAGovernedActionCardRejectResponse = {
         readonly action?: {
             readonly error?: boolean
             readonly state_revision?: number
-            readonly status?: boolean
+            readonly status?: 'PREPARED'
         }
         readonly error_message?: string
     }
@@ -17251,7 +17284,7 @@ export type WaMexMAIBASACRemediationTrackingProviderStatusResponse = {
 
 export type WaMexMAIBASalesHandoffConfirmPrefillResponse = {
     readonly sbg_prefill_data?: ReadonlyArray<{
-        readonly field?: 'audience_age' | 'audience_custom' | 'audience_gender' | 'audience_interests' | 'audience_location' | 'cta' | 'daily_budget' | 'duration_days' | 'goal' | 'start_date'
+        readonly field?: 'audience_advantage_plus' | 'audience_age' | 'audience_custom' | 'audience_gender' | 'audience_interests' | 'audience_location' | 'cta' | 'daily_budget' | 'duration_days' | 'goal' | 'start_date'
         readonly value?: string
     }>
 }
@@ -23812,7 +23845,7 @@ export type WaMexuseVersionControlChartDataResponse = {
                     readonly breakdown_value?: unknown
                 }>
                 readonly clicks?: number
-                readonly cost_per_result?: unknown
+                readonly cost_per_result?: string
                 readonly impressions_as_string?: string
                 readonly results?: number
                 readonly spend?: number
@@ -23828,7 +23861,7 @@ export type WaMexuseVersionControlChartDataResponse = {
                     readonly breakdown_value?: unknown
                 }>
                 readonly clicks?: number
-                readonly cost_per_result?: unknown
+                readonly cost_per_result?: string
                 readonly impressions_as_string?: string
                 readonly results?: number
                 readonly spend?: number
@@ -24045,6 +24078,7 @@ export interface WaMexOperationResponses {
     readonly FetchBotCertificateRevocationList: WaMexFetchBotCertificateRevocationListResponse
     readonly FetchBotProfilesGQL: WaMexFetchBotProfilesGQLResponse
     readonly FetchBotTasks: WaMexFetchBotTasksResponse
+    readonly FetchBusinessHoldouts: WaMexFetchBusinessHoldoutsResponse
     readonly FetchDynamicAIModes: WaMexFetchDynamicAIModesResponse
     readonly FetchGroupInfo: WaMexFetchGroupInfoResponse
     readonly FetchGroupInfoIncludBots: WaMexFetchGroupInfoIncludBotsResponse

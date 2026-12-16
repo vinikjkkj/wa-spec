@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059214681
+// WhatsApp Version: 2.3000.1059363560
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -480,6 +480,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'SEND_RECONCILATION_SUCCESS': 16,
         'SEND_REJECT': 7,
         'STATE_ACCEPT_IMPLICIT_DOWNGRADE': 8,
+        'STATE_REJECT_SAME_KEY_TRANSITION': 18,
         'STATE_UPDATE': 14,
         'USYNC_AEA_THREAD_UPDATE': 12,
         'USYNC_IGNORED_DURING_COOLDOWN': 11,

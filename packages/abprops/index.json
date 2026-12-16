@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3256,
+  "propCount": 3276,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -636,6 +636,12 @@
     },
     "ai_group_muse_history_share_enabled": {
       "code": 43673,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "ai_group_muse_member_connectors_enabled": {
+      "code": 47252,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -2062,6 +2068,18 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_web_media_editor_canonical_enabled": {
+      "code": 47391,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "ai_web_media_editor_canonical_tools": {
+      "code": 47393,
+      "debugDefaultValue": "describe,background,expand",
+      "defaultValue": "describe,background,expand",
+      "type": "string"
+    },
     "ai_web_meta_ai_image_input_enabled": {
       "code": 20522,
       "debugDefaultValue": false,
@@ -2668,6 +2686,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "bb_cap_discovery_treatment_web": {
+      "code": 47324,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "bb_chat_list_banner_1": {
       "code": 32208,
       "debugDefaultValue": true,
@@ -2803,6 +2827,12 @@
     "big_screen_drag_and_drop_chat_improvements_enabled": {
       "code": 40348,
       "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "biz_ai_a2ui_reduce_choices": {
+      "code": 47224,
+      "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
     },
@@ -7498,6 +7528,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "gif_upload_cancel_enabled": {
+      "code": 47162,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "gimmick_phase_two_data_suffix": {
       "code": 6785,
       "debugDefaultValue": "",
@@ -7966,6 +8002,12 @@
       "defaultValue": 200,
       "type": "int"
     },
+    "group_membership_form_requester_max_retries": {
+      "code": 47287,
+      "debugDefaultValue": 3,
+      "defaultValue": 3,
+      "type": "int"
+    },
     "group_membership_form_review_enabled": {
       "code": 38134,
       "debugDefaultValue": true,
@@ -8067,6 +8109,12 @@
       "debugDefaultValue": 0,
       "defaultValue": 0,
       "type": "int"
+    },
+    "guest_calling_discoverability_logging_enabled": {
+      "code": 47368,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
     },
     "hand_raise_receiver_enabled": {
       "code": 13540,
@@ -8820,7 +8868,7 @@
     },
     "lists_smb_web_m2_enabled2": {
       "code": 36854,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10434,7 +10482,7 @@
     },
     "payments_upr_canada_enabled": {
       "code": 33888,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10446,7 +10494,7 @@
     },
     "payments_upr_colombia_enabled": {
       "code": 33889,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10476,7 +10524,7 @@
     },
     "payments_upr_cote_divoire_enabled": {
       "code": 33894,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10524,13 +10572,13 @@
     },
     "payments_upr_ethiopia_enabled": {
       "code": 33892,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
     "payments_upr_ghana_enabled": {
       "code": 33891,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10656,7 +10704,7 @@
     },
     "payments_upr_peru_enabled": {
       "code": 33890,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10668,7 +10716,7 @@
     },
     "payments_upr_saudi_arabia_enabled": {
       "code": 33886,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10692,7 +10740,7 @@
     },
     "payments_upr_south_africa_enabled": {
       "code": 33922,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10704,7 +10752,7 @@
     },
     "payments_upr_tanzania_enabled": {
       "code": 33893,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10752,7 +10800,7 @@
     },
     "per_customer_data_sharing_controls_eligible": {
       "code": 13383,
-      "debugDefaultValue": false,
+      "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
     },
@@ -11710,6 +11758,18 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "scheduled_messages_edit_receiver_enabled": {
+      "code": 47259,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "scheduled_messages_edit_sender_enabled": {
+      "code": 47260,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "scheduled_messages_photo_video_sender_enabled": {
       "code": 32553,
       "debugDefaultValue": true,
@@ -12127,6 +12187,12 @@
     "smb_business_broadcast_pro_smart_audiences_enabled": {
       "code": 40699,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_business_broadcast_pro_web_onboarding_enabled": {
+      "code": 47290,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -12711,6 +12777,12 @@
       "debugDefaultValue": 500,
       "defaultValue": 256,
       "type": "int"
+    },
+    "smbw_bb_audience_picker_inbox_lists_enabled": {
+      "code": 47332,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
     },
     "smbw_bb_move_tos_to_review_screen": {
       "code": 46606,
@@ -14986,6 +15058,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "wa_web_biz_profile_force_refetch_after_save": {
+      "code": 47339,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "wa_web_biz_profile_google_integration_enabled": {
       "code": 31246,
       "debugDefaultValue": false,
@@ -15550,6 +15628,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "wa_web_kic_ordered_orphan_replay_enabled": {
+      "code": 47239,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "wa_web_large_group_presence_enabled": {
       "code": 29279,
       "debugDefaultValue": false,
@@ -15892,8 +15976,38 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "wa_web_smb_meta_one_dialog_hover_prefetch_enabled": {
+      "code": 47300,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "wa_web_smb_meta_one_dialog_idle_module_init_enabled": {
+      "code": 47299,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "wa_web_smb_meta_one_dialog_preload_enabled": {
       "code": 45208,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "wa_web_smb_meta_one_dialog_probe_after_click_enabled": {
+      "code": 47298,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "wa_web_smb_meta_one_dialog_skip_server_code_enabled": {
+      "code": 47297,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "wa_web_smb_meta_one_dialog_view_prefetch_enabled": {
+      "code": 47301,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -17680,12 +17794,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "web_fix_duplicated_lids_history_sync": {
-      "code": 19994,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "web_force_lid_chats_in_history": {
       "code": 24343,
       "debugDefaultValue": true,
@@ -18736,6 +18844,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_voip_audio_always_running": {
+      "code": 47350,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_voip_audio_capture_impl": {
       "code": 21688,
       "debugDefaultValue": 0,
@@ -18762,6 +18876,12 @@
     },
     "web_voip_audio_shared_call_context": {
       "code": 42667,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_voip_audio_stall_recovery": {
+      "code": 47351,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -19705,5 +19825,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1059214681"
+  "waVersion": "2.3000.1059363560"
 }

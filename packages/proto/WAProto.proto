@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1059214681
+/// WhatsApp Version: 2.3000.1059363560
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -557,6 +557,7 @@ enum MutationProps {
     BUSINESS_FOLDER_CHAT_PREFERENCE_ACTION = 102;
     TEE_CLUSTER_ASSIGNMENT_ACTION = 103;
     CHANNELS_FOLDER_CHAT_PREFERENCE_ACTION = 104;
+    LABEL_SCHEDULE_ACTION = 105;
     SHARE_OWN_PN = 10001;
     BUSINESS_BROADCAST_ACTION = 10002;
     AI_THREAD_DELETE_ACTION = 10003;
@@ -8692,6 +8693,7 @@ message SyncActionValue {
     optional BusinessFolderChatPreferenceAction businessFolderChatPreferenceAction = 102;
     optional TeeClusterAssignmentAction teeClusterAssignmentAction = 103;
     optional ChannelsFolderChatPreferenceAction channelsFolderChatPreferenceAction = 104;
+    optional LabelScheduleAction labelScheduleAction = 105;
     enum BusinessBroadcastCampaignBBProStatus {
         BB_PRO_ACTIVE = 1;
         BB_PRO_COMPLETED = 2;
@@ -9343,6 +9345,19 @@ message SyncActionValue {
         optional int64 muteEndTimestamp = 2;
         optional bool autoMuted = 3;
         optional int64 muteEveryoneMentionEndTimestamp = 4;
+    }
+    message LabelScheduleAction {
+        optional bool notificationScheduleEnabled = 1;
+        repeated ScheduleWindow windows = 2;
+        optional bool muteOutside = 3;
+        optional bool hideOutside = 4;
+        optional int64 unmutedUntilMs = 5;
+        optional int64 unhiddenUntilMs = 6;
+        message ScheduleWindow {
+            optional int32 days = 1;
+            optional int32 startMinutes = 2;
+            optional int32 endMinutes = 3;
+        }
     }
     message SharedDeviceSecretAction {
         optional bytes secret = 1;

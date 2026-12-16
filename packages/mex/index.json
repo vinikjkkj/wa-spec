@@ -1322,7 +1322,7 @@
       }
     },
     "AdsSplitTestCommonReportingPaneContainerAllStudies": {
-      "docId": "28609723318706887",
+      "docId": "29769305559420037",
       "operationKind": "query",
       "originalName": "AdsSplitTestCommonReportingPaneContainerAllStudiesQuery",
       "response": {
@@ -1349,6 +1349,7 @@
               },
               "ad_account": {
                 "id": "string",
+                "legacy_account_id": "string",
                 "timezone_info": {
                   "timezone_id": "string"
                 }
@@ -4056,7 +4057,7 @@
       }
     },
     "ContactDiscovery": {
-      "docId": "30099113899677332",
+      "docId": "29259231387032955",
       "operationKind": "query",
       "originalName": "WAWebMexContactDiscoveryJobQuery",
       "response": {
@@ -4074,7 +4075,8 @@
                 "username_status": "string"
               },
               "failed": "boolean",
-              "lid": "string"
+              "lid": "string",
+              "non_e2ee_account_type": "string"
             }
           ],
           "retry_after_seconds": "number"
@@ -5702,6 +5704,47 @@
         "statuses": "unknown",
         "suggestedLimit": "number",
         "surface": "unknown"
+      }
+    },
+    "FetchBusinessHoldouts": {
+      "docId": "29758182570485215",
+      "operationKind": "query",
+      "originalName": "WAWebMexFetchBusinessHoldoutsQuery",
+      "response": {
+        "xwa2_fetch_wa_users": [
+          {
+            "__typename": "string",
+            "business_holdouts_info": {
+              "__typename": "string",
+              "assignments": [
+                {
+                  "arm": "unknown",
+                  "name": "string",
+                  "version": "number"
+                }
+              ]
+            },
+            "id": "string",
+            "jid": "string"
+          }
+        ]
+      },
+      "variables": [
+        "holdouts_input",
+        "input"
+      ],
+      "variablesShape": {
+        "holdouts_input": "unknown",
+        "input": {
+          "query_input": [
+            {
+              "jid": "string"
+            }
+          ],
+          "telemetry": {
+            "context": "enum:INTERACTIVE"
+          }
+        }
       }
     },
     "FetchDynamicAIModes": {
@@ -13232,17 +13275,17 @@
               ],
               "tier": "string"
             },
-            "recipe": "enum:CHOICE|RESOLUTION"
+            "recipe": "enum:OUTCOME"
           },
           "credential": {
-            "kind": "string",
+            "kind": "enum:VERIFICATION_CODE",
             "subject_id": "string"
           },
           "digest": "string",
           "error": "boolean",
           "expires_at": "string",
           "state_revision": "number",
-          "status": "string"
+          "status": "enum:PREPARED"
         }
       },
       "variables": [
@@ -13266,7 +13309,7 @@
             },
             "error": "boolean",
             "state_revision": "number",
-            "status": "boolean"
+            "status": "enum:PREPARED"
           },
           "error_message": "string"
         }
@@ -13300,7 +13343,7 @@
             },
             "error": "boolean",
             "state_revision": "number",
-            "status": "boolean"
+            "status": "enum:PREPARED"
           },
           "error_message": "string"
         }
@@ -13329,7 +13372,7 @@
           "action": {
             "error": "boolean",
             "state_revision": "number",
-            "status": "boolean"
+            "status": "enum:PREPARED"
           },
           "error_message": "string"
         }
@@ -18294,7 +18337,7 @@
       "response": {
         "sbg_prefill_data": [
           {
-            "field": "enum:audience_age|audience_custom|audience_gender|audience_interests|audience_location|cta|daily_budget|duration_days|goal|start_date",
+            "field": "enum:audience_advantage_plus|audience_age|audience_custom|audience_gender|audience_interests|audience_location|cta|daily_budget|duration_days|goal|start_date",
             "value": "string"
           }
         ]
@@ -28623,7 +28666,7 @@
                   }
                 ],
                 "clicks": "number",
-                "cost_per_result": "unknown",
+                "cost_per_result": "string",
                 "impressions_as_string": "string",
                 "results": "number",
                 "spend": "number",
@@ -28643,7 +28686,7 @@
                   }
                 ],
                 "clicks": "number",
-                "cost_per_result": "unknown",
+                "cost_per_result": "string",
                 "impressions_as_string": "string",
                 "results": "number",
                 "spend": "number",
@@ -28804,5 +28847,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1059214681"
+  "waVersion": "2.3000.1059363560"
 }

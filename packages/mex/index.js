@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059214681
+// WhatsApp Version: 2.3000.1059363560
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -40,7 +40,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     AdsPlayableHeatmapPerfSumWidget: Object.freeze({ docId: '24913527001677640', clientDocId: '24913527001677640' }),
     AdsRBCuratedReportCTMFunnelChartContainerCTMEventOrderChange: Object.freeze({ docId: '38186213267659452', clientDocId: '38186213267659452' }),
     AdsSBGEngagementProgramsChannelsProviderPlugin: Object.freeze({ docId: '25712906008314607', clientDocId: '25712906008314607' }),
-    AdsSplitTestCommonReportingPaneContainerAllStudies: Object.freeze({ docId: '28609723318706887', clientDocId: '28609723318706887' }),
+    AdsSplitTestCommonReportingPaneContainerAllStudies: Object.freeze({ docId: '29769305559420037', clientDocId: '29769305559420037' }),
     AdsSplitTestReportingGraphWithStudyData: Object.freeze({ docId: '40845964721668939', clientDocId: '40845964721668939' }),
     AdsTALReportAIInsightResults: Object.freeze({ docId: '27030539143238241', clientDocId: '27030539143238241' }),
     AdsTALReportAIInsightResultsFeedback: Object.freeze({ docId: '27832720153079362', clientDocId: '27832720153079362' }),
@@ -106,7 +106,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     CoexCanonicalState: Object.freeze({ docId: '38737092685936550', clientDocId: '38737092685936550' }),
     ConsumerFetchQuickPromotions: Object.freeze({ docId: '29186487034341514', clientDocId: '29186487034341514' }),
     ConsumerQuickPromotionActionGraphQL: Object.freeze({ docId: '25690382143972563', clientDocId: '25690382143972563' }),
-    ContactDiscovery: Object.freeze({ docId: '30099113899677332', clientDocId: '30099113899677332' }),
+    ContactDiscovery: Object.freeze({ docId: '29259231387032955', clientDocId: '29259231387032955' }),
     ContactManagerCustomerProfile: Object.freeze({ docId: '29749686194657661', clientDocId: '29749686194657661' }),
     ContactManagerCustomerProfileDelete: Object.freeze({ docId: '27993814970320462', clientDocId: '27993814970320462' }),
     ContactManagerCustomerProfileUpsert: Object.freeze({ docId: '30301278239474612', clientDocId: '30301278239474612' }),
@@ -154,6 +154,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     FetchBotCertificateRevocationList: Object.freeze({ docId: '35807917542188393', clientDocId: '35807917542188393' }),
     FetchBotProfilesGQL: Object.freeze({ docId: '26368585139502858', clientDocId: '26368585139502858' }),
     FetchBotTasks: Object.freeze({ docId: '29230830279853278', clientDocId: '29230830279853278' }),
+    FetchBusinessHoldouts: Object.freeze({ docId: '29758182570485215', clientDocId: '29758182570485215' }),
     FetchDynamicAIModes: Object.freeze({ docId: '25335662402775799', clientDocId: '25335662402775799' }),
     FetchGroupInfo: Object.freeze({ docId: '28997152336593340', clientDocId: '28997152336593340' }),
     FetchGroupInfoIncludBots: Object.freeze({ docId: '29271059362564039', clientDocId: '29271059362564039' }),
@@ -744,6 +745,7 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     FetchBotCertificateRevocationList: Object.freeze({ operationKind: 'query', variables: Object.freeze(['crl_name']) }),
     FetchBotProfilesGQL: Object.freeze({ operationKind: 'query', variables: Object.freeze(['ids']) }),
     FetchBotTasks: Object.freeze({ operationKind: 'query', variables: Object.freeze(['first', 'statuses', 'suggestedLimit', 'surface']) }),
+    FetchBusinessHoldouts: Object.freeze({ operationKind: 'query', variables: Object.freeze(['holdouts_input', 'input']) }),
     FetchDynamicAIModes: Object.freeze({ operationKind: 'query', variables: Object.freeze([]) }),
     FetchGroupInfo: Object.freeze({ operationKind: 'query', variables: Object.freeze(['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']) }),
     FetchGroupInfoIncludBots: Object.freeze({ operationKind: 'query', variables: Object.freeze(['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']) }),
