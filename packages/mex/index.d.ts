@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059363560
+// WhatsApp Version: 2.3000.1059559109
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -425,6 +425,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly OrgJoinGraphQLJoin: WaMexPersistId
     readonly OrgMemberUpdateNotificationHandler: WaMexPersistId
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexPersistId
+    readonly OrgUpdateNotificationHandler: WaMexPersistId
     readonly PaymentsPasskeyHasCredential: WaMexPersistId
     readonly PerformanceSummaryCAPIGuidanceCard: WaMexPersistId
     readonly PerformanceSummaryCTXFunnelContainer: WaMexPersistId
@@ -524,10 +525,11 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly WorkDirectoryFetchMemberProfile: WaMexPersistId
     readonly WorkDirectoryFetchMembers: WaMexPersistId
     readonly WorkHoursSave: WaMexPersistId
+    readonly WorkPublicIdentityFetchJobContacts: WaMexPersistId
+    readonly WorkPublicIdentityFetchJobOrgs: WaMexPersistId
     readonly makeA2UIBusinessNameValidator: WaMexPersistId
     readonly makeA2UIPageNameValidator: WaMexPersistId
     readonly markMAIBAFabRecommendationToastsRead: WaMexPersistId
-    readonly prepareMAIBARecommendationOpeningPrompt: WaMexPersistId
     readonly refetchMAIBAPendingMessages: WaMexPersistId
     readonly refetchMAIBAPlatformPendingMessages: WaMexPersistId
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexPersistId
@@ -1016,6 +1018,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly OrgJoinGraphQLJoin: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly OrgMemberUpdateNotificationHandler: WaMexOperationSchema<'query', readonly []>
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOperationSchema<'query', readonly []>
+    readonly OrgUpdateNotificationHandler: WaMexOperationSchema<'query', readonly []>
     readonly PaymentsPasskeyHasCredential: WaMexOperationSchema<'query', readonly []>
     readonly PerformanceSummaryCAPIGuidanceCard: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly PerformanceSummaryCTXFunnelContainer: WaMexOperationSchema<'query', readonly ['adAccountID', 'campaignGroupID']>
@@ -1115,10 +1118,11 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly WorkDirectoryFetchMemberProfile: WaMexOperationSchema<'query', readonly ['lid']>
     readonly WorkDirectoryFetchMembers: WaMexOperationSchema<'query', readonly ['after', 'first']>
     readonly WorkHoursSave: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly WorkPublicIdentityFetchJobContacts: WaMexOperationSchema<'query', readonly ['includeCards', 'lids']>
+    readonly WorkPublicIdentityFetchJobOrgs: WaMexOperationSchema<'query', readonly ['ids']>
     readonly makeA2UIBusinessNameValidator: WaMexOperationSchema<'query', readonly ['business_name']>
     readonly makeA2UIPageNameValidator: WaMexOperationSchema<'query', readonly ['input_name']>
     readonly markMAIBAFabRecommendationToastsRead: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly prepareMAIBARecommendationOpeningPrompt: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly refetchMAIBAPendingMessages: WaMexOperationSchema<'query', readonly ['messageFetchId', 'shouldFetchMessageDebugInfo']>
     readonly refetchMAIBAPlatformPendingMessages: WaMexOperationSchema<'query', readonly ['id']>
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexOperationSchema<'mutation', readonly ['adAccountId', 'imageBase64', 'imageName']>
@@ -3622,6 +3626,8 @@ export type WaMexOrgMemberUpdateNotificationHandlerVariables = Readonly<Record<s
 
 export type WaMexOrgMemberUpdateNotificationHandlerPnLidChangeVariables = Readonly<Record<string, never>>
 
+export type WaMexOrgUpdateNotificationHandlerVariables = Readonly<Record<string, never>>
+
 export type WaMexPaymentsPasskeyHasCredentialVariables = Readonly<Record<string, never>>
 
 export type WaMexPerformanceSummaryCAPIGuidanceCardVariables = {
@@ -4187,6 +4193,15 @@ export type WaMexWorkHoursSaveVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexWorkPublicIdentityFetchJobContactsVariables = {
+    readonly includeCards?: unknown
+    readonly lids?: ReadonlyArray<string>
+}
+
+export type WaMexWorkPublicIdentityFetchJobOrgsVariables = {
+    readonly ids?: ReadonlyArray<string>
+}
+
 export type WaMexmakeA2UIBusinessNameValidatorVariables = {
     readonly business_name?: string
 }
@@ -4196,10 +4211,6 @@ export type WaMexmakeA2UIPageNameValidatorVariables = {
 }
 
 export type WaMexmarkMAIBAFabRecommendationToastsReadVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
-}
-
-export type WaMexprepareMAIBARecommendationOpeningPromptVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
@@ -4990,6 +5001,7 @@ export interface WaMexOperationVariables {
     readonly OrgJoinGraphQLJoin: WaMexOrgJoinGraphQLJoinVariables
     readonly OrgMemberUpdateNotificationHandler: WaMexOrgMemberUpdateNotificationHandlerVariables
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOrgMemberUpdateNotificationHandlerPnLidChangeVariables
+    readonly OrgUpdateNotificationHandler: WaMexOrgUpdateNotificationHandlerVariables
     readonly PaymentsPasskeyHasCredential: WaMexPaymentsPasskeyHasCredentialVariables
     readonly PerformanceSummaryCAPIGuidanceCard: WaMexPerformanceSummaryCAPIGuidanceCardVariables
     readonly PerformanceSummaryCTXFunnelContainer: WaMexPerformanceSummaryCTXFunnelContainerVariables
@@ -5089,10 +5101,11 @@ export interface WaMexOperationVariables {
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileVariables
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersVariables
     readonly WorkHoursSave: WaMexWorkHoursSaveVariables
+    readonly WorkPublicIdentityFetchJobContacts: WaMexWorkPublicIdentityFetchJobContactsVariables
+    readonly WorkPublicIdentityFetchJobOrgs: WaMexWorkPublicIdentityFetchJobOrgsVariables
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorVariables
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorVariables
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadVariables
-    readonly prepareMAIBARecommendationOpeningPrompt: WaMexprepareMAIBARecommendationOpeningPromptVariables
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesVariables
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesVariables
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoVariables
@@ -13312,7 +13325,7 @@ export type WaMexMAIBAGeoChatThreadResponse = {
                 readonly task_id?: string
             }
         }
-        readonly entry_point?: 'MAIBA_ASYNC_TASK'
+        readonly entry_point?: 'MAIBA_ASYNC_TASK' | 'VERIFICATION_CENTER_START_VERIFICATION'
         readonly human_handover_lobby_case_closed_timestamp?: string
         readonly human_handover_lobby_case_created_timestamp?: string
         readonly human_handover_lobby_state?: string
@@ -13543,7 +13556,7 @@ export type WaMexMAIBAGovernedActionCardResponse = {
         readonly error?: boolean
         readonly expires_at?: string
         readonly state_revision?: number
-        readonly status?: 'PREPARED'
+        readonly status?: string
     }
 }
 
@@ -13821,7 +13834,7 @@ export type WaMexMAIBAHoverHookCardResponse = {
                         readonly data_viz_type?: string
                         readonly date_range?: string
                         readonly dates?: unknown
-                        readonly delta?: number
+                        readonly delta?: unknown
                         readonly dependencies_met?: ReadonlyArray<{
                             readonly ref?: unknown
                             readonly status?: string
@@ -13935,7 +13948,7 @@ export type WaMexMAIBAHoverHookCardResponse = {
                         readonly metrics?: ReadonlyArray<{
                             readonly benchmark?: unknown
                             readonly dates?: unknown
-                            readonly delta?: number
+                            readonly delta?: unknown
                             readonly label?: string
                             readonly metric_value?: unknown
                             readonly note?: string
@@ -19958,6 +19971,25 @@ export type WaMexOrgMemberUpdateNotificationHandlerPnLidChangeResponse = {
     }
 }
 
+export type WaMexOrgUpdateNotificationHandlerResponse = {
+    readonly xwa2_notify_org_on_update?: {
+        readonly cover_photo?: {
+            readonly handle?: string
+            readonly uri?: string
+        }
+        readonly description?: string
+        readonly icon?: {
+            readonly handle?: string
+            readonly uri?: string
+        }
+        readonly member_tag_options?: unknown
+        readonly name?: string
+        readonly org_id?: string
+        readonly org_updated_ts_usec?: unknown
+        readonly status?: string
+    }
+}
+
 export type WaMexPaymentsPasskeyHasCredentialResponse = {
     readonly xwa2_payments_passkey_has_credential?: {
         readonly has_passkey?: boolean
@@ -21446,6 +21478,7 @@ export type WaMexSmbAppointmentArchiveServiceResponse = {
             readonly location_types?: unknown
             readonly max_advance_days?: number
             readonly min_notice_minutes?: number
+            readonly slot_capacity?: number
             readonly state?: string
             readonly timezone_id?: string
             readonly title?: string
@@ -21459,6 +21492,7 @@ export type WaMexSmbAppointmentBookResponse = {
             readonly booked_by?: unknown
             readonly booking_form_answers_json?: unknown
             readonly business_note?: string
+            readonly capacity?: number
             readonly custom_location_text?: string
             readonly customer_lid?: string
             readonly customer_note?: string
@@ -21467,16 +21501,24 @@ export type WaMexSmbAppointmentBookResponse = {
             readonly kind?: 'BOOKING'
             readonly location?: unknown
             readonly location_type?: string
+            readonly participants?: ReadonlyArray<{
+                readonly booking_form_answers_json?: unknown
+                readonly customer_lid?: string
+                readonly customer_note?: string
+                readonly id?: string
+                readonly status?: string
+            }>
             readonly service?: {
                 readonly color?: string
                 readonly id?: string
                 readonly title?: string
             }
             readonly start?: string
-            readonly status?: 'CONFIRMED'
+            readonly status?: string
             readonly timezone_id?: string
             readonly title?: string
             readonly update_time?: string
+            readonly version?: number
         }
     }
 }
@@ -21503,6 +21545,7 @@ export type WaMexSmbAppointmentCreateServiceResponse = {
             readonly location_types?: unknown
             readonly max_advance_days?: number
             readonly min_notice_minutes?: number
+            readonly slot_capacity?: number
             readonly state?: string
             readonly timezone_id?: string
             readonly title?: string
@@ -21532,6 +21575,7 @@ export type WaMexSmbAppointmentServicesFetchResponse = {
             readonly location_types?: unknown
             readonly max_advance_days?: number
             readonly min_notice_minutes?: number
+            readonly slot_capacity?: number
             readonly state?: 'ACTIVE' | 'ARCHIVED'
             readonly timezone_id?: string
             readonly title?: string
@@ -21572,6 +21616,7 @@ export type WaMexSmbAppointmentUpdateServiceResponse = {
             readonly location_types?: unknown
             readonly max_advance_days?: number
             readonly min_notice_minutes?: number
+            readonly slot_capacity?: number
             readonly state?: 'ACTIVE'
             readonly timezone_id?: string
             readonly title?: string
@@ -21585,6 +21630,7 @@ export type WaMexSmbAppointmentsFetchResponse = {
             readonly booked_by?: unknown
             readonly booking_form_answers_json?: unknown
             readonly business_note?: string
+            readonly capacity?: number
             readonly custom_location_text?: string
             readonly customer_lid?: string
             readonly customer_note?: string
@@ -21593,16 +21639,24 @@ export type WaMexSmbAppointmentsFetchResponse = {
             readonly kind?: 'BOOKING'
             readonly location?: unknown
             readonly location_type?: string
+            readonly participants?: ReadonlyArray<{
+                readonly booking_form_answers_json?: unknown
+                readonly customer_lid?: string
+                readonly customer_note?: string
+                readonly id?: string
+                readonly status?: string
+            }>
             readonly service?: {
                 readonly color?: string
                 readonly id?: string
                 readonly title?: string
             }
             readonly start?: string
-            readonly status?: 'CONFIRMED' | 'REQUESTED'
+            readonly status?: string
             readonly timezone_id?: string
             readonly title?: string
             readonly update_time?: string
+            readonly version?: number
         }>
         readonly next_cursor?: string
     }
@@ -22069,7 +22123,7 @@ export type WaMexWorkDirectoryFetchMemberProfileResponse = {
                 readonly end_minute?: number
                 readonly start_minute?: number
             }>
-            readonly timezone?: unknown
+            readonly timezone?: string
         }
     }
 }
@@ -22101,6 +22155,31 @@ export type WaMexWorkHoursSaveResponse = {
     }
 }
 
+export type WaMexWorkPublicIdentityFetchJobContactsResponse = {
+    readonly xwa_whatsapp_for_work_public_work_contact_info?: ReadonlyArray<{
+        readonly is_work_hours_public?: boolean
+        readonly lid?: string
+        readonly public_org_info?: {
+            readonly id?: string
+            readonly logo_handle?: string
+            readonly logo_url?: string
+            readonly name?: string
+        }
+        readonly status?: 'NOT_WORK'
+        readonly work_hours?: number
+        readonly work_org_id?: string
+    }>
+}
+
+export type WaMexWorkPublicIdentityFetchJobOrgsResponse = {
+    readonly xwa_whatsapp_for_work_public_org_info?: ReadonlyArray<{
+        readonly id?: string
+        readonly logo_handle?: string
+        readonly logo_url?: string
+        readonly name?: string
+    }>
+}
+
 export type WaMexmakeA2UIBusinessNameValidatorResponse = {
     readonly business_settings_validate_business_name?: {
         readonly error_code?: number
@@ -22121,20 +22200,6 @@ export type WaMexmarkMAIBAFabRecommendationToastsReadResponse = {
             readonly id?: string
             readonly read_time?: string
         }>
-    }
-}
-
-export type WaMexprepareMAIBARecommendationOpeningPromptResponse = {
-    readonly xfb_maiba_open_recommendation_thread?: {
-        readonly ad_objects?: ReadonlyArray<{
-            readonly id?: string
-            readonly name?: string
-        }>
-        readonly card_body?: string
-        readonly card_title?: string
-        readonly conversation_id?: 'ACCOUNT_PERFORMANCE' | 'ANOMALY' | 'ASYNC_TASK_RESULT_ACTION_NEEDED' | 'ASYNC_TASK_RESULT_READ_ONLY' | 'ERRORS' | 'LLM_RECOMMENDATION' | 'LOW_PERFORMER' | 'MFR_RECOMMENDATION' | 'SAVED_ANALYSIS_REPORT'
-        readonly recommendation_text?: string
-        readonly should_send_opening_prompt?: boolean
     }
 }
 
@@ -24337,6 +24402,7 @@ export interface WaMexOperationResponses {
     readonly OrgJoinGraphQLJoin: WaMexOrgJoinGraphQLJoinResponse
     readonly OrgMemberUpdateNotificationHandler: WaMexOrgMemberUpdateNotificationHandlerResponse
     readonly OrgMemberUpdateNotificationHandlerPnLidChange: WaMexOrgMemberUpdateNotificationHandlerPnLidChangeResponse
+    readonly OrgUpdateNotificationHandler: WaMexOrgUpdateNotificationHandlerResponse
     readonly PaymentsPasskeyHasCredential: WaMexPaymentsPasskeyHasCredentialResponse
     readonly PerformanceSummaryCAPIGuidanceCard: WaMexPerformanceSummaryCAPIGuidanceCardResponse
     readonly PerformanceSummaryCTXFunnelContainer: WaMexPerformanceSummaryCTXFunnelContainerResponse
@@ -24436,10 +24502,11 @@ export interface WaMexOperationResponses {
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileResponse
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersResponse
     readonly WorkHoursSave: WaMexWorkHoursSaveResponse
+    readonly WorkPublicIdentityFetchJobContacts: WaMexWorkPublicIdentityFetchJobContactsResponse
+    readonly WorkPublicIdentityFetchJobOrgs: WaMexWorkPublicIdentityFetchJobOrgsResponse
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorResponse
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorResponse
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadResponse
-    readonly prepareMAIBARecommendationOpeningPrompt: WaMexprepareMAIBARecommendationOpeningPromptResponse
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesResponse
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesResponse
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoResponse

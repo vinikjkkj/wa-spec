@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3276,
+  "propCount": 3296,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -1042,6 +1042,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_hatch_interests_enabled": {
+      "code": 47487,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "ai_hatch_invite_link_local_preview_enabled": {
       "code": 45326,
       "debugDefaultValue": true,
@@ -1062,6 +1068,12 @@
     },
     "ai_hatch_m2m_feature_specific_consent_enabled": {
       "code": 46791,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "ai_hatch_m2m_feature_specific_consent_region_enabled": {
+      "code": 47459,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -7696,11 +7708,47 @@
       "defaultValue": true,
       "type": "bool"
     },
+    "group_history_bulk_send_default_message_count": {
+      "code": 47405,
+      "debugDefaultValue": 100,
+      "defaultValue": 100,
+      "type": "int"
+    },
     "group_history_bulk_send_enabled": {
       "code": 47070,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "group_history_bulk_send_lookback_secs": {
+      "code": 47404,
+      "debugDefaultValue": 604800,
+      "defaultValue": 604800,
+      "type": "int"
+    },
+    "group_history_bulk_send_max_bundles": {
+      "code": 47401,
+      "debugDefaultValue": 5,
+      "defaultValue": 5,
+      "type": "int"
+    },
+    "group_history_bulk_send_max_recipients": {
+      "code": 47402,
+      "debugDefaultValue": 50,
+      "defaultValue": 50,
+      "type": "int"
+    },
+    "group_history_bulk_send_min_eligible_joiners": {
+      "code": 47406,
+      "debugDefaultValue": 1,
+      "defaultValue": 1,
+      "type": "int"
+    },
+    "group_history_bulk_send_min_share_percent": {
+      "code": 47403,
+      "debugDefaultValue": 85,
+      "defaultValue": 85,
+      "type": "int"
     },
     "group_history_bump_message_id": {
       "code": 16346,
@@ -8541,6 +8589,18 @@
       "debugDefaultValue": 0,
       "defaultValue": 0,
       "type": "int"
+    },
+    "ios_vod_sharpen_pause_when_inactive": {
+      "code": 47408,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "ios_vod_sharpen_reuse_texture_cache": {
+      "code": 47407,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
     },
     "is_ai_mode_selector_visible": {
       "code": 24489,
@@ -12576,6 +12636,30 @@
     },
     "smb_web_bb_home_qp_surface_enabled": {
       "code": 32613,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_web_bb_recommended_suggested_audience_enabled": {
+      "code": 47425,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_web_bb_second_send_suggested_audiences_enabled": {
+      "code": 47426,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_web_bb_status_suggested_audiences_enabled": {
+      "code": 47427,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_web_bb_suggested_audience_display_order_enabled": {
+      "code": 47428,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -17212,6 +17296,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_birthday_reminders": {
+      "code": 47443,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_biz_profile_options": {
       "code": 14881,
       "debugDefaultValue": 116,
@@ -17335,6 +17425,12 @@
     "web_calling_in_call_chat_enabled": {
       "code": 42665,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_calling_in_call_chat_logging_enabled": {
+      "code": 47539,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -17798,6 +17894,12 @@
       "code": 24343,
       "debugDefaultValue": true,
       "defaultValue": true,
+      "type": "bool"
+    },
+    "web_forward_picker_contact_proximity_enabled": {
+      "code": 47536,
+      "debugDefaultValue": false,
+      "defaultValue": false,
       "type": "bool"
     },
     "web_get_msg_exist_optmise": {
@@ -19252,6 +19354,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_voip_wasm_memory_policy": {
+      "code": 47545,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "web_voip_webtransport_outgoing_max_buffered_datagrams": {
       "code": 45067,
       "debugDefaultValue": 0,
@@ -19262,6 +19370,12 @@
       "code": 35334,
       "debugDefaultValue": 500,
       "defaultValue": 500,
+      "type": "int"
+    },
+    "web_voip_worker_policy": {
+      "code": 47544,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
       "type": "int"
     },
     "web_waffle": {
@@ -19672,6 +19786,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "windows_xdr_resume_min_os_version": {
+      "code": 47476,
+      "debugDefaultValue": "10.0.26100.9550",
+      "defaultValue": "10.0.26100.9550",
+      "type": "string"
+    },
     "winrt_renderer": {
       "code": 10966,
       "debugDefaultValue": true,
@@ -19825,5 +19945,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1059363560"
+  "waVersion": "2.3000.1059559109"
 }

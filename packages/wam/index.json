@@ -2317,6 +2317,11 @@
         "SHARE_CALL_LINK_COPY": 10,
         "SHARE_CALL_LINK_SHARE_SHEET": 11,
         "SHARE_VIA_WHATSAPP": 3,
+        "SMS_APP_OPENED": 17,
+        "SMS_ENTRY_SHOWN": 13,
+        "SMS_SEND_TAP": 15,
+        "SMS_SENT": 16,
+        "SMS_SHEET_OPEN": 14,
         "TOGGLE_WAITING_ROOM": 12
       }
     },
@@ -2326,9 +2331,12 @@
       "values": {
         "BOTTOM_SHEET_CALL": 5,
         "BOTTOM_SHEET_LOBBY": 4,
+        "CALL_LINK_CALL_ADD_PEOPLE": 25,
         "CALL_LOG_INFO": 2,
         "CHAT_THREAD": 9,
         "CONTACT_PICKER": 3,
+        "DIALER_CARRIER_SHEET": 29,
+        "DIALER_STATUS_LINK": 28,
         "EVENT_CREATION": 7,
         "EVENT_CREATION_CHAT_ATTACHMENT": 11,
         "EVENT_CREATION_IN_CHAT": 8,
@@ -2339,6 +2347,8 @@
         "IN_CALL_PARTICIPANT_LIST": 24,
         "LINK_CREATION": 1,
         "LINK_CREATION_IN_CHAT": 6,
+        "NEW_CALL_SAVED_CONTACT": 26,
+        "NEW_CALL_TYPED_NUMBER": 27,
         "SCHEDULE_CALL_CALLS_TAB": 13,
         "SCHEDULE_CALL_CALLS_TAB_H_SCROLL": 22,
         "SCHEDULE_CALL_CHAT_HEADER": 14,
@@ -5557,6 +5567,17 @@
         "MISSING_DSM": 2
       }
     },
+    "DUPLICATE_LOOKUP_RESULT_TYPE": {
+      "export": "DUPLICATE_LOOKUP_RESULT_TYPE",
+      "module": "WAWebWamEnumDuplicateLookupResultType",
+      "values": {
+        "CACHE_HIT": 2,
+        "DB_PRESENT": 3,
+        "NOT_CHECKED": 1,
+        "NO_ROW": 4,
+        "UNKNOWN": 0
+      }
+    },
     "DYI_REPORT_TYPE_CODE": {
       "export": "DYI_REPORT_TYPE_CODE",
       "module": "WAWebWamEnumDyiReportTypeCode",
@@ -7866,6 +7887,7 @@
         "SETTINGS": 2,
         "STATUS": 11,
         "SUGGESTED_EDIT_PROMPT": 30,
+        "USER_PROFILE_PAGE_COVER_PHOTO": 36,
         "USER_PROFILE_PAGE_PICTURE": 5
       }
     },
@@ -10737,6 +10759,17 @@
         "VIEW_TRANSLATION": 37
       }
     },
+    "MESSAGE_DECRYPT_PHASE_TYPE": {
+      "export": "MESSAGE_DECRYPT_PHASE_TYPE",
+      "module": "WAWebWamEnumMessageDecryptPhaseType",
+      "values": {
+        "MEMORY_AFTER_OFFLINE_END": 3,
+        "MEMORY_BEFORE_OFFLINE_END": 1,
+        "PERSIST_AFTER_OFFLINE_END": 4,
+        "PERSIST_BEFORE_OFFLINE_END": 2,
+        "UNKNOWN": 0
+      }
+    },
     "MESSAGE_DISTRIBUTION_ENUM_TYPE": {
       "export": "MESSAGE_DISTRIBUTION_ENUM_TYPE",
       "module": "WAWebWamEnumMessageDistributionEnumType",
@@ -10798,6 +10831,16 @@
         "UNPIN_MESSAGE": 13,
         "UNSTAR": 8,
         "URL_FRICTION_BANNER_VIEW": 15
+      }
+    },
+    "MESSAGE_QUEUE_PATH_TYPE": {
+      "export": "MESSAGE_QUEUE_PATH_TYPE",
+      "module": "WAWebWamEnumMessageQueuePathType",
+      "values": {
+        "LEGACY": 1,
+        "ONE_QUEUE": 2,
+        "PERSISTED_INTAKE": 3,
+        "UNKNOWN": 0
       }
     },
     "MESSAGE_SECRET_ALLOWED_TYPE": {
@@ -16141,6 +16184,18 @@
         "PARTIAL_IMAGE_DOWNLOAD": 26
       }
     },
+    "STATUS_LAYOUT_MODE": {
+      "export": "STATUS_LAYOUT_MODE",
+      "module": "WAWebWamEnumStatusLayoutMode",
+      "values": {
+        "ACTIVE_CONTACTS": 6,
+        "HORIZONTAL": 1,
+        "TRAY": 4,
+        "VERTICAL_CLASSIC": 5,
+        "VERTICAL_FULL": 3,
+        "VERTICAL_PREVIEW": 2
+      }
+    },
     "STATUS_MEDIA_PICKER_FORMAT_TYPE": {
       "export": "STATUS_MEDIA_PICKER_FORMAT_TYPE",
       "module": "WAWebWamEnumStatusMediaPickerFormatType",
@@ -16883,6 +16938,7 @@
         "MINI_PLAYER": 75,
         "MISSED_ICCE_BUBBLE": 17,
         "MORE_MENU": 13,
+        "NEW_CALL_DRAWER": 81,
         "NONE": 3,
         "ONGOING_ICCE_BUBBLE": 77,
         "PARTICIPANT_LIST": 8,
@@ -17510,6 +17566,9 @@
         "INTRO_CARD_V2": 11,
         "MARKETING_MESSAGE_FEEDBACK_BUBBLE": 10,
         "MARKETING_MESSAGE_FEEDBACK_THUMBS": 14,
+        "NON_MM_FEEDBACK_LONG_PRESS": 21,
+        "NON_MM_FEEDBACK_SHEET": 22,
+        "NON_MM_FEEDBACK_THUMBS": 20,
         "NOTIFICATION": 6,
         "NUDGE_CHAT": 16,
         "OTHER": 3,
@@ -18740,6 +18799,7 @@
         "ACTION_CLICK_MESSAGE": 9,
         "ACTION_CLICK_MORE_BIZ_PROFILE": 8,
         "ACTION_CLICK_OFFERINGS": 27,
+        "ACTION_CLICK_POST": 33,
         "ACTION_CLICK_PROFILE_PHOTO": 22,
         "ACTION_CLICK_REPORT": 25,
         "ACTION_CLICK_SHOPS_ICON": 14,
@@ -18749,13 +18809,17 @@
         "ACTION_CLICK_VIDEO_CALL": 11,
         "ACTION_CLICK_VOICE_CALL": 10,
         "ACTION_CLICK_WEBSITE": 2,
+        "ACTION_COPY_POST_LINK": 35,
         "ACTION_COVER_PHOTO_IMPRESSION": 19,
         "ACTION_EXIT": 18,
         "ACTION_FB_COVER_IMAGE_FALLBACK": 32,
         "ACTION_FB_COVER_IMAGE_RENDERED": 31,
         "ACTION_IMPRESSION": 1,
+        "ACTION_LEAVE_CONFIRM_CANCEL": 37,
+        "ACTION_LEAVE_CONFIRM_PROCEED": 36,
         "ACTION_LINKED_ACCOUNTS_SHEET_OPENED": 30,
         "ACTION_LOAD": 21,
+        "ACTION_SHARE_POST": 34,
         "ACTION_SOCIAL_PROOF_RENDERED": 29
       }
     },
@@ -48521,6 +48585,12 @@
           "id": 25,
           "type": "integer"
         },
+        "duplicateLookupResult": {
+          "enum": "DUPLICATE_LOOKUP_RESULT_TYPE",
+          "falcoName": "duplicate_lookup_result",
+          "id": 33,
+          "type": "enum"
+        },
         "e2eCiphertextType": {
           "enum": "E2E_CIPHERTEXT_TYPE",
           "falcoName": "e2e_ciphertext_type",
@@ -48598,6 +48668,12 @@
           "id": 16,
           "type": "enum"
         },
+        "messageDecryptPhase": {
+          "enum": "MESSAGE_DECRYPT_PHASE_TYPE",
+          "falcoName": "message_decrypt_phase",
+          "id": 34,
+          "type": "enum"
+        },
         "messageDropReason": {
           "enum": "MESSAGE_DROP_REASON_TYPE",
           "falcoName": "message_drop_reason",
@@ -48608,6 +48684,12 @@
           "enum": "MEDIA_TYPE",
           "falcoName": "message_media_type",
           "id": 5,
+          "type": "enum"
+        },
+        "messageQueuePath": {
+          "enum": "MESSAGE_QUEUE_PATH_TYPE",
+          "falcoName": "message_queue_path",
+          "id": 35,
           "type": "enum"
         },
         "offline": {
@@ -67217,6 +67299,17 @@
           "id": 4,
           "type": "string"
         },
+        "statusLayoutMode": {
+          "enum": "STATUS_LAYOUT_MODE",
+          "falcoName": "status_layout_mode",
+          "id": 10,
+          "type": "enum"
+        },
+        "statusListExpanded": {
+          "falcoName": "status_list_expanded",
+          "id": 11,
+          "type": "boolean"
+        },
         "statusPosterHashId": {
           "falcoName": "status_poster_hash_id",
           "id": 5,
@@ -75430,7 +75523,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1059363560",
+  "waVersion": "2.3000.1059559109",
   "wireFormat": {
     "markers": {
       "event": 1,

@@ -17612,19 +17612,19 @@
                 "type": "jid"
               },
               "peer_recipient_lid": {
-                "arg": "se",
+                "arg": "ue",
                 "direction": "both",
                 "optional": true,
                 "type": "userJid"
               },
               "peer_recipient_pn": {
-                "arg": "le",
+                "arg": "se",
                 "direction": "both",
                 "optional": true,
                 "type": "userJid"
               },
               "peer_recipient_username": {
-                "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ue)",
+                "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ce)",
                 "direction": "both",
                 "optional": true,
                 "type": "string"
@@ -17636,18 +17636,18 @@
                 "type": "string"
               },
               "privacy_sensitive": {
-                "arg": "v.privacySensitive.valueOf().toString()",
+                "arg": "S.privacySensitive.valueOf().toString()",
                 "direction": "out",
                 "optional": true,
                 "type": "bool"
               },
               "push_priority": {
-                "arg": "ee",
+                "arg": "te",
                 "direction": "both",
                 "type": "string"
               },
               "recipient": {
-                "arg": "R",
+                "arg": "L",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17761,7 +17761,7 @@
                   "agent_engagement_type": {
                     "direction": "both",
                     "optional": true,
-                    "raw": "A(i||C,a,s)",
+                    "raw": "F(i||C,a,s)",
                     "type": "string"
                   },
                   "client_thread_id": {
@@ -18580,6 +18580,11 @@
               },
               {
                 "attrs": {
+                  "bot_product": {
+                    "direction": "both",
+                    "raw": "n[0]",
+                    "type": "string"
+                  },
                   "eph_setting": {
                     "arg": "m",
                     "direction": "both",
@@ -37430,19 +37435,19 @@
             "type": "jid"
           },
           "peer_recipient_lid": {
-            "arg": "se",
+            "arg": "ue",
             "direction": "both",
             "optional": true,
             "type": "userJid"
           },
           "peer_recipient_pn": {
-            "arg": "le",
+            "arg": "se",
             "direction": "both",
             "optional": true,
             "type": "userJid"
           },
           "peer_recipient_username": {
-            "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ue)",
+            "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ce)",
             "direction": "both",
             "optional": true,
             "type": "string"
@@ -37454,18 +37459,18 @@
             "type": "string"
           },
           "privacy_sensitive": {
-            "arg": "v.privacySensitive.valueOf().toString()",
+            "arg": "S.privacySensitive.valueOf().toString()",
             "direction": "out",
             "optional": true,
             "type": "bool"
           },
           "push_priority": {
-            "arg": "ee",
+            "arg": "te",
             "direction": "both",
             "type": "string"
           },
           "recipient": {
-            "arg": "R",
+            "arg": "L",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37579,7 +37584,7 @@
               "agent_engagement_type": {
                 "direction": "both",
                 "optional": true,
-                "raw": "A(i||C,a,s)",
+                "raw": "F(i||C,a,s)",
                 "type": "string"
               },
               "client_thread_id": {
@@ -38398,6 +38403,11 @@
           },
           {
             "attrs": {
+              "bot_product": {
+                "direction": "both",
+                "raw": "n[0]",
+                "type": "string"
+              },
               "eph_setting": {
                 "arg": "m",
                 "direction": "both",
@@ -42564,5 +42574,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1059363560"
+  "waVersion": "2.3000.1059559109"
 }

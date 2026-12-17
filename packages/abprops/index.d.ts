@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059363560
+// WhatsApp Version: 2.3000.1059559109
 
 // Wire type of a config value. The server always sends `configValue` as a
 // string; the client decodes it with this type
@@ -178,10 +178,12 @@ export declare const WA_ABPROPS: {
     readonly ai_hatch_integration_history_sync_enabled: { readonly code: 26517; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_hatch_integration_history_sync_pre_chatd_enabled: { readonly code: 26445; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_hatch_integration_tab_enabled: { readonly code: 27356; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly ai_hatch_interests_enabled: { readonly code: 47487; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly ai_hatch_invite_link_local_preview_enabled: { readonly code: 45326; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly ai_hatch_m2m_activation_notice_id: { readonly code: 46552; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly ai_hatch_m2m_consent_enabled: { readonly code: 46299; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly ai_hatch_m2m_feature_specific_consent_enabled: { readonly code: 46791; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly ai_hatch_m2m_feature_specific_consent_region_enabled: { readonly code: 47459; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_hatch_m2m_notice_id: { readonly code: 46301; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly ai_hatch_manage_subscription_enabled: { readonly code: 34521; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly ai_hatch_manage_subscription_url: { readonly code: 34840; readonly type: "string"; readonly defaultValue: "https://www.whatsapp.com/"; readonly debugDefaultValue: "https://www.whatsapp.com/" }
@@ -1287,7 +1289,13 @@ export declare const WA_ABPROPS: {
     readonly group_from_group_ban_risk_mitigation_enabled: { readonly code: 34955; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_after_join_prerequisites: { readonly code: 28787; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_after_join_sender_prerequisites: { readonly code: 35987; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
+    readonly group_history_bulk_send_default_message_count: { readonly code: 47405; readonly type: "int"; readonly defaultValue: 100; readonly debugDefaultValue: 100 }
     readonly group_history_bulk_send_enabled: { readonly code: 47070; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly group_history_bulk_send_lookback_secs: { readonly code: 47404; readonly type: "int"; readonly defaultValue: 604800; readonly debugDefaultValue: 604800 }
+    readonly group_history_bulk_send_max_bundles: { readonly code: 47401; readonly type: "int"; readonly defaultValue: 5; readonly debugDefaultValue: 5 }
+    readonly group_history_bulk_send_max_recipients: { readonly code: 47402; readonly type: "int"; readonly defaultValue: 50; readonly debugDefaultValue: 50 }
+    readonly group_history_bulk_send_min_eligible_joiners: { readonly code: 47406; readonly type: "int"; readonly defaultValue: 1; readonly debugDefaultValue: 1 }
+    readonly group_history_bulk_send_min_share_percent: { readonly code: 47403; readonly type: "int"; readonly defaultValue: 85; readonly debugDefaultValue: 85 }
     readonly group_history_bump_message_id: { readonly code: 16346; readonly type: "int"; readonly defaultValue: 200; readonly debugDefaultValue: 200 }
     readonly group_history_bundle_time_limit_receiver_enforcement_secs: { readonly code: 25910; readonly type: "int"; readonly defaultValue: 1209600; readonly debugDefaultValue: 1209600 }
     readonly group_history_cta_stored_window_enabled: { readonly code: 40108; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -1428,6 +1436,8 @@ export declare const WA_ABPROPS: {
     readonly ios_reaction_picker_wds_header_enabled: { readonly code: 33885; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ios_status_vsr_current_item_only_enabled: { readonly code: 45305; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ios_status_vsr_model_keep_alive_s: { readonly code: 45306; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
+    readonly ios_vod_sharpen_pause_when_inactive: { readonly code: 47408; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly ios_vod_sharpen_reuse_texture_cache: { readonly code: 47407; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_ai_mode_selector_visible: { readonly code: 24489; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_expand_fmx_account_age_bolded_non_auto_expose: { readonly code: 26549; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_expand_fmx_account_age_ui_enabled: { readonly code: 26548; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -2101,6 +2111,10 @@ export declare const WA_ABPROPS: {
     readonly smb_web_bb_home_for_you_enabled: { readonly code: 44965; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_web_bb_home_for_you_refresh_ttl_sec: { readonly code: 44966; readonly type: "int"; readonly defaultValue: 3600; readonly debugDefaultValue: 3600 }
     readonly smb_web_bb_home_qp_surface_enabled: { readonly code: 32613; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly smb_web_bb_recommended_suggested_audience_enabled: { readonly code: 47425; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly smb_web_bb_second_send_suggested_audiences_enabled: { readonly code: 47426; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly smb_web_bb_status_suggested_audiences_enabled: { readonly code: 47427; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly smb_web_bb_suggested_audience_display_order_enabled: { readonly code: 47428; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_web_business_broadcast_broadcast_audience_details_dialog: { readonly code: 45230; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_web_business_broadcast_for_you_reset_on_reentry: { readonly code: 44823; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_web_business_broadcast_home_redesign: { readonly code: 44473; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -2873,6 +2887,7 @@ export declare const WA_ABPROPS: {
     readonly web_bb_nav_entrypoint_enabled: { readonly code: 44516; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_bb_nav_entrypoint_target: { readonly code: 44567; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_bbo_enable_appointment_message: { readonly code: 41467; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly web_birthday_reminders: { readonly code: 47443; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_biz_profile_options: { readonly code: 14881; readonly type: "int"; readonly defaultValue: 116; readonly debugDefaultValue: 116 }
     readonly web_biz_quality_telemetry_enabled: { readonly code: 27855; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_biz_quality_telemetry_message_clicks_enabled: { readonly code: 27854; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -2894,6 +2909,7 @@ export declare const WA_ABPROPS: {
     readonly web_call_push_notification_require_interaction: { readonly code: 36911; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_calling_auto_popout_video: { readonly code: 28046; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_calling_in_call_chat_enabled: { readonly code: 42665; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly web_calling_in_call_chat_logging_enabled: { readonly code: 47539; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_calling_incoming_accept_pulse_enabled: { readonly code: 35144; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_calling_join_button_pulse_enabled: { readonly code: 35143; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_calling_missed_call_banner: { readonly code: 39016; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
@@ -2971,6 +2987,7 @@ export declare const WA_ABPROPS: {
     readonly web_evolve_about_send_enabled: { readonly code: 5347; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_filtered_contacts_coalesce_recompute: { readonly code: 42190; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_force_lid_chats_in_history: { readonly code: 24343; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
+    readonly web_forward_picker_contact_proximity_enabled: { readonly code: 47536; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_get_msg_exist_optmise: { readonly code: 29880; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_getters_clear_caches_on_memory_over_mb: { readonly code: 38036; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 500 }
     readonly web_getters_clear_caches_on_memory_pressure: { readonly code: 38034; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -3213,8 +3230,10 @@ export declare const WA_ABPROPS: {
     readonly web_voip_video_mid_cap_height: { readonly code: 28044; readonly type: "int"; readonly defaultValue: 360; readonly debugDefaultValue: 360 }
     readonly web_voip_video_mid_cap_width: { readonly code: 28043; readonly type: "int"; readonly defaultValue: 640; readonly debugDefaultValue: 640 }
     readonly web_voip_video_presentation_orientation_fix: { readonly code: 35716; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly web_voip_wasm_memory_policy: { readonly code: 47545; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_webtransport_outgoing_max_buffered_datagrams: { readonly code: 45067; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_webtransport_timeout_before_sctp_fallback_ms: { readonly code: 35334; readonly type: "int"; readonly defaultValue: 500; readonly debugDefaultValue: 500 }
+    readonly web_voip_worker_policy: { readonly code: 47544; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_waffle: { readonly code: 14300; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_whats_new_auto_modal: { readonly code: 29621; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_whats_new_auto_modal_content_version: { readonly code: 33475; readonly type: "int"; readonly defaultValue: 2; readonly debugDefaultValue: 2 }
@@ -3283,6 +3302,7 @@ export declare const WA_ABPROPS: {
     readonly windows_contacts_sync_interval: { readonly code: 24882; readonly type: "int"; readonly defaultValue: 60; readonly debugDefaultValue: 5 }
     readonly windows_graceful_degradation_version: { readonly code: 8454; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly windows_hybrid_offline_launch_enabled: { readonly code: 45182; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly windows_xdr_resume_min_os_version: { readonly code: 47476; readonly type: "string"; readonly defaultValue: "10.0.26100.9550"; readonly debugDefaultValue: "10.0.26100.9550" }
     readonly winrt_renderer: { readonly code: 10966; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly wmi_async_await_prep: { readonly code: 29197; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly wmi_async_await_prep_decrypt: { readonly code: 35094; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -6605,6 +6625,26 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 47368: "guest_calling_discoverability_logging_enabled"
     readonly 47391: "ai_web_media_editor_canonical_enabled"
     readonly 47393: "ai_web_media_editor_canonical_tools"
+    readonly 47401: "group_history_bulk_send_max_bundles"
+    readonly 47402: "group_history_bulk_send_max_recipients"
+    readonly 47403: "group_history_bulk_send_min_share_percent"
+    readonly 47404: "group_history_bulk_send_lookback_secs"
+    readonly 47405: "group_history_bulk_send_default_message_count"
+    readonly 47406: "group_history_bulk_send_min_eligible_joiners"
+    readonly 47407: "ios_vod_sharpen_reuse_texture_cache"
+    readonly 47408: "ios_vod_sharpen_pause_when_inactive"
+    readonly 47425: "smb_web_bb_recommended_suggested_audience_enabled"
+    readonly 47426: "smb_web_bb_second_send_suggested_audiences_enabled"
+    readonly 47427: "smb_web_bb_status_suggested_audiences_enabled"
+    readonly 47428: "smb_web_bb_suggested_audience_display_order_enabled"
+    readonly 47443: "web_birthday_reminders"
+    readonly 47459: "ai_hatch_m2m_feature_specific_consent_region_enabled"
+    readonly 47476: "windows_xdr_resume_min_os_version"
+    readonly 47487: "ai_hatch_interests_enabled"
+    readonly 47536: "web_forward_picker_contact_proximity_enabled"
+    readonly 47539: "web_calling_in_call_chat_logging_enabled"
+    readonly 47544: "web_voip_worker_policy"
+    readonly 47545: "web_voip_wasm_memory_policy"
 }
 
 export declare const WA_GROUP_ABPROPS_BY_CODE: {

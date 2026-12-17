@@ -12992,7 +12992,7 @@
               "task_id": "string"
             }
           },
-          "entry_point": "enum:MAIBA_ASYNC_TASK",
+          "entry_point": "enum:MAIBA_ASYNC_TASK|VERIFICATION_CENTER_START_VERIFICATION",
           "human_handover_lobby_case_closed_timestamp": "string",
           "human_handover_lobby_case_created_timestamp": "string",
           "human_handover_lobby_state": "string",
@@ -13285,7 +13285,7 @@
           "error": "boolean",
           "expires_at": "string",
           "state_revision": "number",
-          "status": "enum:PREPARED"
+          "status": "string"
         }
       },
       "variables": [
@@ -13823,7 +13823,7 @@
                       "data_viz_type": "string",
                       "date_range": "string",
                       "dates": "unknown",
-                      "delta": "number",
+                      "delta": "unknown",
                       "dependencies_met": [
                         {
                           "ref": "unknown",
@@ -13950,7 +13950,7 @@
                         {
                           "benchmark": "unknown",
                           "dates": "unknown",
-                          "delta": "number",
+                          "delta": "unknown",
                           "label": "string",
                           "metric_value": "unknown",
                           "note": "string",
@@ -22267,6 +22267,31 @@
       "variables": [],
       "variablesShape": {}
     },
+    "OrgUpdateNotificationHandler": {
+      "docId": "28963912629954605",
+      "operationKind": "query",
+      "originalName": "WAWebMexOrgUpdateNotificationHandlerQuery",
+      "response": {
+        "xwa2_notify_org_on_update": {
+          "cover_photo": {
+            "handle": "string",
+            "uri": "string"
+          },
+          "description": "string",
+          "icon": {
+            "handle": "string",
+            "uri": "string"
+          },
+          "member_tag_options": "unknown",
+          "name": "string",
+          "org_id": "string",
+          "org_updated_ts_usec": "unknown",
+          "status": "string"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "PaymentsPasskeyHasCredential": {
       "docId": "36878915648418618",
       "operationKind": "query",
@@ -24533,7 +24558,7 @@
       }
     },
     "SmbAppointmentArchiveService": {
-      "docId": "41345186348412973",
+      "docId": "30333656246321418",
       "operationKind": "mutation",
       "originalName": "WAWebSmbAppointmentArchiveServiceJobMutation",
       "response": {
@@ -24562,6 +24587,7 @@
             "location_types": "unknown",
             "max_advance_days": "number",
             "min_notice_minutes": "number",
+            "slot_capacity": "number",
             "state": "string",
             "timezone_id": "string",
             "title": "string"
@@ -24576,7 +24602,7 @@
       }
     },
     "SmbAppointmentBook": {
-      "docId": "29087759367589478",
+      "docId": "28464920236518205",
       "operationKind": "mutation",
       "originalName": "WAWebSmbAppointmentBookJobMutation",
       "response": {
@@ -24585,6 +24611,7 @@
             "booked_by": "unknown",
             "booking_form_answers_json": "unknown",
             "business_note": "string",
+            "capacity": "number",
             "custom_location_text": "string",
             "customer_lid": "string",
             "customer_note": "string",
@@ -24593,16 +24620,26 @@
             "kind": "enum:BOOKING",
             "location": "unknown",
             "location_type": "string",
+            "participants": [
+              {
+                "booking_form_answers_json": "unknown",
+                "customer_lid": "string",
+                "customer_note": "string",
+                "id": "string",
+                "status": "string"
+              }
+            ],
             "service": {
               "color": "string",
               "id": "string",
               "title": "string"
             },
             "start": "string",
-            "status": "enum:CONFIRMED",
+            "status": "string",
             "timezone_id": "string",
             "title": "string",
-            "update_time": "string"
+            "update_time": "string",
+            "version": "number"
           }
         }
       },
@@ -24614,7 +24651,7 @@
       }
     },
     "SmbAppointmentCreateService": {
-      "docId": "29391027857232918",
+      "docId": "40696214336660296",
       "operationKind": "mutation",
       "originalName": "WAWebSmbAppointmentCreateServiceJobMutation",
       "response": {
@@ -24643,6 +24680,7 @@
             "location_types": "unknown",
             "max_advance_days": "number",
             "min_notice_minutes": "number",
+            "slot_capacity": "number",
             "state": "string",
             "timezone_id": "string",
             "title": "string"
@@ -24657,7 +24695,7 @@
       }
     },
     "SmbAppointmentServicesFetch": {
-      "docId": "30615918991331438",
+      "docId": "29844325798538165",
       "operationKind": "query",
       "originalName": "WAWebSmbAppointmentServicesFetchJobQuery",
       "response": {
@@ -24687,6 +24725,7 @@
               "location_types": "unknown",
               "max_advance_days": "number",
               "min_notice_minutes": "number",
+              "slot_capacity": "number",
               "state": "enum:ACTIVE|ARCHIVED",
               "timezone_id": "string",
               "title": "string"
@@ -24727,7 +24766,7 @@
       }
     },
     "SmbAppointmentUpdateService": {
-      "docId": "30378980165123520",
+      "docId": "29615651751424423",
       "operationKind": "mutation",
       "originalName": "WAWebSmbAppointmentUpdateServiceJobMutation",
       "response": {
@@ -24756,6 +24795,7 @@
             "location_types": "unknown",
             "max_advance_days": "number",
             "min_notice_minutes": "number",
+            "slot_capacity": "number",
             "state": "enum:ACTIVE",
             "timezone_id": "string",
             "title": "string"
@@ -24770,7 +24810,7 @@
       }
     },
     "SmbAppointmentsFetch": {
-      "docId": "29530746999920725",
+      "docId": "29620209057632428",
       "operationKind": "query",
       "originalName": "WAWebSmbAppointmentsFetchJobQuery",
       "response": {
@@ -24780,6 +24820,7 @@
               "booked_by": "unknown",
               "booking_form_answers_json": "unknown",
               "business_note": "string",
+              "capacity": "number",
               "custom_location_text": "string",
               "customer_lid": "string",
               "customer_note": "string",
@@ -24788,16 +24829,26 @@
               "kind": "enum:BOOKING",
               "location": "unknown",
               "location_type": "string",
+              "participants": [
+                {
+                  "booking_form_answers_json": "unknown",
+                  "customer_lid": "string",
+                  "customer_note": "string",
+                  "id": "string",
+                  "status": "string"
+                }
+              ],
               "service": {
                 "color": "string",
                 "id": "string",
                 "title": "string"
               },
               "start": "string",
-              "status": "enum:CONFIRMED|REQUESTED",
+              "status": "string",
               "timezone_id": "string",
               "title": "string",
-              "update_time": "string"
+              "update_time": "string",
+              "version": "number"
             }
           ],
           "next_cursor": "string"
@@ -25775,7 +25826,7 @@
                 "start_minute": "number"
               }
             ],
-            "timezone": "unknown"
+            "timezone": "string"
           }
         }
       },
@@ -25837,6 +25888,61 @@
         "input": {}
       }
     },
+    "WorkPublicIdentityFetchJobContacts": {
+      "docId": "30003273869280837",
+      "operationKind": "query",
+      "originalName": "WAWebWorkPublicIdentityFetchJobContactsQuery",
+      "response": {
+        "xwa_whatsapp_for_work_public_work_contact_info": [
+          {
+            "is_work_hours_public": "boolean",
+            "lid": "string",
+            "public_org_info": {
+              "id": "string",
+              "logo_handle": "string",
+              "logo_url": "string",
+              "name": "string"
+            },
+            "status": "enum:NOT_WORK",
+            "work_hours": "number",
+            "work_org_id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "includeCards",
+        "lids"
+      ],
+      "variablesShape": {
+        "includeCards": "unknown",
+        "lids": [
+          "string"
+        ]
+      }
+    },
+    "WorkPublicIdentityFetchJobOrgs": {
+      "docId": "29829451713317681",
+      "operationKind": "query",
+      "originalName": "WAWebWorkPublicIdentityFetchJobOrgsQuery",
+      "response": {
+        "xwa_whatsapp_for_work_public_org_info": [
+          {
+            "id": "string",
+            "logo_handle": "string",
+            "logo_url": "string",
+            "name": "string"
+          }
+        ]
+      },
+      "variables": [
+        "ids"
+      ],
+      "variablesShape": {
+        "ids": [
+          "string"
+        ]
+      }
+    },
     "makeA2UIBusinessNameValidator": {
       "docId": "29768311569426182",
       "operationKind": "query",
@@ -25883,32 +25989,6 @@
               "read_time": "string"
             }
           ]
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": {}
-      }
-    },
-    "prepareMAIBARecommendationOpeningPrompt": {
-      "docId": "40716559671292438",
-      "operationKind": "mutation",
-      "originalName": "prepareMAIBARecommendationOpeningPromptMutation",
-      "response": {
-        "xfb_maiba_open_recommendation_thread": {
-          "ad_objects": [
-            {
-              "id": "string",
-              "name": "string"
-            }
-          ],
-          "card_body": "string",
-          "card_title": "string",
-          "conversation_id": "enum:ACCOUNT_PERFORMANCE|ANOMALY|ASYNC_TASK_RESULT_ACTION_NEEDED|ASYNC_TASK_RESULT_READ_ONLY|ERRORS|LLM_RECOMMENDATION|LOW_PERFORMER|MFR_RECOMMENDATION|SAVED_ANALYSIS_REPORT",
-          "recommendation_text": "string",
-          "should_send_opening_prompt": "boolean"
         }
       },
       "variables": [
@@ -28847,5 +28927,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1059363560"
+  "waVersion": "2.3000.1059559109"
 }
