@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059559109
+// WhatsApp Version: 2.3000.1059793273
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -2371,11 +2371,6 @@ const WA_WAM_ENUMS = Object.freeze({
         'SHARE_CALL_LINK_COPY': 10,
         'SHARE_CALL_LINK_SHARE_SHEET': 11,
         'SHARE_VIA_WHATSAPP': 3,
-        'SMS_APP_OPENED': 17,
-        'SMS_ENTRY_SHOWN': 13,
-        'SMS_SEND_TAP': 15,
-        'SMS_SENT': 16,
-        'SMS_SHEET_OPEN': 14,
         'TOGGLE_WAITING_ROOM': 12
         })
     }),
@@ -2385,12 +2380,9 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'BOTTOM_SHEET_CALL': 5,
         'BOTTOM_SHEET_LOBBY': 4,
-        'CALL_LINK_CALL_ADD_PEOPLE': 25,
         'CALL_LOG_INFO': 2,
         'CHAT_THREAD': 9,
         'CONTACT_PICKER': 3,
-        'DIALER_CARRIER_SHEET': 29,
-        'DIALER_STATUS_LINK': 28,
         'EVENT_CREATION': 7,
         'EVENT_CREATION_CHAT_ATTACHMENT': 11,
         'EVENT_CREATION_IN_CHAT': 8,
@@ -2401,8 +2393,6 @@ const WA_WAM_ENUMS = Object.freeze({
         'IN_CALL_PARTICIPANT_LIST': 24,
         'LINK_CREATION': 1,
         'LINK_CREATION_IN_CHAT': 6,
-        'NEW_CALL_SAVED_CONTACT': 26,
-        'NEW_CALL_TYPED_NUMBER': 27,
         'SCHEDULE_CALL_CALLS_TAB': 13,
         'SCHEDULE_CALL_CALLS_TAB_H_SCROLL': 22,
         'SCHEDULE_CALL_CHAT_HEADER': 14,
@@ -5632,6 +5622,23 @@ const WA_WAM_ENUMS = Object.freeze({
         'UNKNOWN': 0
         })
     }),
+    DUPLICATE_ORIGINAL_STATE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumDuplicateOriginalStateType',
+        export: 'DUPLICATE_ORIGINAL_STATE_TYPE',
+        values: Object.freeze({
+        'CENSORED_EVICTION': 7,
+        'CENSORED_WARMUP': 8,
+        'EARLIER_COPY_FAILED': 6,
+        'EARLIER_COPY_IN_FLIGHT_STAGED': 3,
+        'EARLIER_COPY_IN_FLIGHT_UNSTAGED': 2,
+        'EARLIER_COPY_PLACEHOLDER_WRITTEN': 5,
+        'EARLIER_COPY_WRITTEN': 4,
+        'NONE_SEEN': 1,
+        'NOT_SAMPLED': 9,
+        'UNKNOWN': 0,
+        'UNSUPPORTED_REALM': 10
+        })
+    }),
     DYI_REPORT_TYPE_CODE: Object.freeze({
         module: 'WAWebWamEnumDyiReportTypeCode',
         export: 'DYI_REPORT_TYPE_CODE',
@@ -7421,6 +7428,26 @@ const WA_WAM_ENUMS = Object.freeze({
         'NOTIF_CLICKED_BUTTON_2': 5,
         'NOTIF_DELIVERED': 1,
         'NOTIF_SHOWN': 2
+        })
+    }),
+    HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION: Object.freeze({
+        module: 'WAWebWamEnumHarmfulFileWarningClickthroughAction',
+        export: 'HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION',
+        values: Object.freeze({
+        'CANCEL': 0,
+        'DIALOG_DISMISSED': 2,
+        'DIALOG_OPEN': 4,
+        'LEARN_MORE': 3,
+        'OPEN': 1
+        })
+    }),
+    HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP: Object.freeze({
+        module: 'WAWebWamEnumHarmfulFileWarningSenderRelationship',
+        export: 'HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP',
+        values: Object.freeze({
+        'CONTACT': 1,
+        'NON_CONTACT': 0,
+        'SIDE_CONTACT': 2
         })
     }),
     HASH_VERIFICATION_FAILURE_TYPE: Object.freeze({
@@ -16247,7 +16274,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'TRAY': 4,
         'VERTICAL_CLASSIC': 5,
         'VERTICAL_FULL': 3,
-        'VERTICAL_PREVIEW': 2
+        'VERTICAL_PREVIEW': 2,
+        'VERTICAL_PREVIEW_NO_VIEW_MORE': 7
         })
     }),
     STATUS_MEDIA_PICKER_FORMAT_TYPE: Object.freeze({
@@ -16992,7 +17020,6 @@ const WA_WAM_ENUMS = Object.freeze({
         'MINI_PLAYER': 75,
         'MISSED_ICCE_BUBBLE': 17,
         'MORE_MENU': 13,
-        'NEW_CALL_DRAWER': 81,
         'NONE': 3,
         'ONGOING_ICCE_BUBBLE': 77,
         'PARTICIPANT_LIST': 8,
@@ -19934,6 +19961,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'RESET_DEFAULT_REACTIONS': 43,
         'SUBSCRIPTIONS_ENTRY_POINT': 20,
         'SUBSCRIPTIONS_ENTRY_POINT_LIST_ITEM': 7,
+        'TRY_AGAIN_BUTTON': 55,
         'TURN_ON_BACKUP': 44,
         'UNDO_BUTTON': 6,
         'UPSELL_CARD': 37,
@@ -20193,6 +20221,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'ON_WAITLIST_BOTTOMSHEET': 2,
         'ORIGINAL_MEDIA': 123,
         'PAYMENT_CHECKOUT': 53,
+        'PRICE_LOAD_FAILED_BOTTOMSHEET': 127,
         'PRIVACY_INTERSTITIAL': 22,
         'PROMO_BOTTOMSHEET': 8,
         'PROMO_ELIGIBILITY_CHECK': 39,
@@ -25902,6 +25931,20 @@ const WA_WAM_EVENTS = Object.freeze({
             webcFilteredContactsSize: Object.freeze({ id: 208, type: 'integer', falcoName: 'webc_filtered_contacts_size' })
         })
     }),
+    DangerousFileOpenStatsV2: Object.freeze({
+        id: 6708,
+        falcoName: 'wam_dangerous_file_open_stats_v2',
+        channel: 'private',
+        privateStatsIdInt: 0,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            harmfulFileWarningClickthroughAction: Object.freeze({ id: 1, type: 'enum', enum: 'HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION', falcoName: 'harmful_file_warning_clickthrough_action' }),
+            harmfulFileWarningSenderRelationship: Object.freeze({ id: 2, type: 'enum', enum: 'HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP', falcoName: 'harmful_file_warning_sender_relationship' })
+        })
+    }),
     DeepLinkClick: Object.freeze({
         id: 1156,
         falcoName: 'wam_deep_link_click',
@@ -27300,6 +27343,7 @@ const WA_WAM_EVENTS = Object.freeze({
             botType: Object.freeze({ id: 14, type: 'enum', enum: 'BOT_TYPE', falcoName: 'bot_type' }),
             dedupKey: Object.freeze({ id: 25, type: 'integer', falcoName: 'dedup_key' }),
             duplicateLookupResult: Object.freeze({ id: 33, type: 'enum', enum: 'DUPLICATE_LOOKUP_RESULT_TYPE', falcoName: 'duplicate_lookup_result' }),
+            duplicateOriginalState: Object.freeze({ id: 36, type: 'enum', enum: 'DUPLICATE_ORIGINAL_STATE_TYPE', falcoName: 'duplicate_original_state' }),
             e2eCiphertextType: Object.freeze({ id: 1, type: 'enum', enum: 'E2E_CIPHERTEXT_TYPE', falcoName: 'e2e_ciphertext_type' }),
             e2eDestination: Object.freeze({ id: 2, type: 'enum', enum: 'E2E_DESTINATION', falcoName: 'e2e_destination' }),
             e2eFailureReason: Object.freeze({ id: 9, type: 'enum', enum: 'E2E_FAILURE_REASON', falcoName: 'e2e_failure_reason' }),

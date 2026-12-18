@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059559109
+// WhatsApp Version: 2.3000.1059793273
 
 // Wire type of a config value. The server always sends `configValue` as a
 // string; the client decodes it with this type
@@ -331,13 +331,13 @@ export declare const WA_ABPROPS: {
     readonly ai_tab_unread_badge_recency_window_hours: { readonly code: 29800; readonly type: "int"; readonly defaultValue: -1; readonly debugDefaultValue: -1 }
     readonly ai_tee_chatd_message_send_enabled: { readonly code: 32908; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_tee_cluster_enabled: { readonly code: 37424; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly ai_tee_cluster_test_request_enabled: { readonly code: 37426; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_ugc_hide_enabled: { readonly code: 20041; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_ugc_not_an_expert_enabled: { readonly code: 17285; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_unified_response_forwarding_sender_web_timestamp: { readonly code: 32008; readonly type: "int"; readonly defaultValue: 1781582400; readonly debugDefaultValue: 1781582400 }
     readonly ai_unified_response_imagine_receiver_web_enabled: { readonly code: 24109; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_unified_response_mutation_enabled: { readonly code: 17805; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly ai_unified_response_qpl_logging: { readonly code: 24484; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
-    readonly ai_unified_response_receiver_web_enabled: { readonly code: 23348; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_unified_response_receiver_web_enabled_v2: { readonly code: 25929; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ai_unified_response_receiver_web_timestamp_v2: { readonly code: 25930; readonly type: "int"; readonly defaultValue: 1772082000; readonly debugDefaultValue: 1772082000 }
     readonly ai_unified_response_sender_web_enabled: { readonly code: 23347; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -397,6 +397,7 @@ export declare const WA_ABPROPS: {
     readonly aura_group_reactions_server_field_enabled: { readonly code: 42442; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly aura_kill_switch: { readonly code: 28345; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly aura_live_read_receipts_enabled: { readonly code: 39620; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly aura_media_editor_premium_sticker_gate_kill_switch: { readonly code: 47687; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly aura_media_offload_benefit_active: { readonly code: 29308; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly aura_media_offload_enabled: { readonly code: 29391; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly aura_native_benefit_previews_bottom_button_variant: { readonly code: 42578; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
@@ -600,6 +601,7 @@ export declare const WA_ABPROPS: {
     readonly business_broadcast_insights_sync_past_x_days: { readonly code: 27082; readonly type: "int"; readonly defaultValue: 30; readonly debugDefaultValue: 30 }
     readonly business_broadcast_mv_credits_expired_days: { readonly code: 42715; readonly type: "int"; readonly defaultValue: 3; readonly debugDefaultValue: 3 }
     readonly business_broadcasts_syncd_wam_logging: { readonly code: 28277; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly business_chats_folder_kill_switch_enabled: { readonly code: 33287; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly business_folder_banner_content_version: { readonly code: 46443; readonly type: "int"; readonly defaultValue: 1; readonly debugDefaultValue: 1 }
     readonly business_holdouts_client_version: { readonly code: 46428; readonly type: "int"; readonly defaultValue: 1; readonly debugDefaultValue: 1 }
     readonly business_tool_enhanced_logging: { readonly code: 4427; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -896,6 +898,7 @@ export declare const WA_ABPROPS: {
     readonly contact_manager_mvp_enabled: { readonly code: 37166; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly contact_manager_sub_gating_enabled: { readonly code: 38023; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly contact_sharing_name_edit_enabled: { readonly code: 45103; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly contacts_periodic_fullsync_internval: { readonly code: 39880; readonly type: "int"; readonly defaultValue: 168; readonly debugDefaultValue: 168 }
     readonly context_menu_content_fix: { readonly code: 34337; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly country_client_gating_enabled: { readonly code: 1105; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly coupon_copy_button_url: { readonly code: 3631; readonly type: "string"; readonly defaultValue: "https://www.whatsapp.com/coupon?code="; readonly debugDefaultValue: "https://www.whatsapp.com/coupon?code=" }
@@ -917,7 +920,7 @@ export declare const WA_ABPROPS: {
     readonly ctwa_3pd_data_sharing_title_change: { readonly code: 29332; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ctwa_3pd_opt_out_counter_optimization_enabled: { readonly code: 24984; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly ctwa_3pd_per_customer_data_sharing_always_shown: { readonly code: 37186; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
-    readonly ctwa_3pd_post_dc_depth_limit: { readonly code: 24061; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 7 }
+    readonly ctwa_3pd_post_dc_depth_limit: { readonly code: 24061; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly ctwa_ad_account_nonce_push_wait_timeout_web: { readonly code: 8664; readonly type: "int"; readonly defaultValue: 20; readonly debugDefaultValue: 20 }
     readonly ctwa_ad_account_nonce_retries_max_web: { readonly code: 8663; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly ctwa_ad_account_token_storage_kill_switch_web: { readonly code: 8166; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: false }
@@ -1306,6 +1309,7 @@ export declare const WA_ABPROPS: {
     readonly group_history_new_user_threshold_receiver_enforcement_secs: { readonly code: 30345; readonly type: "int"; readonly defaultValue: 2592000; readonly debugDefaultValue: 2592000 }
     readonly group_history_new_user_threshold_secs: { readonly code: 30333; readonly type: "int"; readonly defaultValue: 2592000; readonly debugDefaultValue: 2592000 }
     readonly group_history_notice_receive: { readonly code: 15722; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly group_history_notice_view_details_enabled: { readonly code: 47771; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_out_of_window_pin_sender: { readonly code: 26037; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_out_of_window_pins_receiver: { readonly code: 26039; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_per_group_toggle_md_sync: { readonly code: 36501; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -1444,7 +1448,7 @@ export declare const WA_ABPROPS: {
     readonly is_expand_fmx_enabled_non_auto_expose: { readonly code: 26551; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly is_expand_fmx_mex_enabled: { readonly code: 26550; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_guest_calling_eligible: { readonly code: 35115; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
-    readonly is_individual_suspicious_fmx_enabled: { readonly code: 26191; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly is_individual_suspicious_fmx_enabled: { readonly code: 26191; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_internal_tester: { readonly code: 2945; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly is_meta_employee_or_internal_tester: { readonly code: 1777; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly is_part_of_gsc_experiment: { readonly code: 14279; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -1708,7 +1712,6 @@ export declare const WA_ABPROPS: {
     readonly parent_group_subgroup_filter: { readonly code: 3147; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly parent_group_view_enabled: { readonly code: 982; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly parent_group_view_enabled_for_smb_on_web: { readonly code: 2205; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
-    readonly parse_encrypted_dsm_msg_fix: { readonly code: 26772; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payment_br_holdout: { readonly code: 14358; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payment_integrity_friction_p2m_upr_copy_enabled: { readonly code: 34874; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payment_integrity_friction_p2m_upr_enabled: { readonly code: 35286; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -1749,8 +1752,11 @@ export declare const WA_ABPROPS: {
     readonly payments_receipt_and_state_copy_pix_key_p2p: { readonly code: 36791; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_receipt_and_state_details_kill_switch: { readonly code: 37686; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_receipt_and_state_hide_bubble_add_receipt: { readonly code: 41705; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly payments_receipt_and_state_p2m: { readonly code: 47678; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly payments_receipt_and_state_p2p: { readonly code: 47677; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_receipt_and_state_web_state_hide_kill_switch: { readonly code: 37818; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_row_upr_buyer_logging: { readonly code: 35965; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly payments_upi_enhanced_photo_received_message_migration_receiver_enabled: { readonly code: 47625; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_upr_algeria_enabled: { readonly code: 35026; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_angola_enabled: { readonly code: 35054; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_argentina_enabled: { readonly code: 33887; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -1800,6 +1806,7 @@ export declare const WA_ABPROPS: {
     readonly payments_upr_paraguay_enabled: { readonly code: 36357; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly payments_upr_peru_enabled: { readonly code: 33890; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_upr_qatar_enabled: { readonly code: 35578; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly payments_upr_receipt_bubble_collapse_enabled: { readonly code: 47755; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly payments_upr_saudi_arabia_enabled: { readonly code: 33886; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly payments_upr_send_key_from_web: { readonly code: 32826; readonly type: "string"; readonly defaultValue: ""; readonly debugDefaultValue: " MX, ID, HK, TW, AE, EG, TR" }
     readonly payments_upr_senegal_enabled: { readonly code: 35579; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -1990,6 +1997,8 @@ export declare const WA_ABPROPS: {
     readonly search_the_web_text_search: { readonly code: 9548; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly search_the_web_url_offer: { readonly code: 8473; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly search_user_journey_logging_wam_enabled: { readonly code: 14682; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly secret_encrypted_edit_allow_receive_without_message_secret: { readonly code: 47551; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly secret_encrypted_edit_omit_message_secret: { readonly code: 47552; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly security_fixes_bitmap: { readonly code: 3094; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly seller_orders_management_revamp: { readonly code: 5190; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly send_cag_member_revokes_as_GDM: { readonly code: 3069; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
@@ -2057,6 +2066,7 @@ export declare const WA_ABPROPS: {
     readonly smb_catalog_graphql_verify_postcode: { readonly code: 11624; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_catkit_query_version: { readonly code: 1229; readonly type: "int"; readonly defaultValue: 1; readonly debugDefaultValue: 1 }
     readonly smb_collections_enabled: { readonly code: 451; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly smb_contact_manager_deeplink_enabled: { readonly code: 47562; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly smb_contact_manager_hidden_contacts_enabled: { readonly code: 35186; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly smb_contact_manager_qpl_enabled: { readonly code: 45336; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly smb_contact_manager_sublist_enabled: { readonly code: 33708; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -2203,6 +2213,7 @@ export declare const WA_ABPROPS: {
     readonly sticker_non_square_rendering_enabled: { readonly code: 37618; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly sticker_non_square_sending_enabled: { readonly code: 39526; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly sticker_pack_sound_sharing_enabled: { readonly code: 44787; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly sticker_search_max_aspect_ratio: { readonly code: 44471; readonly type: "float"; readonly defaultValue: 2; readonly debugDefaultValue: 2 }
     readonly sticker_store_testing_enabled: { readonly code: 25639; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly sticker_suggestion_emoji_group_update_enabled: { readonly code: 42203; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly sticker_suggestion_enabled: { readonly code: 41093; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -2356,6 +2367,7 @@ export declare const WA_ABPROPS: {
     readonly view_replies_is_composer_enabled: { readonly code: 20817; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
     readonly view_replies_with_threadid_enabled: { readonly code: 16998; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly visible_message_drop_placeholder_enabled_internal_only: { readonly code: 7287; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly vod_enhancements_pause_when_inactive: { readonly code: 47578; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly vod_itm_approach: { readonly code: 38384; readonly type: "int"; readonly defaultValue: 1; readonly debugDefaultValue: 1 }
     readonly vod_itm_max_short_edge: { readonly code: 38382; readonly type: "int"; readonly defaultValue: 576; readonly debugDefaultValue: 576 }
     readonly vod_itm_min_short_edge: { readonly code: 38381; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
@@ -3052,6 +3064,7 @@ export declare const WA_ABPROPS: {
     readonly web_memlab_fixes_5: { readonly code: 43709; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_memlab_fixes_backup: { readonly code: 36105; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_memories_subdomain_enabled: { readonly code: 34935; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly web_memory_pressure_trim_media_blob_cache: { readonly code: 47800; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_message_custom_aria_label: { readonly code: 2280; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_message_drop_bulk_db_operation_fallback_enabled: { readonly code: 7865; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_message_list_skip_noop_scroll_anchor: { readonly code: 37294; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
@@ -3195,6 +3208,7 @@ export declare const WA_ABPROPS: {
     readonly web_voip_init_reliability_level: { readonly code: 41354; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_live_caption_probe_enabled: { readonly code: 36276; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_voip_load_wasm_variant: { readonly code: 23045; readonly type: "string"; readonly defaultValue: "prod-nonlab"; readonly debugDefaultValue: "prod-nonlab" }
+    readonly web_voip_lock_fix_cleanup: { readonly code: 47729; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly web_voip_low_core_ipv6_relay_delay_ms: { readonly code: 36804; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
     readonly web_voip_low_resource_device: { readonly code: 28203; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_voip_main_thread_lock_fixes: { readonly code: 41190; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
@@ -4480,7 +4494,6 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 23323: "imp_send_signal_post_connect_delay"
     readonly 23328: "saga_message_feedback_using_canonical_ent"
     readonly 23347: "ai_unified_response_sender_web_enabled"
-    readonly 23348: "ai_unified_response_receiver_web_enabled"
     readonly 23463: "mex_get_privacy_settings_mode"
     readonly 23464: "coex_calling_permissions_3p_enabled"
     readonly 23486: "wds_web_toast"
@@ -4754,7 +4767,6 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 26733: "wa_web_contact_and_chat_fuzzy_search_timeout_threshold"
     readonly 26744: "voip_enable_webrtc_stats_polling"
     readonly 26745: "ai_learning_clear_chat_disable_empty_chats"
-    readonly 26772: "parse_encrypted_dsm_msg_fix"
     readonly 26773: "wds_web_composer_toolbar_v2"
     readonly 26774: "channel_status_consumption_music_enabled"
     readonly 26784: "mm_signal_sharing_verification_new_signal_type_origin"
@@ -5311,6 +5323,7 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 33244: "br_consumer_pix_sync_receive_web_enabled"
     readonly 33263: "support_email_contact_form_logged_in_enabled"
     readonly 33281: "gc_device_switch_show_entry_point"
+    readonly 33287: "business_chats_folder_kill_switch_enabled"
     readonly 33310: "web_voip_skip_offline_wait_on_call_intent"
     readonly 33339: "web_link_preview_debounce_period_ms"
     readonly 33347: "wa_win_webtp_pdf_viewer_preload_enabled"
@@ -5790,6 +5803,7 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 37396: "wa_media_channel_reaction_experience_id"
     readonly 37398: "aura_stickers_suggestions_weight"
     readonly 37424: "ai_tee_cluster_enabled"
+    readonly 37426: "ai_tee_cluster_test_request_enabled"
     readonly 37450: "web_voip_browser_mute_toast_enabled"
     readonly 37451: "fmx_manage_messages_simplified_logging_symmetry_enabled"
     readonly 37465: "enable_syncd_write_coex_v2"
@@ -6021,6 +6035,7 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 39862: "wa_web_floating_chrome"
     readonly 39868: "aura_original_quality_media_consumption_enabled"
     readonly 39872: "work_send_enabled"
+    readonly 39880: "contacts_periodic_fullsync_internval"
     readonly 39899: "web_voip_tcp_connection_fallback_before_accept"
     readonly 39905: "web_invite_options_in_add_membes_enabled"
     readonly 39912: "wa_hatch_companion_onboarding_url"
@@ -6420,6 +6435,7 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 44421: "status_chat_sticker_forward_page_color_enabled"
     readonly 44422: "status_viewer_header_gradient_darker_alpha"
     readonly 44460: "username_pn_sharing_ui_settings_edit_companion_enabled"
+    readonly 44471: "sticker_search_max_aspect_ratio"
     readonly 44473: "smb_web_business_broadcast_home_redesign"
     readonly 44484: "ghs_drop_msg_missing_from_public_stanza"
     readonly 44498: "channels_quiz_shuffle_options_sender_mode"
@@ -6645,6 +6661,18 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 47539: "web_calling_in_call_chat_logging_enabled"
     readonly 47544: "web_voip_worker_policy"
     readonly 47545: "web_voip_wasm_memory_policy"
+    readonly 47551: "secret_encrypted_edit_allow_receive_without_message_secret"
+    readonly 47552: "secret_encrypted_edit_omit_message_secret"
+    readonly 47562: "smb_contact_manager_deeplink_enabled"
+    readonly 47578: "vod_enhancements_pause_when_inactive"
+    readonly 47625: "payments_upi_enhanced_photo_received_message_migration_receiver_enabled"
+    readonly 47677: "payments_receipt_and_state_p2p"
+    readonly 47678: "payments_receipt_and_state_p2m"
+    readonly 47687: "aura_media_editor_premium_sticker_gate_kill_switch"
+    readonly 47729: "web_voip_lock_fix_cleanup"
+    readonly 47755: "payments_upr_receipt_bubble_collapse_enabled"
+    readonly 47771: "group_history_notice_view_details_enabled"
+    readonly 47800: "web_memory_pressure_trim_media_blob_cache"
 }
 
 export declare const WA_GROUP_ABPROPS_BY_CODE: {

@@ -2317,11 +2317,6 @@
         "SHARE_CALL_LINK_COPY": 10,
         "SHARE_CALL_LINK_SHARE_SHEET": 11,
         "SHARE_VIA_WHATSAPP": 3,
-        "SMS_APP_OPENED": 17,
-        "SMS_ENTRY_SHOWN": 13,
-        "SMS_SEND_TAP": 15,
-        "SMS_SENT": 16,
-        "SMS_SHEET_OPEN": 14,
         "TOGGLE_WAITING_ROOM": 12
       }
     },
@@ -2331,12 +2326,9 @@
       "values": {
         "BOTTOM_SHEET_CALL": 5,
         "BOTTOM_SHEET_LOBBY": 4,
-        "CALL_LINK_CALL_ADD_PEOPLE": 25,
         "CALL_LOG_INFO": 2,
         "CHAT_THREAD": 9,
         "CONTACT_PICKER": 3,
-        "DIALER_CARRIER_SHEET": 29,
-        "DIALER_STATUS_LINK": 28,
         "EVENT_CREATION": 7,
         "EVENT_CREATION_CHAT_ATTACHMENT": 11,
         "EVENT_CREATION_IN_CHAT": 8,
@@ -2347,8 +2339,6 @@
         "IN_CALL_PARTICIPANT_LIST": 24,
         "LINK_CREATION": 1,
         "LINK_CREATION_IN_CHAT": 6,
-        "NEW_CALL_SAVED_CONTACT": 26,
-        "NEW_CALL_TYPED_NUMBER": 27,
         "SCHEDULE_CALL_CALLS_TAB": 13,
         "SCHEDULE_CALL_CALLS_TAB_H_SCROLL": 22,
         "SCHEDULE_CALL_CHAT_HEADER": 14,
@@ -5578,6 +5568,23 @@
         "UNKNOWN": 0
       }
     },
+    "DUPLICATE_ORIGINAL_STATE_TYPE": {
+      "export": "DUPLICATE_ORIGINAL_STATE_TYPE",
+      "module": "WAWebWamEnumDuplicateOriginalStateType",
+      "values": {
+        "CENSORED_EVICTION": 7,
+        "CENSORED_WARMUP": 8,
+        "EARLIER_COPY_FAILED": 6,
+        "EARLIER_COPY_IN_FLIGHT_STAGED": 3,
+        "EARLIER_COPY_IN_FLIGHT_UNSTAGED": 2,
+        "EARLIER_COPY_PLACEHOLDER_WRITTEN": 5,
+        "EARLIER_COPY_WRITTEN": 4,
+        "NONE_SEEN": 1,
+        "NOT_SAMPLED": 9,
+        "UNKNOWN": 0,
+        "UNSUPPORTED_REALM": 10
+      }
+    },
     "DYI_REPORT_TYPE_CODE": {
       "export": "DYI_REPORT_TYPE_CODE",
       "module": "WAWebWamEnumDyiReportTypeCode",
@@ -7367,6 +7374,26 @@
         "NOTIF_CLICKED_BUTTON_2": 5,
         "NOTIF_DELIVERED": 1,
         "NOTIF_SHOWN": 2
+      }
+    },
+    "HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION": {
+      "export": "HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION",
+      "module": "WAWebWamEnumHarmfulFileWarningClickthroughAction",
+      "values": {
+        "CANCEL": 0,
+        "DIALOG_DISMISSED": 2,
+        "DIALOG_OPEN": 4,
+        "LEARN_MORE": 3,
+        "OPEN": 1
+      }
+    },
+    "HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP": {
+      "export": "HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP",
+      "module": "WAWebWamEnumHarmfulFileWarningSenderRelationship",
+      "values": {
+        "CONTACT": 1,
+        "NON_CONTACT": 0,
+        "SIDE_CONTACT": 2
       }
     },
     "HASH_VERIFICATION_FAILURE_TYPE": {
@@ -16193,7 +16220,8 @@
         "TRAY": 4,
         "VERTICAL_CLASSIC": 5,
         "VERTICAL_FULL": 3,
-        "VERTICAL_PREVIEW": 2
+        "VERTICAL_PREVIEW": 2,
+        "VERTICAL_PREVIEW_NO_VIEW_MORE": 7
       }
     },
     "STATUS_MEDIA_PICKER_FORMAT_TYPE": {
@@ -16938,7 +16966,6 @@
         "MINI_PLAYER": 75,
         "MISSED_ICCE_BUBBLE": 17,
         "MORE_MENU": 13,
-        "NEW_CALL_DRAWER": 81,
         "NONE": 3,
         "ONGOING_ICCE_BUBBLE": 77,
         "PARTICIPANT_LIST": 8,
@@ -19880,6 +19907,7 @@
         "RESET_DEFAULT_REACTIONS": 43,
         "SUBSCRIPTIONS_ENTRY_POINT": 20,
         "SUBSCRIPTIONS_ENTRY_POINT_LIST_ITEM": 7,
+        "TRY_AGAIN_BUTTON": 55,
         "TURN_ON_BACKUP": 44,
         "UNDO_BUTTON": 6,
         "UPSELL_CARD": 37,
@@ -20139,6 +20167,7 @@
         "ON_WAITLIST_BOTTOMSHEET": 2,
         "ORIGINAL_MEDIA": 123,
         "PAYMENT_CHECKOUT": 53,
+        "PRICE_LOAD_FAILED_BOTTOMSHEET": 127,
         "PRIVACY_INTERSTITIAL": 22,
         "PROMO_BOTTOMSHEET": 8,
         "PROMO_ELIGIBILITY_CHECK": 39,
@@ -44076,6 +44105,35 @@
         "gkx26259": 1
       }
     },
+    "DangerousFileOpenStatsV2": {
+      "channel": "private",
+      "conditions": [],
+      "emittedByWorker": false,
+      "falcoName": "wam_dangerous_file_open_stats_v2",
+      "fields": {
+        "harmfulFileWarningClickthroughAction": {
+          "enum": "HARMFUL_FILE_WARNING_CLICKTHROUGH_ACTION",
+          "falcoName": "harmful_file_warning_clickthrough_action",
+          "id": 1,
+          "type": "enum"
+        },
+        "harmfulFileWarningSenderRelationship": {
+          "enum": "HARMFUL_FILE_WARNING_SENDER_RELATIONSHIP",
+          "falcoName": "harmful_file_warning_sender_relationship",
+          "id": 2,
+          "type": "enum"
+        }
+      },
+      "id": 6708,
+      "module": "WAWebDangerousFileOpenStatsV2WamEvent",
+      "privateStatsIdInt": 0,
+      "requiredFields": [],
+      "weight": {
+        "default": 1,
+        "gkx26258": 1,
+        "gkx26259": 1
+      }
+    },
     "DeepLinkClick": {
       "channel": "regular",
       "conditions": [],
@@ -48589,6 +48647,12 @@
           "enum": "DUPLICATE_LOOKUP_RESULT_TYPE",
           "falcoName": "duplicate_lookup_result",
           "id": 33,
+          "type": "enum"
+        },
+        "duplicateOriginalState": {
+          "enum": "DUPLICATE_ORIGINAL_STATE_TYPE",
+          "falcoName": "duplicate_original_state",
+          "id": 36,
           "type": "enum"
         },
         "e2eCiphertextType": {
@@ -75523,7 +75587,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1059559109",
+  "waVersion": "2.3000.1059793273",
   "wireFormat": {
     "markers": {
       "event": 1,

@@ -1322,7 +1322,7 @@
       }
     },
     "AdsSplitTestCommonReportingPaneContainerAllStudies": {
-      "docId": "29769305559420037",
+      "docId": "30053335824352522",
       "operationKind": "query",
       "originalName": "AdsSplitTestCommonReportingPaneContainerAllStudiesQuery",
       "response": {
@@ -1334,12 +1334,14 @@
               "__typename": "string",
               "ab_test_config": {
                 "id": "string",
+                "version_control_apply_clears_limited_spend": "boolean",
+                "version_control_apply_refusal_message": "string",
                 "version_control_config": {
                   "audience": {
                     "advantage_audience_enabled": "boolean",
                     "targeting": "unknown"
                   },
-                  "change_applied": "boolean",
+                  "change_applied": "unknown",
                   "delivery_percent_split": "unknown",
                   "placements": {
                     "advantage_placements_enabled": "boolean",
@@ -1361,22 +1363,58 @@
                       "nodes": [
                         {
                           "__typename": "string",
+                          "ad_account": {
+                            "api_capabilities": "unknown",
+                            "business_constraints": {
+                              "get_placement_controls": "unknown"
+                            },
+                            "id": "string",
+                            "legacy_account_id": "string",
+                            "modeled_reporting_type": "string"
+                          },
+                          "ad_campaign_group": {
+                            "buying_type": "string",
+                            "id": "string",
+                            "objective": "string",
+                            "promoted_object": {
+                              "application_id": "string",
+                              "id": "string"
+                            },
+                            "special_ad_categories": [
+                              "string"
+                            ],
+                            "special_ad_category_country": "string"
+                          },
                           "api_spec": {
                             "spec": "unknown"
                           },
+                          "conversion_locations": "unknown",
+                          "creative_sequence": "unknown",
+                          "destination_type": "string",
                           "id": "string",
+                          "is_dynamic_creative_optimization": "boolean",
                           "name": "string",
+                          "optimization_goal": "unknown",
+                          "promoted_object": {
+                            "application_id": "string",
+                            "custom_conversion_id": "string",
+                            "full_funnel_objective": "unknown",
+                            "id": "string",
+                            "object_store_url": "string",
+                            "offer_id": "string",
+                            "offline_conversion_data_set_id": "string",
+                            "page_id": "string",
+                            "pixel_id": "string",
+                            "place_page_set_id": "string",
+                            "product_set_id": "string"
+                          },
                           "saved_audience": {
                             "id": "string",
                             "name": "string"
                           },
-                          "targeting_sentences": [
-                            {
-                              "category_string": "unknown",
-                              "meta": "unknown",
-                              "values": "unknown"
-                            }
-                          ]
+                          "soft_opt_out_api_spec": {
+                            "spec": "unknown"
+                          }
                         }
                       ]
                     },
@@ -4902,6 +4940,28 @@
       "variables": [],
       "variablesShape": {}
     },
+    "CustomerManagerCustomerProfileCustomFieldsDelete": {
+      "docId": "29448846191441506",
+      "operationKind": "mutation",
+      "originalName": "WAWebCustomerManagerCustomerProfileCustomFieldsDeleteMutation",
+      "response": {
+        "xfb_wa_delete_customer_profile_custom_fields": {
+          "deleted_custom_field_ids": [
+            "string"
+          ]
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "custom_field_ids": [
+            "string"
+          ]
+        }
+      }
+    },
     "CustomerManagerStartTrial": {
       "docId": "28905083339086977",
       "operationKind": "mutation",
@@ -5357,40 +5417,6 @@
         "input": "string"
       }
     },
-    "EBMinosFetchContactKeys": {
-      "docId": "26531892553066563",
-      "operationKind": "query",
-      "originalName": "EBMinosFetchContactKeysQuery",
-      "response": {
-        "xfb_minos_fetch_mailbox_public_keys": {
-          "__typename": "string",
-          "code": "string",
-          "contact_id_to_minos_params": [
-            {
-              "contact_id": "string",
-              "mailbox_public_keys": {
-                "auth_pk_b64": "unknown",
-                "enc_pk_b64": "unknown",
-                "epoch_anon_id_b64": "unknown",
-                "epoch_head_b64": "unknown",
-                "epoch_head_ctime": "unknown",
-                "fbid": "unknown",
-                "prev_epoch_head_b64": "unknown",
-                "self_signature_b64": "unknown",
-                "sign_pk_b64": "unknown"
-              }
-            }
-          ],
-          "message": "string"
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": {}
-      }
-    },
     "EditBizProfile": {
       "docId": "26652989367627867",
       "operationKind": "mutation",
@@ -5766,7 +5792,7 @@
       "variablesShape": {}
     },
     "FetchGroupInfo": {
-      "docId": "28997152336593340",
+      "docId": "29069915892672166",
       "operationKind": "query",
       "originalName": "WAWebMexFetchGroupInfoJobQuery",
       "response": {
@@ -5796,6 +5822,11 @@
             "id": "string",
             "value": "string"
           },
+          "group_encryption_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
+          },
           "id": "string",
           "membership_approval_request": "boolean",
           "membership_form_key": {
@@ -5879,6 +5910,7 @@
       },
       "variables": [
         "id",
+        "include_group_keys",
         "include_membership_form",
         "include_username",
         "participants_phash",
@@ -5886,6 +5918,7 @@
       ],
       "variablesShape": {
         "id": "string",
+        "include_group_keys": "boolean",
         "include_membership_form": "boolean",
         "include_username": "boolean",
         "participants_phash": "string",
@@ -5893,7 +5926,7 @@
       }
     },
     "FetchGroupInfoIncludBots": {
-      "docId": "29271059362564039",
+      "docId": "28851008657931674",
       "operationKind": "query",
       "originalName": "WAWebMexFetchGroupInfoIncludBotsJobQuery",
       "response": {
@@ -5923,6 +5956,11 @@
             "id": "string",
             "value": "string"
           },
+          "group_encryption_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
+          },
           "id": "string",
           "membership_approval_request": "boolean",
           "membership_form_key": {
@@ -6008,6 +6046,7 @@
       },
       "variables": [
         "id",
+        "include_group_keys",
         "include_membership_form",
         "include_username",
         "participants_phash",
@@ -6015,6 +6054,7 @@
       ],
       "variablesShape": {
         "id": "string",
+        "include_group_keys": "boolean",
         "include_membership_form": "boolean",
         "include_username": "boolean",
         "participants_phash": "string",
@@ -6022,7 +6062,7 @@
       }
     },
     "FetchGroupInfoIncludBotsJobAcp2": {
-      "docId": "40388198997445170",
+      "docId": "29797839469820279",
       "operationKind": "query",
       "originalName": "WAWebMexFetchGroupInfoIncludBotsJobAcp2Query",
       "response": {
@@ -6051,6 +6091,11 @@
             },
             "id": "string",
             "value": "string"
+          },
+          "group_encryption_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
           },
           "id": "string",
           "membership_approval_request": "boolean",
@@ -6138,6 +6183,7 @@
       },
       "variables": [
         "id",
+        "include_group_keys",
         "include_membership_form",
         "include_username",
         "participants_phash",
@@ -6145,6 +6191,7 @@
       ],
       "variablesShape": {
         "id": "string",
+        "include_group_keys": "boolean",
         "include_membership_form": "boolean",
         "include_username": "boolean",
         "participants_phash": "string",
@@ -6152,7 +6199,7 @@
       }
     },
     "FetchGroupInfoJobAcp2": {
-      "docId": "29587405674282945",
+      "docId": "39992921546989318",
       "operationKind": "query",
       "originalName": "WAWebMexFetchGroupInfoJobAcp2Query",
       "response": {
@@ -6181,6 +6228,11 @@
             },
             "id": "string",
             "value": "string"
+          },
+          "group_encryption_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
           },
           "id": "string",
           "membership_approval_request": "boolean",
@@ -6266,6 +6318,7 @@
       },
       "variables": [
         "id",
+        "include_group_keys",
         "include_membership_form",
         "include_username",
         "participants_phash",
@@ -6273,6 +6326,7 @@
       ],
       "variablesShape": {
         "id": "string",
+        "include_group_keys": "boolean",
         "include_membership_form": "boolean",
         "include_username": "boolean",
         "participants_phash": "string",
@@ -6779,7 +6833,7 @@
       }
     },
     "FetchMembershipApprovalRequests": {
-      "docId": "41213668101565839",
+      "docId": "29467610452833458",
       "operationKind": "query",
       "originalName": "WAWebMexFetchMembershipApprovalRequestsJobQuery",
       "response": {
@@ -6793,6 +6847,8 @@
                   "membership_form": {
                     "encrypted_payload": "unknown",
                     "key_id": "string",
+                    "reporting_token": "string",
+                    "reporting_token_version": "number",
                     "request_id": "string"
                   },
                   "request_method": "string",
@@ -6832,6 +6888,31 @@
         "include_membership_form": "boolean",
         "include_username": "boolean",
         "query_context": "enum:INTERACTIVE"
+      }
+    },
+    "FetchMembershipFormKey": {
+      "docId": "39747306628249041",
+      "operationKind": "query",
+      "originalName": "WAWebMexFetchMembershipFormKeyJobQuery",
+      "response": {
+        "xwa2_group_query_by_id": {
+          "__typename": "string",
+          "group_encryption_key": {
+            "key_id": "string"
+          },
+          "id": "string",
+          "membership_form_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
+          }
+        }
+      },
+      "variables": [
+        "id"
+      ],
+      "variablesShape": {
+        "id": "string"
       }
     },
     "FetchMetaOnePromoEligibility": {
@@ -8913,6 +8994,23 @@
         }
       }
     },
+    "GroupEncryptionKeysNotifications": {
+      "docId": "29291065607169627",
+      "operationKind": "query",
+      "originalName": "WAWebMexGroupEncryptionKeysNotificationsQuery",
+      "response": {
+        "xwa2_notify_group_on_prop_change": {
+          "group_encryption_key": {
+            "key_id": "string",
+            "key_update_time": "string",
+            "public_key_payload": "unknown"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
     "GroupJoin": {
       "docId": "29541579818810800",
       "operationKind": "mutation",
@@ -8929,6 +9027,33 @@
       ],
       "variablesShape": {
         "input": {}
+      }
+    },
+    "GroupMembershipRequestRetry": {
+      "docId": "30207350148852463",
+      "operationKind": "mutation",
+      "originalName": "WAWebMexGroupMembershipRequestRetryJobMutation",
+      "response": {
+        "xwa2_group_membership_request_update": [
+          {
+            "retry_response": [
+              {
+                "__typename": "string",
+                "response_code": "enum:NOT_FOUND"
+              }
+            ]
+          }
+        ]
+      },
+      "variables": [
+        "group_id",
+        "participants"
+      ],
+      "variablesShape": {
+        "group_id": "string",
+        "participants": [
+          {}
+        ]
       }
     },
     "GroupStoreAndSendInviteSms": {
@@ -11576,7 +11701,7 @@
       }
     },
     "MAIBAChatThread": {
-      "docId": "29854696707500339",
+      "docId": "41185778107702705",
       "operationKind": "query",
       "originalName": "MAIBAChatThreadQuery",
       "response": {
@@ -12975,7 +13100,7 @@
       }
     },
     "MAIBAGeoChatThread": {
-      "docId": "30245204661739292",
+      "docId": "29585391044459244",
       "operationKind": "query",
       "originalName": "MAIBAGeoChatThreadQuery",
       "response": {
@@ -13000,6 +13125,7 @@
           "id": "string",
           "is_conversation_eligible_for_csat": "boolean",
           "is_handover_active": "boolean",
+          "is_recommendation_thread": "boolean",
           "is_unread": "boolean",
           "last_message": {
             "edges": [
@@ -13387,7 +13513,7 @@
       }
     },
     "MAIBAGraphQLSendMessageV2Query": {
-      "docId": "29900361256269689",
+      "docId": "29520874447541305",
       "operationKind": "mutation",
       "originalName": "MAIBAGraphQLSendMessageV2QueryMutation",
       "response": {},
@@ -14890,7 +15016,7 @@
       }
     },
     "MAIBAMessageList": {
-      "docId": "29993430353627684",
+      "docId": "30106276779062093",
       "operationKind": "query",
       "originalName": "MAIBAMessageListQuery",
       "response": {
@@ -16098,7 +16224,7 @@
       }
     },
     "MAIBAOrgmanInviteConfirmation": {
-      "docId": "29490394403932375",
+      "docId": "30463136899940344",
       "operationKind": "mutation",
       "originalName": "MAIBAOrgmanInviteConfirmationMutation",
       "response": {
@@ -25537,7 +25663,7 @@
           "ab_test_config": {
             "id": "string",
             "version_control_config": {
-              "change_applied": "boolean"
+              "change_applied": "unknown"
             }
           },
           "end_time": "string",
@@ -25999,7 +26125,7 @@
       }
     },
     "refetchMAIBAPendingMessages": {
-      "docId": "29468717786116795",
+      "docId": "29988761674092612",
       "operationKind": "query",
       "originalName": "refetchMAIBAPendingMessagesQuery",
       "response": {
@@ -28927,5 +29053,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1059559109"
+  "waVersion": "2.3000.1059793273"
 }

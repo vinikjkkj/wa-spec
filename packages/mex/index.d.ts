@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059559109
+// WhatsApp Version: 2.3000.1059793273
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -142,6 +142,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly CustomerManagerCustomerProfileCustomFieldSetRequired: WaMexPersistId
     readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexPersistId
     readonly CustomerManagerCustomerProfileCustomFields: WaMexPersistId
+    readonly CustomerManagerCustomerProfileCustomFieldsDelete: WaMexPersistId
     readonly CustomerManagerStartTrial: WaMexPersistId
     readonly DebugLabyrinthAddDevice: WaMexPersistId
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexPersistId
@@ -155,7 +156,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly DirectSupportConsentCardContinue: WaMexPersistId
     readonly DirectSupportConsentCardDismiss: WaMexPersistId
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexPersistId
-    readonly EBMinosFetchContactKeys: WaMexPersistId
     readonly EditBizProfile: WaMexPersistId
     readonly EmailInviteEligibility: WaMexPersistId
     readonly EmailInviteSendGroup: WaMexPersistId
@@ -184,6 +184,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchLabyrinthEpochDevices: WaMexPersistId
     readonly FetchLinkedGroupInfo: WaMexPersistId
     readonly FetchMembershipApprovalRequests: WaMexPersistId
+    readonly FetchMembershipFormKey: WaMexPersistId
     readonly FetchMetaOnePromoEligibility: WaMexPersistId
     readonly FetchNewChatMessageCappingInfo: WaMexPersistId
     readonly FetchNewsletter: WaMexPersistId
@@ -234,7 +235,9 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly GroupEmailInvites: WaMexPersistId
     readonly GroupEmailInvitesJobCreate: WaMexPersistId
     readonly GroupEmailInvitesJobRemind: WaMexPersistId
+    readonly GroupEncryptionKeysNotifications: WaMexPersistId
     readonly GroupJoin: WaMexPersistId
+    readonly GroupMembershipRequestRetry: WaMexPersistId
     readonly GroupStoreAndSendInviteSms: WaMexPersistId
     readonly GroupStoreInviteSms: WaMexPersistId
     readonly GroupSuspensionAppeal: WaMexPersistId
@@ -735,6 +738,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly CustomerManagerCustomerProfileCustomFieldSetRequired: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CustomerManagerCustomerProfileCustomFields: WaMexOperationSchema<'query', readonly []>
+    readonly CustomerManagerCustomerProfileCustomFieldsDelete: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CustomerManagerStartTrial: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly DebugLabyrinthAddDevice: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexOperationSchema<'query', readonly ['input']>
@@ -748,7 +752,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly DirectSupportConsentCardContinue: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
     readonly DirectSupportConsentCardDismiss: WaMexOperationSchema<'mutation', readonly ['external_conversation_id']>
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly EBMinosFetchContactKeys: WaMexOperationSchema<'query', readonly ['input']>
     readonly EditBizProfile: WaMexOperationSchema<'mutation', readonly ['input', 'lid']>
     readonly EmailInviteEligibility: WaMexOperationSchema<'query', readonly []>
     readonly EmailInviteSendGroup: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -761,10 +764,10 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchBotTasks: WaMexOperationSchema<'query', readonly ['first', 'statuses', 'suggestedLimit', 'surface']>
     readonly FetchBusinessHoldouts: WaMexOperationSchema<'query', readonly ['holdouts_input', 'input']>
     readonly FetchDynamicAIModes: WaMexOperationSchema<'query', readonly []>
-    readonly FetchGroupInfo: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
-    readonly FetchGroupInfoIncludBots: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
-    readonly FetchGroupInfoIncludBotsJobAcp2: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
-    readonly FetchGroupInfoJobAcp2: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
+    readonly FetchGroupInfo: WaMexOperationSchema<'query', readonly ['id', 'include_group_keys', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
+    readonly FetchGroupInfoIncludBots: WaMexOperationSchema<'query', readonly ['id', 'include_group_keys', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
+    readonly FetchGroupInfoIncludBotsJobAcp2: WaMexOperationSchema<'query', readonly ['id', 'include_group_keys', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
+    readonly FetchGroupInfoJobAcp2: WaMexOperationSchema<'query', readonly ['id', 'include_group_keys', 'include_membership_form', 'include_username', 'participants_phash', 'query_context']>
     readonly FetchGroupInviteCode: WaMexOperationSchema<'query', readonly ['id', 'query_context']>
     readonly FetchGroupInviteInfo: WaMexOperationSchema<'query', readonly ['include_username', 'invite_code']>
     readonly FetchGroupInviteInfoJobAddRequest: WaMexOperationSchema<'query', readonly ['add_request', 'group_jid', 'include_username']>
@@ -777,6 +780,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchLabyrinthEpochDevices: WaMexOperationSchema<'query', readonly []>
     readonly FetchLinkedGroupInfo: WaMexOperationSchema<'query', readonly ['group_jid', 'include_username', 'sub_group_jid_hint']>
     readonly FetchMembershipApprovalRequests: WaMexOperationSchema<'query', readonly ['id', 'include_membership_form', 'include_username', 'query_context']>
+    readonly FetchMembershipFormKey: WaMexOperationSchema<'query', readonly ['id']>
     readonly FetchMetaOnePromoEligibility: WaMexOperationSchema<'query', readonly ['request']>
     readonly FetchNewChatMessageCappingInfo: WaMexOperationSchema<'query', readonly ['input']>
     readonly FetchNewsletter: WaMexOperationSchema<'query', readonly ['fetch_creation_time', 'fetch_full_image', 'fetch_pinned_messages', 'fetch_status_metadata', 'fetch_viewer_metadata', 'fetch_wamo_sub', 'input']>
@@ -827,7 +831,9 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly GroupEmailInvites: WaMexOperationSchema<'query', readonly ['input']>
     readonly GroupEmailInvitesJobCreate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupEmailInvitesJobRemind: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly GroupEncryptionKeysNotifications: WaMexOperationSchema<'query', readonly []>
     readonly GroupJoin: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly GroupMembershipRequestRetry: WaMexOperationSchema<'mutation', readonly ['group_id', 'participants']>
     readonly GroupStoreAndSendInviteSms: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupStoreInviteSms: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupSuspensionAppeal: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1946,6 +1952,12 @@ export type WaMexCustomerManagerCustomerProfileCustomFieldUpdateVariables = {
 
 export type WaMexCustomerManagerCustomerProfileCustomFieldsVariables = Readonly<Record<string, never>>
 
+export type WaMexCustomerManagerCustomerProfileCustomFieldsDeleteVariables = {
+    readonly input?: {
+        readonly custom_field_ids?: ReadonlyArray<string>
+    }
+}
+
 export type WaMexCustomerManagerStartTrialVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -2012,10 +2024,6 @@ export type WaMexDirectSupportConsentCardDismissVariables = {
 
 export type WaMexE2EEMetadataMailboxFetchGroupInfoV4Variables = {
     readonly input?: string
-}
-
-export type WaMexEBMinosFetchContactKeysVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
 }
 
 export type WaMexEditBizProfileVariables = {
@@ -2086,6 +2094,7 @@ export type WaMexFetchDynamicAIModesVariables = Readonly<Record<string, never>>
 
 export type WaMexFetchGroupInfoVariables = {
     readonly id?: string
+    readonly include_group_keys?: boolean
     readonly include_membership_form?: boolean
     readonly include_username?: boolean
     readonly participants_phash?: string
@@ -2094,6 +2103,7 @@ export type WaMexFetchGroupInfoVariables = {
 
 export type WaMexFetchGroupInfoIncludBotsVariables = {
     readonly id?: string
+    readonly include_group_keys?: boolean
     readonly include_membership_form?: boolean
     readonly include_username?: boolean
     readonly participants_phash?: string
@@ -2102,6 +2112,7 @@ export type WaMexFetchGroupInfoIncludBotsVariables = {
 
 export type WaMexFetchGroupInfoIncludBotsJobAcp2Variables = {
     readonly id?: string
+    readonly include_group_keys?: boolean
     readonly include_membership_form?: boolean
     readonly include_username?: boolean
     readonly participants_phash?: string
@@ -2110,6 +2121,7 @@ export type WaMexFetchGroupInfoIncludBotsJobAcp2Variables = {
 
 export type WaMexFetchGroupInfoJobAcp2Variables = {
     readonly id?: string
+    readonly include_group_keys?: boolean
     readonly include_membership_form?: boolean
     readonly include_username?: boolean
     readonly participants_phash?: string
@@ -2189,6 +2201,10 @@ export type WaMexFetchMembershipApprovalRequestsVariables = {
     readonly include_membership_form?: boolean
     readonly include_username?: boolean
     readonly query_context?: 'INTERACTIVE'
+}
+
+export type WaMexFetchMembershipFormKeyVariables = {
+    readonly id?: string
 }
 
 export type WaMexFetchMetaOnePromoEligibilityVariables = {
@@ -2522,8 +2538,15 @@ export type WaMexGroupEmailInvitesJobRemindVariables = {
     }
 }
 
+export type WaMexGroupEncryptionKeysNotificationsVariables = Readonly<Record<string, never>>
+
 export type WaMexGroupJoinVariables = {
     readonly input?: Readonly<Record<string, unknown>>
+}
+
+export type WaMexGroupMembershipRequestRetryVariables = {
+    readonly group_id?: string
+    readonly participants?: ReadonlyArray<Readonly<Record<string, unknown>>>
 }
 
 export type WaMexGroupStoreAndSendInviteSmsVariables = {
@@ -4718,6 +4741,7 @@ export interface WaMexOperationVariables {
     readonly CustomerManagerCustomerProfileCustomFieldSetRequired: WaMexCustomerManagerCustomerProfileCustomFieldSetRequiredVariables
     readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexCustomerManagerCustomerProfileCustomFieldUpdateVariables
     readonly CustomerManagerCustomerProfileCustomFields: WaMexCustomerManagerCustomerProfileCustomFieldsVariables
+    readonly CustomerManagerCustomerProfileCustomFieldsDelete: WaMexCustomerManagerCustomerProfileCustomFieldsDeleteVariables
     readonly CustomerManagerStartTrial: WaMexCustomerManagerStartTrialVariables
     readonly DebugLabyrinthAddDevice: WaMexDebugLabyrinthAddDeviceVariables
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexDebugLabyrinthFetchVirtualDeviceInfoVariables
@@ -4731,7 +4755,6 @@ export interface WaMexOperationVariables {
     readonly DirectSupportConsentCardContinue: WaMexDirectSupportConsentCardContinueVariables
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissVariables
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Variables
-    readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysVariables
     readonly EditBizProfile: WaMexEditBizProfileVariables
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityVariables
     readonly EmailInviteSendGroup: WaMexEmailInviteSendGroupVariables
@@ -4760,6 +4783,7 @@ export interface WaMexOperationVariables {
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesVariables
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoVariables
     readonly FetchMembershipApprovalRequests: WaMexFetchMembershipApprovalRequestsVariables
+    readonly FetchMembershipFormKey: WaMexFetchMembershipFormKeyVariables
     readonly FetchMetaOnePromoEligibility: WaMexFetchMetaOnePromoEligibilityVariables
     readonly FetchNewChatMessageCappingInfo: WaMexFetchNewChatMessageCappingInfoVariables
     readonly FetchNewsletter: WaMexFetchNewsletterVariables
@@ -4810,7 +4834,9 @@ export interface WaMexOperationVariables {
     readonly GroupEmailInvites: WaMexGroupEmailInvitesVariables
     readonly GroupEmailInvitesJobCreate: WaMexGroupEmailInvitesJobCreateVariables
     readonly GroupEmailInvitesJobRemind: WaMexGroupEmailInvitesJobRemindVariables
+    readonly GroupEncryptionKeysNotifications: WaMexGroupEncryptionKeysNotificationsVariables
     readonly GroupJoin: WaMexGroupJoinVariables
+    readonly GroupMembershipRequestRetry: WaMexGroupMembershipRequestRetryVariables
     readonly GroupStoreAndSendInviteSms: WaMexGroupStoreAndSendInviteSmsVariables
     readonly GroupStoreInviteSms: WaMexGroupStoreInviteSmsVariables
     readonly GroupSuspensionAppeal: WaMexGroupSuspensionAppealVariables
@@ -5921,12 +5947,14 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
             readonly __typename?: string
             readonly ab_test_config?: {
                 readonly id?: string
+                readonly version_control_apply_clears_limited_spend?: boolean
+                readonly version_control_apply_refusal_message?: string
                 readonly version_control_config?: {
                     readonly audience?: {
                         readonly advantage_audience_enabled?: boolean
                         readonly targeting?: unknown
                     }
-                    readonly change_applied?: boolean
+                    readonly change_applied?: unknown
                     readonly delivery_percent_split?: unknown
                     readonly placements?: {
                         readonly advantage_placements_enabled?: boolean
@@ -5946,20 +5974,56 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                     readonly ad_entities?: {
                         readonly nodes?: ReadonlyArray<{
                             readonly __typename?: string
+                            readonly ad_account?: {
+                                readonly api_capabilities?: unknown
+                                readonly business_constraints?: {
+                                    readonly get_placement_controls?: unknown
+                                }
+                                readonly id?: string
+                                readonly legacy_account_id?: string
+                                readonly modeled_reporting_type?: string
+                            }
+                            readonly ad_campaign_group?: {
+                                readonly buying_type?: string
+                                readonly id?: string
+                                readonly objective?: string
+                                readonly promoted_object?: {
+                                    readonly application_id?: string
+                                    readonly id?: string
+                                }
+                                readonly special_ad_categories?: ReadonlyArray<string>
+                                readonly special_ad_category_country?: string
+                            }
                             readonly api_spec?: {
                                 readonly spec?: unknown
                             }
+                            readonly conversion_locations?: unknown
+                            readonly creative_sequence?: unknown
+                            readonly destination_type?: string
                             readonly id?: string
+                            readonly is_dynamic_creative_optimization?: boolean
                             readonly name?: string
+                            readonly optimization_goal?: unknown
+                            readonly promoted_object?: {
+                                readonly application_id?: string
+                                readonly custom_conversion_id?: string
+                                readonly full_funnel_objective?: unknown
+                                readonly id?: string
+                                readonly object_store_url?: string
+                                readonly offer_id?: string
+                                readonly offline_conversion_data_set_id?: string
+                                readonly page_id?: string
+                                readonly pixel_id?: string
+                                readonly place_page_set_id?: string
+                                readonly product_set_id?: string
+                            }
                             readonly saved_audience?: {
                                 readonly id?: string
                                 readonly name?: string
                             }
-                            readonly targeting_sentences?: ReadonlyArray<{
-                                readonly category_string?: unknown
-                                readonly meta?: unknown
-                                readonly values?: unknown
-                            }>
+                            readonly soft_opt_out_api_spec?: {
+                                readonly spec?: unknown
+                            }
                         }>
                     }
                     readonly id?: string
@@ -7983,6 +8047,12 @@ export type WaMexCustomerManagerCustomerProfileCustomFieldsResponse = {
     }>
 }
 
+export type WaMexCustomerManagerCustomerProfileCustomFieldsDeleteResponse = {
+    readonly xfb_wa_delete_customer_profile_custom_fields?: {
+        readonly deleted_custom_field_ids?: ReadonlyArray<string>
+    }
+}
+
 export type WaMexCustomerManagerStartTrialResponse = {
     readonly xfb_wa_start_contact_manager_trial?: {
         readonly access_state?: {
@@ -8246,28 +8316,6 @@ export type WaMexE2EEMetadataMailboxFetchGroupInfoV4Response = {
     }
 }
 
-export type WaMexEBMinosFetchContactKeysResponse = {
-    readonly xfb_minos_fetch_mailbox_public_keys?: {
-        readonly __typename?: string
-        readonly code?: string
-        readonly contact_id_to_minos_params?: ReadonlyArray<{
-            readonly contact_id?: string
-            readonly mailbox_public_keys?: {
-                readonly auth_pk_b64?: unknown
-                readonly enc_pk_b64?: unknown
-                readonly epoch_anon_id_b64?: unknown
-                readonly epoch_head_b64?: unknown
-                readonly epoch_head_ctime?: unknown
-                readonly fbid?: unknown
-                readonly prev_epoch_head_b64?: unknown
-                readonly self_signature_b64?: unknown
-                readonly sign_pk_b64?: unknown
-            }
-        }>
-        readonly message?: string
-    }
-}
-
 export type WaMexEditBizProfileResponse = {
     readonly edit_wa_web_biz_profile?: boolean
 }
@@ -8499,6 +8547,11 @@ export type WaMexFetchGroupInfoResponse = {
             readonly id?: string
             readonly value?: string
         }
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
+        }
         readonly id?: string
         readonly membership_approval_request?: boolean
         readonly membership_form_key?: {
@@ -8605,6 +8658,11 @@ export type WaMexFetchGroupInfoIncludBotsResponse = {
             }
             readonly id?: string
             readonly value?: string
+        }
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
         }
         readonly id?: string
         readonly membership_approval_request?: boolean
@@ -8715,6 +8773,11 @@ export type WaMexFetchGroupInfoIncludBotsJobAcp2Response = {
             readonly id?: string
             readonly value?: string
         }
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
+        }
         readonly id?: string
         readonly membership_approval_request?: boolean
         readonly membership_form_key?: {
@@ -8824,6 +8887,11 @@ export type WaMexFetchGroupInfoJobAcp2Response = {
             }
             readonly id?: string
             readonly value?: string
+        }
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
         }
         readonly id?: string
         readonly membership_approval_request?: boolean
@@ -9259,6 +9327,8 @@ export type WaMexFetchMembershipApprovalRequestsResponse = {
                     readonly membership_form?: {
                         readonly encrypted_payload?: unknown
                         readonly key_id?: string
+                        readonly reporting_token?: string
+                        readonly reporting_token_version?: number
                         readonly request_id?: string
                     }
                     readonly request_method?: string
@@ -9283,6 +9353,21 @@ export type WaMexFetchMembershipApprovalRequestsResponse = {
                     }
                 }
             }>
+        }
+    }
+}
+
+export type WaMexFetchMembershipFormKeyResponse = {
+    readonly xwa2_group_query_by_id?: {
+        readonly __typename?: string
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+        }
+        readonly id?: string
+        readonly membership_form_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
         }
     }
 }
@@ -10520,12 +10605,32 @@ export type WaMexGroupEmailInvitesJobRemindResponse = {
     }
 }
 
+export type WaMexGroupEncryptionKeysNotificationsResponse = {
+    readonly xwa2_notify_group_on_prop_change?: {
+        readonly group_encryption_key?: {
+            readonly key_id?: string
+            readonly key_update_time?: string
+            readonly public_key_payload?: unknown
+        }
+        readonly id?: string
+    }
+}
+
 export type WaMexGroupJoinResponse = {
     readonly xwa2_group_join?: {
         readonly __typename?: string
         readonly error_code?: number
         readonly response_code?: string
     }
+}
+
+export type WaMexGroupMembershipRequestRetryResponse = {
+    readonly xwa2_group_membership_request_update?: ReadonlyArray<{
+        readonly retry_response?: ReadonlyArray<{
+            readonly __typename?: string
+            readonly response_code?: 'NOT_FOUND'
+        }>
+    }>
 }
 
 export type WaMexGroupStoreAndSendInviteSmsResponse = {
@@ -13333,6 +13438,7 @@ export type WaMexMAIBAGeoChatThreadResponse = {
         readonly id?: string
         readonly is_conversation_eligible_for_csat?: boolean
         readonly is_handover_active?: boolean
+        readonly is_recommendation_thread?: boolean
         readonly is_unread?: boolean
         readonly last_message?: {
             readonly edges?: ReadonlyArray<{
@@ -21979,7 +22085,7 @@ export type WaMexVersionControlTestResultsApplyResponse = {
         readonly ab_test_config?: {
             readonly id?: string
             readonly version_control_config?: {
-                readonly change_applied?: boolean
+                readonly change_applied?: unknown
             }
         }
         readonly end_time?: string
@@ -24119,6 +24225,7 @@ export interface WaMexOperationResponses {
     readonly CustomerManagerCustomerProfileCustomFieldSetRequired: WaMexCustomerManagerCustomerProfileCustomFieldSetRequiredResponse
     readonly CustomerManagerCustomerProfileCustomFieldUpdate: WaMexCustomerManagerCustomerProfileCustomFieldUpdateResponse
     readonly CustomerManagerCustomerProfileCustomFields: WaMexCustomerManagerCustomerProfileCustomFieldsResponse
+    readonly CustomerManagerCustomerProfileCustomFieldsDelete: WaMexCustomerManagerCustomerProfileCustomFieldsDeleteResponse
     readonly CustomerManagerStartTrial: WaMexCustomerManagerStartTrialResponse
     readonly DebugLabyrinthAddDevice: WaMexDebugLabyrinthAddDeviceResponse
     readonly DebugLabyrinthFetchVirtualDeviceInfo: WaMexDebugLabyrinthFetchVirtualDeviceInfoResponse
@@ -24132,7 +24239,6 @@ export interface WaMexOperationResponses {
     readonly DirectSupportConsentCardContinue: WaMexDirectSupportConsentCardContinueResponse
     readonly DirectSupportConsentCardDismiss: WaMexDirectSupportConsentCardDismissResponse
     readonly E2EEMetadataMailboxFetchGroupInfoV4: WaMexE2EEMetadataMailboxFetchGroupInfoV4Response
-    readonly EBMinosFetchContactKeys: WaMexEBMinosFetchContactKeysResponse
     readonly EditBizProfile: WaMexEditBizProfileResponse
     readonly EmailInviteEligibility: WaMexEmailInviteEligibilityResponse
     readonly EmailInviteSendGroup: WaMexEmailInviteSendGroupResponse
@@ -24161,6 +24267,7 @@ export interface WaMexOperationResponses {
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesResponse
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoResponse
     readonly FetchMembershipApprovalRequests: WaMexFetchMembershipApprovalRequestsResponse
+    readonly FetchMembershipFormKey: WaMexFetchMembershipFormKeyResponse
     readonly FetchMetaOnePromoEligibility: WaMexFetchMetaOnePromoEligibilityResponse
     readonly FetchNewChatMessageCappingInfo: WaMexFetchNewChatMessageCappingInfoResponse
     readonly FetchNewsletter: WaMexFetchNewsletterResponse
@@ -24211,7 +24318,9 @@ export interface WaMexOperationResponses {
     readonly GroupEmailInvites: WaMexGroupEmailInvitesResponse
     readonly GroupEmailInvitesJobCreate: WaMexGroupEmailInvitesJobCreateResponse
     readonly GroupEmailInvitesJobRemind: WaMexGroupEmailInvitesJobRemindResponse
+    readonly GroupEncryptionKeysNotifications: WaMexGroupEncryptionKeysNotificationsResponse
     readonly GroupJoin: WaMexGroupJoinResponse
+    readonly GroupMembershipRequestRetry: WaMexGroupMembershipRequestRetryResponse
     readonly GroupStoreAndSendInviteSms: WaMexGroupStoreAndSendInviteSmsResponse
     readonly GroupStoreInviteSms: WaMexGroupStoreInviteSmsResponse
     readonly GroupSuspensionAppeal: WaMexGroupSuspensionAppealResponse

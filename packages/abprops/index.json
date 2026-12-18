@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3296,
+  "propCount": 3310,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -1960,6 +1960,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_tee_cluster_test_request_enabled": {
+      "code": 37426,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "ai_ugc_hide_enabled": {
       "code": 20041,
       "debugDefaultValue": false,
@@ -1992,12 +1998,6 @@
     },
     "ai_unified_response_qpl_logging": {
       "code": 24484,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "ai_unified_response_receiver_web_enabled": {
-      "code": 23348,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -2352,6 +2352,12 @@
     },
     "aura_live_read_receipts_enabled": {
       "code": 39620,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "aura_media_editor_premium_sticker_gate_kill_switch": {
+      "code": 47687,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -3571,6 +3577,12 @@
     "business_broadcasts_syncd_wam_logging": {
       "code": 28277,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "business_chats_folder_kill_switch_enabled": {
+      "code": 33287,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -5350,6 +5362,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "contacts_periodic_fullsync_internval": {
+      "code": 39880,
+      "debugDefaultValue": 168,
+      "defaultValue": 168,
+      "type": "int"
+    },
     "context_menu_content_fix": {
       "code": 34337,
       "debugDefaultValue": false,
@@ -5478,7 +5496,7 @@
     },
     "ctwa_3pd_post_dc_depth_limit": {
       "code": 24061,
-      "debugDefaultValue": 7,
+      "debugDefaultValue": 0,
       "defaultValue": 0,
       "type": "int"
     },
@@ -7810,6 +7828,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "group_history_notice_view_details_enabled": {
+      "code": 47771,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "group_history_out_of_window_pin_sender": {
       "code": 26037,
       "debugDefaultValue": false,
@@ -8640,7 +8664,7 @@
     },
     "is_individual_suspicious_fmx_enabled": {
       "code": 26191,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10222,12 +10246,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "parse_encrypted_dsm_msg_fix": {
-      "code": 26772,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "payment_br_holdout": {
       "code": 14358,
       "debugDefaultValue": false,
@@ -10468,6 +10486,18 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "payments_receipt_and_state_p2m": {
+      "code": 47678,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "payments_receipt_and_state_p2p": {
+      "code": 47677,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "payments_receipt_and_state_web_state_hide_kill_switch": {
       "code": 37818,
       "debugDefaultValue": false,
@@ -10477,6 +10507,12 @@
     "payments_row_upr_buyer_logging": {
       "code": 35965,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "payments_upi_enhanced_photo_received_message_migration_receiver_enabled": {
+      "code": 47625,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10772,6 +10808,12 @@
       "code": 35578,
       "debugDefaultValue": true,
       "defaultValue": false,
+      "type": "bool"
+    },
+    "payments_upr_receipt_bubble_collapse_enabled": {
+      "code": 47755,
+      "debugDefaultValue": true,
+      "defaultValue": true,
       "type": "bool"
     },
     "payments_upr_saudi_arabia_enabled": {
@@ -11914,6 +11956,18 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "secret_encrypted_edit_allow_receive_without_message_secret": {
+      "code": 47551,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "secret_encrypted_edit_omit_message_secret": {
+      "code": 47552,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "security_fixes_bitmap": {
       "code": 3094,
       "debugDefaultValue": 0,
@@ -12312,6 +12366,12 @@
     },
     "smb_collections_enabled": {
       "code": 451,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "smb_contact_manager_deeplink_enabled": {
+      "code": 47562,
       "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
@@ -13191,6 +13251,12 @@
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "sticker_search_max_aspect_ratio": {
+      "code": 44471,
+      "debugDefaultValue": 2,
+      "defaultValue": 2,
+      "type": "float"
     },
     "sticker_store_testing_enabled": {
       "code": 25639,
@@ -14107,6 +14173,12 @@
     "visible_message_drop_placeholder_enabled_internal_only": {
       "code": 7287,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "vod_enhancements_pause_when_inactive": {
+      "code": 47578,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -18286,6 +18358,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_memory_pressure_trim_media_blob_cache": {
+      "code": 47800,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_message_custom_aria_label": {
       "code": 2280,
       "debugDefaultValue": false,
@@ -19144,6 +19222,12 @@
       "defaultValue": "prod-nonlab",
       "type": "string"
     },
+    "web_voip_lock_fix_cleanup": {
+      "code": 47729,
+      "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_voip_low_core_ipv6_relay_delay_ms": {
       "code": 36804,
       "debugDefaultValue": 0,
@@ -19945,5 +20029,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1059559109"
+  "waVersion": "2.3000.1059793273"
 }

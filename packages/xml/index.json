@@ -12324,6 +12324,132 @@
       "type": null,
       "xmlns": null
     },
+    "GroupsMembershipApprovalRequestRetryNotification": {
+      "module": "WASmaxGroupsMembershipApprovalRequestRetryNotificationRPC",
+      "opName": "MembershipApprovalRequestRetryNotification",
+      "outgoingResponses": [
+        {
+          "argShape": {
+            "e": true
+          },
+          "local": true,
+          "module": "WASmaxGroupsMembershipApprovalRequestRetryNotificationRPC",
+          "node": {
+            "appliedMixin": "WASmaxOutGroupsNotificationClientAckMixin",
+            "attrs": {
+              "class": {
+                "type": "literal",
+                "value": "notification"
+              },
+              "id": {
+                "arg": "t.value",
+                "type": "stanzaId"
+              },
+              "to": {
+                "arg": "n.value",
+                "type": "jid"
+              },
+              "type": {
+                "arg": "r.value",
+                "type": "string"
+              }
+            },
+            "children": [],
+            "tag": "ack"
+          },
+          "outgoing": true,
+          "variant": "Ack"
+        }
+      ],
+      "request": null,
+      "responses": [
+        {
+          "entryName": "parseMembershipApprovalRequestRetryNotificationRequest",
+          "incoming": true,
+          "local": true,
+          "module": "WASmaxGroupsMembershipApprovalRequestRetryNotificationRPC",
+          "node": {
+            "attrs": {
+              "addressing_mode": {
+                "enumRef": "o(\"WASmaxInGroupsEnums\").ENUM_LID_PN",
+                "enumValues": [
+                  "lid",
+                  "pn"
+                ],
+                "type": "enum"
+              },
+              "from": {
+                "type": "groupJid"
+              },
+              "id": {
+                "type": "stanzaId"
+              },
+              "notify": {
+                "optional": true,
+                "type": "string"
+              },
+              "offline": {
+                "optional": true,
+                "type": "int"
+              },
+              "t": {
+                "max": null,
+                "min": 0,
+                "type": "int"
+              },
+              "type": {
+                "type": "literal",
+                "value": "w:gp2"
+              }
+            },
+            "children": [
+              {
+                "attrs": {
+                  "request_id": {
+                    "type": "string"
+                  }
+                },
+                "children": [
+                  {
+                    "attrs": {
+                      "key_id": {
+                        "max": 2147483647,
+                        "min": 0,
+                        "type": "int"
+                      },
+                      "key_update_time": {
+                        "max": null,
+                        "min": 0,
+                        "type": "int"
+                      }
+                    },
+                    "children": [],
+                    "content": {
+                      "max": 65536,
+                      "min": 1,
+                      "type": "bytes"
+                    },
+                    "max": 1,
+                    "min": 1,
+                    "tag": "membership_form_key"
+                  }
+                ],
+                "content": null,
+                "max": 1,
+                "min": 1,
+                "tag": "membership_request_retry"
+              }
+            ],
+            "content": null,
+            "tag": "notification"
+          },
+          "variant": "Request"
+        }
+      ],
+      "rootTag": "notification",
+      "type": null,
+      "xmlns": null
+    },
     "GroupsMembershipRequestsAction": {
       "module": "WASmaxGroupsMembershipRequestsActionRPC",
       "opName": "MembershipRequestsAction",
@@ -17612,19 +17738,19 @@
                 "type": "jid"
               },
               "peer_recipient_lid": {
-                "arg": "ue",
+                "arg": "me",
                 "direction": "both",
                 "optional": true,
                 "type": "userJid"
               },
               "peer_recipient_pn": {
-                "arg": "se",
+                "arg": "de",
                 "direction": "both",
                 "optional": true,
                 "type": "userJid"
               },
               "peer_recipient_username": {
-                "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ce)",
+                "arg": "o(\"WAWebUsernameTypes\").serializeUsername(pe)",
                 "direction": "both",
                 "optional": true,
                 "type": "string"
@@ -17636,24 +17762,24 @@
                 "type": "string"
               },
               "privacy_sensitive": {
-                "arg": "S.privacySensitive.valueOf().toString()",
+                "arg": "E.privacySensitive.valueOf().toString()",
                 "direction": "out",
                 "optional": true,
                 "type": "bool"
               },
               "push_priority": {
-                "arg": "te",
+                "arg": "oe",
                 "direction": "both",
                 "type": "string"
               },
               "recipient": {
-                "arg": "L",
+                "arg": "I",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
               },
               "recipient_pn": {
-                "arg": "Le",
+                "arg": "Ee",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17738,7 +17864,7 @@
                     "type": "string"
                   },
                   "native_flow_name": {
-                    "arg": "ye",
+                    "arg": "Ce",
                     "direction": "out",
                     "type": "string"
                   }
@@ -37435,19 +37561,19 @@
             "type": "jid"
           },
           "peer_recipient_lid": {
-            "arg": "ue",
+            "arg": "me",
             "direction": "both",
             "optional": true,
             "type": "userJid"
           },
           "peer_recipient_pn": {
-            "arg": "se",
+            "arg": "de",
             "direction": "both",
             "optional": true,
             "type": "userJid"
           },
           "peer_recipient_username": {
-            "arg": "o(\"WAWebUsernameTypes\").serializeUsername(ce)",
+            "arg": "o(\"WAWebUsernameTypes\").serializeUsername(pe)",
             "direction": "both",
             "optional": true,
             "type": "string"
@@ -37459,24 +37585,24 @@
             "type": "string"
           },
           "privacy_sensitive": {
-            "arg": "S.privacySensitive.valueOf().toString()",
+            "arg": "E.privacySensitive.valueOf().toString()",
             "direction": "out",
             "optional": true,
             "type": "bool"
           },
           "push_priority": {
-            "arg": "te",
+            "arg": "oe",
             "direction": "both",
             "type": "string"
           },
           "recipient": {
-            "arg": "L",
+            "arg": "I",
             "direction": "out",
             "optional": true,
             "type": "userJid"
           },
           "recipient_pn": {
-            "arg": "Le",
+            "arg": "Ee",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37561,7 +37687,7 @@
                 "type": "string"
               },
               "native_flow_name": {
-                "arg": "ye",
+                "arg": "Ce",
                 "direction": "out",
                 "type": "string"
               }
@@ -42574,5 +42700,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1059559109"
+  "waVersion": "2.3000.1059793273"
 }
