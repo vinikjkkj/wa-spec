@@ -4405,7 +4405,7 @@
       }
     },
     "CreateInviteCode": {
-      "docId": "28250338504572715",
+      "docId": "29389560007361071",
       "operationKind": "mutation",
       "originalName": "WAWebMexCreateInviteCodeJobMutation",
       "response": {
@@ -4652,7 +4652,7 @@
       "originalName": "WAWebCustomerManagerAccessStateQuery",
       "response": {
         "xfb_wa_contact_manager_access_state": {
-          "state": "enum:TRIAL_ACTIVE",
+          "state": "enum:PAID_ACCESS|TRIAL_ACTIVE",
           "trial_end_time": "string"
         }
       },
@@ -4969,7 +4969,7 @@
       "response": {
         "xfb_wa_start_contact_manager_trial": {
           "access_state": {
-            "state": "enum:TRIAL_ACTIVE",
+            "state": "enum:PAID_ACCESS|TRIAL_ACTIVE",
             "trial_end_time": "string"
           }
         }
@@ -9262,7 +9262,7 @@
       }
     },
     "LogServerSentInviteIntent": {
-      "docId": "28486062674347663",
+      "docId": "30611756618425827",
       "operationKind": "mutation",
       "originalName": "WAWebMexLogServerSentInviteIntentJobMutation",
       "response": {
@@ -18478,11 +18478,12 @@
       }
     },
     "MAIBASettingsModal": {
-      "docId": "26788807054126261",
+      "docId": "29994479963571372",
       "operationKind": "query",
       "originalName": "MAIBASettingsModalQuery",
       "response": {
         "xfb_maiba_memories": {
+          "is_shared_with_everyone_using_profile": "boolean",
           "is_success": "boolean",
           "results": [
             {
@@ -21333,6 +21334,23 @@
         "msgr_xma_receiver_fetch_deidentified": {
           "error_code": "number",
           "xma_dataclass": "unknown"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
+    "MpsReceiverFetchGraphQLXMAFallback": {
+      "docId": "30705552435701697",
+      "operationKind": "query",
+      "originalName": "MpsReceiverFetchGraphQLXMAFallbackQuery",
+      "response": {
+        "msgr_xma_fallback_deidentified": {
+          "error_code": "number",
+          "new_cdn_url": "string"
         }
       },
       "variables": [
@@ -27019,7 +27037,7 @@
       }
     },
     "refetchMAIBAPlatformPendingMessages": {
-      "docId": "29177354958632492",
+      "docId": "30808915805363758",
       "operationKind": "query",
       "originalName": "refetchMAIBAPlatformPendingMessagesQuery",
       "response": {
@@ -29053,5 +29071,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1059793273"
+  "waVersion": "2.3000.1059986716"
 }

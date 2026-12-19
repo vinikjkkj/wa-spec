@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059793273
+// WhatsApp Version: 2.3000.1059986716
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -230,6 +230,7 @@ const WA_ABPROPS = Object.freeze({
     ai_mode_selector_enabled: Object.freeze({ code: 23885, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_multimodal_all_languages_enabled: Object.freeze({ code: 37881, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_muse_group_activity_enabled: Object.freeze({ code: 45108, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    ai_muse_interaction_qpl_logging_enabled: Object.freeze({ code: 46824, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_pdfn_nux_ai_group_muse_initiator_notice_id: Object.freeze({ code: 37762, type: "string", defaultValue: " ", debugDefaultValue: " " }),
     ai_pdfn_nux_ai_group_muse_member_notice_id: Object.freeze({ code: 43114, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     ai_pdfn_nux_ai_group_muse_non_initiator_notice_id: Object.freeze({ code: 37763, type: "string", defaultValue: " ", debugDefaultValue: " " }),
@@ -538,7 +539,6 @@ const WA_ABPROPS = Object.freeze({
     bot_3p_status: Object.freeze({ code: 5985, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     bot_profile_sync_migration_enabled: Object.freeze({ code: 17485, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_api_offers_text_detection_cta_enabled: Object.freeze({ code: 40429, type: "bool", defaultValue: false, debugDefaultValue: false }),
-    br_consumer_delete_payment_info_web_enabled: Object.freeze({ code: 34062, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_payments_web_enabled: Object.freeze({ code: 36339, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_pix_contact_info_web_enabled: Object.freeze({ code: 34555, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_pix_sync_receive_web_enabled: Object.freeze({ code: 33244, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -1226,6 +1226,7 @@ const WA_ABPROPS = Object.freeze({
     forward_reach_score_send_enabled: Object.freeze({ code: 41634, type: "bool", defaultValue: false, debugDefaultValue: false }),
     forward_reach_stats_daily_bucket_cap: Object.freeze({ code: 41636, type: "int", defaultValue: 50, debugDefaultValue: 50 }),
     forward_reach_stats_logging_enabled: Object.freeze({ code: 41635, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    forward_user_journey_falco_enabled: Object.freeze({ code: 41418, type: "bool", defaultValue: false, debugDefaultValue: false }),
     forwarded_message_user_journey_logging_enabled: Object.freeze({ code: 16055, type: "bool", defaultValue: false, debugDefaultValue: false }),
     four_reactions_in_bubble_enabled: Object.freeze({ code: 2378, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ft_validation_failure_drop_placeholder: Object.freeze({ code: 13063, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -2103,6 +2104,7 @@ const WA_ABPROPS = Object.freeze({
     smb_web_bb_home_for_you_refresh_ttl_sec: Object.freeze({ code: 44966, type: "int", defaultValue: 3600, debugDefaultValue: 3600 }),
     smb_web_bb_home_qp_surface_enabled: Object.freeze({ code: 32613, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_web_bb_recommended_suggested_audience_enabled: Object.freeze({ code: 47425, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    smb_web_bb_second_send_suggested_audiences_eligibility_enabled: Object.freeze({ code: 47805, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_web_bb_second_send_suggested_audiences_enabled: Object.freeze({ code: 47426, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_web_bb_status_suggested_audiences_enabled: Object.freeze({ code: 47427, type: "bool", defaultValue: false, debugDefaultValue: false }),
     smb_web_bb_suggested_audience_display_order_enabled: Object.freeze({ code: 47428, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -2674,12 +2676,14 @@ const WA_ABPROPS = Object.freeze({
     wa_web_smb_aura_benefits_enabled: Object.freeze({ code: 40079, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_chat_empty_state_v2_enabled: Object.freeze({ code: 35354, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_badge_education_upsell_enabled: Object.freeze({ code: 45524, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    wa_web_smb_meta_one_custom_url_edit_enabled: Object.freeze({ code: 47812, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_hover_prefetch_enabled: Object.freeze({ code: 47300, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_idle_module_init_enabled: Object.freeze({ code: 47299, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_preload_enabled: Object.freeze({ code: 45208, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_probe_after_click_enabled: Object.freeze({ code: 47298, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_skip_server_code_enabled: Object.freeze({ code: 47297, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_dialog_view_prefetch_enabled: Object.freeze({ code: 47301, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    wa_web_smb_meta_one_ghost_badge_enabled: Object.freeze({ code: 47820, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_mobile_handoff_enabled: Object.freeze({ code: 45499, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_mobile_signup_enabled: Object.freeze({ code: 40976, type: "bool", defaultValue: false, debugDefaultValue: false }),
     wa_web_smb_meta_one_own_badge_enabled: Object.freeze({ code: 45523, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -2921,6 +2925,7 @@ const WA_ABPROPS = Object.freeze({
     web_channel_status_likes_sending_enabled_no_exposure: Object.freeze({ code: 35221, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_channel_video_dash_enabled: Object.freeze({ code: 38790, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_channel_video_server_transcode_upload: Object.freeze({ code: 19920, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_channels_bootstrap_timeout_retry_enabled: Object.freeze({ code: 47855, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_channels_follow_offline_fail_fast_enabled: Object.freeze({ code: 44308, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_chat_cell_skip_content_visibility: Object.freeze({ code: 42988, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_chat_list_bold_title_and_sender: Object.freeze({ code: 41285, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -3250,7 +3255,10 @@ const WA_ABPROPS = Object.freeze({
     win_enable_ss_button_audio: Object.freeze({ code: 9633, type: "bool", defaultValue: false, debugDefaultValue: false }),
     win_hybrid_add_call_participants_async_lookup_enabled: Object.freeze({ code: 41938, type: "bool", defaultValue: false, debugDefaultValue: false }),
     win_hybrid_background_message_sync: Object.freeze({ code: 37827, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    win_hybrid_background_run_extendable_buffer_seconds: Object.freeze({ code: 47843, type: "int", defaultValue: 30, debugDefaultValue: 30 }),
+    win_hybrid_background_run_linger_seconds: Object.freeze({ code: 47844, type: "int", defaultValue: 120, debugDefaultValue: 120 }),
     win_hybrid_background_run_records_enabled: Object.freeze({ code: 40473, type: "bool", defaultValue: true, debugDefaultValue: true }),
+    win_hybrid_background_run_v5_mode: Object.freeze({ code: 47845, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     win_hybrid_bg_task_class_mta_registration_enabled: Object.freeze({ code: 43226, type: "bool", defaultValue: false, debugDefaultValue: false }),
     win_hybrid_bridge_ui_thread_completion_enabled: Object.freeze({ code: 39187, type: "bool", defaultValue: false, debugDefaultValue: false }),
     win_hybrid_bridge_work_off_ui_thread_enabled: Object.freeze({ code: 40495, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -5386,7 +5394,6 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     34045: "ctwa_3pd_conversion_on_ae_detection",
     34047: "functional_emoji_text_enabled",
     34053: "screening_audio_hint_supported_locales",
-    34062: "br_consumer_delete_payment_info_web_enabled",
     34081: "ai_chat_threads_export_by_threads_enabled",
     34082: "member_tag_chip_on_bubble_version",
     34093: "enable_join_ongoing_call_refactor",
@@ -6174,6 +6181,7 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     41405: "web_employee_thanks_recipient_lookup_enabled",
     41411: "win_hybrid_native_bridge_tracing_enabled",
     41412: "win_hybrid_native_bridge_telemetry_enabled",
+    41418: "forward_user_journey_falco_enabled",
     41423: "sound_stickers_audio_loop_count",
     41426: "instants_receiver_enabled",
     41430: "username_pn_sharing_companion_enabled",
@@ -6590,6 +6598,7 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     46747: "web_conversation_msgs_hoc_free",
     46748: "web_chat_row_functional",
     46791: "ai_hatch_m2m_feature_specific_consent_enabled",
+    46824: "ai_muse_interaction_qpl_logging_enabled",
     46825: "web_voip_missed_callback_button_placement",
     46850: "web_voip_ml_check_model_file_exists",
     46907: "web_ephemeral_setting_server_reply_check_enabled",
@@ -6656,7 +6665,14 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     47729: "web_voip_lock_fix_cleanup",
     47755: "payments_upr_receipt_bubble_collapse_enabled",
     47771: "group_history_notice_view_details_enabled",
-    47800: "web_memory_pressure_trim_media_blob_cache"
+    47800: "web_memory_pressure_trim_media_blob_cache",
+    47805: "smb_web_bb_second_send_suggested_audiences_eligibility_enabled",
+    47812: "wa_web_smb_meta_one_custom_url_edit_enabled",
+    47820: "wa_web_smb_meta_one_ghost_badge_enabled",
+    47843: "win_hybrid_background_run_extendable_buffer_seconds",
+    47844: "win_hybrid_background_run_linger_seconds",
+    47845: "win_hybrid_background_run_v5_mode",
+    47855: "web_channels_bootstrap_timeout_retry_enabled"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({

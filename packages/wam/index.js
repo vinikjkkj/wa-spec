@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059793273
+// WhatsApp Version: 2.3000.1059986716
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -2371,6 +2371,13 @@ const WA_WAM_ENUMS = Object.freeze({
         'SHARE_CALL_LINK_COPY': 10,
         'SHARE_CALL_LINK_SHARE_SHEET': 11,
         'SHARE_VIA_WHATSAPP': 3,
+        'SMS_APP_OPENED': 17,
+        'SMS_ENTRY_SHOWN': 13,
+        'SMS_SEND_FAILED': 18,
+        'SMS_SEND_TAP': 15,
+        'SMS_SEND_UNCONFIRMED': 19,
+        'SMS_SENT': 16,
+        'SMS_SHEET_OPEN': 14,
         'TOGGLE_WAITING_ROOM': 12
         })
     }),
@@ -2380,9 +2387,12 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'BOTTOM_SHEET_CALL': 5,
         'BOTTOM_SHEET_LOBBY': 4,
+        'CALL_LINK_CALL_ADD_PEOPLE': 25,
         'CALL_LOG_INFO': 2,
         'CHAT_THREAD': 9,
         'CONTACT_PICKER': 3,
+        'DIALER_CARRIER_SHEET': 29,
+        'DIALER_STATUS_LINK': 28,
         'EVENT_CREATION': 7,
         'EVENT_CREATION_CHAT_ATTACHMENT': 11,
         'EVENT_CREATION_IN_CHAT': 8,
@@ -2393,6 +2403,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'IN_CALL_PARTICIPANT_LIST': 24,
         'LINK_CREATION': 1,
         'LINK_CREATION_IN_CHAT': 6,
+        'NEW_CALL_SAVED_CONTACT': 26,
+        'NEW_CALL_TYPED_NUMBER': 27,
         'SCHEDULE_CALL_CALLS_TAB': 13,
         'SCHEDULE_CALL_CALLS_TAB_H_SCROLL': 22,
         'SCHEDULE_CALL_CHAT_HEADER': 14,
@@ -5059,6 +5071,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'DEEP_LINK_SETTINGS_HOME_SCREEN_NOTIFICATIONS': 168,
         'DEEP_LINK_SETTINGS_LINKED_DEVICES': 43,
         'DEEP_LINK_SETTINGS_MEDIA_UPLOAD_QUALITY': 231,
+        'DEEP_LINK_SETTINGS_NOTIFICATIONS': 280,
         'DEEP_LINK_SETTINGS_RECOMMENDED_CHANNELS_NOTIFICATIONS': 186,
         'DEEP_LINK_SETTINGS_RINGTONES': 217,
         'DEEP_LINK_SETTINGS_SCAM_ALERT': 258,
@@ -6320,6 +6333,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'EVENT_LIST': 1,
         'EVENT_MESSAGE': 2,
         'EVENT_MESSAGE_EDIT_CTA': 7,
+        'LIVE_ACTIVITY': 10,
         'NOTIFICATION': 4
         })
     }),
@@ -6371,6 +6385,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'EVENT_LINK': 3,
         'EVENT_LIST': 1,
         'EVENT_MESSAGE': 2,
+        'LIVE_ACTIVITY': 8,
         'NOTIFICATION': 4,
         'POST_REGISTRATION_BOTTOM_SHEET': 6
         })
@@ -6761,6 +6776,96 @@ const WA_WAM_ENUMS = Object.freeze({
         'STOP_MARKETING_MSG_OFFERS': 11,
         'TRUST_BTN_TAPPED': 15,
         'TRUST_QUESTION_TAP': 14
+        })
+    }),
+    FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckClassifierRouteType',
+        export: 'FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE',
+        values: Object.freeze({
+        'AUDIO_FILE': 4,
+        'GENERIC_BUFFER': 8,
+        'GENERIC_FILE': 1,
+        'IMAGE_FILE': 2,
+        'PTT_FILE': 5,
+        'PTT_OR_VIDEO_FILE': 6,
+        'STICKER_PACK_FILE': 7,
+        'UNKNOWN': 0,
+        'VIDEO_FILE': 3
+        })
+    }),
+    FORMAT_CHECK_DATA_SOURCE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckDataSourceType',
+        export: 'FORMAT_CHECK_DATA_SOURCE_TYPE',
+        values: Object.freeze({
+        'CONTENT_CDN': 2,
+        'THUMB_CDN': 1,
+        'THUMB_INLINE_PROTOBUF': 0
+        })
+    }),
+    FORMAT_CHECK_EXECUTION_STATUS_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckExecutionStatusType',
+        export: 'FORMAT_CHECK_EXECUTION_STATUS_TYPE',
+        values: Object.freeze({
+        'CLASSIFIER_EXCEPTION': 4,
+        'COMPLETED': 1,
+        'ENGINE_ERROR_RESULT': 6,
+        'FILE_MISSING': 2,
+        'IO_EXCEPTION': 3,
+        'UNEXPECTED_EXCEPTION': 5,
+        'UNKNOWN': 0
+        })
+    }),
+    FORMAT_CHECK_RULE_ID_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckRuleIdType',
+        export: 'FORMAT_CHECK_RULE_ID_TYPE',
+        values: Object.freeze({
+        'WA_SEC_001': 1,
+        'WA_SEC_003': 3,
+        'WA_SEC_004': 4,
+        'WA_SEC_007': 7,
+        'WA_SEC_008': 8
+        })
+    }),
+    FORMAT_CHECK_SEVERITY_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckSeverityType',
+        export: 'FORMAT_CHECK_SEVERITY_TYPE',
+        values: Object.freeze({
+        'CRITICAL': 0,
+        'HIGH': 1,
+        'MEDIUM': 2
+        })
+    }),
+    FORMAT_CHECK_SIGNAL_TYPE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckSignalTypeType',
+        export: 'FORMAT_CHECK_SIGNAL_TYPE_TYPE',
+        values: Object.freeze({
+        'FORMAT_MISMATCH': 0,
+        'MEDIA_FORMAT_VIOLATION': 4,
+        'PROTOCOL_VIOLATION': 5,
+        'PROTO_ANOMALY': 2,
+        'SMAX_FAILURE': 3,
+        'THUMBNAIL_MISMATCH': 1,
+        'VOIP_TAMPERING': 6
+        })
+    }),
+    FORMAT_CHECK_SURFACE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumFormatCheckSurfaceType',
+        export: 'FORMAT_CHECK_SURFACE_TYPE',
+        values: Object.freeze({
+        'AI': 10,
+        'BLOKS': 12,
+        'CATALOG': 6,
+        'CHAT': 1,
+        'FILE': 9,
+        'NEWSLETTER': 3,
+        'NEWSLETTER_STATUS': 4,
+        'NOTIFICATION_EXTENSION': 7,
+        'PAYMENTS': 13,
+        'PROFILE': 5,
+        'STATUS': 2,
+        'STICKER_ASSET': 11,
+        'UNKNOWN': 0,
+        'WAMO': 8
         })
     }),
     FORWARD_ACTION_USER_JOURNEY_ACTION: Object.freeze({
@@ -17382,6 +17487,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'LIST_DETAILS_SCREEN': 189,
         'LIST_SETTINGS': 169,
         'LIST_SETTINGS_AUTO_TRIGGER': 244,
+        'MAIBA_MUSE_SETUP_SCREEN': 358,
         'MESSAGE_CAPPING_NUX': 141,
         'MESSAGE_CAPPING_NUX_FOOTER_UPSELL': 165,
         'MESSAGE_CAPPING_OTE_WITH_REASON_SELECTION': 168,
@@ -17607,20 +17713,6 @@ const WA_WAM_ENUMS = Object.freeze({
         values: Object.freeze({
         'GAIA': 2,
         'THEIA': 1
-        })
-    }),
-    TEXT_MESSAGE_USER_JOURNEY_ACTION: Object.freeze({
-        module: 'WAWebWamEnumTextMessageUserJourneyAction',
-        export: 'TEXT_MESSAGE_USER_JOURNEY_ACTION',
-        values: Object.freeze({
-        'CLEARED': 2,
-        'CLICK_ON_COMPOSER': 6,
-        'DELIVERED': 7,
-        'DRAFT_LOADED': 8,
-        'DRAFT_SAVED': 4,
-        'EXIT': 5,
-        'SENT': 3,
-        'TYPING_START': 1
         })
     }),
     TEXT_MODALITY_TYPE: Object.freeze({
@@ -19038,6 +19130,34 @@ const WA_WAM_ENUMS = Object.freeze({
         'PRIMARY_NONCE_RESPONSE': 10,
         'REFRESH_TOKEN': 7,
         'SYNCD': 1
+        })
+    }),
+    WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE: Object.freeze({
+        module: 'WAWebWamEnumWamediaMp4opsAudioStreamType',
+        export: 'WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE',
+        values: Object.freeze({
+        'AMRNB': 2,
+        'AMRWB': 3,
+        'APAC': 7,
+        'EAC3': 5,
+        'LPCM': 8,
+        'MPEG_AUDIO': 1,
+        'OPUS': 6,
+        'QCELP': 4,
+        'UNDEFINED': 0
+        })
+    }),
+    WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE: Object.freeze({
+        module: 'WAWebWamEnumWamediaMp4opsVideoStreamType',
+        export: 'WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE',
+        values: Object.freeze({
+        'AV1': 6,
+        'AVC': 2,
+        'H263': 1,
+        'HEVC': 5,
+        'MPEG4': 3,
+        'OTHER_MPEGS': 4,
+        'UNDEFINED': 0
         })
     }),
     WA_AD_ACCOUNT_ELIGIBILITY: Object.freeze({
@@ -33267,29 +33387,6 @@ const WA_WAM_EVENTS = Object.freeze({
             psTimeSinceLastEventInMin: Object.freeze({ id: 1, type: 'integer', falcoName: 'ps_time_since_last_event_in_min' })
         })
     }),
-    TextMessageUserJourney: Object.freeze({
-        id: 5404,
-        falcoName: 'wam_text_message_user_journey',
-        channel: 'regular',
-        privateStatsIdInt: null,
-        emittedByWorker: false,
-        weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
-        requiredFields: Object.freeze([]),
-        conditions: Object.freeze([]),
-        fields: Object.freeze({
-            appSessionId: Object.freeze({ id: 1, type: 'string', falcoName: 'app_session_id' }),
-            botType: Object.freeze({ id: 10, type: 'enum', enum: 'BOT_TYPE', falcoName: 'bot_type' }),
-            chatbarInitialState: Object.freeze({ id: 6, type: 'enum', enum: 'CHATBAR_INITIAL_STATE', falcoName: 'chatbar_initial_state' }),
-            dedupKey: Object.freeze({ id: 11, type: 'integer', falcoName: 'dedup_key' }),
-            textMessageUserJourneyAction: Object.freeze({ id: 2, type: 'enum', enum: 'TEXT_MESSAGE_USER_JOURNEY_ACTION', falcoName: 'text_message_user_journey_action' }),
-            textMessageUserJourneyContainsQuotedItem: Object.freeze({ id: 9, type: 'boolean', falcoName: 'text_message_user_journey_contains_quoted_item' }),
-            uiSurface: Object.freeze({ id: 3, type: 'enum', enum: 'TS_SURFACE', falcoName: 'ui_surface' }),
-            unifiedSessionId: Object.freeze({ id: 8, type: 'string', falcoName: 'unified_session_id' }),
-            userJourneyChatType: Object.freeze({ id: 4, type: 'enum', enum: 'USER_JOURNEY_CHAT_TYPE', falcoName: 'user_journey_chat_type' }),
-            userJourneyEventMs: Object.freeze({ id: 7, type: 'integer', falcoName: 'user_journey_event_ms' }),
-            userJourneyFunnelId: Object.freeze({ id: 5, type: 'string', falcoName: 'user_journey_funnel_id' })
-        })
-    }),
     TsBitArray: Object.freeze({
         id: 4332,
         falcoName: 'wam_ts_bit_array',
@@ -35015,6 +35112,41 @@ const WA_WAM_EVENTS = Object.freeze({
             tsTimestampMs: Object.freeze({ id: 4, type: 'integer', falcoName: 'ts_timestamp_ms' }),
             windowsActivationAppState: Object.freeze({ id: 6, type: 'enum', enum: 'WINDOWS_ACTIVATION_APP_STATE_TYPE', falcoName: 'windows_activation_app_state' }),
             windowsActivationSource: Object.freeze({ id: 7, type: 'string', falcoName: 'windows_activation_source' })
+        })
+    }),
+    XplatAttachmentFormatCheckEvent: Object.freeze({
+        id: 4472,
+        falcoName: 'wam_xplat_attachment_format_check_event',
+        channel: 'private',
+        privateStatsIdInt: 113760892,
+        emittedByWorker: false,
+        weight: Object.freeze({ default: 1, gkx26259: 1000, gkx26258: 10000 }),
+        requiredFields: Object.freeze([]),
+        conditions: Object.freeze([]),
+        fields: Object.freeze({
+            formatCheckAudioStreamType: Object.freeze({ id: 18, type: 'enum', enum: 'WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE', falcoName: 'format_check_audio_stream_type' }),
+            formatCheckClassifierRoute: Object.freeze({ id: 20, type: 'enum', enum: 'FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE', falcoName: 'format_check_classifier_route' }),
+            formatCheckClassifyFlags: Object.freeze({ id: 21, type: 'integer', falcoName: 'format_check_classify_flags' }),
+            formatCheckContentLength: Object.freeze({ id: 1, type: 'integer', falcoName: 'format_check_content_length' }),
+            formatCheckDataSource: Object.freeze({ id: 12, type: 'enum', enum: 'FORMAT_CHECK_DATA_SOURCE_TYPE', falcoName: 'format_check_data_source' }),
+            formatCheckExecutionStatus: Object.freeze({ id: 22, type: 'enum', enum: 'FORMAT_CHECK_EXECUTION_STATUS_TYPE', falcoName: 'format_check_execution_status' }),
+            formatCheckExpectedMmsType: Object.freeze({ id: 13, type: 'integer', falcoName: 'format_check_expected_mms_type' }),
+            formatCheckExtensionDetected: Object.freeze({ id: 2, type: 'string', falcoName: 'format_check_extension_detected' }),
+            formatCheckExtensionHint: Object.freeze({ id: 3, type: 'string', falcoName: 'format_check_extension_hint' }),
+            formatCheckFileSize: Object.freeze({ id: 4, type: 'integer', falcoName: 'format_check_file_size' }),
+            formatCheckLoggingVersion: Object.freeze({ id: 23, type: 'integer', falcoName: 'format_check_logging_version' }),
+            formatCheckMimetypeDetected: Object.freeze({ id: 5, type: 'string', falcoName: 'format_check_mimetype_detected' }),
+            formatCheckMimetypeHint: Object.freeze({ id: 6, type: 'string', falcoName: 'format_check_mimetype_hint' }),
+            formatCheckReason: Object.freeze({ id: 9, type: 'integer', falcoName: 'format_check_reason' }),
+            formatCheckReturnCode: Object.freeze({ id: 7, type: 'integer', falcoName: 'format_check_return_code' }),
+            formatCheckRuleId: Object.freeze({ id: 14, type: 'enum', enum: 'FORMAT_CHECK_RULE_ID_TYPE', falcoName: 'format_check_rule_id' }),
+            formatCheckScore: Object.freeze({ id: 10, type: 'integer', falcoName: 'format_check_score' }),
+            formatCheckSeverity: Object.freeze({ id: 15, type: 'enum', enum: 'FORMAT_CHECK_SEVERITY_TYPE', falcoName: 'format_check_severity' }),
+            formatCheckSignalType: Object.freeze({ id: 17, type: 'enum', enum: 'FORMAT_CHECK_SIGNAL_TYPE_TYPE', falcoName: 'format_check_signal_type' }),
+            formatCheckSurface: Object.freeze({ id: 24, type: 'enum', enum: 'FORMAT_CHECK_SURFACE_TYPE', falcoName: 'format_check_surface' }),
+            formatCheckTimeElapsedNs: Object.freeze({ id: 8, type: 'integer', falcoName: 'format_check_time_elapsed_ns' }),
+            formatCheckVersionString: Object.freeze({ id: 11, type: 'string', falcoName: 'format_check_version_string' }),
+            formatCheckVideoStreamType: Object.freeze({ id: 19, type: 'enum', enum: 'WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE', falcoName: 'format_check_video_stream_type' })
         })
     })
 })

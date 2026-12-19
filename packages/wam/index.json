@@ -2317,6 +2317,13 @@
         "SHARE_CALL_LINK_COPY": 10,
         "SHARE_CALL_LINK_SHARE_SHEET": 11,
         "SHARE_VIA_WHATSAPP": 3,
+        "SMS_APP_OPENED": 17,
+        "SMS_ENTRY_SHOWN": 13,
+        "SMS_SEND_FAILED": 18,
+        "SMS_SEND_TAP": 15,
+        "SMS_SEND_UNCONFIRMED": 19,
+        "SMS_SENT": 16,
+        "SMS_SHEET_OPEN": 14,
         "TOGGLE_WAITING_ROOM": 12
       }
     },
@@ -2326,9 +2333,12 @@
       "values": {
         "BOTTOM_SHEET_CALL": 5,
         "BOTTOM_SHEET_LOBBY": 4,
+        "CALL_LINK_CALL_ADD_PEOPLE": 25,
         "CALL_LOG_INFO": 2,
         "CHAT_THREAD": 9,
         "CONTACT_PICKER": 3,
+        "DIALER_CARRIER_SHEET": 29,
+        "DIALER_STATUS_LINK": 28,
         "EVENT_CREATION": 7,
         "EVENT_CREATION_CHAT_ATTACHMENT": 11,
         "EVENT_CREATION_IN_CHAT": 8,
@@ -2339,6 +2349,8 @@
         "IN_CALL_PARTICIPANT_LIST": 24,
         "LINK_CREATION": 1,
         "LINK_CREATION_IN_CHAT": 6,
+        "NEW_CALL_SAVED_CONTACT": 26,
+        "NEW_CALL_TYPED_NUMBER": 27,
         "SCHEDULE_CALL_CALLS_TAB": 13,
         "SCHEDULE_CALL_CALLS_TAB_H_SCROLL": 22,
         "SCHEDULE_CALL_CHAT_HEADER": 14,
@@ -5005,6 +5017,7 @@
         "DEEP_LINK_SETTINGS_HOME_SCREEN_NOTIFICATIONS": 168,
         "DEEP_LINK_SETTINGS_LINKED_DEVICES": 43,
         "DEEP_LINK_SETTINGS_MEDIA_UPLOAD_QUALITY": 231,
+        "DEEP_LINK_SETTINGS_NOTIFICATIONS": 280,
         "DEEP_LINK_SETTINGS_RECOMMENDED_CHANNELS_NOTIFICATIONS": 186,
         "DEEP_LINK_SETTINGS_RINGTONES": 217,
         "DEEP_LINK_SETTINGS_SCAM_ALERT": 258,
@@ -6266,6 +6279,7 @@
         "EVENT_LIST": 1,
         "EVENT_MESSAGE": 2,
         "EVENT_MESSAGE_EDIT_CTA": 7,
+        "LIVE_ACTIVITY": 10,
         "NOTIFICATION": 4
       }
     },
@@ -6317,6 +6331,7 @@
         "EVENT_LINK": 3,
         "EVENT_LIST": 1,
         "EVENT_MESSAGE": 2,
+        "LIVE_ACTIVITY": 8,
         "NOTIFICATION": 4,
         "POST_REGISTRATION_BOTTOM_SHEET": 6
       }
@@ -6707,6 +6722,96 @@
         "STOP_MARKETING_MSG_OFFERS": 11,
         "TRUST_BTN_TAPPED": 15,
         "TRUST_QUESTION_TAP": 14
+      }
+    },
+    "FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE": {
+      "export": "FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE",
+      "module": "WAWebWamEnumFormatCheckClassifierRouteType",
+      "values": {
+        "AUDIO_FILE": 4,
+        "GENERIC_BUFFER": 8,
+        "GENERIC_FILE": 1,
+        "IMAGE_FILE": 2,
+        "PTT_FILE": 5,
+        "PTT_OR_VIDEO_FILE": 6,
+        "STICKER_PACK_FILE": 7,
+        "UNKNOWN": 0,
+        "VIDEO_FILE": 3
+      }
+    },
+    "FORMAT_CHECK_DATA_SOURCE_TYPE": {
+      "export": "FORMAT_CHECK_DATA_SOURCE_TYPE",
+      "module": "WAWebWamEnumFormatCheckDataSourceType",
+      "values": {
+        "CONTENT_CDN": 2,
+        "THUMB_CDN": 1,
+        "THUMB_INLINE_PROTOBUF": 0
+      }
+    },
+    "FORMAT_CHECK_EXECUTION_STATUS_TYPE": {
+      "export": "FORMAT_CHECK_EXECUTION_STATUS_TYPE",
+      "module": "WAWebWamEnumFormatCheckExecutionStatusType",
+      "values": {
+        "CLASSIFIER_EXCEPTION": 4,
+        "COMPLETED": 1,
+        "ENGINE_ERROR_RESULT": 6,
+        "FILE_MISSING": 2,
+        "IO_EXCEPTION": 3,
+        "UNEXPECTED_EXCEPTION": 5,
+        "UNKNOWN": 0
+      }
+    },
+    "FORMAT_CHECK_RULE_ID_TYPE": {
+      "export": "FORMAT_CHECK_RULE_ID_TYPE",
+      "module": "WAWebWamEnumFormatCheckRuleIdType",
+      "values": {
+        "WA_SEC_001": 1,
+        "WA_SEC_003": 3,
+        "WA_SEC_004": 4,
+        "WA_SEC_007": 7,
+        "WA_SEC_008": 8
+      }
+    },
+    "FORMAT_CHECK_SEVERITY_TYPE": {
+      "export": "FORMAT_CHECK_SEVERITY_TYPE",
+      "module": "WAWebWamEnumFormatCheckSeverityType",
+      "values": {
+        "CRITICAL": 0,
+        "HIGH": 1,
+        "MEDIUM": 2
+      }
+    },
+    "FORMAT_CHECK_SIGNAL_TYPE_TYPE": {
+      "export": "FORMAT_CHECK_SIGNAL_TYPE_TYPE",
+      "module": "WAWebWamEnumFormatCheckSignalTypeType",
+      "values": {
+        "FORMAT_MISMATCH": 0,
+        "MEDIA_FORMAT_VIOLATION": 4,
+        "PROTOCOL_VIOLATION": 5,
+        "PROTO_ANOMALY": 2,
+        "SMAX_FAILURE": 3,
+        "THUMBNAIL_MISMATCH": 1,
+        "VOIP_TAMPERING": 6
+      }
+    },
+    "FORMAT_CHECK_SURFACE_TYPE": {
+      "export": "FORMAT_CHECK_SURFACE_TYPE",
+      "module": "WAWebWamEnumFormatCheckSurfaceType",
+      "values": {
+        "AI": 10,
+        "BLOKS": 12,
+        "CATALOG": 6,
+        "CHAT": 1,
+        "FILE": 9,
+        "NEWSLETTER": 3,
+        "NEWSLETTER_STATUS": 4,
+        "NOTIFICATION_EXTENSION": 7,
+        "PAYMENTS": 13,
+        "PROFILE": 5,
+        "STATUS": 2,
+        "STICKER_ASSET": 11,
+        "UNKNOWN": 0,
+        "WAMO": 8
       }
     },
     "FORWARD_ACTION_USER_JOURNEY_ACTION": {
@@ -17328,6 +17433,7 @@
         "LIST_DETAILS_SCREEN": 189,
         "LIST_SETTINGS": 169,
         "LIST_SETTINGS_AUTO_TRIGGER": 244,
+        "MAIBA_MUSE_SETUP_SCREEN": 358,
         "MESSAGE_CAPPING_NUX": 141,
         "MESSAGE_CAPPING_NUX_FOOTER_UPSELL": 165,
         "MESSAGE_CAPPING_OTE_WITH_REASON_SELECTION": 168,
@@ -17553,20 +17659,6 @@
       "values": {
         "GAIA": 2,
         "THEIA": 1
-      }
-    },
-    "TEXT_MESSAGE_USER_JOURNEY_ACTION": {
-      "export": "TEXT_MESSAGE_USER_JOURNEY_ACTION",
-      "module": "WAWebWamEnumTextMessageUserJourneyAction",
-      "values": {
-        "CLEARED": 2,
-        "CLICK_ON_COMPOSER": 6,
-        "DELIVERED": 7,
-        "DRAFT_LOADED": 8,
-        "DRAFT_SAVED": 4,
-        "EXIT": 5,
-        "SENT": 3,
-        "TYPING_START": 1
       }
     },
     "TEXT_MODALITY_TYPE": {
@@ -18984,6 +19076,34 @@
         "PRIMARY_NONCE_RESPONSE": 10,
         "REFRESH_TOKEN": 7,
         "SYNCD": 1
+      }
+    },
+    "WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE": {
+      "export": "WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE",
+      "module": "WAWebWamEnumWamediaMp4opsAudioStreamType",
+      "values": {
+        "AMRNB": 2,
+        "AMRWB": 3,
+        "APAC": 7,
+        "EAC3": 5,
+        "LPCM": 8,
+        "MPEG_AUDIO": 1,
+        "OPUS": 6,
+        "QCELP": 4,
+        "UNDEFINED": 0
+      }
+    },
+    "WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE": {
+      "export": "WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE",
+      "module": "WAWebWamEnumWamediaMp4opsVideoStreamType",
+      "values": {
+        "AV1": 6,
+        "AVC": 2,
+        "H263": 1,
+        "HEVC": 5,
+        "MPEG4": 3,
+        "OTHER_MPEGS": 4,
+        "UNDEFINED": 0
       }
     },
     "WA_AD_ACCOUNT_ELIGIBILITY": {
@@ -69945,83 +70065,6 @@
         "gkx26259": 1
       }
     },
-    "TextMessageUserJourney": {
-      "channel": "regular",
-      "conditions": [],
-      "emittedByWorker": false,
-      "falcoName": "wam_text_message_user_journey",
-      "fields": {
-        "appSessionId": {
-          "falcoName": "app_session_id",
-          "id": 1,
-          "type": "string"
-        },
-        "botType": {
-          "enum": "BOT_TYPE",
-          "falcoName": "bot_type",
-          "id": 10,
-          "type": "enum"
-        },
-        "chatbarInitialState": {
-          "enum": "CHATBAR_INITIAL_STATE",
-          "falcoName": "chatbar_initial_state",
-          "id": 6,
-          "type": "enum"
-        },
-        "dedupKey": {
-          "falcoName": "dedup_key",
-          "id": 11,
-          "type": "integer"
-        },
-        "textMessageUserJourneyAction": {
-          "enum": "TEXT_MESSAGE_USER_JOURNEY_ACTION",
-          "falcoName": "text_message_user_journey_action",
-          "id": 2,
-          "type": "enum"
-        },
-        "textMessageUserJourneyContainsQuotedItem": {
-          "falcoName": "text_message_user_journey_contains_quoted_item",
-          "id": 9,
-          "type": "boolean"
-        },
-        "uiSurface": {
-          "enum": "TS_SURFACE",
-          "falcoName": "ui_surface",
-          "id": 3,
-          "type": "enum"
-        },
-        "unifiedSessionId": {
-          "falcoName": "unified_session_id",
-          "id": 8,
-          "type": "string"
-        },
-        "userJourneyChatType": {
-          "enum": "USER_JOURNEY_CHAT_TYPE",
-          "falcoName": "user_journey_chat_type",
-          "id": 4,
-          "type": "enum"
-        },
-        "userJourneyEventMs": {
-          "falcoName": "user_journey_event_ms",
-          "id": 7,
-          "type": "integer"
-        },
-        "userJourneyFunnelId": {
-          "falcoName": "user_journey_funnel_id",
-          "id": 5,
-          "type": "string"
-        }
-      },
-      "id": 5404,
-      "module": "WAWebTextMessageUserJourneyWamEvent",
-      "privateStatsIdInt": null,
-      "requiredFields": [],
-      "weight": {
-        "default": 1,
-        "gkx26258": 1,
-        "gkx26259": 1
-      }
-    },
     "TsBitArray": {
       "channel": "regular",
       "conditions": [],
@@ -75130,6 +75173,147 @@
         "gkx26258": 1,
         "gkx26259": 1
       }
+    },
+    "XplatAttachmentFormatCheckEvent": {
+      "channel": "private",
+      "conditions": [],
+      "emittedByWorker": false,
+      "falcoName": "wam_xplat_attachment_format_check_event",
+      "fields": {
+        "formatCheckAudioStreamType": {
+          "enum": "WAMEDIA_MP4OPS_AUDIO_STREAM_TYPE",
+          "falcoName": "format_check_audio_stream_type",
+          "id": 18,
+          "type": "enum"
+        },
+        "formatCheckClassifierRoute": {
+          "enum": "FORMAT_CHECK_CLASSIFIER_ROUTE_TYPE",
+          "falcoName": "format_check_classifier_route",
+          "id": 20,
+          "type": "enum"
+        },
+        "formatCheckClassifyFlags": {
+          "falcoName": "format_check_classify_flags",
+          "id": 21,
+          "type": "integer"
+        },
+        "formatCheckContentLength": {
+          "falcoName": "format_check_content_length",
+          "id": 1,
+          "type": "integer"
+        },
+        "formatCheckDataSource": {
+          "enum": "FORMAT_CHECK_DATA_SOURCE_TYPE",
+          "falcoName": "format_check_data_source",
+          "id": 12,
+          "type": "enum"
+        },
+        "formatCheckExecutionStatus": {
+          "enum": "FORMAT_CHECK_EXECUTION_STATUS_TYPE",
+          "falcoName": "format_check_execution_status",
+          "id": 22,
+          "type": "enum"
+        },
+        "formatCheckExpectedMmsType": {
+          "falcoName": "format_check_expected_mms_type",
+          "id": 13,
+          "type": "integer"
+        },
+        "formatCheckExtensionDetected": {
+          "falcoName": "format_check_extension_detected",
+          "id": 2,
+          "type": "string"
+        },
+        "formatCheckExtensionHint": {
+          "falcoName": "format_check_extension_hint",
+          "id": 3,
+          "type": "string"
+        },
+        "formatCheckFileSize": {
+          "falcoName": "format_check_file_size",
+          "id": 4,
+          "type": "integer"
+        },
+        "formatCheckLoggingVersion": {
+          "falcoName": "format_check_logging_version",
+          "id": 23,
+          "type": "integer"
+        },
+        "formatCheckMimetypeDetected": {
+          "falcoName": "format_check_mimetype_detected",
+          "id": 5,
+          "type": "string"
+        },
+        "formatCheckMimetypeHint": {
+          "falcoName": "format_check_mimetype_hint",
+          "id": 6,
+          "type": "string"
+        },
+        "formatCheckReason": {
+          "falcoName": "format_check_reason",
+          "id": 9,
+          "type": "integer"
+        },
+        "formatCheckReturnCode": {
+          "falcoName": "format_check_return_code",
+          "id": 7,
+          "type": "integer"
+        },
+        "formatCheckRuleId": {
+          "enum": "FORMAT_CHECK_RULE_ID_TYPE",
+          "falcoName": "format_check_rule_id",
+          "id": 14,
+          "type": "enum"
+        },
+        "formatCheckScore": {
+          "falcoName": "format_check_score",
+          "id": 10,
+          "type": "integer"
+        },
+        "formatCheckSeverity": {
+          "enum": "FORMAT_CHECK_SEVERITY_TYPE",
+          "falcoName": "format_check_severity",
+          "id": 15,
+          "type": "enum"
+        },
+        "formatCheckSignalType": {
+          "enum": "FORMAT_CHECK_SIGNAL_TYPE_TYPE",
+          "falcoName": "format_check_signal_type",
+          "id": 17,
+          "type": "enum"
+        },
+        "formatCheckSurface": {
+          "enum": "FORMAT_CHECK_SURFACE_TYPE",
+          "falcoName": "format_check_surface",
+          "id": 24,
+          "type": "enum"
+        },
+        "formatCheckTimeElapsedNs": {
+          "falcoName": "format_check_time_elapsed_ns",
+          "id": 8,
+          "type": "integer"
+        },
+        "formatCheckVersionString": {
+          "falcoName": "format_check_version_string",
+          "id": 11,
+          "type": "string"
+        },
+        "formatCheckVideoStreamType": {
+          "enum": "WAMEDIA_MP4OPS_VIDEO_STREAM_TYPE",
+          "falcoName": "format_check_video_stream_type",
+          "id": 19,
+          "type": "enum"
+        }
+      },
+      "id": 4472,
+      "module": "WAWebXplatAttachmentFormatCheckEventWamEvent",
+      "privateStatsIdInt": 113760892,
+      "requiredFields": [],
+      "weight": {
+        "default": 1,
+        "gkx26258": 10000,
+        "gkx26259": 1000
+      }
     }
   },
   "globals": {
@@ -75587,7 +75771,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1059793273",
+  "waVersion": "2.3000.1059986716",
   "wireFormat": {
     "markers": {
       "event": 1,

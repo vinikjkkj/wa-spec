@@ -17779,7 +17779,7 @@
                 "type": "userJid"
               },
               "recipient_pn": {
-                "arg": "Ee",
+                "arg": "Te",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17864,7 +17864,7 @@
                     "type": "string"
                   },
                   "native_flow_name": {
-                    "arg": "Ce",
+                    "arg": "Se",
                     "direction": "out",
                     "type": "string"
                   }
@@ -37602,7 +37602,7 @@
             "type": "userJid"
           },
           "recipient_pn": {
-            "arg": "Ee",
+            "arg": "Te",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37687,7 +37687,7 @@
                 "type": "string"
               },
               "native_flow_name": {
-                "arg": "Ce",
+                "arg": "Se",
                 "direction": "out",
                 "type": "string"
               }
@@ -42700,5 +42700,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1059793273"
+  "waVersion": "2.3000.1059986716"
 }

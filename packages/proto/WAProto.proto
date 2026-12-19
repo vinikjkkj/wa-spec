@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1059793273
+/// WhatsApp Version: 2.3000.1059986716
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -4832,6 +4832,7 @@ message Message {
     optional VideoMessage instantVideoMessage = 140;
     optional PaymentDetailsMessage paymentDetailsMessage = 141;
     optional FutureProofMessage audioStickerPackMessage = 142;
+    optional UpiQrImageMessage upiQrImageMessage = 143;
     enum PollType {
         POLL = 0;
         QUIZ = 1;
@@ -5248,10 +5249,15 @@ message Message {
     }
     message ChatModeFutureProof {
         optional ChatMode chatMode = 1;
+        oneof trigger {
+            InternalPilotTrigger internalPilot = 20;
+        }
         enum ChatMode {
             NOTIFIED = 0;
             READ_ONLY = 1;
             BLOCKED = 2;
+        }
+        message InternalPilotTrigger {
         }
     }
     message FutureProofMessage {
@@ -5638,6 +5644,10 @@ message Message {
         optional uint32 timeOffset = 8;
         optional bytes jpegThumbnail = 16;
         optional ContextInfo contextInfo = 17;
+    }
+    message UpiQrImageMessage {
+        optional Message.ImageMessage imageMessage = 1;
+        optional bool isPaymentRequest = 2;
     }
     message PaymentDetailsMessage {
         optional ServiceType serviceType = 1;
@@ -10053,17 +10063,63 @@ message UserDataAccessProvisioningRequest {
     optional bytes userRootKey = 3;
     optional IdentityToken identityToken = 4;
     optional AgentStateRootProvisioningRequest agentStateRootEnrollment = 5;
+    optional UserDataIndexStatusRequest indexStatus = 7;
 }
 
 message UserDataAccessProvisioningResponse {
     optional Status status = 1;
     optional AgentStateRootProvisioningResponse agentStateRootEnrollment = 2;
+    optional UserDataIndexStatusResponse indexStatus = 3;
     enum Status {
         STATUS_UNKNOWN = 0;
         STORED = 1;
         INVALID = 2;
         AUTH_REQUIRED = 3;
         RETRY = 4;
+    }
+}
+
+message UserDataIndexStatusRequest {
+    optional string userJid = 1;
+    optional bytes graphqlAccessToken = 2;
+    optional uint64 backupDeviceId = 3;
+}
+
+message UserDataIndexStatusResponse {
+    optional Status status = 1;
+    optional int64 nowMs = 2;
+    optional bool indexExists = 3;
+    optional int64 indexStartedMs = 5;
+    optional int64 messagesIndexed = 6;
+    optional int64 newestMessageMs = 7;
+    optional int64 oldestMessageMs = 8;
+    optional int32 chatsTotal = 9;
+    optional int32 chatsComplete = 10;
+    optional int32 chatsAtOldest = 11;
+    optional int32 chatsBackfilling = 12;
+    optional int32 chatsNotStarted = 13;
+    optional int32 chatsStopped = 14;
+    optional int32 chatsWithGap = 15;
+    optional int32 chatsNewerUnread = 16;
+    optional int32 chatsOlderUnread = 17;
+    optional int64 backfillPausedAt = 19;
+    optional bool inIndexingList = 24;
+    optional int64 nextPassAtMs = 25;
+    optional LabyrinthRead labyrinthRead = 27;
+    enum LabyrinthRead {
+        LABYRINTH_READ_UNKNOWN = 0;
+        READ_OK = 1;
+        READ_REFUSED = 2;
+        READ_FAILED = 3;
+        NO_READ_BUNDLE = 4;
+    }
+    enum Status {
+        STATUS_UNKNOWN = 0;
+        OK = 1;
+        REFUSED = 2;
+        INVALID = 3;
+        RETRY = 4;
+        AUTH_REQUIRED = 5;
     }
 }
 

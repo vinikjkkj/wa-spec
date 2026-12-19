@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059793273
+// WhatsApp Version: 2.3000.1059986716
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -391,6 +391,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MetaPayVaultLabyrinthSave: WaMexPersistId
     readonly MpsReceiverFetchGraphQLSticker: WaMexPersistId
     readonly MpsReceiverFetchGraphQLXMA: WaMexPersistId
+    readonly MpsReceiverFetchGraphQLXMAFallback: WaMexPersistId
     readonly NativeMLModel: WaMexPersistId
     readonly NewsletterAddPaidPartnershipLabel: WaMexPersistId
     readonly NewsletterBlockUser: WaMexPersistId
@@ -987,6 +988,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MetaPayVaultLabyrinthSave: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MpsReceiverFetchGraphQLSticker: WaMexOperationSchema<'query', readonly ['receiverFetchId']>
     readonly MpsReceiverFetchGraphQLXMA: WaMexOperationSchema<'query', readonly ['input']>
+    readonly MpsReceiverFetchGraphQLXMAFallback: WaMexOperationSchema<'query', readonly ['input']>
     readonly NativeMLModel: WaMexOperationSchema<'query', readonly ['client_capability_metadata', 'model_request_metadatas']>
     readonly NewsletterAddPaidPartnershipLabel: WaMexOperationSchema<'mutation', readonly ['message_type', 'newsletter_id', 'server_id']>
     readonly NewsletterBlockUser: WaMexOperationSchema<'mutation', readonly ['newsletter_id', 'response_server_id', 'server_id']>
@@ -3433,6 +3435,10 @@ export type WaMexMpsReceiverFetchGraphQLXMAVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexMpsReceiverFetchGraphQLXMAFallbackVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
 export type WaMexNativeMLModelVariables = {
     readonly client_capability_metadata?: string
     readonly model_request_metadatas?: string
@@ -4990,6 +4996,7 @@ export interface WaMexOperationVariables {
     readonly MetaPayVaultLabyrinthSave: WaMexMetaPayVaultLabyrinthSaveVariables
     readonly MpsReceiverFetchGraphQLSticker: WaMexMpsReceiverFetchGraphQLStickerVariables
     readonly MpsReceiverFetchGraphQLXMA: WaMexMpsReceiverFetchGraphQLXMAVariables
+    readonly MpsReceiverFetchGraphQLXMAFallback: WaMexMpsReceiverFetchGraphQLXMAFallbackVariables
     readonly NativeMLModel: WaMexNativeMLModelVariables
     readonly NewsletterAddPaidPartnershipLabel: WaMexNewsletterAddPaidPartnershipLabelVariables
     readonly NewsletterBlockUser: WaMexNewsletterBlockUserVariables
@@ -7891,7 +7898,7 @@ export type WaMexCustomLabel3pdEventResponse = {
 
 export type WaMexCustomerManagerAccessStateResponse = {
     readonly xfb_wa_contact_manager_access_state?: {
-        readonly state?: 'TRIAL_ACTIVE'
+        readonly state?: 'PAID_ACCESS' | 'TRIAL_ACTIVE'
         readonly trial_end_time?: string
     }
 }
@@ -8056,7 +8063,7 @@ export type WaMexCustomerManagerCustomerProfileCustomFieldsDeleteResponse = {
 export type WaMexCustomerManagerStartTrialResponse = {
     readonly xfb_wa_start_contact_manager_trial?: {
         readonly access_state?: {
-            readonly state?: 'TRIAL_ACTIVE'
+            readonly state?: 'PAID_ACCESS' | 'TRIAL_ACTIVE'
             readonly trial_end_time?: string
         }
     }
@@ -17410,6 +17417,7 @@ export type WaMexMAIBASalesHandoffConfirmPrefillResponse = {
 
 export type WaMexMAIBASettingsModalResponse = {
     readonly xfb_maiba_memories?: {
+        readonly is_shared_with_everyone_using_profile?: boolean
         readonly is_success?: boolean
         readonly results?: ReadonlyArray<{
             readonly summary?: string
@@ -19538,6 +19546,13 @@ export type WaMexMpsReceiverFetchGraphQLXMAResponse = {
     readonly msgr_xma_receiver_fetch_deidentified?: {
         readonly error_code?: number
         readonly xma_dataclass?: unknown
+    }
+}
+
+export type WaMexMpsReceiverFetchGraphQLXMAFallbackResponse = {
+    readonly msgr_xma_fallback_deidentified?: {
+        readonly error_code?: number
+        readonly new_cdn_url?: string
     }
 }
 
@@ -24474,6 +24489,7 @@ export interface WaMexOperationResponses {
     readonly MetaPayVaultLabyrinthSave: WaMexMetaPayVaultLabyrinthSaveResponse
     readonly MpsReceiverFetchGraphQLSticker: WaMexMpsReceiverFetchGraphQLStickerResponse
     readonly MpsReceiverFetchGraphQLXMA: WaMexMpsReceiverFetchGraphQLXMAResponse
+    readonly MpsReceiverFetchGraphQLXMAFallback: WaMexMpsReceiverFetchGraphQLXMAFallbackResponse
     readonly NativeMLModel: WaMexNativeMLModelResponse
     readonly NewsletterAddPaidPartnershipLabel: WaMexNewsletterAddPaidPartnershipLabelResponse
     readonly NewsletterBlockUser: WaMexNewsletterBlockUserResponse

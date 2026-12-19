@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059793273
+// WhatsApp Version: 2.3000.1059986716
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -113,7 +113,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     ContactManagerCustomerProfiles: Object.freeze({ docId: '29230646196554453', clientDocId: '29230646196554453' }),
     ContactsDeltaSync: Object.freeze({ docId: '29075106388788204', clientDocId: '29075106388788204' }),
     CreateEnforcementAppeal: Object.freeze({ docId: '9848815108513025', clientDocId: '9848815108513025' }),
-    CreateInviteCode: Object.freeze({ docId: '28250338504572715', clientDocId: '28250338504572715' }),
+    CreateInviteCode: Object.freeze({ docId: '29389560007361071', clientDocId: '29389560007361071' }),
     CreateLabyrinthBackup: Object.freeze({ docId: '27515507191403198', clientDocId: '27515507191403198' }),
     CreateMarketingCampaignAction: Object.freeze({ docId: '26304826652483067', clientDocId: '26304826652483067' }),
     CreateNewsletter: Object.freeze({ docId: '25149874324715067', clientDocId: '25149874324715067' }),
@@ -235,7 +235,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     LeaveNewsletter: Object.freeze({ docId: '9767147403369991', clientDocId: '9767147403369991' }),
     LidChangeNotification: Object.freeze({ docId: '9892367127524985', clientDocId: '9892367127524985' }),
     LogNewsletterExposures: Object.freeze({ docId: '25260800823586918', clientDocId: '25260800823586918' }),
-    LogServerSentInviteIntent: Object.freeze({ docId: '28486062674347663', clientDocId: '28486062674347663' }),
+    LogServerSentInviteIntent: Object.freeze({ docId: '30611756618425827', clientDocId: '30611756618425827' }),
     MAIBAA2UIAdAccountDefaultsLoader: Object.freeze({ docId: '29023763940560771', clientDocId: '29023763940560771' }),
     MAIBAA2UIPageCategorySuggestions: Object.freeze({ docId: '28835776249413674', clientDocId: '28835776249413674' }),
     MAIBAA2UIWidgetStateProvider: Object.freeze({ docId: '27016247811372834', clientDocId: '27016247811372834' }),
@@ -349,7 +349,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     MAIBASACRemediationTrackingProviderFinalize: Object.freeze({ docId: '27979569081638268', clientDocId: '27979569081638268' }),
     MAIBASACRemediationTrackingProviderStatus: Object.freeze({ docId: '27571401135858749', clientDocId: '27571401135858749' }),
     MAIBASalesHandoffConfirmPrefill: Object.freeze({ docId: '28828818316801158', clientDocId: '28828818316801158' }),
-    MAIBASettingsModal: Object.freeze({ docId: '26788807054126261', clientDocId: '26788807054126261' }),
+    MAIBASettingsModal: Object.freeze({ docId: '29994479963571372', clientDocId: '29994479963571372' }),
     MAIBASeymourGreetingMessage: Object.freeze({ docId: '27531042023238345', clientDocId: '27531042023238345' }),
     MAIBASeymourSuggestedPrompts: Object.freeze({ docId: '28244870445208550', clientDocId: '28244870445208550' }),
     MAIBASimpleCreateExperience: Object.freeze({ docId: '28310035928690388', clientDocId: '28310035928690388' }),
@@ -379,6 +379,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     MetaPayVaultLabyrinthSave: Object.freeze({ docId: '37570099595972000', clientDocId: '37570099595972000' }),
     MpsReceiverFetchGraphQLSticker: Object.freeze({ docId: '27636200009321630', clientDocId: '27636200009321630' }),
     MpsReceiverFetchGraphQLXMA: Object.freeze({ docId: '28682534378114191', clientDocId: '28682534378114191' }),
+    MpsReceiverFetchGraphQLXMAFallback: Object.freeze({ docId: '30705552435701697', clientDocId: '30705552435701697' }),
     NativeMLModel: Object.freeze({ docId: '32743078615336512', clientDocId: '32743078615336512' }),
     NewsletterAddPaidPartnershipLabel: Object.freeze({ docId: '26102375079404865', clientDocId: '26102375079404865' }),
     NewsletterBlockUser: Object.freeze({ docId: '24021389470875463', clientDocId: '24021389470875463' }),
@@ -522,7 +523,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     makeA2UIPageNameValidator: Object.freeze({ docId: '28867387356224577', clientDocId: '28867387356224577' }),
     markMAIBAFabRecommendationToastsRead: Object.freeze({ docId: '29365025133149990', clientDocId: '29365025133149990' }),
     refetchMAIBAPendingMessages: Object.freeze({ docId: '29988761674092612', clientDocId: '29988761674092612' }),
-    refetchMAIBAPlatformPendingMessages: Object.freeze({ docId: '29177354958632492', clientDocId: '29177354958632492' }),
+    refetchMAIBAPlatformPendingMessages: Object.freeze({ docId: '30808915805363758', clientDocId: '30808915805363758' }),
     useAdsAutoAddBrandLogoAddLogo: Object.freeze({ docId: '27410930975224044', clientDocId: '27410930975224044' }),
     useAdsRBCuratedReportCTMRateCalculations: Object.freeze({ docId: '28732763709750281', clientDocId: '28732763709750281' }),
     useAuthenticityIXTA2UINext: Object.freeze({ docId: '30060945380177279', clientDocId: '30060945380177279' }),
@@ -975,6 +976,7 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     MetaPayVaultLabyrinthSave: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     MpsReceiverFetchGraphQLSticker: Object.freeze({ operationKind: 'query', variables: Object.freeze(['receiverFetchId']) }),
     MpsReceiverFetchGraphQLXMA: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),
+    MpsReceiverFetchGraphQLXMAFallback: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),
     NativeMLModel: Object.freeze({ operationKind: 'query', variables: Object.freeze(['client_capability_metadata', 'model_request_metadatas']) }),
     NewsletterAddPaidPartnershipLabel: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['message_type', 'newsletter_id', 'server_id']) }),
     NewsletterBlockUser: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['newsletter_id', 'response_server_id', 'server_id']) }),
