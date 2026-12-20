@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059986716
+// WhatsApp Version: 2.3000.1060071175
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -100,6 +100,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BizQueryOrder: WaMexPersistId
     readonly BizSetMerchantCompliance: WaMexPersistId
     readonly BrResolvePaymentAccountLink: WaMexPersistId
+    readonly BusinessWebPageCreate: WaMexPersistId
+    readonly BusinessWebPageDelete: WaMexPersistId
     readonly CTXChatBuilderDialogContainerUtils: WaMexPersistId
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexPersistId
     readonly CachedToken: WaMexPersistId
@@ -385,6 +387,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexPersistId
     readonly MAIBAWorkspaceApplyBatch: WaMexPersistId
     readonly MAIBAWorkspaceValidateFragments: WaMexPersistId
+    readonly MetaOnePinUpsellRegistration: WaMexPersistId
     readonly MetaPayVaultInitialize: WaMexPersistId
     readonly MetaPayVaultLabyrinthDelete: WaMexPersistId
     readonly MetaPayVaultLabyrinthFetchAll: WaMexPersistId
@@ -697,6 +700,8 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BizQueryOrder: WaMexOperationSchema<'query', readonly ['request']>
     readonly BizSetMerchantCompliance: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BrResolvePaymentAccountLink: WaMexOperationSchema<'query', readonly ['request']>
+    readonly BusinessWebPageCreate: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly BusinessWebPageDelete: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CTXChatBuilderDialogContainerUtils: WaMexOperationSchema<'query', readonly ['input']>
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CachedToken: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -982,6 +987,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexOperationSchema<'query', readonly ['count', 'cursor', 'id', 'searchTerm']>
     readonly MAIBAWorkspaceApplyBatch: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
     readonly MAIBAWorkspaceValidateFragments: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
+    readonly MetaOnePinUpsellRegistration: WaMexOperationSchema<'query', readonly ['input']>
     readonly MetaPayVaultInitialize: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MetaPayVaultLabyrinthDelete: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MetaPayVaultLabyrinthFetchAll: WaMexOperationSchema<'query', readonly ['input']>
@@ -1689,6 +1695,23 @@ export type WaMexBrResolvePaymentAccountLinkVariables = {
         readonly code?: {
             readonly sensitive_string_value?: string
         }
+    }
+}
+
+export type WaMexBusinessWebPageCreateVariables = {
+    readonly input?: {
+        readonly custom_urls?: ReadonlyArray<{
+            readonly path?: string
+        }>
+    }
+}
+
+export type WaMexBusinessWebPageDeleteVariables = {
+    readonly input?: {
+        readonly custom_urls?: ReadonlyArray<{
+            readonly path?: string
+        }>
+        readonly delete_all?: boolean
     }
 }
 
@@ -3411,6 +3434,10 @@ export type WaMexMAIBAWorkspaceValidateFragmentsVariables = {
     readonly useOutcomeForecastV2?: boolean
 }
 
+export type WaMexMetaOnePinUpsellRegistrationVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
 export type WaMexMetaPayVaultInitializeVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -4705,6 +4732,8 @@ export interface WaMexOperationVariables {
     readonly BizQueryOrder: WaMexBizQueryOrderVariables
     readonly BizSetMerchantCompliance: WaMexBizSetMerchantComplianceVariables
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkVariables
+    readonly BusinessWebPageCreate: WaMexBusinessWebPageCreateVariables
+    readonly BusinessWebPageDelete: WaMexBusinessWebPageDeleteVariables
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsVariables
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalVariables
     readonly CachedToken: WaMexCachedTokenVariables
@@ -4990,6 +5019,7 @@ export interface WaMexOperationVariables {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexMAIBAWhatsAppAccountSelectorPaginationVariables
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchVariables
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsVariables
+    readonly MetaOnePinUpsellRegistration: WaMexMetaOnePinUpsellRegistrationVariables
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeVariables
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteVariables
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllVariables
@@ -7252,6 +7282,24 @@ export type WaMexBrResolvePaymentAccountLinkResponse = {
             readonly identifier_value?: unknown
         }
         readonly verified_name?: string
+    }
+}
+
+export type WaMexBusinessWebPageCreateResponse = {
+    readonly xwa_custom_url_create?: {
+        readonly custom_urls?: ReadonlyArray<{
+            readonly status?: string
+        }>
+        readonly success?: boolean
+    }
+}
+
+export type WaMexBusinessWebPageDeleteResponse = {
+    readonly xwa_custom_url_delete?: {
+        readonly custom_urls?: ReadonlyArray<{
+            readonly status?: string
+        }>
+        readonly success?: boolean
     }
 }
 
@@ -19498,6 +19546,17 @@ export type WaMexMAIBAWorkspaceValidateFragmentsResponse = {
     }
 }
 
+export type WaMexMetaOnePinUpsellRegistrationResponse = {
+    readonly xwa2_fetch_wa_users?: ReadonlyArray<{
+        readonly __typename?: string
+        readonly account_creation_info?: {
+            readonly __typename?: string
+            readonly last_reg_timestamp?: string
+        }
+        readonly id?: string
+    }>
+}
+
 export type WaMexMetaPayVaultInitializeResponse = {
     readonly meta_pay_vault_initialize?: {
         readonly error_reason?: string
@@ -24198,6 +24257,8 @@ export interface WaMexOperationResponses {
     readonly BizQueryOrder: WaMexBizQueryOrderResponse
     readonly BizSetMerchantCompliance: WaMexBizSetMerchantComplianceResponse
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkResponse
+    readonly BusinessWebPageCreate: WaMexBusinessWebPageCreateResponse
+    readonly BusinessWebPageDelete: WaMexBusinessWebPageDeleteResponse
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsResponse
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalResponse
     readonly CachedToken: WaMexCachedTokenResponse
@@ -24483,6 +24544,7 @@ export interface WaMexOperationResponses {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexMAIBAWhatsAppAccountSelectorPaginationResponse
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchResponse
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsResponse
+    readonly MetaOnePinUpsellRegistration: WaMexMetaOnePinUpsellRegistrationResponse
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeResponse
     readonly MetaPayVaultLabyrinthDelete: WaMexMetaPayVaultLabyrinthDeleteResponse
     readonly MetaPayVaultLabyrinthFetchAll: WaMexMetaPayVaultLabyrinthFetchAllResponse

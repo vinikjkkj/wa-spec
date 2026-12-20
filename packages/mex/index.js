@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1059986716
+// WhatsApp Version: 2.3000.1060071175
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -88,6 +88,8 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     BizQueryOrder: Object.freeze({ docId: '40795156080097952', clientDocId: '40795156080097952' }),
     BizSetMerchantCompliance: Object.freeze({ docId: '25188352884120072', clientDocId: '25188352884120072' }),
     BrResolvePaymentAccountLink: Object.freeze({ docId: '28887515270916004', clientDocId: '28887515270916004' }),
+    BusinessWebPageCreate: Object.freeze({ docId: '28702384602769025', clientDocId: '28702384602769025' }),
+    BusinessWebPageDelete: Object.freeze({ docId: '29422077777473676', clientDocId: '29422077777473676' }),
     CTXChatBuilderDialogContainerUtils: Object.freeze({ docId: '25623894560605325', clientDocId: '25623894560605325' }),
     CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: Object.freeze({ docId: '26336150576021452', clientDocId: '26336150576021452' }),
     CachedToken: Object.freeze({ docId: '27013462064904056', clientDocId: '27013462064904056' }),
@@ -373,6 +375,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     MAIBAWhatsAppAccountSelectorPagination: Object.freeze({ docId: '28767274112952674', clientDocId: '28767274112952674' }),
     MAIBAWorkspaceApplyBatch: Object.freeze({ docId: '29540365278980674', clientDocId: '29540365278980674' }),
     MAIBAWorkspaceValidateFragments: Object.freeze({ docId: '29716057877992085', clientDocId: '29716057877992085' }),
+    MetaOnePinUpsellRegistration: Object.freeze({ docId: '29321233890818962', clientDocId: '29321233890818962' }),
     MetaPayVaultInitialize: Object.freeze({ docId: '27977299271866413', clientDocId: '27977299271866413' }),
     MetaPayVaultLabyrinthDelete: Object.freeze({ docId: '27984854301168611', clientDocId: '27984854301168611' }),
     MetaPayVaultLabyrinthFetchAll: Object.freeze({ docId: '27594971176872211', clientDocId: '27594971176872211' }),
@@ -685,6 +688,8 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     BizQueryOrder: Object.freeze({ operationKind: 'query', variables: Object.freeze(['request']) }),
     BizSetMerchantCompliance: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     BrResolvePaymentAccountLink: Object.freeze({ operationKind: 'query', variables: Object.freeze(['request']) }),
+    BusinessWebPageCreate: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
+    BusinessWebPageDelete: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     CTXChatBuilderDialogContainerUtils: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),
     CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     CachedToken: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
@@ -970,6 +975,7 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     MAIBAWhatsAppAccountSelectorPagination: Object.freeze({ operationKind: 'query', variables: Object.freeze(['count', 'cursor', 'id', 'searchTerm']) }),
     MAIBAWorkspaceApplyBatch: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']) }),
     MAIBAWorkspaceValidateFragments: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']) }),
+    MetaOnePinUpsellRegistration: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),
     MetaPayVaultInitialize: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     MetaPayVaultLabyrinthDelete: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     MetaPayVaultLabyrinthFetchAll: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),

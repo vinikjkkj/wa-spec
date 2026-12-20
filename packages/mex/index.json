@@ -3473,6 +3473,61 @@
         }
       }
     },
+    "BusinessWebPageCreate": {
+      "docId": "28702384602769025",
+      "operationKind": "mutation",
+      "originalName": "WAWebBusinessWebPageCreateMutation",
+      "response": {
+        "xwa_custom_url_create": {
+          "custom_urls": [
+            {
+              "status": "string"
+            }
+          ],
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "custom_urls": [
+            {
+              "path": "string"
+            }
+          ]
+        }
+      }
+    },
+    "BusinessWebPageDelete": {
+      "docId": "29422077777473676",
+      "operationKind": "mutation",
+      "originalName": "WAWebBusinessWebPageDeleteMutation",
+      "response": {
+        "xwa_custom_url_delete": {
+          "custom_urls": [
+            {
+              "status": "string"
+            }
+          ],
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "custom_urls": [
+            {
+              "path": "string"
+            }
+          ],
+          "delete_all": "boolean"
+        }
+      }
+    },
     "CTXChatBuilderDialogContainerUtils": {
       "docId": "25623894560605325",
       "operationKind": "query",
@@ -21230,6 +21285,29 @@
         "useOutcomeForecastV2": "boolean"
       }
     },
+    "MetaOnePinUpsellRegistration": {
+      "docId": "29321233890818962",
+      "operationKind": "query",
+      "originalName": "WAWebMetaOnePinUpsellRegistrationQuery",
+      "response": {
+        "xwa2_fetch_wa_users": [
+          {
+            "__typename": "string",
+            "account_creation_info": {
+              "__typename": "string",
+              "last_reg_timestamp": "string"
+            },
+            "id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "MetaPayVaultInitialize": {
       "docId": "27977299271866413",
       "operationKind": "mutation",
@@ -29071,5 +29149,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1059986716"
+  "waVersion": "2.3000.1060071175"
 }
