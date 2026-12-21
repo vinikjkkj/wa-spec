@@ -2719,6 +2719,71 @@
         "input": {}
       }
     },
+    "BillingAccountDSLAuthScreen": {
+      "docId": "28785407891158870",
+      "operationKind": "query",
+      "originalName": "BillingAccountDSLAuthScreenQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billing_payment_methods": [
+            {
+              "credential": {
+                "__typename": "string",
+                "account_dsl_eligible_verification_type": "string",
+                "billing_icons": [
+                  {
+                    "height": "number",
+                    "scale": "unknown",
+                    "uri": "string",
+                    "width": "number"
+                  }
+                ],
+                "card_association_name": "string",
+                "credential_id": "string",
+                "expiry_month": "number",
+                "expiry_year": "number",
+                "id": "string",
+                "last_four_digits": "unknown",
+                "sdc_auth_amount_localized": {
+                  "amount_with_offset": "number",
+                  "currency": "string"
+                }
+              }
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
+    "BillingCheckPreauthState": {
+      "docId": "29134305472906390",
+      "operationKind": "query",
+      "originalName": "BillingCheckPreauthStateQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "id": "string",
+            "risk_restriction": "unknown"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
     "BillingContextFactoryRefetch": {
       "docId": "30023600143996023",
       "operationKind": "query",
@@ -2802,6 +2867,275 @@
           "string"
         ],
         "paymentAccountID": "string"
+      }
+    },
+    "BillingNfcTapCredentialSummary": {
+      "docId": "38210280265285763",
+      "operationKind": "query",
+      "originalName": "BillingNfcTapCredentialSummaryQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "card_association_name": "string",
+          "id": "string",
+          "last_four_digits": "unknown",
+          "legal_entity_name": "string",
+          "partition_from": "unknown"
+        }
+      },
+      "variables": [
+        "paymentMethodID"
+      ],
+      "variablesShape": {
+        "paymentMethodID": "string"
+      }
+    },
+    "BillingPreauthPermissionAskScreen": {
+      "docId": "28945293861807974",
+      "operationKind": "query",
+      "originalName": "BillingPreauthPermissionAskScreenQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "id": "string",
+            "prisk_preauth_state": {
+              "preauth_status": "string"
+            }
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
+    "BillingProactiveCvcoAuthScreen": {
+      "docId": "29267490569584982",
+      "operationKind": "query",
+      "originalName": "BillingProactiveCvcoAuthScreenQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billing_payment_methods": [
+            {
+              "credential": {
+                "__typename": "string",
+                "billing_icons": [
+                  {
+                    "height": "number",
+                    "scale": "unknown",
+                    "uri": "string",
+                    "width": "number"
+                  }
+                ],
+                "card_association_name": "string",
+                "credential_id": "string",
+                "expiry_month": "number",
+                "expiry_year": "number",
+                "id": "string",
+                "last_four_digits": "unknown",
+                "proactive_cvco_eligible_verification_type": "string",
+                "sdc_auth_amount_localized": {
+                  "amount_with_offset": "number",
+                  "currency": "string"
+                }
+              }
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
+    "BillingRiskUtilsSendSDCAuth": {
+      "docId": "28983715237963854",
+      "operationKind": "mutation",
+      "originalName": "BillingRiskUtilsSendSDCAuthMutation",
+      "response": {
+        "pay_send_dynamic_descriptor_auth": {
+          "sent": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
+    "BillingSDCAuthScreen": {
+      "docId": "29649364271347928",
+      "operationKind": "query",
+      "originalName": "BillingSDCAuthScreenQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billing_payment_methods": [
+            {
+              "credential": {
+                "__typename": "string",
+                "billing_icons": [
+                  {
+                    "height": "number",
+                    "scale": "unknown",
+                    "uri": "string",
+                    "width": "number"
+                  }
+                ],
+                "card_association_name": "string",
+                "credential_id": "string",
+                "expiry_month": "number",
+                "expiry_year": "number",
+                "id": "string",
+                "last_four_digits": "unknown",
+                "sdc_auth_amount_localized": {
+                  "amount_with_offset": "number",
+                  "currency": "string"
+                }
+              },
+              "usability": "enum:PENDING_VERIFICATION|UNUSABLE|UNVERIFIABLE|UNVERIFIED_OR_PENDING_AUTH"
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
+    "BillingSDCErrorStatusState": {
+      "docId": "27471374479186620",
+      "operationKind": "query",
+      "originalName": "BillingSDCErrorStatusStateQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "balance_amount": {
+            "currency_name": "string"
+          },
+          "bank_account_type": "string",
+          "bank_name": "string",
+          "card_association_name": "string",
+          "credential_type": "string",
+          "display_name": "string",
+          "dsl_boost_eligibility": {
+            "eligible_boost": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            }
+          },
+          "email": "string",
+          "id": "string",
+          "last_four_digits": "unknown",
+          "legal_entity_name": "string",
+          "partition_from": "unknown",
+          "stored_balance_type": "string",
+          "user_display_name": "string"
+        }
+      },
+      "variables": [
+        "paymentMethodID"
+      ],
+      "variablesShape": {
+        "paymentMethodID": "string"
+      }
+    },
+    "BillingSDCVerifyScreen": {
+      "docId": "27929485606644762",
+      "operationKind": "query",
+      "originalName": "BillingSDCVerifyScreenQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "balance_amount": {
+            "currency_name": "string"
+          },
+          "bank_account_type": "string",
+          "bank_name": "string",
+          "card_association_name": "string",
+          "credential_type": "string",
+          "display_name": "string",
+          "email": "string",
+          "id": "string",
+          "last_four_digits": "unknown",
+          "legal_entity_name": "string",
+          "partition_from": "unknown",
+          "sdc_auth_amount_localized": {
+            "amount_with_offset": "number",
+            "currency": "string"
+          },
+          "stored_balance_type": "string",
+          "user_display_name": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID",
+        "paymentMethodID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string",
+        "paymentMethodID": "string"
+      }
+    },
+    "BillingTrySDCAuthState": {
+      "docId": "29276546845363521",
+      "operationKind": "query",
+      "originalName": "BillingTrySDCAuthStateQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "id": "string",
+            "requires_top_up_3ds_for_credential_verification": "boolean",
+            "specific_credential_required_risk_verification_info": {
+              "__typename": "string",
+              "resolvable_type": "string"
+            }
+          },
+          "billing_payment_methods": [
+            {
+              "credential": {
+                "__typename": "string",
+                "account_dsl_eligible_verification_type": "enum:SOFT_DESCRIPTOR",
+                "campaign_dsl_verification_eligibility_info": {
+                  "eligible_type": "enum:SOFT_DESCRIPTOR",
+                  "has_sent_sdc_auth": "boolean"
+                },
+                "credential_id": "string",
+                "dsl_boost_eligibility": {
+                  "eligible_type": "enum:SOFT_DESCRIPTOR",
+                  "has_sent_sdc_auth": "boolean"
+                },
+                "id": "string",
+                "proactive_cvco_eligible_verification_type": "enum:SOFT_DESCRIPTOR"
+              },
+              "usability": "enum:PENDING_VERIFICATION|UNUSABLE|UNVERIFIABLE|UNVERIFIED_OR_PENDING_AUTH"
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID",
+        "paymentMethodID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string",
+        "paymentMethodID": "string"
       }
     },
     "BizCreateOrder": {
@@ -27424,6 +27758,46 @@
         "uplLoggingData": "unknown"
       }
     },
+    "useBillingPreauthPermit": {
+      "docId": "29150461611279980",
+      "operationKind": "mutation",
+      "originalName": "useBillingPreauthPermitMutation",
+      "response": {
+        "billing_prisk_restriction_preauth_permit": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useBillingVerifySDC": {
+      "docId": "28952816817693787",
+      "operationKind": "mutation",
+      "originalName": "useBillingVerifySDCMutation",
+      "response": {
+        "pay_verify_dynamic_descriptor_auth": {
+          "dsl_boost": {
+            "id": "string",
+            "target_currency_amount": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            }
+          },
+          "num_tries_left": "unknown",
+          "verified": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "useDisableComposerBeforeMAIBAResponds": {
       "docId": "25266043859649823",
       "operationKind": "query",
@@ -29149,5 +29523,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060071175"
+  "waVersion": "2.3000.1060160087"
 }

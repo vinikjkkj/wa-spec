@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3318,
+  "propCount": 3324,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -7264,6 +7264,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "events_v2_plus_n_guests_enabled": {
+      "code": 47946,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "evolve_about_m1_receiver_enabled": {
       "code": 5839,
       "debugDefaultValue": false,
@@ -8808,7 +8814,7 @@
     },
     "ks_pdf_strict_validation_enabled": {
       "code": 37251,
-      "debugDefaultValue": true,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -10450,6 +10456,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "payments_receipt_and_state_1_1": {
+      "code": 47911,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "payments_receipt_and_state_bubble_version": {
       "code": 41745,
       "debugDefaultValue": 0,
@@ -10482,6 +10494,12 @@
     },
     "payments_receipt_and_state_details_kill_switch": {
       "code": 37686,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "payments_receipt_and_state_groups": {
+      "code": 47912,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -18478,8 +18496,20 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_new_call_picker_contact_proximity_enabled": {
+      "code": 47884,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_new_chat_picker_contact_proximity_enabled": {
       "code": 45051,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_new_chat_search_contact_proximity_enabled": {
+      "code": 47882,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -18487,6 +18517,12 @@
     "web_new_event_emitter": {
       "code": 31127,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "web_new_group_picker_contact_proximity_enabled": {
+      "code": 47883,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -20077,5 +20113,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1060071175"
+  "waVersion": "2.3000.1060160087"
 }

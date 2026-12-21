@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060071175
+// WhatsApp Version: 2.3000.1060160087
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5

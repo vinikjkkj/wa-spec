@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1060071175
+/// WhatsApp Version: 2.3000.1060160087
 
 enum ADVEncryptionType {
     E2EE = 0;

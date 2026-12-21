@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060071175
+// WhatsApp Version: 2.3000.1060160087
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -1196,6 +1196,7 @@ const WA_ABPROPS = Object.freeze({
     events_v2_hide_add_to_calendar_post_start_window_sec: Object.freeze({ code: 30826, type: "int", defaultValue: 1800, debugDefaultValue: 1800 }),
     events_v2_invitation_message_version: Object.freeze({ code: 26618, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     events_v2_invite_message_self_state_enabled: Object.freeze({ code: 42975, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    events_v2_plus_n_guests_enabled: Object.freeze({ code: 47946, type: "bool", defaultValue: false, debugDefaultValue: false }),
     evolve_about_m1_receiver_enabled: Object.freeze({ code: 5839, type: "bool", defaultValue: false, debugDefaultValue: false }),
     evolve_about_m1_receiver_for_new_surfaces_enabled: Object.freeze({ code: 6172, type: "bool", defaultValue: false, debugDefaultValue: false }),
     expanded_formatting_menu_items_enabled: Object.freeze({ code: 38882, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -1453,7 +1454,7 @@ const WA_ABPROPS = Object.freeze({
     ks_mp4_fragmented_streaming_enabled: Object.freeze({ code: 38920, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ks_mp4_strict_validation_enabled: Object.freeze({ code: 38174, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_ogg_opus_strict_validation_enabled: Object.freeze({ code: 37509, type: "bool", defaultValue: false, debugDefaultValue: true }),
-    ks_pdf_strict_validation_enabled: Object.freeze({ code: 37251, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    ks_pdf_strict_validation_enabled: Object.freeze({ code: 37251, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ks_web_component_enabled: Object.freeze({ code: 45814, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_zip_archive_check_enabled: Object.freeze({ code: 40795, type: "bool", defaultValue: false, debugDefaultValue: true }),
     lanczos_min_upscale_scale_for_vod: Object.freeze({ code: 35473, type: "float", defaultValue: 1.2000000476837158, debugDefaultValue: 1.2000000476837158 }),
@@ -1727,12 +1728,14 @@ const WA_ABPROPS = Object.freeze({
     payments_br_pix_web_attachment_tray: Object.freeze({ code: 19276, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_link_to_lite_consumer_enabled: Object.freeze({ code: 3051, type: "bool", defaultValue: false, debugDefaultValue: true }),
     payments_merchant_global_orders_value_props_banner_enabled: Object.freeze({ code: 3744, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    payments_receipt_and_state_1_1: Object.freeze({ code: 47911, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_bubble_version: Object.freeze({ code: 41745, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     payments_receipt_and_state_copy_pix_code_p2m: Object.freeze({ code: 36811, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_copy_pix_code_p2p: Object.freeze({ code: 37638, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_copy_pix_key_p2m: Object.freeze({ code: 36796, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_copy_pix_key_p2p: Object.freeze({ code: 36791, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_details_kill_switch: Object.freeze({ code: 37686, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    payments_receipt_and_state_groups: Object.freeze({ code: 47912, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_hide_bubble_add_receipt: Object.freeze({ code: 41705, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_p2m: Object.freeze({ code: 47678, type: "bool", defaultValue: false, debugDefaultValue: false }),
     payments_receipt_and_state_p2p: Object.freeze({ code: 47677, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -3065,8 +3068,11 @@ const WA_ABPROPS = Object.freeze({
     web_native_ads_media_picker_v2_dummy_enabled: Object.freeze({ code: 45185, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_native_ads_media_picker_v2_enabled: Object.freeze({ code: 45187, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_native_fetch_media_download: Object.freeze({ code: 3031, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_new_call_picker_contact_proximity_enabled: Object.freeze({ code: 47884, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_new_chat_picker_contact_proximity_enabled: Object.freeze({ code: 45051, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_new_chat_search_contact_proximity_enabled: Object.freeze({ code: 47882, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_new_event_emitter: Object.freeze({ code: 31127, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    web_new_group_picker_contact_proximity_enabled: Object.freeze({ code: 47883, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_new_group_smart_suggestions_enabled: Object.freeze({ code: 40064, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_new_group_ux_improvement_enabled: Object.freeze({ code: 41560, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_new_wds_icons: Object.freeze({ code: 31128, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -6672,7 +6678,13 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     47843: "win_hybrid_background_run_extendable_buffer_seconds",
     47844: "win_hybrid_background_run_linger_seconds",
     47845: "win_hybrid_background_run_v5_mode",
-    47855: "web_channels_bootstrap_timeout_retry_enabled"
+    47855: "web_channels_bootstrap_timeout_retry_enabled",
+    47882: "web_new_chat_search_contact_proximity_enabled",
+    47883: "web_new_group_picker_contact_proximity_enabled",
+    47884: "web_new_call_picker_contact_proximity_enabled",
+    47911: "payments_receipt_and_state_1_1",
+    47912: "payments_receipt_and_state_groups",
+    47946: "events_v2_plus_n_guests_enabled"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({
