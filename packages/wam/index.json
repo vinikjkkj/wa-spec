@@ -5740,6 +5740,7 @@
         "INVALID_LIST_REPLY_MESSAGE": 36,
         "INVALID_LIST_REPLY_ROW_IDENTIFIER": 37,
         "INVALID_MAC": 29,
+        "INVALID_MEDIA_DIRECT_PATH": 125,
         "INVALID_MEDIA_ENC_HASH": 46,
         "INVALID_MEDIA_MIME_TYPE_TEMPLATE_MESSAGE": 45,
         "INVALID_MESSAGE": 0,
@@ -5769,7 +5770,20 @@
         "REVOKE_STANZA_PROTOBUF_MISMATCH": 115,
         "SELF_SEND": 44,
         "STALE_KEY_EXCHANGE": 31,
+        "STATUS_CCQ_COMPLETION_FAILURE": 121,
+        "STATUS_DECRYPTER_UNAVAILABLE": 124,
         "STATUS_FROM_HOSTED_DEVICE_UNSUPPORTED": 72,
+        "STATUS_GROUP_REVOKE_AUTHENTICATED_SENDER_MISSING": 126,
+        "STATUS_GROUP_REVOKE_MEMBERSHIP_UNRESOLVED": 128,
+        "STATUS_GROUP_REVOKE_ORIGINAL_OWNER_MISSING": 127,
+        "STATUS_GROUP_REVOKE_SENDER_NOT_ADMIN": 129,
+        "STATUS_PERSONAL_REVOKE_AUTHENTICATED_POSTER_MISSING": 131,
+        "STATUS_PERSONAL_REVOKE_ORIGINAL_POSTER_INVALID": 132,
+        "STATUS_PERSONAL_REVOKE_POSTER_MISMATCH": 133,
+        "STATUS_PERSONAL_REVOKE_SELF_DEVICE_OWNER_MISMATCH": 130,
+        "STATUS_POST_SAVE_BATCH_FAILURE": 120,
+        "STATUS_UNHANDLED_STANZA": 122,
+        "STATUS_WRITER_UNAVAILABLE": 123,
         "TARGET_MESSAGE_NOT_FOUND": 71,
         "TOO_MANY_MESSAGES_IN_FUTURE": 56,
         "UNKNOWN_CIPHERTEXT_TYPE": 8,
@@ -8316,6 +8330,7 @@
         "PAY_WITH_PIX_ERROR": 61,
         "PAY_WITH_PIX_IMPRESSION": 64,
         "PAY_WITH_PIX_STATUS": 54,
+        "PAY_WITH_PIX_STATUS_NOTIFICATION": 131,
         "PAY_WITH_PIX_VIEW": 56,
         "PIX_ADD_CPF": 58,
         "PIX_ADD_CPF_VIEW": 57,
@@ -13230,6 +13245,16 @@
         "TETHERED": 1,
         "UNKNOWN": 0,
         "WHATSAPI": 2
+      }
+    },
+    "PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE": {
+      "export": "PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE",
+      "module": "WAWebWamEnumPhoneNumberSharingSettingsValueType",
+      "values": {
+        "EVERYONE": 1,
+        "MY_CONTACTS": 2,
+        "MY_CONTACTS_EXCEPT": 3,
+        "NOBODY": 4
       }
     },
     "PHONE_NUM_HYPERLINK_ACTION_TYPE": {
@@ -65764,6 +65789,46 @@
           "id": 12,
           "type": "integer"
         },
+        "searchUjPeopleFallbackReason": {
+          "falcoName": "search_uj_people_fallback_reason",
+          "id": 39,
+          "type": "integer"
+        },
+        "searchUjPeopleOriginalRank": {
+          "falcoName": "search_uj_people_original_rank",
+          "id": 40,
+          "type": "integer"
+        },
+        "searchUjPeopleQueryLength": {
+          "falcoName": "search_uj_people_query_length",
+          "id": 41,
+          "type": "integer"
+        },
+        "searchUjPeopleRankChanged": {
+          "falcoName": "search_uj_people_rank_changed",
+          "id": 42,
+          "type": "boolean"
+        },
+        "searchUjPeopleRankingEligible": {
+          "falcoName": "search_uj_people_ranking_eligible",
+          "id": 43,
+          "type": "boolean"
+        },
+        "searchUjPeopleRankingStrategy": {
+          "falcoName": "search_uj_people_ranking_strategy",
+          "id": 44,
+          "type": "integer"
+        },
+        "searchUjPeopleSeeAllClicked": {
+          "falcoName": "search_uj_people_see_all_clicked",
+          "id": 45,
+          "type": "boolean"
+        },
+        "searchUjPeopleSelectedRank": {
+          "falcoName": "search_uj_people_selected_rank",
+          "id": 46,
+          "type": "integer"
+        },
         "searchUjPushnamesCount": {
           "falcoName": "search_uj_pushnames_count",
           "id": 34,
@@ -70989,6 +71054,12 @@
           "id": 9,
           "type": "enum"
         },
+        "usernameCreationPnSharingSetting": {
+          "enum": "PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE",
+          "falcoName": "username_creation_pn_sharing_setting",
+          "id": 21,
+          "type": "enum"
+        },
         "usernameCreationRequiredAccounts": {
           "falcoName": "username_creation_required_accounts",
           "id": 20,
@@ -75771,7 +75842,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1060160087",
+  "waVersion": "2.3000.1060343775",
   "wireFormat": {
     "markers": {
       "event": 1,

@@ -128,7 +128,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3324,
+  "propCount": 3326,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -7867,6 +7867,12 @@
     "group_history_receive": {
       "code": 15311,
       "debugDefaultValue": true,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "group_history_receiver_after_join_count_fix_enabled": {
+      "code": 47971,
+      "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
     },
@@ -18070,6 +18076,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "web_global_search_people_proximity_enabled": {
+      "code": 47963,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "web_group_bulk_add_contact": {
       "code": 30417,
       "debugDefaultValue": false,
@@ -20113,5 +20125,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1060160087"
+  "waVersion": "2.3000.1060343775"
 }

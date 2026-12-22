@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1060160087
+/// WhatsApp Version: 2.3000.1060343775
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -659,6 +659,18 @@ enum ViolationStatus {
     NO_VIOLATION = 1;
     VIOLATION = 2;
     VIOLATION_CYS = 3;
+}
+
+enum WasaPairingSuite {
+    WASA_PAIRING_SUITE_UNSPECIFIED = 0;
+    WASA_PAIRING_SUITE_X25519 = 1;
+    WASA_PAIRING_SUITE_P384 = 2;
+    WASA_PAIRING_SUITE_MLKEM_768 = 3;
+    WASA_PAIRING_SUITE_MLKEM_1024 = 4;
+    WASA_PAIRING_SUITE_XWING_MLKEM768_X25519 = 5;
+    WASA_PAIRING_SUITE_MLKEM1024_P384 = 6;
+    WASA_PAIRING_SUITE_MLKEM768_P384 = 7;
+    WASA_PAIRING_SUITE_MLKEM1024_X25519 = 8;
 }
 
 enum WebLinkRenderConfig {
@@ -1473,6 +1485,8 @@ message BotAgeCollectionMetadata {
 message BotAgentDeepLinkMetadata {
     optional string token = 1;
     optional bytes clientPublicKey = 2;
+    optional bytes pqPairingCiphertext = 5;
+    optional WasaPairingSuite pairingSuite = 6;
 }
 
 message BotAgentMetadata {
@@ -1584,6 +1598,7 @@ message BotCapabilityMetadata {
         AI_MUSE_WALLET_SETUP_ADD_CARD_ENABLED = 99;
         AI_MUSE_CONNECTOR_RECONNECT_CARD_ENABLED = 100;
         HATCH_SECURE_CREDENTIAL_PROVIDERS_ENABLED = 101;
+        AI_MUSE_WALLET_CHECKOUT_APPROVAL_ENABLED = 102;
     }
 }
 
@@ -2199,6 +2214,17 @@ message ChatLockSettings {
 message ChatMessage {
     optional ChatRole role = 1;
     optional string content = 2;
+}
+
+message ChatModeFutureProofRecord {
+    optional uint32 fpVersion = 1;
+    optional uint32 fpType = 2;
+    optional bytes fpBlob = 3;
+}
+
+message ChatModeFutureProofState {
+    optional string chatId = 1;
+    repeated ChatModeFutureProofRecord records = 2;
 }
 
 message ChatParticipationRequest {
@@ -4319,6 +4345,7 @@ message HistorySync {
     optional OmittedConversationMetadata omittedConversationMetadata = 25;
     optional string omittedConversationMetadataSnapshotId = 26;
     optional bytes spieKey = 27;
+    repeated ChatModeFutureProofState chatModeFutureProofStates = 33;
     enum BotAIWaitListState {
         IN_WAITLIST = 0;
         AI_AVAILABLE = 1;
@@ -6192,6 +6219,7 @@ message Message {
         optional MessageEditDisplayType messageEditDisplayType = 42;
         optional DraftMessageSync draftMessageSync = 43;
         optional Message.CompanionRecoveryKeyDistribution companionRecoveryKeyDistribution = 44;
+        optional WasaPairingConfirm wasaPairingConfirm = 45;
         enum MessageEditDisplayType {
             DEFAULT = 0;
             LINK_PREVIEW_ONLY = 1;
@@ -6237,6 +6265,7 @@ message Message {
             GROUP_ROOT_KEY_SHARE = 44;
             DRAFT_MESSAGE_SYNC = 45;
             COMPANION_RECOVERY_KEY_DISTRIBUTION = 46;
+            WASA_PAIRING_CONFIRM = 47;
         }
     }
     message CompanionRecoveryKeyDistribution {
@@ -6280,6 +6309,13 @@ message Message {
         optional uint32 callEntryPoint = 11;
         optional string callReason = 12;
         optional ReasonForCalling reasonForCalling = 13;
+        optional ServiceCallContext serviceCallContext = 14;
+        message ServiceCallContext {
+            optional uint32 version = 1;
+            optional string businessLid = 2;
+            optional string callerDeviceJid = 3;
+            optional string nativeCallId = 4;
+        }
         message ReasonForCalling {
             optional string callId = 1;
             optional uint32 revision = 2;
@@ -9579,6 +9615,7 @@ message TEEEncryptedMediaInfo {
 message TEEFetchPrekeyBundleRequest {
     optional IdentityToken identityToken = 1;
     optional string identifier = 2;
+    optional bool pqSupport = 3;
 }
 
 message TEEFetchPrekeyBundleResponse {
@@ -9590,6 +9627,9 @@ message TEEFetchPrekeyBundleResponse {
     optional uint32 deviceId = 6;
     optional string identifier = 7;
     optional TEEResponseStatus status = 8;
+    optional bytes kyberPrekeyPublic = 9;
+    optional bytes kyberPrekeySignature = 10;
+    optional uint32 kyberPrekeyId = 11;
 }
 
 message TEELabyrinthContext {
@@ -9604,6 +9644,7 @@ message TEELabyrinthReadBundle {
     repeated EpochRoot epochs = 4;
     optional bytes orfClientKey = 5;
     optional uint64 waCanonicalUserFbid = 6;
+    optional bytes initialEpochRootKey = 7;
 }
 
 message TEELabyrinthThreadKeys {
@@ -10064,18 +10105,56 @@ message UserDataAccessProvisioningRequest {
     optional IdentityToken identityToken = 4;
     optional AgentStateRootProvisioningRequest agentStateRootEnrollment = 5;
     optional UserDataIndexStatusRequest indexStatus = 7;
+    optional UserDataDeletionRequest deletion = 8;
 }
 
 message UserDataAccessProvisioningResponse {
     optional Status status = 1;
     optional AgentStateRootProvisioningResponse agentStateRootEnrollment = 2;
     optional UserDataIndexStatusResponse indexStatus = 3;
+    optional UserDataDeletionResponse deletion = 4;
     enum Status {
         STATUS_UNKNOWN = 0;
         STORED = 1;
         INVALID = 2;
         AUTH_REQUIRED = 3;
         RETRY = 4;
+    }
+}
+
+message UserDataDeletionRequest {
+}
+
+message UserDataDeletionResponse {
+    optional Status status = 1;
+    repeated Step steps = 2;
+    enum Status {
+        STATUS_UNKNOWN = 0;
+        DELETED = 1;
+        INVALID = 2;
+        RETRY = 3;
+        REFUSED = 4;
+        AUTH_REQUIRED = 5;
+    }
+    message Step {
+        optional Kind kind = 1;
+        optional Outcome outcome = 2;
+        enum Outcome {
+            OUTCOME_UNKNOWN = 0;
+            DONE = 1;
+            NOTHING_TO_DELETE = 2;
+            FAILED = 3;
+            NOT_RUN = 4;
+        }
+        enum Kind {
+            KIND_UNKNOWN = 0;
+            INDEXING_LIST = 1;
+            INDEX_STORE = 2;
+            METADATA_STORE = 3;
+            KG_STORE = 4;
+            GAIA_RECORD = 5;
+            STORAGE_KEYS = 6;
+        }
     }
 }
 
@@ -10366,6 +10445,26 @@ message WallpaperSettings {
     optional string filename = 1;
     optional uint32 opacity = 2;
     optional bool isGenAi = 3;
+}
+
+message WasaPairingConfirm {
+    optional WasaPairingSuite pairingSuite = 1;
+    optional string pairingRoutingToken = 2;
+    optional bytes offerDigest = 3;
+    optional bytes confirmTag = 4;
+}
+
+message WasaPairingOffer {
+    optional uint32 version = 1;
+    optional string pairingRoutingToken = 2;
+    repeated WasaPairingSuiteOffer suites = 3;
+}
+
+message WasaPairingSuiteOffer {
+    optional WasaPairingSuite suite = 1;
+    optional bytes classicalPublicKey = 2;
+    optional bytes pqPublicKey = 3;
+    optional bytes pqKeyHash = 4;
 }
 
 message WebFeatures {

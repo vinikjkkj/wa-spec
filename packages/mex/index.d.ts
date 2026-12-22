@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060160087
+// WhatsApp Version: 2.3000.1060343775
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -80,17 +80,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BPAccessTokenAndSessionCookies: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexPersistId
-    readonly BillingAccountDSLAuthScreen: WaMexPersistId
-    readonly BillingCheckPreauthState: WaMexPersistId
     readonly BillingContextFactoryRefetch: WaMexPersistId
-    readonly BillingNfcTapCredentialSummary: WaMexPersistId
-    readonly BillingPreauthPermissionAskScreen: WaMexPersistId
-    readonly BillingProactiveCvcoAuthScreen: WaMexPersistId
-    readonly BillingRiskUtilsSendSDCAuth: WaMexPersistId
-    readonly BillingSDCAuthScreen: WaMexPersistId
-    readonly BillingSDCErrorStatusState: WaMexPersistId
-    readonly BillingSDCVerifyScreen: WaMexPersistId
-    readonly BillingTrySDCAuthState: WaMexPersistId
     readonly BizCreateOrder: WaMexPersistId
     readonly BizGetCategories: WaMexPersistId
     readonly BizGetCategoriesV2: WaMexPersistId
@@ -556,8 +546,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useBMSupportIsAIChatSession: WaMexPersistId
     readonly useBillingAdsManagerAppUpsell: WaMexPersistId
     readonly useBillingNextAvailableActions: WaMexPersistId
-    readonly useBillingPreauthPermit: WaMexPersistId
-    readonly useBillingVerifySDC: WaMexPersistId
     readonly useDisableComposerBeforeMAIBAResponds: WaMexPersistId
     readonly useFlowJSONValidationLibrary: WaMexPersistId
     readonly useGenerateAdsTableActions: WaMexPersistId
@@ -692,17 +680,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BPAccessTokenAndSessionCookies: WaMexOperationSchema<'mutation', readonly ['application_id', 'code', 'includeSessionCookies']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexOperationSchema<'query', readonly ['issueContextEnsureRecheck', 'shouldQueryDetectedSupportIssues']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly BillingAccountDSLAuthScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
-    readonly BillingCheckPreauthState: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
     readonly BillingContextFactoryRefetch: WaMexOperationSchema<'query', readonly ['hasInitCheckBusinessIds', 'hasPaymentAccount', 'initCheckBusinessIds', 'paymentAccountID']>
-    readonly BillingNfcTapCredentialSummary: WaMexOperationSchema<'query', readonly ['paymentMethodID']>
-    readonly BillingPreauthPermissionAskScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
-    readonly BillingProactiveCvcoAuthScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
-    readonly BillingRiskUtilsSendSDCAuth: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly BillingSDCAuthScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
-    readonly BillingSDCErrorStatusState: WaMexOperationSchema<'query', readonly ['paymentMethodID']>
-    readonly BillingSDCVerifyScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentMethodID']>
-    readonly BillingTrySDCAuthState: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentMethodID']>
     readonly BizCreateOrder: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BizGetCategories: WaMexOperationSchema<'query', readonly ['query_params']>
     readonly BizGetCategoriesV2: WaMexOperationSchema<'query', readonly ['query_params']>
@@ -1168,8 +1146,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useBMSupportIsAIChatSession: WaMexOperationSchema<'query', readonly ['external_conversation_id', 'skip_query']>
     readonly useBillingAdsManagerAppUpsell: WaMexOperationSchema<'mutation', readonly ['ad_account_id', 'expose_nux', 'expose_qe']>
     readonly useBillingNextAvailableActions: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentUsabilityIntent', 'surface', 'uplLoggingData']>
-    readonly useBillingPreauthPermit: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly useBillingVerifySDC: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useDisableComposerBeforeMAIBAResponds: WaMexOperationSchema<'query', readonly ['otid', 'threadKey']>
     readonly useFlowJSONValidationLibrary: WaMexOperationSchema<'query', readonly ['skipRequest', 'version', 'wabaID']>
     readonly useGenerateAdsTableActions: WaMexOperationSchema<'mutation', readonly ['clientContext', 'prompt', 'searchSettingsContext']>
@@ -1598,53 +1574,11 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariable
     readonly input?: Readonly<Record<string, unknown>>
 }
 
-export type WaMexBillingAccountDSLAuthScreenVariables = {
-    readonly paymentAccountID?: string
-}
-
-export type WaMexBillingCheckPreauthStateVariables = {
-    readonly paymentAccountID?: string
-}
-
 export type WaMexBillingContextFactoryRefetchVariables = {
     readonly hasInitCheckBusinessIds?: ReadonlyArray<string>
     readonly hasPaymentAccount?: unknown
     readonly initCheckBusinessIds?: ReadonlyArray<string>
     readonly paymentAccountID?: string
-}
-
-export type WaMexBillingNfcTapCredentialSummaryVariables = {
-    readonly paymentMethodID?: string
-}
-
-export type WaMexBillingPreauthPermissionAskScreenVariables = {
-    readonly paymentAccountID?: string
-}
-
-export type WaMexBillingProactiveCvcoAuthScreenVariables = {
-    readonly paymentAccountID?: string
-}
-
-export type WaMexBillingRiskUtilsSendSDCAuthVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
-}
-
-export type WaMexBillingSDCAuthScreenVariables = {
-    readonly paymentAccountID?: string
-}
-
-export type WaMexBillingSDCErrorStatusStateVariables = {
-    readonly paymentMethodID?: string
-}
-
-export type WaMexBillingSDCVerifyScreenVariables = {
-    readonly paymentAccountID?: string
-    readonly paymentMethodID?: string
-}
-
-export type WaMexBillingTrySDCAuthStateVariables = {
-    readonly paymentAccountID?: string
-    readonly paymentMethodID?: string
 }
 
 export type WaMexBizCreateOrderVariables = {
@@ -4386,14 +4320,6 @@ export type WaMexuseBillingNextAvailableActionsVariables = {
     readonly uplLoggingData?: unknown
 }
 
-export type WaMexuseBillingPreauthPermitVariables = {
-    readonly input?: string
-}
-
-export type WaMexuseBillingVerifySDCVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
-}
-
 export type WaMexuseDisableComposerBeforeMAIBARespondsVariables = {
     readonly otid?: unknown
     readonly threadKey?: string
@@ -4786,17 +4712,7 @@ export interface WaMexOperationVariables {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariables
-    readonly BillingAccountDSLAuthScreen: WaMexBillingAccountDSLAuthScreenVariables
-    readonly BillingCheckPreauthState: WaMexBillingCheckPreauthStateVariables
     readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchVariables
-    readonly BillingNfcTapCredentialSummary: WaMexBillingNfcTapCredentialSummaryVariables
-    readonly BillingPreauthPermissionAskScreen: WaMexBillingPreauthPermissionAskScreenVariables
-    readonly BillingProactiveCvcoAuthScreen: WaMexBillingProactiveCvcoAuthScreenVariables
-    readonly BillingRiskUtilsSendSDCAuth: WaMexBillingRiskUtilsSendSDCAuthVariables
-    readonly BillingSDCAuthScreen: WaMexBillingSDCAuthScreenVariables
-    readonly BillingSDCErrorStatusState: WaMexBillingSDCErrorStatusStateVariables
-    readonly BillingSDCVerifyScreen: WaMexBillingSDCVerifyScreenVariables
-    readonly BillingTrySDCAuthState: WaMexBillingTrySDCAuthStateVariables
     readonly BizCreateOrder: WaMexBizCreateOrderVariables
     readonly BizGetCategories: WaMexBizGetCategoriesVariables
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Variables
@@ -5262,8 +5178,6 @@ export interface WaMexOperationVariables {
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionVariables
     readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellVariables
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsVariables
-    readonly useBillingPreauthPermit: WaMexuseBillingPreauthPermitVariables
-    readonly useBillingVerifySDC: WaMexuseBillingVerifySDCVariables
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsVariables
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryVariables
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsVariables
@@ -6926,47 +6840,6 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
     }
 }
 
-export type WaMexBillingAccountDSLAuthScreenResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billing_payment_methods?: ReadonlyArray<{
-            readonly credential?: {
-                readonly __typename?: string
-                readonly account_dsl_eligible_verification_type?: string
-                readonly billing_icons?: ReadonlyArray<{
-                    readonly height?: number
-                    readonly scale?: unknown
-                    readonly uri?: string
-                    readonly width?: number
-                }>
-                readonly card_association_name?: string
-                readonly credential_id?: string
-                readonly expiry_month?: number
-                readonly expiry_year?: number
-                readonly id?: string
-                readonly last_four_digits?: unknown
-                readonly sdc_auth_amount_localized?: {
-                    readonly amount_with_offset?: number
-                    readonly currency?: string
-                }
-            }
-        }>
-        readonly id?: string
-    }
-}
-
-export type WaMexBillingCheckPreauthStateResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billable_account?: {
-            readonly __typename?: string
-            readonly id?: string
-            readonly risk_restriction?: unknown
-        }
-        readonly id?: string
-    }
-}
-
 export type WaMexBillingContextFactoryRefetchResponse = {
     readonly pay_billable_account_by_asset_id?: {
         readonly __typename?: string
@@ -7013,181 +6886,6 @@ export type WaMexBillingContextFactoryRefetchResponse = {
                 readonly universe_name?: string
             }>
         }>
-    }
-}
-
-export type WaMexBillingNfcTapCredentialSummaryResponse = {
-    readonly node?: {
-        readonly __typename?: string
-        readonly card_association_name?: string
-        readonly id?: string
-        readonly last_four_digits?: unknown
-        readonly legal_entity_name?: string
-        readonly partition_from?: unknown
-    }
-}
-
-export type WaMexBillingPreauthPermissionAskScreenResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billable_account?: {
-            readonly __typename?: string
-            readonly id?: string
-            readonly prisk_preauth_state?: {
-                readonly preauth_status?: string
-            }
-        }
-        readonly id?: string
-    }
-}
-
-export type WaMexBillingProactiveCvcoAuthScreenResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billing_payment_methods?: ReadonlyArray<{
-            readonly credential?: {
-                readonly __typename?: string
-                readonly billing_icons?: ReadonlyArray<{
-                    readonly height?: number
-                    readonly scale?: unknown
-                    readonly uri?: string
-                    readonly width?: number
-                }>
-                readonly card_association_name?: string
-                readonly credential_id?: string
-                readonly expiry_month?: number
-                readonly expiry_year?: number
-                readonly id?: string
-                readonly last_four_digits?: unknown
-                readonly proactive_cvco_eligible_verification_type?: string
-                readonly sdc_auth_amount_localized?: {
-                    readonly amount_with_offset?: number
-                    readonly currency?: string
-                }
-            }
-        }>
-        readonly id?: string
-    }
-}
-
-export type WaMexBillingRiskUtilsSendSDCAuthResponse = {
-    readonly pay_send_dynamic_descriptor_auth?: {
-        readonly sent?: boolean
-    }
-}
-
-export type WaMexBillingSDCAuthScreenResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billing_payment_methods?: ReadonlyArray<{
-            readonly credential?: {
-                readonly __typename?: string
-                readonly billing_icons?: ReadonlyArray<{
-                    readonly height?: number
-                    readonly scale?: unknown
-                    readonly uri?: string
-                    readonly width?: number
-                }>
-                readonly card_association_name?: string
-                readonly credential_id?: string
-                readonly expiry_month?: number
-                readonly expiry_year?: number
-                readonly id?: string
-                readonly last_four_digits?: unknown
-                readonly sdc_auth_amount_localized?: {
-                    readonly amount_with_offset?: number
-                    readonly currency?: string
-                }
-            }
-            readonly usability?: 'PENDING_VERIFICATION' | 'UNUSABLE' | 'UNVERIFIABLE' | 'UNVERIFIED_OR_PENDING_AUTH'
-        }>
-        readonly id?: string
-    }
-}
-
-export type WaMexBillingSDCErrorStatusStateResponse = {
-    readonly node?: {
-        readonly __typename?: string
-        readonly balance_amount?: {
-            readonly currency_name?: string
-        }
-        readonly bank_account_type?: string
-        readonly bank_name?: string
-        readonly card_association_name?: string
-        readonly credential_type?: string
-        readonly display_name?: string
-        readonly dsl_boost_eligibility?: {
-            readonly eligible_boost?: {
-                readonly amount_with_offset?: number
-                readonly currency?: string
-            }
-        }
-        readonly email?: string
-        readonly id?: string
-        readonly last_four_digits?: unknown
-        readonly legal_entity_name?: string
-        readonly partition_from?: unknown
-        readonly stored_balance_type?: string
-        readonly user_display_name?: string
-    }
-}
-
-export type WaMexBillingSDCVerifyScreenResponse = {
-    readonly node?: {
-        readonly __typename?: string
-        readonly balance_amount?: {
-            readonly currency_name?: string
-        }
-        readonly bank_account_type?: string
-        readonly bank_name?: string
-        readonly card_association_name?: string
-        readonly credential_type?: string
-        readonly display_name?: string
-        readonly email?: string
-        readonly id?: string
-        readonly last_four_digits?: unknown
-        readonly legal_entity_name?: string
-        readonly partition_from?: unknown
-        readonly sdc_auth_amount_localized?: {
-            readonly amount_with_offset?: number
-            readonly currency?: string
-        }
-        readonly stored_balance_type?: string
-        readonly user_display_name?: string
-    }
-}
-
-export type WaMexBillingTrySDCAuthStateResponse = {
-    readonly pay_payment_account?: {
-        readonly __typename?: string
-        readonly billable_account?: {
-            readonly __typename?: string
-            readonly id?: string
-            readonly requires_top_up_3ds_for_credential_verification?: boolean
-            readonly specific_credential_required_risk_verification_info?: {
-                readonly __typename?: string
-                readonly resolvable_type?: string
-            }
-        }
-        readonly billing_payment_methods?: ReadonlyArray<{
-            readonly credential?: {
-                readonly __typename?: string
-                readonly account_dsl_eligible_verification_type?: 'SOFT_DESCRIPTOR'
-                readonly campaign_dsl_verification_eligibility_info?: {
-                    readonly eligible_type?: 'SOFT_DESCRIPTOR'
-                    readonly has_sent_sdc_auth?: boolean
-                }
-                readonly credential_id?: string
-                readonly dsl_boost_eligibility?: {
-                    readonly eligible_type?: 'SOFT_DESCRIPTOR'
-                    readonly has_sent_sdc_auth?: boolean
-                }
-                readonly id?: string
-                readonly proactive_cvco_eligible_verification_type?: 'SOFT_DESCRIPTOR'
-            }
-            readonly usability?: 'PENDING_VERIFICATION' | 'UNUSABLE' | 'UNVERIFIABLE' | 'UNVERIFIED_OR_PENDING_AUTH'
-        }>
-        readonly id?: string
     }
 }
 
@@ -23639,26 +23337,6 @@ export type WaMexuseBillingNextAvailableActionsResponse = {
     }
 }
 
-export type WaMexuseBillingPreauthPermitResponse = {
-    readonly billing_prisk_restriction_preauth_permit?: {
-        readonly success?: boolean
-    }
-}
-
-export type WaMexuseBillingVerifySDCResponse = {
-    readonly pay_verify_dynamic_descriptor_auth?: {
-        readonly dsl_boost?: {
-            readonly id?: string
-            readonly target_currency_amount?: {
-                readonly amount_with_offset?: number
-                readonly currency?: string
-            }
-        }
-        readonly num_tries_left?: unknown
-        readonly verified?: boolean
-    }
-}
-
 export type WaMexuseDisableComposerBeforeMAIBARespondsResponse = {
     readonly is_maiba_bot_active?: boolean
 }
@@ -24559,17 +24237,7 @@ export interface WaMexOperationResponses {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
-    readonly BillingAccountDSLAuthScreen: WaMexBillingAccountDSLAuthScreenResponse
-    readonly BillingCheckPreauthState: WaMexBillingCheckPreauthStateResponse
     readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchResponse
-    readonly BillingNfcTapCredentialSummary: WaMexBillingNfcTapCredentialSummaryResponse
-    readonly BillingPreauthPermissionAskScreen: WaMexBillingPreauthPermissionAskScreenResponse
-    readonly BillingProactiveCvcoAuthScreen: WaMexBillingProactiveCvcoAuthScreenResponse
-    readonly BillingRiskUtilsSendSDCAuth: WaMexBillingRiskUtilsSendSDCAuthResponse
-    readonly BillingSDCAuthScreen: WaMexBillingSDCAuthScreenResponse
-    readonly BillingSDCErrorStatusState: WaMexBillingSDCErrorStatusStateResponse
-    readonly BillingSDCVerifyScreen: WaMexBillingSDCVerifyScreenResponse
-    readonly BillingTrySDCAuthState: WaMexBillingTrySDCAuthStateResponse
     readonly BizCreateOrder: WaMexBizCreateOrderResponse
     readonly BizGetCategories: WaMexBizGetCategoriesResponse
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Response
@@ -25035,8 +24703,6 @@ export interface WaMexOperationResponses {
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionResponse
     readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellResponse
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsResponse
-    readonly useBillingPreauthPermit: WaMexuseBillingPreauthPermitResponse
-    readonly useBillingVerifySDC: WaMexuseBillingVerifySDCResponse
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsResponse
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryResponse
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsResponse

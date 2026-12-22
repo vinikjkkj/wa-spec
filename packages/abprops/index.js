@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060160087
+// WhatsApp Version: 2.3000.1060343775
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -1297,6 +1297,7 @@ const WA_ABPROPS = Object.freeze({
     group_history_out_of_window_pins_receiver: Object.freeze({ code: 26039, type: "bool", defaultValue: false, debugDefaultValue: false }),
     group_history_per_group_toggle_md_sync: Object.freeze({ code: 36501, type: "bool", defaultValue: false, debugDefaultValue: true }),
     group_history_receive: Object.freeze({ code: 15311, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    group_history_receiver_after_join_count_fix_enabled: Object.freeze({ code: 47971, type: "bool", defaultValue: false, debugDefaultValue: false }),
     group_history_receiver_dedup: Object.freeze({ code: 30462, type: "bool", defaultValue: false, debugDefaultValue: false }),
     group_history_receiver_floating_banner: Object.freeze({ code: 21568, type: "bool", defaultValue: false, debugDefaultValue: false }),
     group_history_reporting: Object.freeze({ code: 22329, type: "bool", defaultValue: true, debugDefaultValue: true }),
@@ -2997,6 +2998,7 @@ const WA_ABPROPS = Object.freeze({
     web_gif_search_compact_preview_enabled: Object.freeze({ code: 42003, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_gif_search_preview_commit_enabled: Object.freeze({ code: 42002, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_giphy_sticker_search_enabled: Object.freeze({ code: 41098, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_global_search_people_proximity_enabled: Object.freeze({ code: 47963, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_group_bulk_add_contact: Object.freeze({ code: 30417, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_group_experimentation_enable: Object.freeze({ code: 25414, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_group_hover_card_variant: Object.freeze({ code: 30260, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
@@ -6684,7 +6686,9 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     47884: "web_new_call_picker_contact_proximity_enabled",
     47911: "payments_receipt_and_state_1_1",
     47912: "payments_receipt_and_state_groups",
-    47946: "events_v2_plus_n_guests_enabled"
+    47946: "events_v2_plus_n_guests_enabled",
+    47963: "web_global_search_people_proximity_enabled",
+    47971: "group_history_receiver_after_join_count_fix_enabled"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({

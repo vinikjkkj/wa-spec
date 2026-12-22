@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060160087
+// WhatsApp Version: 2.3000.1060343775
 
 // Wire type of a config value. The server always sends `configValue` as a
 // string; the client decodes it with this type
@@ -1316,6 +1316,7 @@ export declare const WA_ABPROPS: {
     readonly group_history_out_of_window_pins_receiver: { readonly code: 26039; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_per_group_toggle_md_sync: { readonly code: 36501; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
     readonly group_history_receive: { readonly code: 15311; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: true }
+    readonly group_history_receiver_after_join_count_fix_enabled: { readonly code: 47971; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_receiver_dedup: { readonly code: 30462; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_receiver_floating_banner: { readonly code: 21568; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly group_history_reporting: { readonly code: 22329; readonly type: "bool"; readonly defaultValue: true; readonly debugDefaultValue: true }
@@ -3016,6 +3017,7 @@ export declare const WA_ABPROPS: {
     readonly web_gif_search_compact_preview_enabled: { readonly code: 42003; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_gif_search_preview_commit_enabled: { readonly code: 42002; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_giphy_sticker_search_enabled: { readonly code: 41098; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
+    readonly web_global_search_people_proximity_enabled: { readonly code: 47963; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_group_bulk_add_contact: { readonly code: 30417; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_group_experimentation_enable: { readonly code: 25414; readonly type: "bool"; readonly defaultValue: false; readonly debugDefaultValue: false }
     readonly web_group_hover_card_variant: { readonly code: 30260; readonly type: "int"; readonly defaultValue: 0; readonly debugDefaultValue: 0 }
@@ -6701,6 +6703,8 @@ export declare const WA_ABPROPS_BY_CODE: {
     readonly 47911: "payments_receipt_and_state_1_1"
     readonly 47912: "payments_receipt_and_state_groups"
     readonly 47946: "events_v2_plus_n_guests_enabled"
+    readonly 47963: "web_global_search_people_proximity_enabled"
+    readonly 47971: "group_history_receiver_after_join_count_fix_enabled"
 }
 
 export declare const WA_GROUP_ABPROPS_BY_CODE: {

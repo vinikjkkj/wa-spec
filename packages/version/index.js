@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060160087
+// WhatsApp Version: 2.3000.1060343775
 'use strict'
 
 const { waWeb } = require('./version.json')

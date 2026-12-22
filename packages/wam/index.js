@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060160087
+// WhatsApp Version: 2.3000.1060343775
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -5794,6 +5794,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'INVALID_LIST_REPLY_MESSAGE': 36,
         'INVALID_LIST_REPLY_ROW_IDENTIFIER': 37,
         'INVALID_MAC': 29,
+        'INVALID_MEDIA_DIRECT_PATH': 125,
         'INVALID_MEDIA_ENC_HASH': 46,
         'INVALID_MEDIA_MIME_TYPE_TEMPLATE_MESSAGE': 45,
         'INVALID_MESSAGE': 0,
@@ -5823,7 +5824,20 @@ const WA_WAM_ENUMS = Object.freeze({
         'REVOKE_STANZA_PROTOBUF_MISMATCH': 115,
         'SELF_SEND': 44,
         'STALE_KEY_EXCHANGE': 31,
+        'STATUS_CCQ_COMPLETION_FAILURE': 121,
+        'STATUS_DECRYPTER_UNAVAILABLE': 124,
         'STATUS_FROM_HOSTED_DEVICE_UNSUPPORTED': 72,
+        'STATUS_GROUP_REVOKE_AUTHENTICATED_SENDER_MISSING': 126,
+        'STATUS_GROUP_REVOKE_MEMBERSHIP_UNRESOLVED': 128,
+        'STATUS_GROUP_REVOKE_ORIGINAL_OWNER_MISSING': 127,
+        'STATUS_GROUP_REVOKE_SENDER_NOT_ADMIN': 129,
+        'STATUS_PERSONAL_REVOKE_AUTHENTICATED_POSTER_MISSING': 131,
+        'STATUS_PERSONAL_REVOKE_ORIGINAL_POSTER_INVALID': 132,
+        'STATUS_PERSONAL_REVOKE_POSTER_MISMATCH': 133,
+        'STATUS_PERSONAL_REVOKE_SELF_DEVICE_OWNER_MISMATCH': 130,
+        'STATUS_POST_SAVE_BATCH_FAILURE': 120,
+        'STATUS_UNHANDLED_STANZA': 122,
+        'STATUS_WRITER_UNAVAILABLE': 123,
         'TARGET_MESSAGE_NOT_FOUND': 71,
         'TOO_MANY_MESSAGES_IN_FUTURE': 56,
         'UNKNOWN_CIPHERTEXT_TYPE': 8,
@@ -8370,6 +8384,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'PAY_WITH_PIX_ERROR': 61,
         'PAY_WITH_PIX_IMPRESSION': 64,
         'PAY_WITH_PIX_STATUS': 54,
+        'PAY_WITH_PIX_STATUS_NOTIFICATION': 131,
         'PAY_WITH_PIX_VIEW': 56,
         'PIX_ADD_CPF': 58,
         'PIX_ADD_CPF_VIEW': 57,
@@ -13284,6 +13299,16 @@ const WA_WAM_ENUMS = Object.freeze({
         'TETHERED': 1,
         'UNKNOWN': 0,
         'WHATSAPI': 2
+        })
+    }),
+    PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE: Object.freeze({
+        module: 'WAWebWamEnumPhoneNumberSharingSettingsValueType',
+        export: 'PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE',
+        values: Object.freeze({
+        'EVERYONE': 1,
+        'MY_CONTACTS': 2,
+        'MY_CONTACTS_EXCEPT': 3,
+        'NOBODY': 4
         })
     }),
     PHONE_NUM_HYPERLINK_ACTION_TYPE: Object.freeze({
@@ -32083,6 +32108,14 @@ const WA_WAM_EVENTS = Object.freeze({
             searchUjInviteCount: Object.freeze({ id: 31, type: 'integer', falcoName: 'search_uj_invite_count' }),
             searchUjItemType: Object.freeze({ id: 11, type: 'enum', enum: 'SEARCH_UJ_ITEM_TYPE', falcoName: 'search_uj_item_type' }),
             searchUjMessagesCount: Object.freeze({ id: 12, type: 'integer', falcoName: 'search_uj_messages_count' }),
+            searchUjPeopleFallbackReason: Object.freeze({ id: 39, type: 'integer', falcoName: 'search_uj_people_fallback_reason' }),
+            searchUjPeopleOriginalRank: Object.freeze({ id: 40, type: 'integer', falcoName: 'search_uj_people_original_rank' }),
+            searchUjPeopleQueryLength: Object.freeze({ id: 41, type: 'integer', falcoName: 'search_uj_people_query_length' }),
+            searchUjPeopleRankChanged: Object.freeze({ id: 42, type: 'boolean', falcoName: 'search_uj_people_rank_changed' }),
+            searchUjPeopleRankingEligible: Object.freeze({ id: 43, type: 'boolean', falcoName: 'search_uj_people_ranking_eligible' }),
+            searchUjPeopleRankingStrategy: Object.freeze({ id: 44, type: 'integer', falcoName: 'search_uj_people_ranking_strategy' }),
+            searchUjPeopleSeeAllClicked: Object.freeze({ id: 45, type: 'boolean', falcoName: 'search_uj_people_see_all_clicked' }),
+            searchUjPeopleSelectedRank: Object.freeze({ id: 46, type: 'integer', falcoName: 'search_uj_people_selected_rank' }),
             searchUjPushnamesCount: Object.freeze({ id: 34, type: 'integer', falcoName: 'search_uj_pushnames_count' }),
             searchUjRecentSearchesGroupCount: Object.freeze({ id: 29, type: 'integer', falcoName: 'search_uj_recent_searches_group_count' }),
             searchUjRecentSearchesIndividualCount: Object.freeze({ id: 30, type: 'integer', falcoName: 'search_uj_recent_searches_individual_count' }),
@@ -33669,6 +33702,7 @@ const WA_WAM_EVENTS = Object.freeze({
             usernameCreationErrorCd: Object.freeze({ id: 7, type: 'integer', falcoName: 'username_creation_error_cd' }),
             usernameCreationErrorMessage: Object.freeze({ id: 13, type: 'enum', enum: 'USERNAME_CREATION_ERROR_MESSAGE', falcoName: 'username_creation_error_message' }),
             usernameCreationFlowType: Object.freeze({ id: 9, type: 'enum', enum: 'USERNAME_CREATION_FLOW_TYPE', falcoName: 'username_creation_flow_type' }),
+            usernameCreationPnSharingSetting: Object.freeze({ id: 21, type: 'enum', enum: 'PHONE_NUMBER_SHARING_SETTINGS_VALUE_TYPE', falcoName: 'username_creation_pn_sharing_setting' }),
             usernameCreationRequiredAccounts: Object.freeze({ id: 20, type: 'string', falcoName: 'username_creation_required_accounts' }),
             usernameCreationUsernameSessionId: Object.freeze({ id: 6, type: 'string', falcoName: 'username_creation_username_session_id' }),
             usernameLinkOriginSurface: Object.freeze({ id: 18, type: 'enum', enum: 'USERNAME_LINK_ORIGIN_SURFACE', falcoName: 'username_link_origin_surface' }),
