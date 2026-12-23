@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060343775
+// WhatsApp Version: 2.3000.1060514021
 'use strict'
 
 const WA_APPSTATE_COLLECTIONS = Object.freeze(['regular', 'regular_low', 'regular_high', 'critical_block', 'critical_unblock_low'])
@@ -157,6 +157,18 @@ const WA_APPSTATE_SCHEMAS = Object.freeze({
         indexParts: Object.freeze([
             Object.freeze({ type: 'literal', value: 'business_broadcast_list' }),
             Object.freeze({ type: 'string', name: 'id' })
+        ])
+    }),
+    BusinessFolderActivation: Object.freeze({
+        name: 'business_folder_activation',
+        collection: 'regular_low',
+        version: 1,
+        scope: 'account',
+        valueField: 'businessFolderActivationAction',
+        valueProtoType: 'SyncActionValue.BusinessFolderActivationAction',
+        valueEnumFields: null,
+        indexParts: Object.freeze([
+            Object.freeze({ type: 'literal', value: 'business_folder_activation' })
         ])
     }),
     CallLog: Object.freeze({

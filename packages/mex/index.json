@@ -8865,56 +8865,8 @@
         }
       }
     },
-    "GraphQLProductCatalogGetPublicKey": {
-      "docId": "WAWebGraphQLProductCatalogGetPublicKeyJobQuery",
-      "operationKind": "query",
-      "originalName": "WAWebGraphQLProductCatalogGetPublicKeyJobQuery",
-      "response": {
-        "xwa_product_catalog_get_public_key": {
-          "public_key_certificate_pem": "string",
-          "public_key_with_signature": {
-            "public_key_pem": "string",
-            "public_key_signature": "string"
-          }
-        }
-      },
-      "variables": [
-        "request"
-      ],
-      "variablesShape": {
-        "request": {
-          "public_key": {
-            "biz_jid": "string"
-          }
-        }
-      }
-    },
-    "GraphQLVerifyPostcode": {
-      "docId": "WAWebGraphQLVerifyPostcodeJobQuery",
-      "operationKind": "query",
-      "originalName": "WAWebGraphQLVerifyPostcodeJobQuery",
-      "response": {
-        "xwa_product_catalog_get_verify_postcode": {
-          "postcode_verification_result": {
-            "encrypted_location_name": "string",
-            "result_code": "string"
-          }
-        }
-      },
-      "variables": [
-        "request"
-      ],
-      "variablesShape": {
-        "request": {
-          "verify_postcode": {
-            "biz_jid": "string",
-            "direct_connection_encrypted_info": "string"
-          }
-        }
-      }
-    },
     "GroupCreate": {
-      "docId": "29652146351081768",
+      "docId": "29046093075066249",
       "operationKind": "mutation",
       "originalName": "WAWebMexGroupCreateJobMutation",
       "response": {
@@ -8965,11 +8917,9 @@
         }
       },
       "variables": [
-        "include_username",
         "input"
       ],
       "variablesShape": {
-        "include_username": "boolean",
         "input": {}
       }
     },
@@ -9109,6 +9059,48 @@
         "participants": [
           {}
         ]
+      }
+    },
+    "GroupMetaConfigFetch": {
+      "docId": "29209337582067364",
+      "operationKind": "mutation",
+      "originalName": "WAWebGroupMetaConfigFetchJobMutation",
+      "response": {
+        "xwa_wa_meta_config_fetch": {
+          "fetch_result_json": "string",
+          "mc_ep_version": "number"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {
+          "api_version": "number",
+          "fetch_type": "boolean",
+          "query_string": "string",
+          "unit_id": "string",
+          "unit_type": "string"
+        }
+      }
+    },
+    "GroupMuseMemberTicketGQL": {
+      "docId": "29465394603119866",
+      "operationKind": "mutation",
+      "originalName": "WAWebGroupMuseMemberTicketGQLMutation",
+      "response": {
+        "wass_create_group_muse_member_ticket": {
+          "auth_token": "string",
+          "expires_in_seconds": "number",
+          "session_expires_in_seconds": "number",
+          "vm_id": "string"
+        }
+      },
+      "variables": [
+        "group_jid"
+      ],
+      "variablesShape": {
+        "group_jid": "string"
       }
     },
     "GroupStoreAndSendInviteSms": {
@@ -24142,7 +24134,7 @@
       }
     },
     "SharableEventGuestJoinedWaNotifications": {
-      "docId": "28828665613459115",
+      "docId": "29513946181560749",
       "operationKind": "query",
       "originalName": "WAWebMexSharableEventGuestJoinedWaNotificationsQuery",
       "response": {
@@ -28952,9 +28944,46 @@
       }
     },
     "useVersionControlChartData": {
-      "docId": "28032791659670817",
+      "docId": "41459693696949032",
       "operationKind": "query",
       "originalName": "useVersionControlChartDataQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "aggregated_insights": {
+            "nodes": [
+              {
+                "breakdowns": [
+                  {
+                    "breakdown_type": "string",
+                    "breakdown_value": "unknown"
+                  }
+                ],
+                "impressions_as_string": "string",
+                "time_range": {
+                  "start": "string"
+                }
+              }
+            ]
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "campaignID",
+        "from",
+        "to"
+      ],
+      "variablesShape": {
+        "campaignID": "string",
+        "from": "unknown",
+        "to": "unknown"
+      }
+    },
+    "useVersionControlChartDataDayBreakdown": {
+      "docId": "30087658597538752",
+      "operationKind": "query",
+      "originalName": "useVersionControlChartDataDayBreakdownQuery",
       "response": {
         "node": {
           "__typename": "string",
@@ -28967,31 +28996,7 @@
                     "breakdown_value": "unknown"
                   }
                 ],
-                "clicks": "number",
-                "cost_per_result": "string",
                 "impressions_as_string": "string",
-                "results": "number",
-                "spend": "number",
-                "time_range": {
-                  "start": "string"
-                }
-              }
-            ]
-          },
-          "aggregated_insights": {
-            "nodes": [
-              {
-                "breakdowns": [
-                  {
-                    "breakdown_type": "string",
-                    "breakdown_value": "unknown"
-                  }
-                ],
-                "clicks": "number",
-                "cost_per_result": "string",
-                "impressions_as_string": "string",
-                "results": "number",
-                "spend": "number",
                 "time_range": {
                   "start": "string"
                 }
@@ -29149,5 +29154,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060343775"
+  "waVersion": "2.3000.1060514021"
 }

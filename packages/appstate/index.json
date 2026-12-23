@@ -261,6 +261,24 @@
       "valueProtoType": "SyncActionValue.BusinessBroadcastListAction",
       "version": 1
     },
+    "BusinessFolderActivation": {
+      "baseClass": "AccountSyncdActionBase",
+      "chatJidIndex": null,
+      "collection": "regular_low",
+      "indexParts": [
+        {
+          "type": "literal",
+          "value": "business_folder_activation"
+        }
+      ],
+      "module": "WAWebBusinessFolderActivationSync",
+      "name": "business_folder_activation",
+      "scope": "account",
+      "valueEnumFields": null,
+      "valueField": "businessFolderActivationAction",
+      "valueProtoType": "SyncActionValue.BusinessFolderActivationAction",
+      "version": 1
+    },
     "CallLog": {
       "baseClass": "AccountSyncdActionBase",
       "chatJidIndex": null,
@@ -1582,5 +1600,5 @@
     "critical_block",
     "critical_unblock_low"
   ],
-  "waVersion": "2.3000.1060343775"
+  "waVersion": "2.3000.1060514021"
 }

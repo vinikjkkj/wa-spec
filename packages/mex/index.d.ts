@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060343775
+// WhatsApp Version: 2.3000.1060514021
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -231,8 +231,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly GetUsername: WaMexPersistId
     readonly GetWAAEligibility: WaMexPersistId
     readonly GetWoasAgeSignal: WaMexPersistId
-    readonly GraphQLProductCatalogGetPublicKey: WaMexPersistId
-    readonly GraphQLVerifyPostcode: WaMexPersistId
     readonly GroupCreate: WaMexPersistId
     readonly GroupEmailInvites: WaMexPersistId
     readonly GroupEmailInvitesJobCreate: WaMexPersistId
@@ -240,6 +238,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly GroupEncryptionKeysNotifications: WaMexPersistId
     readonly GroupJoin: WaMexPersistId
     readonly GroupMembershipRequestRetry: WaMexPersistId
+    readonly GroupMetaConfigFetch: WaMexPersistId
+    readonly GroupMuseMemberTicketGQL: WaMexPersistId
     readonly GroupStoreAndSendInviteSms: WaMexPersistId
     readonly GroupStoreInviteSms: WaMexPersistId
     readonly GroupSuspensionAppeal: WaMexPersistId
@@ -606,6 +606,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexPersistId
     readonly useSummarizeAdsTableActions: WaMexPersistId
     readonly useVersionControlChartData: WaMexPersistId
+    readonly useVersionControlChartDataDayBreakdown: WaMexPersistId
     readonly useWAWebEstimatedDailyReach: WaMexPersistId
     readonly useWAWebEstimatedDailyReachShadow: WaMexPersistId
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexPersistId
@@ -831,15 +832,15 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly GetUsername: WaMexOperationSchema<'query', readonly []>
     readonly GetWAAEligibility: WaMexOperationSchema<'query', readonly ['input']>
     readonly GetWoasAgeSignal: WaMexOperationSchema<'query', readonly ['input']>
-    readonly GraphQLProductCatalogGetPublicKey: WaMexOperationSchema<'query', readonly ['request']>
-    readonly GraphQLVerifyPostcode: WaMexOperationSchema<'query', readonly ['request']>
-    readonly GroupCreate: WaMexOperationSchema<'mutation', readonly ['include_username', 'input']>
+    readonly GroupCreate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupEmailInvites: WaMexOperationSchema<'query', readonly ['input']>
     readonly GroupEmailInvitesJobCreate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupEmailInvitesJobRemind: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupEncryptionKeysNotifications: WaMexOperationSchema<'query', readonly []>
     readonly GroupJoin: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupMembershipRequestRetry: WaMexOperationSchema<'mutation', readonly ['group_id', 'participants']>
+    readonly GroupMetaConfigFetch: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly GroupMuseMemberTicketGQL: WaMexOperationSchema<'mutation', readonly ['group_jid']>
     readonly GroupStoreAndSendInviteSms: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupStoreInviteSms: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GroupSuspensionAppeal: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1206,6 +1207,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexOperationSchema<'query', readonly ['currentPageID']>
     readonly useSummarizeAdsTableActions: WaMexOperationSchema<'mutation', readonly ['applied', 'clientContext', 'prompt']>
     readonly useVersionControlChartData: WaMexOperationSchema<'query', readonly ['campaignID', 'from', 'to']>
+    readonly useVersionControlChartDataDayBreakdown: WaMexOperationSchema<'query', readonly ['campaignID', 'from', 'to']>
     readonly useWAWebEstimatedDailyReach: WaMexOperationSchema<'query', readonly ['audienceOptionAudience', 'configuredPlacementSpec', 'currency', 'fetchOfsForecast', 'flow', 'flowID', 'forecastRequest', 'legacyAdAccountID', 'optimizationGoalInput', 'postID', 'targetingSpecAudience', 'useOfsForecast']>
     readonly useWAWebEstimatedDailyReachShadow: WaMexOperationSchema<'query', readonly ['forecastRequest']>
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -2525,25 +2527,7 @@ export type WaMexGetWoasAgeSignalVariables = {
     }
 }
 
-export type WaMexGraphQLProductCatalogGetPublicKeyVariables = {
-    readonly request?: {
-        readonly public_key?: {
-            readonly biz_jid?: string
-        }
-    }
-}
-
-export type WaMexGraphQLVerifyPostcodeVariables = {
-    readonly request?: {
-        readonly verify_postcode?: {
-            readonly biz_jid?: string
-            readonly direct_connection_encrypted_info?: string
-        }
-    }
-}
-
 export type WaMexGroupCreateVariables = {
-    readonly include_username?: boolean
     readonly input?: Readonly<Record<string, unknown>>
 }
 
@@ -2572,6 +2556,20 @@ export type WaMexGroupJoinVariables = {
 export type WaMexGroupMembershipRequestRetryVariables = {
     readonly group_id?: string
     readonly participants?: ReadonlyArray<Readonly<Record<string, unknown>>>
+}
+
+export type WaMexGroupMetaConfigFetchVariables = {
+    readonly input?: {
+        readonly api_version?: number
+        readonly fetch_type?: boolean
+        readonly query_string?: string
+        readonly unit_id?: string
+        readonly unit_type?: string
+    }
+}
+
+export type WaMexGroupMuseMemberTicketGQLVariables = {
+    readonly group_jid?: string
 }
 
 export type WaMexGroupStoreAndSendInviteSmsVariables = {
@@ -4611,6 +4609,12 @@ export type WaMexuseVersionControlChartDataVariables = {
     readonly to?: unknown
 }
 
+export type WaMexuseVersionControlChartDataDayBreakdownVariables = {
+    readonly campaignID?: string
+    readonly from?: unknown
+    readonly to?: unknown
+}
+
 export type WaMexuseWAWebEstimatedDailyReachVariables = {
     readonly audienceOptionAudience?: Readonly<Record<string, unknown>>
     readonly configuredPlacementSpec?: Readonly<Record<string, unknown>>
@@ -4863,8 +4867,6 @@ export interface WaMexOperationVariables {
     readonly GetUsername: WaMexGetUsernameVariables
     readonly GetWAAEligibility: WaMexGetWAAEligibilityVariables
     readonly GetWoasAgeSignal: WaMexGetWoasAgeSignalVariables
-    readonly GraphQLProductCatalogGetPublicKey: WaMexGraphQLProductCatalogGetPublicKeyVariables
-    readonly GraphQLVerifyPostcode: WaMexGraphQLVerifyPostcodeVariables
     readonly GroupCreate: WaMexGroupCreateVariables
     readonly GroupEmailInvites: WaMexGroupEmailInvitesVariables
     readonly GroupEmailInvitesJobCreate: WaMexGroupEmailInvitesJobCreateVariables
@@ -4872,6 +4874,8 @@ export interface WaMexOperationVariables {
     readonly GroupEncryptionKeysNotifications: WaMexGroupEncryptionKeysNotificationsVariables
     readonly GroupJoin: WaMexGroupJoinVariables
     readonly GroupMembershipRequestRetry: WaMexGroupMembershipRequestRetryVariables
+    readonly GroupMetaConfigFetch: WaMexGroupMetaConfigFetchVariables
+    readonly GroupMuseMemberTicketGQL: WaMexGroupMuseMemberTicketGQLVariables
     readonly GroupStoreAndSendInviteSms: WaMexGroupStoreAndSendInviteSmsVariables
     readonly GroupStoreInviteSms: WaMexGroupStoreInviteSmsVariables
     readonly GroupSuspensionAppeal: WaMexGroupSuspensionAppealVariables
@@ -5238,6 +5242,7 @@ export interface WaMexOperationVariables {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingVariables
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsVariables
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataVariables
+    readonly useVersionControlChartDataDayBreakdown: WaMexuseVersionControlChartDataDayBreakdownVariables
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachVariables
     readonly useWAWebEstimatedDailyReachShadow: WaMexuseWAWebEstimatedDailyReachShadowVariables
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyVariables
@@ -10557,25 +10562,6 @@ export type WaMexGetWoasAgeSignalResponse = {
     }>
 }
 
-export type WaMexGraphQLProductCatalogGetPublicKeyResponse = {
-    readonly xwa_product_catalog_get_public_key?: {
-        readonly public_key_certificate_pem?: string
-        readonly public_key_with_signature?: {
-            readonly public_key_pem?: string
-            readonly public_key_signature?: string
-        }
-    }
-}
-
-export type WaMexGraphQLVerifyPostcodeResponse = {
-    readonly xwa_product_catalog_get_verify_postcode?: {
-        readonly postcode_verification_result?: {
-            readonly encrypted_location_name?: string
-            readonly result_code?: string
-        }
-    }
-}
-
 export type WaMexGroupCreateResponse = {
     readonly xwa2_group_create?: {
         readonly group?: {
@@ -10686,6 +10672,22 @@ export type WaMexGroupMembershipRequestRetryResponse = {
             readonly response_code?: 'NOT_FOUND'
         }>
     }>
+}
+
+export type WaMexGroupMetaConfigFetchResponse = {
+    readonly xwa_wa_meta_config_fetch?: {
+        readonly fetch_result_json?: string
+        readonly mc_ep_version?: number
+    }
+}
+
+export type WaMexGroupMuseMemberTicketGQLResponse = {
+    readonly wass_create_group_muse_member_ticket?: {
+        readonly auth_token?: string
+        readonly expires_in_seconds?: number
+        readonly session_expires_in_seconds?: number
+        readonly vm_id?: string
+    }
 }
 
 export type WaMexGroupStoreAndSendInviteSmsResponse = {
@@ -24083,33 +24085,32 @@ export type WaMexuseSummarizeAdsTableActionsResponse = {
 export type WaMexuseVersionControlChartDataResponse = {
     readonly node?: {
         readonly __typename?: string
-        readonly ad_insights?: {
-            readonly nodes?: ReadonlyArray<{
-                readonly breakdowns?: ReadonlyArray<{
-                    readonly breakdown_type?: string
-                    readonly breakdown_value?: unknown
-                }>
-                readonly clicks?: number
-                readonly cost_per_result?: string
-                readonly impressions_as_string?: string
-                readonly results?: number
-                readonly spend?: number
-                readonly time_range?: {
-                    readonly start?: string
-                }
-            }>
-        }
         readonly aggregated_insights?: {
             readonly nodes?: ReadonlyArray<{
                 readonly breakdowns?: ReadonlyArray<{
                     readonly breakdown_type?: string
                     readonly breakdown_value?: unknown
                 }>
-                readonly clicks?: number
-                readonly cost_per_result?: string
                 readonly impressions_as_string?: string
-                readonly results?: number
-                readonly spend?: number
+                readonly time_range?: {
+                    readonly start?: string
+                }
+            }>
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexuseVersionControlChartDataDayBreakdownResponse = {
+    readonly node?: {
+        readonly __typename?: string
+        readonly ad_insights?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly breakdowns?: ReadonlyArray<{
+                    readonly breakdown_type?: string
+                    readonly breakdown_value?: unknown
+                }>
+                readonly impressions_as_string?: string
                 readonly time_range?: {
                     readonly start?: string
                 }
@@ -24388,8 +24389,6 @@ export interface WaMexOperationResponses {
     readonly GetUsername: WaMexGetUsernameResponse
     readonly GetWAAEligibility: WaMexGetWAAEligibilityResponse
     readonly GetWoasAgeSignal: WaMexGetWoasAgeSignalResponse
-    readonly GraphQLProductCatalogGetPublicKey: WaMexGraphQLProductCatalogGetPublicKeyResponse
-    readonly GraphQLVerifyPostcode: WaMexGraphQLVerifyPostcodeResponse
     readonly GroupCreate: WaMexGroupCreateResponse
     readonly GroupEmailInvites: WaMexGroupEmailInvitesResponse
     readonly GroupEmailInvitesJobCreate: WaMexGroupEmailInvitesJobCreateResponse
@@ -24397,6 +24396,8 @@ export interface WaMexOperationResponses {
     readonly GroupEncryptionKeysNotifications: WaMexGroupEncryptionKeysNotificationsResponse
     readonly GroupJoin: WaMexGroupJoinResponse
     readonly GroupMembershipRequestRetry: WaMexGroupMembershipRequestRetryResponse
+    readonly GroupMetaConfigFetch: WaMexGroupMetaConfigFetchResponse
+    readonly GroupMuseMemberTicketGQL: WaMexGroupMuseMemberTicketGQLResponse
     readonly GroupStoreAndSendInviteSms: WaMexGroupStoreAndSendInviteSmsResponse
     readonly GroupStoreInviteSms: WaMexGroupStoreInviteSmsResponse
     readonly GroupSuspensionAppeal: WaMexGroupSuspensionAppealResponse
@@ -24763,6 +24764,7 @@ export interface WaMexOperationResponses {
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingResponse
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsResponse
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataResponse
+    readonly useVersionControlChartDataDayBreakdown: WaMexuseVersionControlChartDataDayBreakdownResponse
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachResponse
     readonly useWAWebEstimatedDailyReachShadow: WaMexuseWAWebEstimatedDailyReachShadowResponse
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyResponse

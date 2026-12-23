@@ -2124,6 +2124,14 @@
         "RETURN_TO_MAIN_WINDOW": 151,
         "RING_ALL": 5,
         "RING_PARTICIPANT": 22,
+        "SCREEN_SHARE_BLOCKED": 160,
+        "SCREEN_SHARE_RECEIVE_ENDED": 167,
+        "SCREEN_SHARE_RECEIVE_STARTED": 166,
+        "SCREEN_SHARE_STARTED": 164,
+        "SCREEN_SHARE_START_FAILED": 163,
+        "SCREEN_SHARE_STOPPED": 165,
+        "SCREEN_SHARE_SYSTEM_PERMISSION_DENIED": 162,
+        "SCREEN_SHARE_SYSTEM_PERMISSION_SHOWN": 161,
         "SCREEN_SHARE_TOOLTIP_DISMISSED_BUTTON_TAP": 70,
         "SCREEN_SHARE_TOOLTIP_DISMISSED_TIMEOUT": 67,
         "SCREEN_SHARE_TOOLTIP_PRESENTED": 64,
@@ -2177,6 +2185,7 @@
         "TAP_RAISE_HAND": 89,
         "TAP_REACTION": 88,
         "TAP_SCREEN_SHARE": 110,
+        "TAP_STOP_SCREEN_SHARE": 159,
         "TAP_UNMUTE": 2,
         "TAP_WAVE_ALL": 75,
         "TAP_WAVE_ONE": 74,
@@ -8302,6 +8311,7 @@
         "CLICK_PIX_TERMS_OF_SERVICE": 67,
         "CLICK_PIX_WHY_DO_WE_NEED_THIS": 66,
         "CLICK_REPORT_THIS_TRANSACTION": 18,
+        "CLICK_SHARE_PAYMENT_CONFIRMATION": 133,
         "CLICK_TO_VIEW_EVENT_SHARING_TOS_ALERT": 33,
         "CLICK_VIEW_IN_CHAT": 128,
         "CONFIRM_PAYMENT_METHOD": 10,
@@ -8377,6 +8387,10 @@
         "SEND_PAYMENT_RECIPIENT_UNAVAILABLE_ACTION": 116,
         "SEND_PAYMENT_RECIPIENT_UNAVAILABLE_SHOWN": 115,
         "SEND_PAYMENT_RETURNED_WITHOUT_AUTH": 117,
+        "SHARE_PAYMENT_CONFIRMATION_STATUS": 134,
+        "SPLIT_PAYMENT_CONFIRMATION_IMPRESSION": 136,
+        "SPLIT_PAYMENT_SENT_DISMISS": 135,
+        "SPLIT_PAYMENT_SENT_VIEW": 132,
         "START_CHAT_FROM_CTWA": 34,
         "USER_APP_REDIRECT_ACCEPT": 46,
         "USER_APP_REDIRECT_DENY": 47,
@@ -10775,6 +10789,17 @@
         "SKIPPED_EP_NOT_ONLINE": 22,
         "SKIPPED_EP_NO_PRIMARY_HOST": 26,
         "SKIPPED_EP_UPLOAD_FAILED": 24
+      }
+    },
+    "MENTION_PICKER_RANKING_SOURCE": {
+      "export": "MENTION_PICKER_RANKING_SOURCE",
+      "module": "WAWebWamEnumMentionPickerRankingSource",
+      "values": {
+        "DEFAULT_ORDER": 0,
+        "NON_CONTACT": 4,
+        "PROXIMITY": 1,
+        "RECENT_MENTIONER": 2,
+        "SEARCH": 3
       }
     },
     "MENTION_TYPE": {
@@ -13292,6 +13317,13 @@
         "ENABLED": 1
       }
     },
+    "PINNED_CHATS_UNPIN_REASON_TYPE": {
+      "export": "PINNED_CHATS_UNPIN_REASON_TYPE",
+      "module": "WAWebWamEnumPinnedChatsUnpinReasonType",
+      "values": {
+        "BENEFIT_UNAVAILABLE": 1
+      }
+    },
     "PIN_IN_CHAT_INTERACTION_TYPE": {
       "export": "PIN_IN_CHAT_INTERACTION_TYPE",
       "module": "WAWebWamEnumPinInChatInteractionType",
@@ -15013,9 +15045,18 @@
       "module": "WAWebWamEnumRingtoneEntryType",
       "values": {
         "APP_WIDE": 0,
+        "AUTOMATIC_CLEANUP": 4,
         "GROUP": 2,
         "LIST": 3,
         "ONE_TO_ONE": 1
+      }
+    },
+    "RINGTONE_RESET_REASON_TYPE": {
+      "export": "RINGTONE_RESET_REASON_TYPE",
+      "module": "WAWebWamEnumRingtoneResetReasonType",
+      "values": {
+        "BENEFIT_UNAVAILABLE": 1,
+        "USER_REQUESTED": 0
       }
     },
     "SCHEDULED_MESSAGE_ACTION_TYPE": {
@@ -25398,6 +25439,11 @@
           "id": 3126,
           "type": "number"
         },
+        "caModelFlow": {
+          "falcoName": "ca_model_flow",
+          "id": 3403,
+          "type": "string"
+        },
         "callAcceptFuncT": {
           "falcoName": "call_accept_func_t",
           "id": 132,
@@ -33672,6 +33718,11 @@
           "id": 2247,
           "type": "integer"
         },
+        "ssReceiverEndReasons": {
+          "falcoName": "ss_receiver_end_reasons",
+          "id": 3399,
+          "type": "integer"
+        },
         "ssReceiverPlrBeforeSs": {
           "falcoName": "ss_receiver_plr_before_ss",
           "id": 2248,
@@ -33712,6 +33763,11 @@
           "id": 1451,
           "type": "integer"
         },
+        "ssSharerBlockedReasons": {
+          "falcoName": "ss_sharer_blocked_reasons",
+          "id": 3400,
+          "type": "integer"
+        },
         "ssSharerBweBeforeSs": {
           "falcoName": "ss_sharer_bwe_before_ss",
           "id": 2249,
@@ -33737,6 +33793,11 @@
           "id": 1452,
           "type": "integer"
         },
+        "ssSharerStartFailReasons": {
+          "falcoName": "ss_sharer_start_fail_reasons",
+          "id": 3401,
+          "type": "integer"
+        },
         "ssSharerStartRequestCount": {
           "falcoName": "ss_sharer_start_request_count",
           "id": 1453,
@@ -33750,6 +33811,11 @@
         "ssSharerStopFailCount": {
           "falcoName": "ss_sharer_stop_fail_count",
           "id": 1455,
+          "type": "integer"
+        },
+        "ssSharerStopReasons": {
+          "falcoName": "ss_sharer_stop_reasons",
+          "id": 3402,
           "type": "integer"
         },
         "ssSharerStopRequestCount": {
@@ -54564,6 +54630,27 @@
           "id": 6,
           "type": "string"
         },
+        "mentionPickerRankingSource": {
+          "enum": "MENTION_PICKER_RANKING_SOURCE",
+          "falcoName": "mention_picker_ranking_source",
+          "id": 8,
+          "type": "enum"
+        },
+        "mentionPickerSelectedIndex": {
+          "falcoName": "mention_picker_selected_index",
+          "id": 9,
+          "type": "integer"
+        },
+        "mentionPickerTimeToSelectMs": {
+          "falcoName": "mention_picker_time_to_select_ms",
+          "id": 10,
+          "type": "integer"
+        },
+        "mentionPickerWasQueryEmpty": {
+          "falcoName": "mention_picker_was_query_empty",
+          "id": 11,
+          "type": "boolean"
+        },
         "mentionType": {
           "enum": "MENTION_TYPE",
           "falcoName": "mention_type",
@@ -59804,6 +59891,12 @@
           "enum": "PINNED_CHATS_PREMIUM_STATUS_TYPE",
           "falcoName": "pinned_chats_premium_status",
           "id": 2,
+          "type": "enum"
+        },
+        "pinnedChatsUnpinReason": {
+          "enum": "PINNED_CHATS_UNPIN_REASON_TYPE",
+          "falcoName": "pinned_chats_unpin_reason",
+          "id": 4,
           "type": "enum"
         }
       },
@@ -65391,6 +65484,12 @@
           "id": 7,
           "type": "boolean"
         },
+        "ringtoneResetReason": {
+          "enum": "RINGTONE_RESET_REASON_TYPE",
+          "falcoName": "ringtone_reset_reason",
+          "id": 9,
+          "type": "enum"
+        },
         "ringtoneSelectionCancelled": {
           "falcoName": "ringtone_selection_cancelled",
           "id": 4,
@@ -65735,6 +65834,11 @@
           "id": 3,
           "type": "integer"
         },
+        "searchUjChatsRowCount": {
+          "falcoName": "search_uj_chats_row_count",
+          "id": 47,
+          "type": "integer"
+        },
         "searchUjContactsCount": {
           "falcoName": "search_uj_contacts_count",
           "id": 4,
@@ -65819,6 +65923,11 @@
           "id": 44,
           "type": "integer"
         },
+        "searchUjPeopleRowCount": {
+          "falcoName": "search_uj_people_row_count",
+          "id": 48,
+          "type": "integer"
+        },
         "searchUjPeopleSeeAllClicked": {
           "falcoName": "search_uj_people_see_all_clicked",
           "id": 45,
@@ -65852,6 +65961,21 @@
         "searchUjSelectedItemRank": {
           "falcoName": "search_uj_selected_item_rank",
           "id": 14,
+          "type": "integer"
+        },
+        "searchUjSelectedSection": {
+          "falcoName": "search_uj_selected_section",
+          "id": 49,
+          "type": "integer"
+        },
+        "searchUjSelectedSectionRank": {
+          "falcoName": "search_uj_selected_section_rank",
+          "id": 50,
+          "type": "integer"
+        },
+        "searchUjTopResultsRowCount": {
+          "falcoName": "search_uj_top_results_row_count",
+          "id": 51,
           "type": "integer"
         },
         "searchUniqueSessionId": {
@@ -71618,6 +71742,68 @@
         "gkx26259": 1
       }
     },
+    "WaMcClientExposure": {
+      "channel": "regular",
+      "conditions": [],
+      "emittedByWorker": false,
+      "falcoName": "wam_wa_mc_client_exposure",
+      "fields": {
+        "dedupKey": {
+          "falcoName": "dedup_key",
+          "id": 9,
+          "type": "integer"
+        },
+        "mcExtraIds": {
+          "falcoName": "mc_extra_ids",
+          "id": 1,
+          "type": "string"
+        },
+        "mcIsDebug": {
+          "falcoName": "mc_is_debug",
+          "id": 2,
+          "type": "integer"
+        },
+        "mcLoggingId": {
+          "falcoName": "mc_logging_id",
+          "id": 3,
+          "type": "string"
+        },
+        "mcStableSpec": {
+          "falcoName": "mc_stable_spec",
+          "id": 4,
+          "type": "string"
+        },
+        "mcStackTrace": {
+          "falcoName": "mc_stack_trace",
+          "id": 5,
+          "type": "string"
+        },
+        "mcUnitId": {
+          "falcoName": "mc_unit_id",
+          "id": 6,
+          "type": "string"
+        },
+        "mcUnitType": {
+          "falcoName": "mc_unit_type",
+          "id": 7,
+          "type": "integer"
+        },
+        "mcUniverse": {
+          "falcoName": "mc_universe",
+          "id": 8,
+          "type": "string"
+        }
+      },
+      "id": 7764,
+      "module": "WAWebWaMcClientExposureWamEvent",
+      "privateStatsIdInt": null,
+      "requiredFields": [],
+      "weight": {
+        "default": 1,
+        "gkx26258": 1,
+        "gkx26259": 1
+      }
+    },
     "WaOldCode": {
       "channel": "regular",
       "conditions": [],
@@ -75842,7 +76028,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1060343775",
+  "waVersion": "2.3000.1060514021",
   "wireFormat": {
     "markers": {
       "event": 1,

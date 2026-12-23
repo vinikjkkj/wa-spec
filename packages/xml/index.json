@@ -5238,6 +5238,96 @@
       "type": "set",
       "xmlns": "w:pay"
     },
+    "BroadcastListsGetConsumerCapEvidence": {
+      "module": "WASmaxBroadcastListsGetConsumerCapEvidenceRPC",
+      "opName": "GetConsumerCapEvidence",
+      "request": {
+        "argShape": {},
+        "local": true,
+        "module": "WASmaxBroadcastListsGetConsumerCapEvidenceRPC",
+        "node": {
+          "attrs": {
+            "id": {
+              "generated": true,
+              "type": "stanzaId"
+            },
+            "to": {
+              "type": "literal",
+              "value": "s.whatsapp.net"
+            },
+            "type": {
+              "type": "literal",
+              "value": "get"
+            },
+            "xmlns": {
+              "type": "literal",
+              "value": "w:b"
+            }
+          },
+          "children": [
+            {
+              "attrs": {},
+              "children": [],
+              "presence": true,
+              "tag": "cap_evidence"
+            }
+          ],
+          "tag": "iq"
+        }
+      },
+      "responses": [
+        {
+          "entryName": "parseGetConsumerCapEvidenceResponseError",
+          "local": true,
+          "module": "WASmaxBroadcastListsGetConsumerCapEvidenceRPC",
+          "node": {
+            "attrs": {},
+            "children": [],
+            "content": null,
+            "tag": "iq"
+          },
+          "variant": "Error"
+        },
+        {
+          "entryName": "parseGetConsumerCapEvidenceResponseSuccess",
+          "local": true,
+          "module": "WASmaxBroadcastListsGetConsumerCapEvidenceRPC",
+          "node": {
+            "attrs": {},
+            "children": [
+              {
+                "attrs": {
+                  "assessed_at": {
+                    "max": 4102473600,
+                    "min": 1577865600,
+                    "type": "int"
+                  },
+                  "capped_ts": {
+                    "optional": true,
+                    "type": "int"
+                  },
+                  "state": {
+                    "enumRef": "g",
+                    "type": "enum"
+                  }
+                },
+                "children": [],
+                "content": null,
+                "max": 1,
+                "min": 1,
+                "tag": "cap_evidence"
+              }
+            ],
+            "content": null,
+            "tag": "iq"
+          },
+          "variant": "Success"
+        }
+      ],
+      "rootTag": "iq",
+      "type": "get",
+      "xmlns": "w:b"
+    },
     "ChatstateClientNotification": {
       "module": "WASmaxChatstateClientNotificationRPC",
       "opName": "ClientNotification",
@@ -17779,7 +17869,7 @@
                 "type": "userJid"
               },
               "recipient_pn": {
-                "arg": "$e",
+                "arg": "we",
                 "direction": "out",
                 "optional": true,
                 "type": "userJid"
@@ -17864,7 +17954,7 @@
                     "type": "string"
                   },
                   "native_flow_name": {
-                    "arg": "Ee",
+                    "arg": "De",
                     "direction": "out",
                     "type": "string"
                   }
@@ -37602,7 +37692,7 @@
             "type": "userJid"
           },
           "recipient_pn": {
-            "arg": "$e",
+            "arg": "we",
             "direction": "out",
             "optional": true,
             "type": "userJid"
@@ -37687,7 +37777,7 @@
                 "type": "string"
               },
               "native_flow_name": {
-                "arg": "Ee",
+                "arg": "De",
                 "direction": "out",
                 "type": "string"
               }
@@ -42700,5 +42790,5 @@
       "tag": "xmlstreamend"
     }
   },
-  "waVersion": "2.3000.1060343775"
+  "waVersion": "2.3000.1060514021"
 }

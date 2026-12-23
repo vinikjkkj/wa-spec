@@ -1,5 +1,5 @@
 {
-  "groupPropCount": 21,
+  "groupPropCount": 23,
   "groupProps": {
     "ai_group_tee_history_share_group_level_enabled": {
       "code": 32501,
@@ -43,6 +43,12 @@
       "defaultValue": -1,
       "type": "int"
     },
+    "in_chat_expanded_pinboard_enabled_group_level": {
+      "code": 48096,
+      "debugDefaultValue": -1,
+      "defaultValue": -1,
+      "type": "int"
+    },
     "member_tag_chip_on_bubble_version_group_level": {
       "code": 35227,
       "debugDefaultValue": -1,
@@ -60,6 +66,12 @@
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "pinned_message_banner_notch_animation_enabled_group_level": {
+      "code": 48097,
+      "debugDefaultValue": -1,
+      "defaultValue": -1,
+      "type": "int"
     },
     "pinned_messages_infinite_sender_group_level_enabled": {
       "code": 38083,
@@ -128,7 +140,7 @@
       "type": "bool"
     }
   },
-  "propCount": 3326,
+  "propCount": 3322,
   "props": {
     "a2ui_fallback_show_timestamp": {
       "code": 40437,
@@ -1738,6 +1750,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "ai_rich_response_jarvis_latex_enabled": {
+      "code": 41639,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
     "ai_rich_response_main_gate_enabled": {
       "code": 12539,
       "debugDefaultValue": true,
@@ -2070,12 +2088,6 @@
     },
     "ai_web_ask_meta_ai_improvement_enabled": {
       "code": 34586,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "ai_web_ask_meta_ai_media_forward_enabled": {
-      "code": 34257,
       "debugDefaultValue": true,
       "defaultValue": false,
       "type": "bool"
@@ -2926,18 +2938,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "biz_ai_consumer_tos_notice_iq_web": {
-      "code": 24754,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "biz_ai_consumer_tos_update_web": {
-      "code": 23880,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "biz_ai_enable_download": {
       "code": 35593,
       "debugDefaultValue": true,
@@ -3396,6 +3396,18 @@
     },
     "br_payments_boleto_detection_links_enabled": {
       "code": 46598,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "br_payments_enable_bubble_detected_pix_keys_codes_payment_status_enabled": {
+      "code": 48076,
+      "debugDefaultValue": false,
+      "defaultValue": false,
+      "type": "bool"
+    },
+    "br_payments_enable_bubble_detected_pix_keys_codes_ui_enabled": {
+      "code": 48164,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -5662,12 +5674,6 @@
       "defaultValue": 120,
       "type": "int"
     },
-    "ctwa_mm_biz_ai_disclosure_update_enabled": {
-      "code": 10379,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "ctwa_native_ads_creation_web_enabled": {
       "code": 18857,
       "debugDefaultValue": false,
@@ -5772,12 +5778,6 @@
     },
     "ctwa_smb_label_chat_header_enabled_web": {
       "code": 25180,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "ctwa_smb_lists_dropdown_application_fix_enabled": {
-      "code": 30401,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -7026,12 +7026,6 @@
     },
     "enable_web_voip_eager_mic_acquire": {
       "code": 29836,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "enable_web_voip_p2p": {
-      "code": 25621,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -9418,6 +9412,12 @@
       "defaultValue": false,
       "type": "bool"
     },
+    "mex_group_notification_ignore_author_pn_killswitch": {
+      "code": 48055,
+      "debugDefaultValue": true,
+      "defaultValue": true,
+      "type": "bool"
+    },
     "mex_group_query_linked_groups_participants": {
       "code": 46607,
       "debugDefaultValue": false,
@@ -10948,6 +10948,12 @@
       "defaultValue": 0,
       "type": "int"
     },
+    "pibx_max_imp_chats_per_fave_contact": {
+      "code": 48175,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
+    },
     "pibx_vip_max_fave_list_len": {
       "code": 38109,
       "debugDefaultValue": 20,
@@ -11550,12 +11556,6 @@
     },
     "qbm_telemetry_first_mm_enabled": {
       "code": 44216,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "qp_banner_sticker_animation_enabled": {
-      "code": 31213,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -12732,12 +12732,6 @@
     },
     "smb_web_bb_recommended_suggested_audience_enabled": {
       "code": 47425,
-      "debugDefaultValue": false,
-      "defaultValue": false,
-      "type": "bool"
-    },
-    "smb_web_bb_second_send_suggested_audiences_eligibility_enabled": {
-      "code": 47805,
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
@@ -14217,6 +14211,12 @@
       "debugDefaultValue": false,
       "defaultValue": false,
       "type": "bool"
+    },
+    "vod_enhancements_startup_passthrough_frames": {
+      "code": 48190,
+      "debugDefaultValue": 0,
+      "defaultValue": 0,
+      "type": "int"
     },
     "vod_itm_approach": {
       "code": 38384,
@@ -17896,12 +17896,6 @@
       "defaultValue": 5,
       "type": "int"
     },
-    "web_e2e_status_likes_sending_enabled": {
-      "code": 34296,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "web_edit_group_permissions_inline_in_modal": {
       "code": 40769,
       "debugDefaultValue": false,
@@ -19888,12 +19882,6 @@
       "defaultValue": false,
       "type": "bool"
     },
-    "win_hybrid_vsr_button_enabled": {
-      "code": 34272,
-      "debugDefaultValue": true,
-      "defaultValue": false,
-      "type": "bool"
-    },
     "win_hybrid_vsr_button_enabled_2": {
       "code": 34279,
       "debugDefaultValue": false,
@@ -19968,8 +19956,8 @@
     },
     "windows_xdr_resume_min_os_version": {
       "code": 47476,
-      "debugDefaultValue": "10.0.26100.9550",
-      "defaultValue": "10.0.26100.9550",
+      "debugDefaultValue": "10.0.26100.10248,10.0.26200.10075,10.0.26300.10075",
+      "defaultValue": "10.0.26100.10248,10.0.26200.10075,10.0.26300.10075",
       "type": "string"
     },
     "winrt_renderer": {
@@ -20125,5 +20113,5 @@
     "web_store_quota_manager_enabled",
     "web_vc_css_bg_scan_children_first"
   ],
-  "waVersion": "2.3000.1060343775"
+  "waVersion": "2.3000.1060514021"
 }
