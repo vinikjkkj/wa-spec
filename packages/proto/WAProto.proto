@@ -1,7 +1,7 @@
 syntax = "proto3";
 package waproto;
 
-/// WhatsApp Version: 2.3000.1060514021
+/// WhatsApp Version: 2.3000.1060685110
 
 enum ADVEncryptionType {
     E2EE = 0;
@@ -2072,6 +2072,7 @@ message BotSignatureVerificationUseCaseProof {
         P2P_PILLS = 3;
         WA_WAFFLE = 4;
         WA_FEATURE_PKI = 5;
+        WA_CAPI_CARD = 6;
     }
     message CertificateSKI {
         optional BotSignatureVerificationUseCaseProof.BotSignatureUseCase useCase = 1;
@@ -3178,6 +3179,7 @@ message ContextInfo {
     }
     message BusinessMessageForwardInfo {
         optional string businessOwnerJid = 1;
+        optional string originalMessageId = 2;
     }
 }
 
@@ -4860,6 +4862,7 @@ message Message {
     optional PaymentDetailsMessage paymentDetailsMessage = 141;
     optional FutureProofMessage audioStickerPackMessage = 142;
     optional UpiQrImageMessage upiQrImageMessage = 143;
+    optional FutureProofMessage forwardedInteractiveA2UiMessage = 144;
     enum PollType {
         POLL = 0;
         QUIZ = 1;
@@ -9690,6 +9693,7 @@ message TEEMessage {
     optional bytes e2EMessage = 17;
     optional int32 retrievalRank = 19;
     optional uint32 senderDeviceId = 22;
+    optional bytes senderPrimaryIk = 23;
     enum TEEMessageType {
         DEFAULT = 0;
         TEXT = 1;
@@ -9837,6 +9841,7 @@ message TEEServerInitiatedSendRequest {
     optional string threadKey = 3;
     optional uint32 senderDeviceId = 4;
     repeated TEEResponse responses = 5;
+    optional bytes senderPrimaryIk = 6;
 }
 
 message TEEServerInitiatedSendResponse {

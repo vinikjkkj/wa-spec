@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060514021
+// WhatsApp Version: 2.3000.1060685110
 'use strict'
 
 const WA_WAM_PROTOCOL_VERSION = 5
@@ -1213,6 +1213,7 @@ const WA_WAM_ENUMS = Object.freeze({
         'GOOGLE_STORAGE_FULL': 138,
         'GROUP': 1,
         'GROUP_SENDER_ADD_CONTACT_LINK': 151,
+        'INAPP_MESSAGE_ALERTS_REMINDER': 155,
         'INTEGRITY_SCAM_ALERT_UPSELL': 115,
         'MAGIC_CUE_USER_EDUCATION': 139,
         'MANAGE_GOOGLE_STORAGE_BUTTON': 62,
@@ -1720,7 +1721,8 @@ const WA_WAM_ENUMS = Object.freeze({
         'BUG_REPORT_ENTRY_POINT_SETTINGS': 1,
         'BUG_REPORT_ENTRY_POINT_SIDEBAR_BUGNUB': 8,
         'BUG_REPORT_ENTRY_POINT_VOIP_BUGNUB': 5,
-        'BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU': 6
+        'BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU': 6,
+        'BUG_REPORT_ENTRY_POINT_WARP': 12
         })
     }),
     BUG_REPORT_FLOW_ACTION: Object.freeze({
@@ -1766,6 +1768,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumBundleRecipientType',
         export: 'BUNDLE_RECIPIENT_TYPE',
         values: Object.freeze({
+        'GROUP_MUSE': 3,
         'MUSE_AGENT': 2,
         'PEOPLE': 1
         })
@@ -7363,6 +7366,7 @@ const WA_WAM_ENUMS = Object.freeze({
         module: 'WAWebWamEnumGroupMemberAddingMemberType',
         export: 'GROUP_MEMBER_ADDING_MEMBER_TYPE',
         values: Object.freeze({
+        'GROUP_MUSE': 8,
         'MUSE_AGENT': 4,
         'NON_WA_USER': 3,
         'OPEN_META_AI': 0,
@@ -31713,7 +31717,7 @@ const WA_WAM_EVENTS = Object.freeze({
         privateStatsIdInt: null,
         emittedByWorker: false,
         weight: Object.freeze({ default: 1, gkx26259: 1, gkx26258: 1 }),
-        requiredFields: Object.freeze(['fmxSubtitleIndex', 'threadActionEntryPoint', 'bizSuggestionPosition']),
+        requiredFields: Object.freeze(['fmxSubtitleIndex', 'threadActionEntryPoint', 'bizSuggestionPosition', 'blockEntryPoint']),
         conditions: Object.freeze(['fmx_subtitle_index > 0', 'thread_action_entry_point == thread_action_entry_point.biz_3p_icebreaker', 'biz_suggestion_position > 0']),
         fields: Object.freeze({
             apiDailyThreadCount7d: Object.freeze({ id: 17, type: 'integer', falcoName: 'api_daily_thread_count7d' }),

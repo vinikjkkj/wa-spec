@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060514021
+// WhatsApp Version: 2.3000.1060685110
 'use strict'
 
 // Every server-driven experiment config WA Web knows about, keyed by the name
@@ -76,6 +76,7 @@ const WA_ABPROPS = Object.freeze({
     ai_genai_straw_hat: Object.freeze({ code: 28268, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_gizmo_integration_enabled: Object.freeze({ code: 28584, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_group_agent_mutual_exclusion_enabled: Object.freeze({ code: 43923, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    ai_group_agent_sender_timezone_enabled: Object.freeze({ code: 48312, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_group_call_add_in_call_ahgc_enabled: Object.freeze({ code: 24654, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_group_call_add_in_call_lgc_enabled: Object.freeze({ code: 31717, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_group_call_max_version_by_country: Object.freeze({ code: 24656, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
@@ -176,6 +177,7 @@ const WA_ABPROPS = Object.freeze({
     ai_hatch_options_card_enabled: Object.freeze({ code: 38676, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_hatch_peer_connections_fb_ig_recs_enabled: Object.freeze({ code: 45031, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_hatch_peer_connections_send_enabled: Object.freeze({ code: 43785, type: "bool", defaultValue: false, debugDefaultValue: true }),
+    ai_hatch_peer_credential_links_enabled: Object.freeze({ code: 48318, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_hatch_peer_pairing_card_enabled: Object.freeze({ code: 40436, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_hatch_permission_enable: Object.freeze({ code: 39327, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_hatch_pix_charge_card_enabled: Object.freeze({ code: 45258, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -305,6 +307,7 @@ const WA_ABPROPS = Object.freeze({
     ai_simplified_profile_page_enabled: Object.freeze({ code: 17104, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_standard_bot_profile_enabled: Object.freeze({ code: 32961, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_standard_bot_profile_group_enabled: Object.freeze({ code: 37766, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    ai_stop_generation_in_composer_enabled: Object.freeze({ code: 34173, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ai_subscription_enabled: Object.freeze({ code: 25927, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_subscription_imagine_intent_enabled: Object.freeze({ code: 28585, type: "bool", defaultValue: false, debugDefaultValue: false }),
     ai_subscription_imagine_intent_metering_enabled: Object.freeze({ code: 33229, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -537,6 +540,7 @@ const WA_ABPROPS = Object.freeze({
     bot_3p_status: Object.freeze({ code: 5985, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     bot_profile_sync_migration_enabled: Object.freeze({ code: 17485, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_api_offers_text_detection_cta_enabled: Object.freeze({ code: 40429, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    br_consumer_payments_get_help_enabled: Object.freeze({ code: 48319, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_payments_web_enabled: Object.freeze({ code: 36339, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_pix_contact_info_web_enabled: Object.freeze({ code: 34555, type: "bool", defaultValue: false, debugDefaultValue: false }),
     br_consumer_pix_sync_receive_web_enabled: Object.freeze({ code: 33244, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -1453,6 +1457,7 @@ const WA_ABPROPS = Object.freeze({
     ks_mp4_strict_validation_enabled: Object.freeze({ code: 38174, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_ogg_opus_strict_validation_enabled: Object.freeze({ code: 37509, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_pdf_strict_validation_enabled: Object.freeze({ code: 37251, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    ks_quicklook_media_strict_validation_enabled: Object.freeze({ code: 48195, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_web_component_enabled: Object.freeze({ code: 45814, type: "bool", defaultValue: false, debugDefaultValue: true }),
     ks_zip_archive_check_enabled: Object.freeze({ code: 40795, type: "bool", defaultValue: false, debugDefaultValue: true }),
     lanczos_min_upscale_scale_for_vod: Object.freeze({ code: 35473, type: "float", defaultValue: 1.2000000476837158, debugDefaultValue: 1.2000000476837158 }),
@@ -1552,7 +1557,7 @@ const WA_ABPROPS = Object.freeze({
     mex_group_get_group_info_by_invite_code: Object.freeze({ code: 9428, type: "bool", defaultValue: false, debugDefaultValue: false }),
     mex_group_get_linked_group_info_enabled: Object.freeze({ code: 14772, type: "bool", defaultValue: false, debugDefaultValue: false }),
     mex_group_join: Object.freeze({ code: 39621, type: "bool", defaultValue: false, debugDefaultValue: false }),
-    mex_group_notification_ignore_author_pn_killswitch: Object.freeze({ code: 48055, type: "bool", defaultValue: true, debugDefaultValue: true }),
+    mex_group_notification_ignore_author_pn_killswitch: Object.freeze({ code: 48055, type: "bool", defaultValue: false, debugDefaultValue: true }),
     mex_group_query_linked_groups_participants: Object.freeze({ code: 46607, type: "bool", defaultValue: false, debugDefaultValue: false }),
     mex_groups_create_group: Object.freeze({ code: 12782, type: "bool", defaultValue: false, debugDefaultValue: false }),
     mex_phase3_enabled: Object.freeze({ code: 2249, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -2189,6 +2194,7 @@ const WA_ABPROPS = Object.freeze({
     status_viewer_action_psa_link_click_logging_enabled: Object.freeze({ code: 34489, type: "bool", defaultValue: false, debugDefaultValue: true }),
     status_viewer_header_gradient_darker_alpha: Object.freeze({ code: 44422, type: "float", defaultValue: 0.800000011920929, debugDefaultValue: 0.800000011920929 }),
     status_viewer_header_gradient_darker_enabled: Object.freeze({ code: 44420, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    status_vod_enhancements_startup_passthrough_frames: Object.freeze({ code: 48213, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     status_vpv_entrypoint_surface_logging_enabled: Object.freeze({ code: 44046, type: "bool", defaultValue: false, debugDefaultValue: false }),
     status_vsr_model: Object.freeze({ code: 39804, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
     status_web_vpv_impression_snapshot_fix_enabled: Object.freeze({ code: 42817, type: "bool", defaultValue: false, debugDefaultValue: true }),
@@ -2893,6 +2899,7 @@ const WA_ABPROPS = Object.freeze({
     web_biz_quality_telemetry_message_level_actions_enabled: Object.freeze({ code: 28590, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_biz_quality_telemetry_message_reads_enabled: Object.freeze({ code: 28574, type: "bool", defaultValue: false, debugDefaultValue: true }),
     web_biz_simple_signal_enabled: Object.freeze({ code: 28573, type: "int", defaultValue: 0, debugDefaultValue: 0 }),
+    web_blocked_author_receipts_enabled: Object.freeze({ code: 48235, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_bot_profile_gql_migration_enabled: Object.freeze({ code: 28941, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_browser_min_storage_quota: Object.freeze({ code: 3135, type: "int", defaultValue: 5, debugDefaultValue: 5 }),
     web_browser_quota_threshold: Object.freeze({ code: 3134, type: "int", defaultValue: 100, debugDefaultValue: 100 }),
@@ -2964,6 +2971,7 @@ const WA_ABPROPS = Object.freeze({
     web_disable_logs_low_end_device: Object.freeze({ code: 18660, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_disable_sw_on_safari_pwa: Object.freeze({ code: 7281, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_display_lid_contacts: Object.freeze({ code: 24280, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_dm_receiver_validation_enabled: Object.freeze({ code: 48236, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_drawer_descriptor_enabled: Object.freeze({ code: 27677, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_e2e_backfill_expire_time: Object.freeze({ code: 3234, type: "int", defaultValue: 5, debugDefaultValue: 60 }),
     web_edit_group_permissions_inline_in_modal: Object.freeze({ code: 40769, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -2995,6 +3003,7 @@ const WA_ABPROPS = Object.freeze({
     web_gif_search_compact_preview_enabled: Object.freeze({ code: 42003, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_gif_search_preview_commit_enabled: Object.freeze({ code: 42002, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_giphy_sticker_search_enabled: Object.freeze({ code: 41098, type: "bool", defaultValue: false, debugDefaultValue: false }),
+    web_global_search_chats_proximity_enabled: Object.freeze({ code: 48306, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_global_search_people_proximity_enabled: Object.freeze({ code: 47963, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_group_bulk_add_contact: Object.freeze({ code: 30417, type: "bool", defaultValue: false, debugDefaultValue: false }),
     web_group_experimentation_enable: Object.freeze({ code: 25414, type: "bool", defaultValue: false, debugDefaultValue: false }),
@@ -5400,6 +5409,7 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     34116: "enable_sticker_thumbnails_creation",
     34144: "web_calling_pause_bg_during_call_mode",
     34155: "lid_migration_daily_group_composition_enabled",
+    34173: "ai_stop_generation_in_composer_enabled",
     34175: "enable_hybrid_open_with_shared_buffer",
     34186: "ai_3p_bot_product_chat_rendering_enabled",
     34199: "pix_payment_request_web_enabled",
@@ -6682,7 +6692,15 @@ const WA_ABPROPS_BY_CODE = Object.freeze({
     48076: "br_payments_enable_bubble_detected_pix_keys_codes_payment_status_enabled",
     48164: "br_payments_enable_bubble_detected_pix_keys_codes_ui_enabled",
     48175: "pibx_max_imp_chats_per_fave_contact",
-    48190: "vod_enhancements_startup_passthrough_frames"
+    48190: "vod_enhancements_startup_passthrough_frames",
+    48195: "ks_quicklook_media_strict_validation_enabled",
+    48213: "status_vod_enhancements_startup_passthrough_frames",
+    48235: "web_blocked_author_receipts_enabled",
+    48236: "web_dm_receiver_validation_enabled",
+    48306: "web_global_search_chats_proximity_enabled",
+    48312: "ai_group_agent_sender_timezone_enabled",
+    48318: "ai_hatch_peer_credential_links_enabled",
+    48319: "br_consumer_payments_get_help_enabled"
 })
 
 const WA_GROUP_ABPROPS_BY_CODE = Object.freeze({

@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060514021
+// WhatsApp Version: 2.3000.1060685110
 
 export type WaWamChannel = 'private' | 'realtime' | 'regular'
 
@@ -1322,6 +1322,7 @@ export declare const WA_WAM_ENUMS: {
             readonly 'GOOGLE_STORAGE_FULL': 138;
             readonly 'GROUP': 1;
             readonly 'GROUP_SENDER_ADD_CONTACT_LINK': 151;
+            readonly 'INAPP_MESSAGE_ALERTS_REMINDER': 155;
             readonly 'INTEGRITY_SCAM_ALERT_UPSELL': 115;
             readonly 'MAGIC_CUE_USER_EDUCATION': 139;
             readonly 'MANAGE_GOOGLE_STORAGE_BUTTON': 62;
@@ -1829,7 +1830,8 @@ export declare const WA_WAM_ENUMS: {
             readonly 'BUG_REPORT_ENTRY_POINT_SETTINGS': 1;
             readonly 'BUG_REPORT_ENTRY_POINT_SIDEBAR_BUGNUB': 8;
             readonly 'BUG_REPORT_ENTRY_POINT_VOIP_BUGNUB': 5;
-            readonly 'BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU': 6
+            readonly 'BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU': 6;
+            readonly 'BUG_REPORT_ENTRY_POINT_WARP': 12
         }
     }
     readonly BUG_REPORT_FLOW_ACTION: {
@@ -1875,6 +1877,7 @@ export declare const WA_WAM_ENUMS: {
         readonly module: 'WAWebWamEnumBundleRecipientType'
         readonly export: 'BUNDLE_RECIPIENT_TYPE'
         readonly values: {
+            readonly 'GROUP_MUSE': 3;
             readonly 'MUSE_AGENT': 2;
             readonly 'PEOPLE': 1
         }
@@ -7472,6 +7475,7 @@ export declare const WA_WAM_ENUMS: {
         readonly module: 'WAWebWamEnumGroupMemberAddingMemberType'
         readonly export: 'GROUP_MEMBER_ADDING_MEMBER_TYPE'
         readonly values: {
+            readonly 'GROUP_MUSE': 8;
             readonly 'MUSE_AGENT': 4;
             readonly 'NON_WA_USER': 3;
             readonly 'OPEN_META_AI': 0;
@@ -33058,7 +33062,7 @@ export declare const WA_WAM_EVENTS: {
             readonly gkx26259: 1
             readonly gkx26258: 1
         }
-        readonly requiredFields: readonly ['fmxSubtitleIndex', 'threadActionEntryPoint', 'bizSuggestionPosition']
+        readonly requiredFields: readonly ['fmxSubtitleIndex', 'threadActionEntryPoint', 'bizSuggestionPosition', 'blockEntryPoint']
         readonly conditions: readonly ['fmx_subtitle_index > 0', 'thread_action_entry_point == thread_action_entry_point.biz_3p_icebreaker', 'biz_suggestion_position > 0']
         readonly fields: {
             readonly apiDailyThreadCount7d: { readonly id: 17; readonly type: 'integer'; readonly falcoName: 'api_daily_thread_count7d' }

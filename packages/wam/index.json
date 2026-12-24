@@ -1159,6 +1159,7 @@
         "GOOGLE_STORAGE_FULL": 138,
         "GROUP": 1,
         "GROUP_SENDER_ADD_CONTACT_LINK": 151,
+        "INAPP_MESSAGE_ALERTS_REMINDER": 155,
         "INTEGRITY_SCAM_ALERT_UPSELL": 115,
         "MAGIC_CUE_USER_EDUCATION": 139,
         "MANAGE_GOOGLE_STORAGE_BUTTON": 62,
@@ -1666,7 +1667,8 @@
         "BUG_REPORT_ENTRY_POINT_SETTINGS": 1,
         "BUG_REPORT_ENTRY_POINT_SIDEBAR_BUGNUB": 8,
         "BUG_REPORT_ENTRY_POINT_VOIP_BUGNUB": 5,
-        "BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU": 6
+        "BUG_REPORT_ENTRY_POINT_VOIP_CALL_MENU": 6,
+        "BUG_REPORT_ENTRY_POINT_WARP": 12
       }
     },
     "BUG_REPORT_FLOW_ACTION": {
@@ -1712,6 +1714,7 @@
       "export": "BUNDLE_RECIPIENT_TYPE",
       "module": "WAWebWamEnumBundleRecipientType",
       "values": {
+        "GROUP_MUSE": 3,
         "MUSE_AGENT": 2,
         "PEOPLE": 1
       }
@@ -7309,6 +7312,7 @@
       "export": "GROUP_MEMBER_ADDING_MEMBER_TYPE",
       "module": "WAWebWamEnumGroupMemberAddingMemberType",
       "values": {
+        "GROUP_MUSE": 8,
         "MUSE_AGENT": 4,
         "NON_WA_USER": 3,
         "OPEN_META_AI": 0,
@@ -64652,7 +64656,8 @@
       "requiredFields": [
         "fmxSubtitleIndex",
         "threadActionEntryPoint",
-        "bizSuggestionPosition"
+        "bizSuggestionPosition",
+        "blockEntryPoint"
       ],
       "weight": {
         "default": 1,
@@ -76028,7 +76033,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1060514021",
+  "waVersion": "2.3000.1060685110",
   "wireFormat": {
     "markers": {
       "event": 1,
