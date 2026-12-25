@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060685110
+// WhatsApp Version: 2.3000.1060767143
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -80,7 +80,9 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BPAccessTokenAndSessionCookies: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexPersistId
+    readonly BillingCheckPaymentMethodAndAmountPassedInState: WaMexPersistId
     readonly BillingContextFactoryRefetch: WaMexPersistId
+    readonly BillingFiTopUp3DSAmountScreen: WaMexPersistId
     readonly BizCreateOrder: WaMexPersistId
     readonly BizGetCategories: WaMexPersistId
     readonly BizGetCategoriesV2: WaMexPersistId
@@ -681,7 +683,9 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BPAccessTokenAndSessionCookies: WaMexOperationSchema<'mutation', readonly ['application_id', 'code', 'includeSessionCookies']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexOperationSchema<'query', readonly ['issueContextEnsureRecheck', 'shouldQueryDetectedSupportIssues']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly BillingCheckPaymentMethodAndAmountPassedInState: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
     readonly BillingContextFactoryRefetch: WaMexOperationSchema<'query', readonly ['hasInitCheckBusinessIds', 'hasPaymentAccount', 'initCheckBusinessIds', 'paymentAccountID']>
+    readonly BillingFiTopUp3DSAmountScreen: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentMethodID']>
     readonly BizCreateOrder: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BizGetCategories: WaMexOperationSchema<'query', readonly ['query_params']>
     readonly BizGetCategoriesV2: WaMexOperationSchema<'query', readonly ['query_params']>
@@ -1576,11 +1580,20 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariable
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexBillingCheckPaymentMethodAndAmountPassedInStateVariables = {
+    readonly paymentAccountID?: string
+}
+
 export type WaMexBillingContextFactoryRefetchVariables = {
     readonly hasInitCheckBusinessIds?: ReadonlyArray<string>
     readonly hasPaymentAccount?: unknown
     readonly initCheckBusinessIds?: ReadonlyArray<string>
     readonly paymentAccountID?: string
+}
+
+export type WaMexBillingFiTopUp3DSAmountScreenVariables = {
+    readonly paymentAccountID?: string
+    readonly paymentMethodID?: string
 }
 
 export type WaMexBizCreateOrderVariables = {
@@ -4314,7 +4327,7 @@ export type WaMexuseBillingAdsManagerAppUpsellVariables = {
 export type WaMexuseBillingNextAvailableActionsVariables = {
     readonly paymentAccountID?: string
     readonly paymentUsabilityIntent?: unknown
-    readonly surface?: unknown
+    readonly surface?: string
     readonly uplLoggingData?: unknown
 }
 
@@ -4716,7 +4729,9 @@ export interface WaMexOperationVariables {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariables
+    readonly BillingCheckPaymentMethodAndAmountPassedInState: WaMexBillingCheckPaymentMethodAndAmountPassedInStateVariables
     readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchVariables
+    readonly BillingFiTopUp3DSAmountScreen: WaMexBillingFiTopUp3DSAmountScreenVariables
     readonly BizCreateOrder: WaMexBizCreateOrderVariables
     readonly BizGetCategories: WaMexBizGetCategoriesVariables
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Variables
@@ -6105,7 +6120,7 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
                 readonly cell_metrics?: ReadonlyArray<{
                     readonly cell_id?: string
                     readonly conversions?: number
-                    readonly cost_per_result?: number
+                    readonly cost_per_result?: string
                     readonly ctr?: number
                     readonly impressions?: number
                     readonly reach?: number
@@ -6224,7 +6239,7 @@ export type WaMexAdsSplitTestCommonReportingPaneContainerAllStudiesResponse = {
             readonly ple_cell_metrics?: {
                 readonly cell_metrics?: ReadonlyArray<{
                     readonly cell_id?: string
-                    readonly cost_per_result?: number
+                    readonly cost_per_result?: string
                 }>
             }
             readonly post_ab_test_actions?: {
@@ -6845,6 +6860,28 @@ export type WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
     }
 }
 
+export type WaMexBillingCheckPaymentMethodAndAmountPassedInStateResponse = {
+    readonly pay_payment_account?: {
+        readonly __typename?: string
+        readonly billable_account?: {
+            readonly __typename?: string
+            readonly id?: string
+            readonly owning_business?: {
+                readonly id?: string
+            }
+            readonly viewer_can_manage_billing?: boolean
+        }
+        readonly billing_payment_methods?: ReadonlyArray<{
+            readonly credential?: {
+                readonly __typename?: string
+                readonly credential_id?: string
+                readonly id?: string
+            }
+        }>
+        readonly id?: string
+    }
+}
+
 export type WaMexBillingContextFactoryRefetchResponse = {
     readonly pay_billable_account_by_asset_id?: {
         readonly __typename?: string
@@ -6891,6 +6928,59 @@ export type WaMexBillingContextFactoryRefetchResponse = {
                 readonly universe_name?: string
             }>
         }>
+    }
+}
+
+export type WaMexBillingFiTopUp3DSAmountScreenResponse = {
+    readonly credential?: {
+        readonly __typename?: string
+        readonly card_association_name?: string
+        readonly id?: string
+        readonly last_four_digits?: unknown
+        readonly prepay_funding_details?: {
+            readonly max_acceptable_amount?: {
+                readonly amount_with_offset?: number
+                readonly currency?: string
+            }
+        }
+        readonly topup_3ds_auth_amount?: {
+            readonly minimum_amount?: {
+                readonly amount_with_offset?: number
+                readonly currency?: string
+            }
+        }
+    }
+    readonly pay_payment_account?: {
+        readonly __typename?: string
+        readonly billable_account?: {
+            readonly __typename?: string
+            readonly account_balance?: {
+                readonly amount_with_offset?: number
+                readonly currency?: string
+            }
+            readonly account_balance_with_tax?: {
+                readonly amount_with_offset?: number
+                readonly currency?: string
+            }
+            readonly billable_account_tax_info?: {
+                readonly __typename?: string
+                readonly entity?: unknown
+                readonly tax_rate_in_sv_for_local_entity?: unknown
+            }
+            readonly billing_safe_mode_state?: {
+                readonly next_onboarding_step?: unknown
+            }
+            readonly currency?: string
+            readonly emandate_processing_invoices_state?: string
+            readonly id?: string
+            readonly is_low_future_spend_variant?: boolean
+            readonly payment_modes?: unknown
+            readonly prepay_balance?: {
+                readonly amount_with_offset?: number
+                readonly currency?: string
+            }
+        }
+        readonly id?: string
     }
 }
 
@@ -24238,7 +24328,9 @@ export interface WaMexOperationResponses {
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
+    readonly BillingCheckPaymentMethodAndAmountPassedInState: WaMexBillingCheckPaymentMethodAndAmountPassedInStateResponse
     readonly BillingContextFactoryRefetch: WaMexBillingContextFactoryRefetchResponse
+    readonly BillingFiTopUp3DSAmountScreen: WaMexBillingFiTopUp3DSAmountScreenResponse
     readonly BizCreateOrder: WaMexBizCreateOrderResponse
     readonly BizGetCategories: WaMexBizGetCategoriesResponse
     readonly BizGetCategoriesV2: WaMexBizGetCategoriesV2Response

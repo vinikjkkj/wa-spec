@@ -1461,7 +1461,7 @@
                   {
                     "cell_id": "string",
                     "conversions": "number",
-                    "cost_per_result": "number",
+                    "cost_per_result": "string",
                     "ctr": "number",
                     "impressions": "number",
                     "reach": "number"
@@ -1598,7 +1598,7 @@
                 "cell_metrics": [
                   {
                     "cell_id": "string",
-                    "cost_per_result": "number"
+                    "cost_per_result": "string"
                   }
                 ]
               },
@@ -2719,6 +2719,40 @@
         "input": {}
       }
     },
+    "BillingCheckPaymentMethodAndAmountPassedInState": {
+      "docId": "29840696682190188",
+      "operationKind": "query",
+      "originalName": "BillingCheckPaymentMethodAndAmountPassedInStateQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "id": "string",
+            "owning_business": {
+              "id": "string"
+            },
+            "viewer_can_manage_billing": "boolean"
+          },
+          "billing_payment_methods": [
+            {
+              "credential": {
+                "__typename": "string",
+                "credential_id": "string",
+                "id": "string"
+              }
+            }
+          ],
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
     "BillingContextFactoryRefetch": {
       "docId": "30023600143996023",
       "operationKind": "query",
@@ -2802,6 +2836,71 @@
           "string"
         ],
         "paymentAccountID": "string"
+      }
+    },
+    "BillingFiTopUp3DSAmountScreen": {
+      "docId": "29535856676080063",
+      "operationKind": "query",
+      "originalName": "BillingFiTopUp3DSAmountScreenQuery",
+      "response": {
+        "credential": {
+          "__typename": "string",
+          "card_association_name": "string",
+          "id": "string",
+          "last_four_digits": "unknown",
+          "prepay_funding_details": {
+            "max_acceptable_amount": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            }
+          },
+          "topup_3ds_auth_amount": {
+            "minimum_amount": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            }
+          }
+        },
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "account_balance": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            },
+            "account_balance_with_tax": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            },
+            "billable_account_tax_info": {
+              "__typename": "string",
+              "entity": "unknown",
+              "tax_rate_in_sv_for_local_entity": "unknown"
+            },
+            "billing_safe_mode_state": {
+              "next_onboarding_step": "unknown"
+            },
+            "currency": "string",
+            "emandate_processing_invoices_state": "string",
+            "id": "string",
+            "is_low_future_spend_variant": "boolean",
+            "payment_modes": "unknown",
+            "prepay_balance": {
+              "amount_with_offset": "number",
+              "currency": "string"
+            }
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID",
+        "paymentMethodID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string",
+        "paymentMethodID": "string"
       }
     },
     "BizCreateOrder": {
@@ -27412,7 +27511,7 @@
       "variablesShape": {
         "paymentAccountID": "string",
         "paymentUsabilityIntent": "unknown",
-        "surface": "unknown",
+        "surface": "string",
         "uplLoggingData": "unknown"
       }
     },
@@ -29154,5 +29253,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060685110"
+  "waVersion": "2.3000.1060767143"
 }

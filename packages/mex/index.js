@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060685110
+// WhatsApp Version: 2.3000.1060767143
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -68,7 +68,9 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     BPAccessTokenAndSessionCookies: Object.freeze({ docId: '30183296477929478', clientDocId: '30183296477929478' }),
     BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: Object.freeze({ docId: '28222384064087725', clientDocId: '28222384064087725' }),
     BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: Object.freeze({ docId: '27330220486637473', clientDocId: '27330220486637473' }),
+    BillingCheckPaymentMethodAndAmountPassedInState: Object.freeze({ docId: '29840696682190188', clientDocId: '29840696682190188' }),
     BillingContextFactoryRefetch: Object.freeze({ docId: '30023600143996023', clientDocId: '30023600143996023' }),
+    BillingFiTopUp3DSAmountScreen: Object.freeze({ docId: '29535856676080063', clientDocId: '29535856676080063' }),
     BizCreateOrder: Object.freeze({ docId: '26486627094287046', clientDocId: '26486627094287046' }),
     BizGetCategories: Object.freeze({ docId: '26266473919627648', clientDocId: '26266473919627648' }),
     BizGetCategoriesV2: Object.freeze({ docId: '26869203922665622', clientDocId: '26869203922665622' }),
@@ -669,7 +671,9 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     BPAccessTokenAndSessionCookies: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['application_id', 'code', 'includeSessionCookies']) }),
     BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: Object.freeze({ operationKind: 'query', variables: Object.freeze(['issueContextEnsureRecheck', 'shouldQueryDetectedSupportIssues']) }),
     BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
+    BillingCheckPaymentMethodAndAmountPassedInState: Object.freeze({ operationKind: 'query', variables: Object.freeze(['paymentAccountID']) }),
     BillingContextFactoryRefetch: Object.freeze({ operationKind: 'query', variables: Object.freeze(['hasInitCheckBusinessIds', 'hasPaymentAccount', 'initCheckBusinessIds', 'paymentAccountID']) }),
+    BillingFiTopUp3DSAmountScreen: Object.freeze({ operationKind: 'query', variables: Object.freeze(['paymentAccountID', 'paymentMethodID']) }),
     BizCreateOrder: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     BizGetCategories: Object.freeze({ operationKind: 'query', variables: Object.freeze(['query_params']) }),
     BizGetCategoriesV2: Object.freeze({ operationKind: 'query', variables: Object.freeze(['query_params']) }),
