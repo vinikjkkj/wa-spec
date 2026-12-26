@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060767143
+// WhatsApp Version: 2.3000.1060821789
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -19861,7 +19861,7 @@ export type WaMexOrgAdminGraphQLAdminRosterResponse = {
 export type WaMexOrgAdminGraphQLApplyAdminRosterChangesResponse = {
     readonly xwa_org_admin_roster_apply_changes?: {
         readonly added_entry_ids?: ReadonlyArray<string>
-        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'STALE_ROSTER_VERSION'
+        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'INVALID_ROSTER_ENTRY' | 'STALE_ROSTER_VERSION'
         readonly invalid_change?: {
             readonly index?: number
             readonly kind?: string
@@ -19936,7 +19936,7 @@ export type WaMexOrgAdminGraphQLGroupResponse = {
 
 export type WaMexOrgAdminGraphQLInviteMembersResponse = {
     readonly xwa_org_invite_members?: {
-        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'STALE_ROSTER_VERSION'
+        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'INVALID_ROSTER_ENTRY' | 'STALE_ROSTER_VERSION'
         readonly status?: 'SUCCESS'
     }
 }
@@ -20101,7 +20101,7 @@ export type WaMexOrgAdminGraphQLRemoveMemberResponse = {
 
 export type WaMexOrgAdminGraphQLSendManagedGroupEmailInvitesResponse = {
     readonly xwa_org_managed_group_send_email_invites?: {
-        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'STALE_ROSTER_VERSION'
+        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'INVALID_ROSTER_ENTRY' | 'STALE_ROSTER_VERSION'
         readonly results?: ReadonlyArray<{
             readonly status?: 'SENT'
         }>
@@ -20133,7 +20133,7 @@ export type WaMexOrgAdminGraphQLSubmitBulkGroupRequestResponse = {
 
 export type WaMexOrgAdminGraphQLUpdateOrgResponse = {
     readonly xwa_org_update?: {
-        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'STALE_ROSTER_VERSION'
+        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'INVALID_ROSTER_ENTRY' | 'STALE_ROSTER_VERSION'
         readonly org?: {
             readonly cover_photo?: {
                 readonly handle?: string

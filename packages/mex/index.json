@@ -21861,7 +21861,7 @@
           "added_entry_ids": [
             "string"
           ],
-          "error_reason": "enum:INVALID_EMAIL_BATCH|STALE_ROSTER_VERSION",
+          "error_reason": "enum:INVALID_EMAIL_BATCH|INVALID_ROSTER_ENTRY|STALE_ROSTER_VERSION",
           "invalid_change": {
             "index": "number",
             "kind": "string"
@@ -21993,7 +21993,7 @@
       "originalName": "WAWebOrgAdminGraphQLInviteMembersMutation",
       "response": {
         "xwa_org_invite_members": {
-          "error_reason": "enum:INVALID_EMAIL_BATCH|STALE_ROSTER_VERSION",
+          "error_reason": "enum:INVALID_EMAIL_BATCH|INVALID_ROSTER_ENTRY|STALE_ROSTER_VERSION",
           "status": "enum:SUCCESS"
         }
       },
@@ -22277,7 +22277,7 @@
       "originalName": "WAWebOrgAdminGraphQLSendManagedGroupEmailInvitesMutation",
       "response": {
         "xwa_org_managed_group_send_email_invites": {
-          "error_reason": "enum:INVALID_EMAIL_BATCH|STALE_ROSTER_VERSION",
+          "error_reason": "enum:INVALID_EMAIL_BATCH|INVALID_ROSTER_ENTRY|STALE_ROSTER_VERSION",
           "results": [
             {
               "status": "enum:SENT"
@@ -22368,7 +22368,7 @@
       "originalName": "WAWebOrgAdminGraphQLUpdateOrgMutation",
       "response": {
         "xwa_org_update": {
-          "error_reason": "enum:INVALID_EMAIL_BATCH|STALE_ROSTER_VERSION",
+          "error_reason": "enum:INVALID_EMAIL_BATCH|INVALID_ROSTER_ENTRY|STALE_ROSTER_VERSION",
           "org": {
             "cover_photo": {
               "handle": "string",
@@ -29253,5 +29253,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060767143"
+  "waVersion": "2.3000.1060821789"
 }
