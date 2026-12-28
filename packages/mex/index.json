@@ -63,7 +63,7 @@
             ],
             "proof": [
               {
-                "c": "string",
+                "c": "enum:DEDUPLICATION_RATE|DEDUPLICATION_TAB|MARKETER_ASSESSMENT_PARAMETERS_CONFIG",
                 "s": "string"
               }
             ]
@@ -730,30 +730,6 @@
       "variablesShape": {
         "passCountryCodeGK": "boolean",
         "selectedPageID": "string"
-      }
-    },
-    "AdsDraftRealtimeSubscription": {
-      "docId": "9629535650464174",
-      "operationKind": "subscription",
-      "originalName": "AdsDraftRealtimeSubscription",
-      "response": {
-        "ad_draft_publish_subscribe": {
-          "ad_draft_id": "string",
-          "event_type": "string",
-          "message": "string",
-          "viewer": {
-            "actor": {
-              "__typename": "string",
-              "id": "string"
-            }
-          }
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": "string"
       }
     },
     "AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName": {
@@ -1810,26 +1786,6 @@
         "activeOnly": "boolean",
         "limit": "number",
         "searchText": "string"
-      }
-    },
-    "AdsPLRAlphaBetaCheckUtilLogEntryPointExposure": {
-      "docId": "39232245496420431",
-      "operationKind": "mutation",
-      "originalName": "AdsPLRAlphaBetaCheckUtilLogEntryPointExposureMutation",
-      "response": {
-        "log_plr_entry_point_exposure": {
-          "success": "boolean"
-        }
-      },
-      "variables": [
-        "ad_account_id",
-        "requires_full_report",
-        "surface"
-      ],
-      "variablesShape": {
-        "ad_account_id": "string",
-        "requires_full_report": "unknown",
-        "surface": "unknown"
       }
     },
     "AdsPageInstagramAccountStoreSourceServer": {
@@ -3718,6 +3674,26 @@
         "userId": "string"
       }
     },
+    "BIActorBasicSpoke": {
+      "docId": "24025468177059596",
+      "operationKind": "query",
+      "originalName": "BIActorBasicSpokeQuery",
+      "response": {
+        "data": {
+          "entityType": "unknown",
+          "isRestricted": "unknown",
+          "restrictionType": "unknown"
+        }
+      },
+      "variables": [
+        "action",
+        "entity_id"
+      ],
+      "variablesShape": {
+        "action": "unknown",
+        "entity_id": "string"
+      }
+    },
     "BPAccessTokenAndSessionCookies": {
       "docId": "30183296477929478",
       "operationKind": "mutation",
@@ -4222,6 +4198,553 @@
         "request": {}
       }
     },
+    "BizKitSettingsClaimPage": {
+      "docId": "27720923774230959",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsClaimPageMutation",
+      "response": {
+        "business_settings_add_owned_page": {
+          "bizlink_instagram_account_for_business_page": {
+            "__typename": "string",
+            "business_user_for_business": {
+              "__typename": "string",
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "business_object_relationship_to_business": "string",
+          "id": "string",
+          "name": "string",
+          "owner_business": {
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "businessID",
+        "claimingEntryPoint",
+        "igAuthCode",
+        "igOIDCToken",
+        "isMMAPageTransfer",
+        "pageID",
+        "qplJoinID",
+        "selectedFBUserID",
+        "shouldRemoveDirectUsersBeforeClaiming"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "claimingEntryPoint": "unknown",
+        "igAuthCode": "unknown",
+        "igOIDCToken": "string",
+        "isMMAPageTransfer": "boolean",
+        "pageID": "string",
+        "qplJoinID": "string",
+        "selectedFBUserID": "unknown",
+        "shouldRemoveDirectUsersBeforeClaiming": "enum:KEEP|REMOVE"
+      }
+    },
+    "BizKitSettingsClaimPageAdsManagerUpsellCard": {
+      "docId": "40391297243817058",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageAdsManagerUpsellCardQuery",
+      "response": {
+        "business": {
+          "can_show_page_claim_ads_manager_upsell": "boolean",
+          "id": "string",
+          "page_claim_ads_manager_upsell_ad_account_id": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "pageID"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "pageID": "string"
+      }
+    },
+    "BizKitSettingsClaimPageCompleteStep": {
+      "docId": "30122100410725089",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageCompleteStepQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "page_claim_syd_handoff_url": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "pageID"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "pageID": "string"
+      }
+    },
+    "BizKitSettingsClaimPageConfirmStep": {
+      "docId": "26898620076506320",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageConfirmStepQuery",
+      "response": {
+        "business": {
+          "__typename": "string",
+          "id": "string"
+        }
+      },
+      "variables": [
+        "business_id",
+        "business_id_is_undefined"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "business_id_is_undefined": "unknown"
+      }
+    },
+    "BizKitSettingsClaimPageConfirmStepContent": {
+      "docId": "29605329345779727",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageConfirmStepContentQuery",
+      "response": {
+        "page": {
+          "__typename": "string",
+          "id": "string",
+          "name": "string",
+          "owning_business": {
+            "id": "string",
+            "name": "string"
+          },
+          "permission_to_claim_to_business": "string",
+          "permission_to_claim_to_business_for_mma_user": "unknown"
+        }
+      },
+      "variables": [
+        "loggedInFBUserID",
+        "pageID",
+        "shouldUseFBUserPermissionCheck",
+        "shouldUseMMAPermissionCheck"
+      ],
+      "variablesShape": {
+        "loggedInFBUserID": "string",
+        "pageID": "string",
+        "shouldUseFBUserPermissionCheck": "boolean",
+        "shouldUseMMAPermissionCheck": "boolean"
+      }
+    },
+    "BizKitSettingsClaimPageInvitePeopleList": {
+      "docId": "29185311387803694",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageInvitePeopleListQuery",
+      "response": {
+        "page": {
+          "id": "string",
+          "page_asset_claiming_direct_users_not_in_target_business": [
+            {
+              "__typename": "string",
+              "asset_assigned_permissions": {
+                "__typename": "string",
+                "assigned_permission_tasks_summary": {
+                  "with_access_type_prefix": "unknown"
+                }
+              },
+              "email": "string",
+              "id": "string",
+              "name": "string"
+            }
+          ],
+          "page_asset_claiming_is_mixed_permission_in_target_business": "unknown",
+          "page_asset_claiming_page_business_users_in_target_business": [
+            {
+              "email": "string",
+              "id": "string",
+              "name": "string"
+            }
+          ],
+          "permission_to_claim_to_business": "enum:REJECTED"
+        }
+      },
+      "variables": [
+        "businessID",
+        "pageID",
+        "shouldFetchClaimPermission"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "pageID": "string",
+        "shouldFetchClaimPermission": "unknown"
+      }
+    },
+    "BizKitSettingsClaimPagePortfolioMovementPanel": {
+      "docId": "27449874954599386",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPagePortfolioMovementPanelQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "name": "string",
+          "profile_picture_url": "string"
+        },
+        "page": {
+          "__typename": "string",
+          "id": "string",
+          "name": "string",
+          "owning_business": {
+            "id": "string",
+            "name": "string",
+            "profile_picture_url": "string"
+          },
+          "permission_to_claim_to_business": "string",
+          "permission_to_claim_to_business_for_mma_user": "unknown",
+          "profile_picture_uri": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "loggedInFBUserID",
+        "pageID",
+        "shouldUseFBUserPermissionCheck",
+        "shouldUseMMAPermissionCheck"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "loggedInFBUserID": "string",
+        "pageID": "string",
+        "shouldUseFBUserPermissionCheck": "boolean",
+        "shouldUseMMAPermissionCheck": "boolean"
+      }
+    },
+    "BizKitSettingsClaimPageRemovePeopleStep": {
+      "docId": "9874368442598307",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageRemovePeopleStepQuery",
+      "response": {
+        "page": {
+          "id": "string",
+          "page_asset_claiming_direct_users_not_in_target_business": [
+            {
+              "__typename": "string",
+              "email": "string",
+              "id": "string",
+              "name": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "businessID",
+        "pageID"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "pageID": "string"
+      }
+    },
+    "BizKitSettingsClaimPageSelectionTypeahead": {
+      "docId": "27128708340114788",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageSelectionTypeaheadQuery",
+      "response": {
+        "page": {
+          "business_object_asset_type_variant": "unknown",
+          "id": "string",
+          "if_viewer_can_see_pages_in_ac_transparency_disclosures_update": {
+            "__typename": "string",
+            "id": "string"
+          },
+          "instagramAccount": {
+            "__typename": "string",
+            "id": "string",
+            "ig_asset_id": "string",
+            "owner_business": {
+              "id": "string",
+              "isHidden": "boolean",
+              "name": "string",
+              "profilePirctureURI": "string"
+            },
+            "profilePirctureURI": "string",
+            "username": "string"
+          },
+          "is_owned_by_another_business_for_mma_claim": "boolean",
+          "is_page_add_transparency_enabled": "boolean",
+          "name": "string",
+          "ownerBusiness": {
+            "id": "string",
+            "if_viewer_can_auto_approve_business_requests": {
+              "__typename": "string",
+              "id": "string"
+            },
+            "isHidden": "boolean",
+            "name": "string",
+            "profilePirctureURI": "string"
+          },
+          "page_asset_claiming_is_mixed_permission_in_target_business": "boolean",
+          "permission_to_claim_to_business": "string",
+          "permitted_to_transfer_and_claim_to_business": "unknown",
+          "profilePirctureURI": "string",
+          "url": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "isMMAPageClaim",
+        "isMMAPageTransfer",
+        "pageID"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "isMMAPageClaim": "string",
+        "isMMAPageTransfer": "boolean",
+        "pageID": "string"
+      }
+    },
+    "BizKitSettingsClaimPageStepperModal": {
+      "docId": "9777004635754516",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsClaimPageStepperModalMutation",
+      "response": {
+        "bizkit_invite_page_direct_admins_with_asset": [
+          {
+            "id": "string"
+          }
+        ]
+      },
+      "variables": [
+        "businessAccountTaskIds",
+        "businessID",
+        "directAdminIDs",
+        "inviteOrigin",
+        "pageID"
+      ],
+      "variablesShape": {
+        "businessAccountTaskIds": [
+          "string"
+        ],
+        "businessID": "string",
+        "directAdminIDs": [
+          "string"
+        ],
+        "inviteOrigin": "string",
+        "pageID": "string"
+      }
+    },
+    "BizKitSettingsClaimPageStepperModalForwardFixV2": {
+      "docId": "28205266342481755",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsClaimPageStepperModalForwardFixV2Mutation",
+      "response": {
+        "bizkit_forward_fix_v2_add_and_remove_page_direct_users": {
+          "add_responses": [
+            {
+              "error_message": "string",
+              "success": "boolean",
+              "user_id": "string"
+            }
+          ],
+          "remove_responses": [
+            {
+              "error_message": "string",
+              "success": "boolean",
+              "user_id": "string"
+            }
+          ]
+        },
+        "bizkit_forward_fix_v2_add_and_remove_people_banner_direct_users": {
+          "add_responses": [
+            {
+              "error_message": "string",
+              "success": "boolean",
+              "user_id": "string"
+            }
+          ],
+          "remove_responses": [
+            {
+              "error_message": "string",
+              "success": "boolean",
+              "user_id": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "businessID",
+        "isPeopleBannerFlow",
+        "pageID",
+        "userIDsToAdd",
+        "userIDsToRemove"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "isPeopleBannerFlow": "unknown",
+        "pageID": "string",
+        "userIDsToAdd": "unknown",
+        "userIDsToRemove": "unknown"
+      }
+    },
+    "BizKitSettingsClaimPageStepperModalQuery": {
+      "docId": "39646965461584890",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsClaimPageStepperModalQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "if_business_can_see_mixed_permissions_forward_fix_page_asset_claiming_for_mma": {
+            "__typename": "string",
+            "id": "string"
+          },
+          "if_business_can_see_mixed_permissions_forward_fix_v2_page_asset_claiming_for_non_mma": {
+            "__typename": "string",
+            "id": "string"
+          }
+        },
+        "viewer": {
+          "ad_accounts": {
+            "nodes": [
+              {
+                "__typename": "string",
+                "id": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "business_id",
+        "isManagingExistingPage"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "isManagingExistingPage": "boolean"
+      }
+    },
+    "BizKitSettingsCreateAdditionalProfilePlus": {
+      "docId": "37911097395202007",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsCreateAdditionalProfilePlusMutation",
+      "response": {
+        "additional_profile_plus_create": {
+          "additional_profile": {
+            "delegate_page": {
+              "id": "string"
+            },
+            "id": "string"
+          },
+          "error_category": "string",
+          "error_code": "number",
+          "error_message": "string",
+          "name_error": "enum:EMPTY|INVALID"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "BizKitSettingsCreateMMADirectAssetClaimRequest": {
+      "docId": "9975107515924062",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsCreateMMADirectAssetClaimRequestMutation",
+      "response": {
+        "mma_direct_asset_create_page_claim_request": {
+          "id": "string",
+          "requestor_id": "string",
+          "time_created": "unknown"
+        }
+      },
+      "variables": [
+        "business_id",
+        "entry_point",
+        "page_id"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "entry_point": "enum:BIZWEB_SETTINGS_CLAIM_PAGE_MODAL",
+        "page_id": "string"
+      }
+    },
+    "BizKitSettingsCreateMMAPageClaimRequest": {
+      "docId": "26493090817025772",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsCreateMMAPageClaimRequestMutation",
+      "response": {
+        "mma_create_page_claim_request": {
+          "id": "string",
+          "requestor_id": "string",
+          "time_created": "unknown"
+        }
+      },
+      "variables": [
+        "business_id",
+        "entry_point",
+        "page_id"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "entry_point": "enum:BIZWEB_SETTINGS_CLAIM_PAGE_MODAL",
+        "page_id": "string"
+      }
+    },
+    "BizKitSettingsCreatePageCompleteStep": {
+      "docId": "29315623924760561",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsCreatePageCompleteStepQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "new_page_ads_handoff_url": "string"
+        }
+      },
+      "variables": [
+        "businessID"
+      ],
+      "variablesShape": {
+        "businessID": "string"
+      }
+    },
+    "BizKitSettingsCreatePageModal": {
+      "docId": "9501347186640687",
+      "operationKind": "query",
+      "originalName": "BizKitSettingsCreatePageModalQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "showPageClaimBlockingDisclosures": {
+            "passes_gk": "boolean"
+          }
+        }
+      },
+      "variables": [
+        "businessID"
+      ],
+      "variablesShape": {
+        "businessID": "string"
+      }
+    },
+    "BizKitSettingsSetReviewStatusForIGBusinessUser": {
+      "docId": "24516129454703753",
+      "operationKind": "mutation",
+      "originalName": "BizKitSettingsSetReviewStatusForIGBusinessUserMutation",
+      "response": {
+        "set_review_status_for_ig_business_user": {
+          "id": "string",
+          "is_target_user_hidden_ig_review_pending": "boolean"
+        }
+      },
+      "variables": [
+        "business_id",
+        "business_user_id",
+        "review_status",
+        "surface_params"
+      ],
+      "variablesShape": {
+        "business_id": "string",
+        "business_user_id": "string",
+        "review_status": "enum:APPROVED",
+        "surface_params": "unknown"
+      }
+    },
     "BizProfileAddressAutocomplete": {
       "docId": "34963438739971331",
       "operationKind": "query",
@@ -4610,6 +5133,32 @@
           ],
           "delete_all": "boolean"
         }
+      }
+    },
+    "CASDBusinessLinkBlockingDisclosuresAccept": {
+      "docId": "10018631771514046",
+      "operationKind": "mutation",
+      "originalName": "CASDBusinessLinkBlockingDisclosuresAcceptMutation",
+      "response": {
+        "casd_bl_accept_linking_disclosure": {
+          "id": "string"
+        }
+      },
+      "variables": [
+        "authParams",
+        "businessId",
+        "disclosureType",
+        "disclosureVersion",
+        "entryPoint",
+        "interpreterInfo"
+      ],
+      "variablesShape": {
+        "authParams": "unknown",
+        "businessId": "string",
+        "disclosureType": "string",
+        "disclosureVersion": "number",
+        "entryPoint": "string",
+        "interpreterInfo": "unknown"
       }
     },
     "CTXChatBuilderDialogContainerUtils": {
@@ -5518,6 +6067,36 @@
             "unknown"
           ]
         }
+      }
+    },
+    "ConversionsAPIMarketerOnboardingFlowContainer": {
+      "docId": "28604892895810720",
+      "operationKind": "query",
+      "originalName": "ConversionsAPIMarketerOnboardingFlowContainerQuery",
+      "response": {
+        "fetch__XFBOffsiteSignalContainerCluster": {
+          "id": "string",
+          "pixel": {
+            "id": "string",
+            "name": "string"
+          },
+          "primary_signal_container": {
+            "__typename": "string",
+            "commerce_product_catalogs": [
+              {
+                "id": "string",
+                "name": "string"
+              }
+            ],
+            "id": "string"
+          }
+        }
+      },
+      "variables": [
+        "datasetID"
+      ],
+      "variablesShape": {
+        "datasetID": "string"
       }
     },
     "CreateEnforcementAppeal": {
@@ -6709,7 +7288,7 @@
                   "value": "enum:OFF|ON"
                 }
               ],
-              "wamo_sub_status": "enum:ACTIVE|INACTIVE"
+              "wamo_sub_status": "enum:ACTIVE|IGNORED|INACTIVE"
             }
           }
         ]
@@ -7843,36 +8422,6 @@
         }
       }
     },
-    "FetchIntelligentComponentsDataRelay": {
-      "docId": "23913431554915374",
-      "operationKind": "query",
-      "originalName": "FetchIntelligentComponentsDataRelayQuery",
-      "response": {
-        "xfb_andromeda_XAdsInProductGuidanceAsyncController": {
-          "json": "unknown"
-        }
-      },
-      "variables": [
-        "context",
-        "enable_for_test_users",
-        "enable_stages",
-        "inject_tip",
-        "messages_ids",
-        "pathname",
-        "placement"
-      ],
-      "variablesShape": {
-        "context": "string",
-        "enable_for_test_users": "boolean",
-        "enable_stages": "boolean",
-        "inject_tip": "unknown",
-        "messages_ids": [
-          "string"
-        ],
-        "pathname": "unknown",
-        "placement": "unknown"
-      }
-    },
     "FetchLabyrinthEpochChain": {
       "docId": "29257552907187049",
       "operationKind": "query",
@@ -8202,7 +8751,7 @@
                 "value": "enum:OFF|ON"
               }
             ],
-            "wamo_sub_status": "enum:ACTIVE|INACTIVE"
+            "wamo_sub_status": "enum:ACTIVE|IGNORED|INACTIVE"
           }
         }
       },
@@ -8331,7 +8880,7 @@
             }
           },
           "viewer_metadata": {
-            "wamo_sub_status": "enum:ACTIVE|INACTIVE"
+            "wamo_sub_status": "enum:ACTIVE|IGNORED|INACTIVE"
           }
         }
       },
@@ -9709,6 +10258,105 @@
         "groupJid": "string"
       }
     },
+    "GenericBusinessReviewEmailVerificationWizard": {
+      "docId": "24267140819618318",
+      "operationKind": "query",
+      "originalName": "GenericBusinessReviewEmailVerificationWizardQuery",
+      "response": {
+        "xfb_get_busines_verification_status": "string"
+      },
+      "variables": [
+        "authenticatable_entity_id",
+        "bap_product"
+      ],
+      "variablesShape": {
+        "authenticatable_entity_id": "string",
+        "bap_product": "enum:AUTHENTICITY_COMPROMISE_SIGNALS_BASED_VERIFICATION|COMPROMISE"
+      }
+    },
+    "GeoCASDBusinessLinkBlockingDisclosuresContainer": {
+      "docId": "27295856490030641",
+      "operationKind": "query",
+      "originalName": "GeoCASDBusinessLinkBlockingDisclosuresContainerQuery",
+      "response": {
+        "casd_bl_blocking_disclosure": {
+          "disclosure_content": {
+            "cta": {
+              "content": {
+                "text": "string"
+              }
+            },
+            "dismiss": {
+              "content": {
+                "text": "string"
+              }
+            },
+            "icon": {
+              "content": [
+                {
+                  "asset_name": "string",
+                  "class_name": "string"
+                }
+              ]
+            },
+            "sections": {
+              "sections": [
+                {
+                  "__typename": "string",
+                  "content": [
+                    {
+                      "bold": "unknown",
+                      "text": {},
+                      "url": "string"
+                    }
+                  ],
+                  "section_type": "string"
+                }
+              ]
+            },
+            "title": {
+              "content": {}
+            },
+            "title_subtext": {
+              "content": {}
+            },
+            "version_fbid": "string"
+          },
+          "id": "string",
+          "should_show_response": {
+            "coded_exception": {
+              "description": "string",
+              "summary": "string"
+            },
+            "should_show": "boolean"
+          }
+        }
+      },
+      "variables": [
+        "auth_params",
+        "business_id",
+        "entry_point",
+        "feature_link_flow_type",
+        "interpreter_info",
+        "link_flow_source",
+        "link_type",
+        "new_page_creation_data",
+        "product_type",
+        "scale"
+      ],
+      "variablesShape": {
+        "auth_params": "unknown",
+        "business_id": "string",
+        "entry_point": "string",
+        "feature_link_flow_type": "string",
+        "interpreter_info": "unknown",
+        "link_flow_source": "string",
+        "link_type": "string",
+        "new_page_creation_data": "unknown",
+        "product_type": "enum:CASD_BL_BLOCKING_DISCLOSURE",
+        "scale": "unknown"
+      }
+    },
     "GetAccessTokenFromOIDCCode": {
       "docId": "29444210008564434",
       "operationKind": "mutation",
@@ -11037,9 +11685,7 @@
               "targeting_age_min": "number",
               "targeting_age_range": "unknown",
               "targeting_as_signal": "unknown",
-              "targeting_countries": [
-                "string"
-              ],
+              "targeting_countries": "unknown",
               "targeting_custom_audience_ids": [
                 "string"
               ],
@@ -11536,9 +12182,7 @@
               "targeting_age_min": "number",
               "targeting_age_range": "unknown",
               "targeting_as_signal": "unknown",
-              "targeting_countries": [
-                "string"
-              ],
+              "targeting_countries": "unknown",
               "targeting_custom_audience_ids": [
                 "string"
               ],
@@ -21288,7 +21932,7 @@
                       "can_onboard_account_pixel": "boolean",
                       "capi_adoption_recommendation": {
                         "product": "string",
-                        "product_detail": "unknown"
+                        "product_detail": "enum:Birch|Datahash|Madgicx|Stape|aws_apprunner|aws_ecs|aws_eks|capi_for_web|existing_connection|gcp_gke"
                       },
                       "integration_recommendation": "unknown",
                       "is_account_owned_pixel": "boolean",
@@ -21394,7 +22038,7 @@
                   "can_enroll_free_capig": "boolean",
                   "capi_adoption_recommendation": {
                     "product": "string",
-                    "product_detail": "unknown"
+                    "product_detail": "enum:Birch|Datahash|Madgicx|Stape|aws_apprunner|aws_ecs|aws_eks|capi_for_web|existing_connection|gcp_gke"
                   },
                   "owning_business_id": "string",
                   "pixel_id": "string"
@@ -21976,9 +22620,7 @@
               "targeting_age_min": "number",
               "targeting_age_range": "unknown",
               "targeting_as_signal": "unknown",
-              "targeting_countries": [
-                "string"
-              ],
+              "targeting_countries": "unknown",
               "targeting_custom_audience_ids": [
                 "string"
               ],
@@ -22405,9 +23047,7 @@
               "targeting_age_min": "number",
               "targeting_age_range": "unknown",
               "targeting_as_signal": "unknown",
-              "targeting_countries": [
-                "string"
-              ],
+              "targeting_countries": "unknown",
               "targeting_custom_audience_ids": [
                 "string"
               ],
@@ -22467,6 +23107,34 @@
         "isIG": "boolean",
         "paymentSummaryEntryPoint": "enum:ig_desktop_boost|maiba",
         "useOutcomeForecastV2": "boolean"
+      }
+    },
+    "MSHFlowTrackingUtilsGenerateFlowId": {
+      "docId": "27729457373359976",
+      "operationKind": "mutation",
+      "originalName": "MSHFlowTrackingUtilsGenerateFlowIdMutation",
+      "response": {
+        "xfb_msh_generate_flow_id": {
+          "flow_id": "string"
+        }
+      },
+      "variables": [],
+      "variablesShape": {}
+    },
+    "MSHFlowTrackingUtilsLogFlowEvent": {
+      "docId": "36908040345506481",
+      "operationKind": "mutation",
+      "originalName": "MSHFlowTrackingUtilsLogFlowEventMutation",
+      "response": {
+        "xfb_msh_log_flow_event": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
       }
     },
     "MarketingMessagesHighTrustDataStoreLoader": {
@@ -23339,7 +24007,7 @@
               },
               "id": "string",
               "is_member_directory_enabled": "boolean",
-              "member_tag_options": "string",
+              "member_tag_options": "unknown",
               "members": {
                 "count": "number"
               },
@@ -23493,7 +24161,7 @@
             },
             "id": "string",
             "is_member_directory_enabled": "boolean",
-            "member_tag_options": "string",
+            "member_tag_options": "unknown",
             "members": {
               "count": "number"
             },
@@ -23514,7 +24182,7 @@
           "description": "string",
           "icon_blob": "unknown",
           "member_tag_name": "string",
-          "member_tag_options": "string",
+          "member_tag_options": "unknown",
           "name": "string",
           "org_id": "string",
           "secondary_member_tag_name": "string"
@@ -24298,6 +24966,40 @@
         }
       }
     },
+    "QueryPendingSensitiveActionReviews": {
+      "docId": "25256103167358586",
+      "operationKind": "query",
+      "originalName": "QueryPendingSensitiveActionReviewsQuery",
+      "response": {
+        "xfb_pending_sensitive_action_reviews": {
+          "edges": [
+            {
+              "node": {
+                "__typename": "string",
+                "action_type": "string",
+                "approval_process": "unknown",
+                "business": {
+                  "id": "string"
+                },
+                "id": "string",
+                "if_viewer_can_approve": {
+                  "__typename": "string",
+                  "id": "string"
+                },
+                "is_viewer_requestor": "boolean",
+                "show_passkey_upsell_flow": "boolean"
+              }
+            }
+          ]
+        }
+      },
+      "variables": [
+        "reviewedEntId"
+      ],
+      "variablesShape": {
+        "reviewedEntId": "string"
+      }
+    },
     "QueryProductCollections": {
       "docId": "29398139243143451",
       "operationKind": "query",
@@ -24796,6 +25498,173 @@
         "count": "string",
         "cursor": "string",
         "id": "string"
+      }
+    },
+    "RefreshSensitiveActionReview": {
+      "docId": "28654642100796867",
+      "operationKind": "query",
+      "originalName": "RefreshSensitiveActionReviewQuery",
+      "response": {
+        "xfb_business_sensitive_action_review_by_id": {
+          "__typename": "string",
+          "business_role_request": {
+            "can_viewer_manage_invite_result": {
+              "did_pass_policy": "boolean",
+              "reason_chain": [
+                {
+                  "name": "string"
+                }
+              ]
+            },
+            "email": "string",
+            "expirationTime": "unknown",
+            "id": "string",
+            "inviteTime": "unknown",
+            "invite_origin": "unknown",
+            "invitee": {
+              "id": "string",
+              "invitedUserId": "string"
+            },
+            "inviterName": "unknown",
+            "is_invitation_cancellable": "boolean",
+            "is_invitation_resendable": "boolean",
+            "link": "unknown",
+            "ownerBusiness": {
+              "id": "string",
+              "name": "string"
+            },
+            "pendingEmail": "unknown",
+            "role_request_status": "string",
+            "status": "string"
+          },
+          "credit_allocation_config": {
+            "extended_credit": {
+              "__typename": "string",
+              "display_text": {
+                "id_label": "string",
+                "name": "string"
+              },
+              "id": "string",
+              "owning_business": {
+                "id": "string"
+              },
+              "pending_business_sars": [
+                {
+                  "action_type": "string",
+                  "review_id": "string",
+                  "review_type": "enum:ENFORCEMENT|REPORT|RESPONSE_REPORT|STATUS_REPORT"
+                }
+              ]
+            },
+            "id": "string"
+          },
+          "id": "string",
+          "reviewed_business_asset_group": {
+            "id": "string"
+          },
+          "status": "string",
+          "target_business_user": {
+            "has_admin_removal_under_integrity_review": "boolean",
+            "has_permission_change_under_integrity_review": "boolean",
+            "id": "string",
+            "pending_business_sars": [
+              {
+                "action_type": "string",
+                "review_id": "string",
+                "review_type": "enum:ENFORCEMENT|REPORT|RESPONSE_REPORT|STATUS_REPORT"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "reviewID"
+      ],
+      "variablesShape": {
+        "reviewID": "string"
+      }
+    },
+    "RejectBusinessSensitiveActionReview": {
+      "docId": "27992355037130241",
+      "operationKind": "mutation",
+      "originalName": "RejectBusinessSensitiveActionReviewMutation",
+      "response": {
+        "xfb_business_settings_reject_business_review_item": {
+          "__typename": "string",
+          "business_role_request": {
+            "can_viewer_manage_invite_result": {
+              "did_pass_policy": "boolean",
+              "reason_chain": [
+                {
+                  "name": "string"
+                }
+              ]
+            },
+            "email": "string",
+            "expirationTime": "unknown",
+            "id": "string",
+            "inviteTime": "unknown",
+            "invite_origin": "unknown",
+            "invitee": {
+              "id": "string",
+              "invitedUserId": "string"
+            },
+            "inviterName": "unknown",
+            "is_invitation_cancellable": "boolean",
+            "is_invitation_resendable": "boolean",
+            "link": "unknown",
+            "ownerBusiness": {
+              "id": "string",
+              "name": "string"
+            },
+            "pendingEmail": "unknown",
+            "role_request_status": "string",
+            "status": "string"
+          },
+          "credit_allocation_config": {
+            "extended_credit": {
+              "__typename": "string",
+              "display_text": {
+                "id_label": "string",
+                "name": "string"
+              },
+              "id": "string",
+              "owning_business": {
+                "id": "string"
+              },
+              "pending_business_sars": [
+                {
+                  "action_type": "string",
+                  "review_id": "string",
+                  "review_type": "enum:ENFORCEMENT|REPORT|RESPONSE_REPORT|STATUS_REPORT"
+                }
+              ]
+            },
+            "id": "string"
+          },
+          "id": "string",
+          "reviewed_business_asset_group": {
+            "id": "string"
+          },
+          "target_business_user": {
+            "has_admin_removal_under_integrity_review": "boolean",
+            "has_permission_change_under_integrity_review": "boolean",
+            "id": "string",
+            "pending_business_sars": [
+              {
+                "action_type": "string",
+                "review_id": "string",
+                "review_type": "enum:ENFORCEMENT|REPORT|RESPONSE_REPORT|STATUS_REPORT"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "reviewID"
+      ],
+      "variablesShape": {
+        "reviewID": "string"
       }
     },
     "ReportProduct": {
@@ -27194,6 +28063,22 @@
         "input": {}
       }
     },
+    "WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptcha": {
+      "docId": "39790795360535992",
+      "operationKind": "query",
+      "originalName": "WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaQuery",
+      "response": {
+        "xfb_evaluate_business_creation_captcha": "boolean"
+      },
+      "variables": [
+        "businessID",
+        "surface"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "surface": "enum:MBS_WABA_CREATION|PHONE_PROFILE"
+      }
+    },
     "WhatsAppMarketingCampaignCustomerListPickerLists": {
       "docId": "29196443379968097",
       "operationKind": "query",
@@ -27365,22 +28250,6 @@
         ]
       }
     },
-    "adsInformedCampaignCreationFetchPublishedPredictions": {
-      "docId": "28045931305040258",
-      "operationKind": "query",
-      "originalName": "adsInformedCampaignCreationFetchPublishedPredictionsQuery",
-      "response": {
-        "xfb_informed_campaign_creation_prediction": {
-          "__typename": "string"
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": {}
-      }
-    },
     "createAndUsePBTA": {
       "docId": "26055710087356540",
       "operationKind": "mutation",
@@ -27395,59 +28264,6 @@
       ],
       "variablesShape": {
         "page_id": "string"
-      }
-    },
-    "fetchWebsiteMediaImageURLs": {
-      "docId": "29481887578101954",
-      "operationKind": "query",
-      "originalName": "fetchWebsiteMediaImageURLsQuery",
-      "response": {
-        "xfb_creative_metadata_website_media_fields": {
-          "media": [
-            {
-              "background_clean": "unknown",
-              "background_color": "string",
-              "cluster_index": "number",
-              "fanout_link": "unknown",
-              "has_human_face": "boolean",
-              "image_asset_fbid": "string",
-              "image_blurry": "unknown",
-              "image_description": "string",
-              "image_hash": "string",
-              "image_height": "number",
-              "image_phash": "string",
-              "image_sources": "unknown",
-              "image_title": "string",
-              "image_url": "string",
-              "image_width": "number",
-              "is_guardrail_pass": "boolean",
-              "is_human_and_product": "boolean",
-              "is_human_and_service": "boolean",
-              "is_icon": "boolean",
-              "is_illustration": "boolean",
-              "is_immersive_product": "boolean",
-              "is_landscape": "boolean",
-              "is_logo": "boolean",
-              "is_og_image": "boolean",
-              "is_photo_collage": "boolean",
-              "is_poster": "boolean",
-              "is_product_focus": "boolean",
-              "is_text_wall": "boolean",
-              "text_heavy": "unknown",
-              "user_sentiment": "unknown"
-            }
-          ]
-        }
-      },
-      "variables": [
-        "adAccountId",
-        "caller",
-        "url"
-      ],
-      "variablesShape": {
-        "adAccountId": "string",
-        "caller": "unknown",
-        "url": "string"
       }
     },
     "makeA2UIBusinessNameValidator": {
@@ -27503,20 +28319,6 @@
       ],
       "variablesShape": {
         "input": {}
-      }
-    },
-    "navigateToProductInsightsWithDefaultTab": {
-      "docId": "34304901339157810",
-      "operationKind": "query",
-      "originalName": "navigateToProductInsightsWithDefaultTabQuery",
-      "response": {
-        "default_tab": "unknown"
-      },
-      "variables": [
-        "ad_account_id"
-      ],
-      "variablesShape": {
-        "ad_account_id": "string"
       }
     },
     "refetchMAIBAPendingMessages": {
@@ -28521,6 +29323,22 @@
         "id": "string"
       }
     },
+    "useAcceptTermsOfService": {
+      "docId": "25639638019026899",
+      "operationKind": "mutation",
+      "originalName": "useAcceptTermsOfServiceMutation",
+      "response": {
+        "xfb_whatsapp_business_mm_in_am_terms_of_service": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "useAdsAutoAddBrandLogoAddLogo": {
       "docId": "27410930975224044",
       "operationKind": "mutation",
@@ -28723,6 +29541,294 @@
         "uplLoggingData": "unknown"
       }
     },
+    "useBillingWriteCheck": {
+      "docId": "29374311298920008",
+      "operationKind": "query",
+      "originalName": "useBillingWriteCheckQuery",
+      "response": {
+        "pay_payment_account": {
+          "__typename": "string",
+          "billable_account": {
+            "__typename": "string",
+            "billing_permissions": "string",
+            "id": "string"
+          },
+          "id": "string"
+        }
+      },
+      "variables": [
+        "paymentAccountID"
+      ],
+      "variablesShape": {
+        "paymentAccountID": "string"
+      }
+    },
+    "useBizKitBusinessProfile": {
+      "docId": "39824015020530896",
+      "operationKind": "query",
+      "originalName": "useBizKitBusinessProfileQuery",
+      "response": {
+        "business": {
+          "id": "string",
+          "is_bps_enabled_for_non_es_ui": "boolean",
+          "is_delete_with_messaging_accounts_enabled": "boolean",
+          "is_standalone_messaging_account_enabled": "boolean",
+          "name": "string",
+          "profile_picture": {
+            "uri": "string"
+          }
+        }
+      },
+      "variables": [
+        "businessID"
+      ],
+      "variablesShape": {
+        "businessID": "string"
+      }
+    },
+    "useBizKitSettingsPageCategorySearchSource": {
+      "docId": "9327506520688752",
+      "operationKind": "query",
+      "originalName": "useBizKitSettingsPageCategorySearchSourceQuery",
+      "response": {
+        "page_creation_category_typeahead_search": {
+          "results": {
+            "nodes": [
+              {
+                "category_id": "string",
+                "category_name": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "params"
+      ],
+      "variablesShape": {
+        "params": "unknown"
+      }
+    },
+    "useCheckIfPhoneNumberNeedsVerification": {
+      "docId": "24396383273281372",
+      "operationKind": "query",
+      "originalName": "useCheckIfPhoneNumberNeedsVerificationQuery",
+      "response": {
+        "xfb_business_messaging_check_if_phone_number_needs_verification_to_link_to_page": {
+          "needs_verification": "boolean",
+          "phone_number_id": "string",
+          "phone_number_type": "string",
+          "waba_id": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "phoneNumber"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "phoneNumber": "string"
+      }
+    },
+    "useCheckPhoneNumberEligibility": {
+      "docId": "26622387894092332",
+      "operationKind": "query",
+      "originalName": "useCheckPhoneNumberEligibilityQuery",
+      "response": {
+        "xfb_check_whatsapp_phone_number_onboarding_eligibility": {
+          "bsp_name": "string",
+          "can_coexist": "boolean",
+          "can_migrate": "boolean",
+          "can_onboard_automatic_event": "boolean",
+          "can_register": "boolean",
+          "eligibility_block_code": "string",
+          "eligibility_block_description": "string",
+          "has_two_fac_enabled": "boolean",
+          "is_companion_paired": "boolean",
+          "is_deregistered_owned_by_viewer": "boolean",
+          "is_in_use_by_other_partner_app": "boolean",
+          "is_migration_eligible_to_same_bm": "boolean",
+          "is_same_partner_reonboard": "boolean",
+          "is_smb_number": "boolean",
+          "is_viewer_admin_of_source_bm": "boolean",
+          "is_waba_shared_with_other_partner": "boolean",
+          "normalized_phone_number": "string",
+          "profile_category": "string",
+          "profile_description": "string",
+          "profile_name": "string",
+          "profile_pic_uri": "string",
+          "profile_waba_id": "string",
+          "profile_waba_owner_business_id": "string",
+          "profile_website": "unknown",
+          "skip_otp_for_partner_migration": "boolean",
+          "skip_otp_for_preverified_number": "boolean",
+          "skip_waba_claiming": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCheckWhatsAppPhoneNumberCoexistenceEligibility": {
+      "docId": "30114934104759303",
+      "operationKind": "query",
+      "originalName": "useCheckWhatsAppPhoneNumberCoexistenceEligibilityQuery",
+      "response": {
+        "xfb_check_whatsapp_phone_number_coexistence_eligibility": {
+          "can_coexist": "boolean",
+          "capi_companion_paired": "boolean",
+          "has_payment_account": "boolean",
+          "is_multi_product": "boolean",
+          "is_partner_switching_alpha": "boolean",
+          "is_profile_waba_owned_by_end_user_business": "boolean",
+          "is_viewer_member_of_profile_waba_owner": "boolean",
+          "normalized_phone_number": "string",
+          "phone_profile_id": "string",
+          "profile_category": "string",
+          "profile_description": "string",
+          "profile_name": "string",
+          "profile_pic_uri": "string",
+          "profile_waba_id": "string",
+          "profile_waba_owner_business_id": "string",
+          "profile_website": "unknown",
+          "should_migrate_to_wame": "boolean",
+          "simplified_coexistence_onboarding": "boolean",
+          "skip_waba_claiming": "boolean",
+          "timezone": "unknown"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCompleteExistingWhatsAppBusinessAccountSetup": {
+      "docId": "25670586135929953",
+      "operationKind": "mutation",
+      "originalName": "useCompleteExistingWhatsAppBusinessAccountSetupMutation",
+      "response": {
+        "xfb_complete_existing_whatsapp_business_on_ads_manager_setup": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCreateChildWabaForOnboarding": {
+      "docId": "28610420571896598",
+      "operationKind": "mutation",
+      "originalName": "useCreateChildWabaForOnboardingMutation",
+      "response": {
+        "xfb_create_child_whatsapp_business_account_for_onboarding": {
+          "id": "string",
+          "name": "string",
+          "parent": {
+            "id": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccount": {
+      "docId": "39441857415457986",
+      "operationKind": "mutation",
+      "originalName": "useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountMutation",
+      "response": {
+        "xfb_create_whatsapp_business_api_account": {
+          "client_mutation_id": "string",
+          "is_newly_created": "boolean",
+          "whatsapp_business_account": {
+            "billing_payment_account": {
+              "__typename": "string",
+              "id": "string"
+            },
+            "id": "string",
+            "name": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumber": {
+      "docId": "27695459586814618",
+      "operationKind": "mutation",
+      "originalName": "useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberMutation",
+      "response": {
+        "xfb_create_whatsapp_business_phone_number": {
+          "allow_transfer": "boolean",
+          "client_mutation_id": "string",
+          "is_verified": "boolean",
+          "phone_number": {
+            "id": "string",
+            "status": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useCreateWhatsAppBusinessPublicTestPhoneNumber": {
+      "docId": "27774453272246620",
+      "operationKind": "mutation",
+      "originalName": "useCreateWhatsAppBusinessPublicTestPhoneNumberMutation",
+      "response": {
+        "xfb_create_whatsapp_business_public_test_phone_number": {
+          "client_mutation_id": "string",
+          "phone_number": {
+            "country_code": "string",
+            "display_phone_number": "string",
+            "id": "string",
+            "national_phone_number": "string"
+          }
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useDeleteWhatsAppBusinessAccount": {
+      "docId": "9902575596489138",
+      "operationKind": "mutation",
+      "originalName": "useDeleteWhatsAppBusinessAccountMutation",
+      "response": {
+        "xfb_delete_whatsapp_business_account": {
+          "success": "boolean",
+          "waba_id": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": {}
+      }
+    },
     "useDisableComposerBeforeMAIBAResponds": {
       "docId": "25266043859649823",
       "operationKind": "query",
@@ -28884,6 +29990,88 @@
         "searchSettingsContext": "unknown"
       }
     },
+    "useGetPhoneNumbersUnderWabaLazyLoad": {
+      "docId": "9383859391716235",
+      "operationKind": "query",
+      "originalName": "useGetPhoneNumbersUnderWabaLazyLoadQuery",
+      "response": {
+        "node": {
+          "__typename": "string",
+          "id": "string",
+          "phone_numbers": {
+            "nodes": [
+              {
+                "code_verification_status": "enum:VERIFIED",
+                "country_code": "string",
+                "display_name": "string",
+                "display_phone_number": "string",
+                "id": "string",
+                "status": "string"
+              }
+            ]
+          }
+        }
+      },
+      "variables": [
+        "wabaID"
+      ],
+      "variablesShape": {
+        "wabaID": "string"
+      }
+    },
+    "useGetWhatsAppAdsManagerBusinessAccountData": {
+      "docId": "26296525276682223",
+      "operationKind": "query",
+      "originalName": "useGetWhatsAppAdsManagerBusinessAccountDataQuery",
+      "response": {
+        "fetch__AdBusiness": {
+          "business_profile": {
+            "country": "string",
+            "id": "string",
+            "legal_name": "string",
+            "website_url": "string"
+          },
+          "id": "string",
+          "name": "string",
+          "primary_page": {
+            "category_name": "string",
+            "id": "string"
+          },
+          "profile_picture": {
+            "height": "number",
+            "uri": "string",
+            "width": "number"
+          }
+        }
+      },
+      "variables": [
+        "business_id"
+      ],
+      "variablesShape": {
+        "business_id": "string"
+      }
+    },
+    "useInviteBusinessUsers": {
+      "docId": "29708482212123282",
+      "operationKind": "mutation",
+      "originalName": "useInviteBusinessUsersMutation",
+      "response": {
+        "business_settings_invite_business_users": {
+          "business_role_requests": [
+            {
+              "id": "string",
+              "invited_email": "string"
+            }
+          ]
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
     "useIsCreativeTestingCampaignGroupSelection": {
       "docId": "29120865117516932",
       "operationKind": "query",
@@ -28919,6 +30107,28 @@
       ],
       "variablesShape": {
         "page_id": "string"
+      }
+    },
+    "useLinkWhatsAppPhoneNumberToPage": {
+      "docId": "51624386963829380",
+      "operationKind": "mutation",
+      "originalName": "useLinkWhatsAppPhoneNumberToPageMutation",
+      "response": {
+        "xfb_business_messaging_link_whatsapp_phone_number_to_page": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "businessID",
+        "csID",
+        "pageID",
+        "wabaID"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "csID": "string",
+        "pageID": "string",
+        "wabaID": "string"
       }
     },
     "useMAIBAAcknowledgeActionNeededExecution": {
@@ -29079,7 +30289,7 @@
         "page": {
           "__typename": "string",
           "id": "string",
-          "permission_to_claim_to_business": "unknown"
+          "permission_to_claim_to_business": "string"
         }
       },
       "variables": [
@@ -30294,6 +31504,22 @@
         "input": {}
       }
     },
+    "useOnboardWABAOnFirstPartyProduct": {
+      "docId": "37749147884728659",
+      "operationKind": "mutation",
+      "originalName": "useOnboardWABAOnFirstPartyProductMutation",
+      "response": {
+        "xfb_onboard_whatsapp_business_on_first_party_product": {
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
     "usePasskeyUpsellEligibilityCheck": {
       "docId": "24998666569801021",
       "operationKind": "mutation",
@@ -30350,6 +31576,43 @@
         "currentPageID": "string"
       }
     },
+    "useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCode": {
+      "docId": "23906257382304263",
+      "operationKind": "mutation",
+      "originalName": "useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeMutation",
+      "response": {
+        "xfb_request_whatsapp_business_phone_number_verification_code": {
+          "client_mutation_id": "string",
+          "error_msg": "string",
+          "retry_after": "unknown",
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessage": {
+      "docId": "24111072265151637",
+      "operationKind": "query",
+      "originalName": "useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessageQuery",
+      "response": {
+        "xfb_should_wa_linking_flow_show_mv_warning_msg": {
+          "should_show": "boolean"
+        }
+      },
+      "variables": [
+        "entry_point",
+        "phone_number"
+      ],
+      "variablesShape": {
+        "entry_point": "string",
+        "phone_number": "string"
+      }
+    },
     "useSummarizeAdsTableActions": {
       "docId": "29295756983410100",
       "operationKind": "mutation",
@@ -30369,6 +31632,109 @@
         "applied": "unknown",
         "clientContext": "unknown",
         "prompt": "unknown"
+      }
+    },
+    "useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccount": {
+      "docId": "24112070801710274",
+      "operationKind": "mutation",
+      "originalName": "useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccountMutation",
+      "response": {
+        "xfb_unlink_whatsapp_smb_account": {
+          "client_mutation_id": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useUpdateMetaBusinessAccountMutation_MetaBusinessAccount": {
+      "docId": "24129681633295981",
+      "operationKind": "mutation",
+      "originalName": "useUpdateMetaBusinessAccountMutation_MetaBusinessAccountMutation",
+      "response": {
+        "xfb_update_meta_business_account": {
+          "page_linked_successfully": "unknown",
+          "updated_business_profile": "unknown"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useUserNonce_nonce": {
+      "docId": "39066702276276896",
+      "operationKind": "mutation",
+      "originalName": "useUserNonce_nonceMutation",
+      "response": {
+        "gen_user_nonce": {
+          "nonce": "string",
+          "nonce_account_id": "string"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useValidateWhatsAppBusinessDisplayName": {
+      "docId": "24155306257409661",
+      "operationKind": "query",
+      "originalName": "useValidateWhatsAppBusinessDisplayNameQuery",
+      "response": {
+        "result": {
+          "error_message": "string",
+          "is_valid": "boolean"
+        }
+      },
+      "variables": [
+        "data"
+      ],
+      "variablesShape": {
+        "data": "string"
+      }
+    },
+    "useVerifyWhatsAppBusinessInfo": {
+      "docId": "9291705997600742",
+      "operationKind": "query",
+      "originalName": "useVerifyWhatsAppBusinessInfoQuery",
+      "response": {
+        "xfb_verify_whatsapp_business_info": {
+          "is_whatsapp_business_name_valid": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCode": {
+      "docId": "9539580379501296",
+      "operationKind": "mutation",
+      "originalName": "useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeMutation",
+      "response": {
+        "xfb_verify_whatsapp_business_phone_number_verification_code": {
+          "client_mutation_id": "string",
+          "error_msg": "string",
+          "needs_status_check": "boolean",
+          "retry_after": "number",
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
       }
     },
     "useVersionControlChartData": {
@@ -30567,6 +31933,158 @@
         "input": {}
       }
     },
+    "useWhatsAppBizxPlatformGetBusinessInformation": {
+      "docId": "29097933203167744",
+      "operationKind": "query",
+      "originalName": "useWhatsAppBizxPlatformGetBusinessInformationQuery",
+      "response": {
+        "xfb_whatsapp_business_profile_info": {
+          "address": {
+            "city": "string",
+            "country": "string",
+            "postalCode": "unknown",
+            "state": "string",
+            "street1": "string",
+            "street2": "string"
+          },
+          "business": {
+            "id": "string",
+            "is_gk_enabled_bps": "boolean",
+            "is_gk_enabled_coex_partner_pma_creation": "boolean",
+            "is_gk_enabled_wame_migration": "boolean"
+          },
+          "canEditScreeningFields": "unknown",
+          "email": "string",
+          "isOnlineGamblingLicenseVerificationCompleted": "unknown",
+          "is_mbs_paid_messaging_split_save_enabled": "boolean",
+          "legalName": "string",
+          "verificationStatus": "string",
+          "website": "string"
+        }
+      },
+      "variables": [
+        "businessID",
+        "logSessionID",
+        "loggingContext",
+        "shouldIncludeCheckForBPS",
+        "shouldIncludeCheckForCoexPartnerPMACreation"
+      ],
+      "variablesShape": {
+        "businessID": "string",
+        "logSessionID": "string",
+        "loggingContext": "unknown",
+        "shouldIncludeCheckForBPS": "unknown",
+        "shouldIncludeCheckForCoexPartnerPMACreation": "unknown"
+      }
+    },
+    "useWhatsAppBusinessCreationCaptchaChallengeValidation": {
+      "docId": "27640233805647215",
+      "operationKind": "mutation",
+      "originalName": "useWhatsAppBusinessCreationCaptchaChallengeValidationMutation",
+      "response": {
+        "xfb_evaluate_business_creation_captcha_challenge": "unknown"
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useWhatsAppBusinessDisplayNamePreCheck": {
+      "docId": "28194809416878061",
+      "operationKind": "mutation",
+      "originalName": "useWhatsAppBusinessDisplayNamePreCheckMutation",
+      "response": {
+        "result": {
+          "status": "string"
+        }
+      },
+      "variables": [
+        "data"
+      ],
+      "variablesShape": {
+        "data": "string"
+      }
+    },
+    "useWhatsAppBusinessGKCheckPromise": {
+      "docId": "9815285718562649",
+      "operationKind": "query",
+      "originalName": "useWhatsAppBusinessGKCheckPromiseQuery",
+      "response": {
+        "xfb_whatsapp_business_gk_check": "boolean"
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useWhatsAppBusinessPhoneNumberPreOnboardingCheck": {
+      "docId": "23911440141785946",
+      "operationKind": "query",
+      "originalName": "useWhatsAppBusinessPhoneNumberPreOnboardingCheckQuery",
+      "response": {
+        "result": {
+          "can_reuse": "boolean",
+          "error_message_fbt": "string",
+          "is_valid": "boolean",
+          "phone_profile_id": "string",
+          "reuse_business_name": "string",
+          "reuse_waba_id": "string"
+        }
+      },
+      "variables": [
+        "data"
+      ],
+      "variablesShape": {
+        "data": "string"
+      }
+    },
+    "useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatus": {
+      "docId": "26055516050766552",
+      "operationKind": "query",
+      "originalName": "useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusQuery",
+      "response": {
+        "xfb_whatsapp_business_registration_status": {
+          "error": {
+            "code": "string",
+            "cta": "unknown",
+            "cta_link": "unknown",
+            "message": "string"
+          },
+          "error_msg": "string",
+          "status": "string",
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
+    "useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreation": {
+      "docId": "30579457621638005",
+      "operationKind": "mutation",
+      "originalName": "useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationMutation",
+      "response": {
+        "xfb_create_whatsapp_business_virtual_phone_number": {
+          "client_mutation_id": "string",
+          "current_status_id": "string",
+          "display_phone_number": "string",
+          "success": "boolean"
+        }
+      },
+      "variables": [
+        "input"
+      ],
+      "variablesShape": {
+        "input": "string"
+      }
+    },
     "warmMAIBAR23ContextBundle": {
       "docId": "29735174076072571",
       "operationKind": "mutation",
@@ -30582,5 +32100,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060873226"
+  "waVersion": "2.3000.1060933001"
 }

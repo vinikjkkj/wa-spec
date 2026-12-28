@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060873226
+// WhatsApp Version: 2.3000.1060933001
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -45,7 +45,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexPersistId
     readonly AdsCreativeInsightsVideoPlayer: WaMexPersistId
     readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexPersistId
-    readonly AdsDraftRealtimeSubscription: WaMexPersistId
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexPersistId
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexPersistId
     readonly AdsExperimentsTestDetails: WaMexPersistId
@@ -76,7 +75,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexPersistId
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexPersistId
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexPersistId
-    readonly AdsPLRAlphaBetaCheckUtilLogEntryPointExposure: WaMexPersistId
     readonly AdsPageInstagramAccountStoreSourceServer: WaMexPersistId
     readonly AdsPageStoreSourceServer: WaMexPersistId
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexPersistId
@@ -113,6 +111,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly Auto2CreativeIdentityUtilsDefaultIGForPage: WaMexPersistId
     readonly Auto2CreativeIdentityUtilsIGAccounts: WaMexPersistId
     readonly Auto2CreativeIdentityUtilsPages: WaMexPersistId
+    readonly BIActorBasicSpoke: WaMexPersistId
     readonly BPAccessTokenAndSessionCookies: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexPersistId
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexPersistId
@@ -125,6 +124,24 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BizGetPriceTiers: WaMexPersistId
     readonly BizGetProfileShimlinks: WaMexPersistId
     readonly BizGraphQLRefreshCart: WaMexPersistId
+    readonly BizKitSettingsClaimPage: WaMexPersistId
+    readonly BizKitSettingsClaimPageAdsManagerUpsellCard: WaMexPersistId
+    readonly BizKitSettingsClaimPageCompleteStep: WaMexPersistId
+    readonly BizKitSettingsClaimPageConfirmStep: WaMexPersistId
+    readonly BizKitSettingsClaimPageConfirmStepContent: WaMexPersistId
+    readonly BizKitSettingsClaimPageInvitePeopleList: WaMexPersistId
+    readonly BizKitSettingsClaimPagePortfolioMovementPanel: WaMexPersistId
+    readonly BizKitSettingsClaimPageRemovePeopleStep: WaMexPersistId
+    readonly BizKitSettingsClaimPageSelectionTypeahead: WaMexPersistId
+    readonly BizKitSettingsClaimPageStepperModal: WaMexPersistId
+    readonly BizKitSettingsClaimPageStepperModalForwardFixV2: WaMexPersistId
+    readonly BizKitSettingsClaimPageStepperModalQuery: WaMexPersistId
+    readonly BizKitSettingsCreateAdditionalProfilePlus: WaMexPersistId
+    readonly BizKitSettingsCreateMMADirectAssetClaimRequest: WaMexPersistId
+    readonly BizKitSettingsCreateMMAPageClaimRequest: WaMexPersistId
+    readonly BizKitSettingsCreatePageCompleteStep: WaMexPersistId
+    readonly BizKitSettingsCreatePageModal: WaMexPersistId
+    readonly BizKitSettingsSetReviewStatusForIGBusinessUser: WaMexPersistId
     readonly BizProfileAddressAutocomplete: WaMexPersistId
     readonly BizProfileFacebookConnectPageJobConnect: WaMexPersistId
     readonly BizProfileFacebookConnectPageJobProof: WaMexPersistId
@@ -138,6 +155,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly BrResolvePaymentAccountLink: WaMexPersistId
     readonly BusinessWebPageCreate: WaMexPersistId
     readonly BusinessWebPageDelete: WaMexPersistId
+    readonly CASDBusinessLinkBlockingDisclosuresAccept: WaMexPersistId
     readonly CTXChatBuilderDialogContainerUtils: WaMexPersistId
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexPersistId
     readonly CachedToken: WaMexPersistId
@@ -162,6 +180,7 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly ContactManagerCustomerProfileUpsert: WaMexPersistId
     readonly ContactManagerCustomerProfiles: WaMexPersistId
     readonly ContactsDeltaSync: WaMexPersistId
+    readonly ConversionsAPIMarketerOnboardingFlowContainer: WaMexPersistId
     readonly CreateEnforcementAppeal: WaMexPersistId
     readonly CreateInviteCode: WaMexPersistId
     readonly CreateLabyrinthBackup: WaMexPersistId
@@ -218,7 +237,6 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexPersistId
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexPersistId
     readonly FetchIntegritySignals: WaMexPersistId
-    readonly FetchIntelligentComponentsDataRelay: WaMexPersistId
     readonly FetchLabyrinthEpochChain: WaMexPersistId
     readonly FetchLabyrinthEpochDevices: WaMexPersistId
     readonly FetchLinkedGroupInfo: WaMexPersistId
@@ -258,6 +276,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly FetchTextStatusList: WaMexPersistId
     readonly FetchWassBotListProfilesGQL: WaMexPersistId
     readonly FetchWassBotProfileGQL: WaMexPersistId
+    readonly GenericBusinessReviewEmailVerificationWizard: WaMexPersistId
+    readonly GeoCASDBusinessLinkBlockingDisclosuresContainer: WaMexPersistId
     readonly GetAccessTokenFromOIDCCode: WaMexPersistId
     readonly GetAccountNonce: WaMexPersistId
     readonly GetDsbInfo: WaMexPersistId
@@ -427,6 +447,8 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexPersistId
     readonly MAIBAWorkspaceApplyBatch: WaMexPersistId
     readonly MAIBAWorkspaceValidateFragments: WaMexPersistId
+    readonly MSHFlowTrackingUtilsGenerateFlowId: WaMexPersistId
+    readonly MSHFlowTrackingUtilsLogFlowEvent: WaMexPersistId
     readonly MarketingMessagesHighTrustDataStoreLoader: WaMexPersistId
     readonly MetaOnePinUpsellRegistration: WaMexPersistId
     readonly MetaPayVaultInitialize: WaMexPersistId
@@ -488,12 +510,15 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly QueryCatalog: WaMexPersistId
     readonly QueryCatalogHasCategories: WaMexPersistId
     readonly QueryCatalogProduct: WaMexPersistId
+    readonly QueryPendingSensitiveActionReviews: WaMexPersistId
     readonly QueryProductCollections: WaMexPersistId
     readonly QueryProductListCatalog: WaMexPersistId
     readonly QueryProductSingleCollection: WaMexPersistId
     readonly QuerySubgroupParticipantCount: WaMexPersistId
     readonly QuickPromotionAction: WaMexPersistId
     readonly RecentCampaignsPagination: WaMexPersistId
+    readonly RefreshSensitiveActionReview: WaMexPersistId
+    readonly RejectBusinessSensitiveActionReview: WaMexPersistId
     readonly ReportProduct: WaMexPersistId
     readonly RequestClientLogsForBug: WaMexPersistId
     readonly RequestOTE: WaMexPersistId
@@ -569,21 +594,20 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly WaffleFXServiceDataQueryV2: WaMexPersistId
     readonly WaffleFXWAMOUpdateUOOM: WaMexPersistId
     readonly WaffleXE: WaMexPersistId
+    readonly WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptcha: WaMexPersistId
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexPersistId
     readonly WorkDirectoryFetchMemberProfile: WaMexPersistId
     readonly WorkDirectoryFetchMembers: WaMexPersistId
     readonly WorkHoursSave: WaMexPersistId
     readonly WorkPublicIdentityFetchJobContacts: WaMexPersistId
     readonly WorkPublicIdentityFetchJobOrgs: WaMexPersistId
-    readonly adsInformedCampaignCreationFetchPublishedPredictions: WaMexPersistId
     readonly createAndUsePBTA: WaMexPersistId
-    readonly fetchWebsiteMediaImageURLs: WaMexPersistId
     readonly makeA2UIBusinessNameValidator: WaMexPersistId
     readonly makeA2UIPageNameValidator: WaMexPersistId
     readonly markMAIBAFabRecommendationToastsRead: WaMexPersistId
-    readonly navigateToProductInsightsWithDefaultTab: WaMexPersistId
     readonly refetchMAIBAPendingMessages: WaMexPersistId
     readonly refetchMAIBAPlatformPendingMessages: WaMexPersistId
+    readonly useAcceptTermsOfService: WaMexPersistId
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexPersistId
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexPersistId
     readonly useAuthenticityIXTA2UINext: WaMexPersistId
@@ -591,13 +615,29 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useBMSupportIsAIChatSession: WaMexPersistId
     readonly useBillingAdsManagerAppUpsell: WaMexPersistId
     readonly useBillingNextAvailableActions: WaMexPersistId
+    readonly useBillingWriteCheck: WaMexPersistId
+    readonly useBizKitBusinessProfile: WaMexPersistId
+    readonly useBizKitSettingsPageCategorySearchSource: WaMexPersistId
+    readonly useCheckIfPhoneNumberNeedsVerification: WaMexPersistId
+    readonly useCheckPhoneNumberEligibility: WaMexPersistId
+    readonly useCheckWhatsAppPhoneNumberCoexistenceEligibility: WaMexPersistId
+    readonly useCompleteExistingWhatsAppBusinessAccountSetup: WaMexPersistId
+    readonly useCreateChildWabaForOnboarding: WaMexPersistId
+    readonly useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccount: WaMexPersistId
+    readonly useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumber: WaMexPersistId
+    readonly useCreateWhatsAppBusinessPublicTestPhoneNumber: WaMexPersistId
+    readonly useDeleteWhatsAppBusinessAccount: WaMexPersistId
     readonly useDisableComposerBeforeMAIBAResponds: WaMexPersistId
     readonly useFetchAdAccountsForL4Context: WaMexPersistId
     readonly useFetchAdAccountsNameById: WaMexPersistId
     readonly useFlowJSONValidationLibrary: WaMexPersistId
     readonly useGenerateAdsTableActions: WaMexPersistId
+    readonly useGetPhoneNumbersUnderWabaLazyLoad: WaMexPersistId
+    readonly useGetWhatsAppAdsManagerBusinessAccountData: WaMexPersistId
+    readonly useInviteBusinessUsers: WaMexPersistId
     readonly useIsCreativeTestingCampaignGroupSelection: WaMexPersistId
     readonly useIsMessengerPlatformBot: WaMexPersistId
+    readonly useLinkWhatsAppPhoneNumberToPage: WaMexPersistId
     readonly useMAIBAAcknowledgeActionNeededExecution: WaMexPersistId
     readonly useMAIBAAnomalyInsight: WaMexPersistId
     readonly useMAIBABudgetInsightV2: WaMexPersistId
@@ -650,10 +690,19 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useMAIBASummaryData: WaMexPersistId
     readonly useMAIBAViewAllRecsFromOSPill: WaMexPersistId
     readonly useMAIBAViewProactiveSummary: WaMexPersistId
+    readonly useOnboardWABAOnFirstPartyProduct: WaMexPersistId
     readonly usePasskeyUpsellEligibilityCheck: WaMexPersistId
     readonly usePreloadMAIBAChatOnReady: WaMexPersistId
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexPersistId
+    readonly useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCode: WaMexPersistId
+    readonly useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessage: WaMexPersistId
     readonly useSummarizeAdsTableActions: WaMexPersistId
+    readonly useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccount: WaMexPersistId
+    readonly useUpdateMetaBusinessAccountMutation_MetaBusinessAccount: WaMexPersistId
+    readonly useUserNonce_nonce: WaMexPersistId
+    readonly useValidateWhatsAppBusinessDisplayName: WaMexPersistId
+    readonly useVerifyWhatsAppBusinessInfo: WaMexPersistId
+    readonly useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCode: WaMexPersistId
     readonly useVersionControlChartData: WaMexPersistId
     readonly useVersionControlChartDataDayBreakdown: WaMexPersistId
     readonly useWAWebEstimatedDailyReach: WaMexPersistId
@@ -661,6 +710,13 @@ export declare const WA_MEX_PERSIST_IDS: {
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexPersistId
     readonly useWAWebSmartComposerReportThreadEvent: WaMexPersistId
     readonly useWAWebSmartComposerReportUsed: WaMexPersistId
+    readonly useWhatsAppBizxPlatformGetBusinessInformation: WaMexPersistId
+    readonly useWhatsAppBusinessCreationCaptchaChallengeValidation: WaMexPersistId
+    readonly useWhatsAppBusinessDisplayNamePreCheck: WaMexPersistId
+    readonly useWhatsAppBusinessGKCheckPromise: WaMexPersistId
+    readonly useWhatsAppBusinessPhoneNumberPreOnboardingCheck: WaMexPersistId
+    readonly useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatus: WaMexPersistId
+    readonly useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreation: WaMexPersistId
     readonly warmMAIBAR23ContextBundle: WaMexPersistId
 }
 
@@ -695,7 +751,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexOperationSchema<'query', readonly ['wabaIds']>
     readonly AdsCreativeInsightsVideoPlayer: WaMexOperationSchema<'query', readonly ['video_id']>
     readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexOperationSchema<'query', readonly ['passCountryCodeGK', 'selectedPageID']>
-    readonly AdsDraftRealtimeSubscription: WaMexOperationSchema<'subscription', readonly ['input']>
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexOperationSchema<'query', readonly ['first_adgroup_id', 'skip_campaign_name', 'thumbnail_size']>
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexOperationSchema<'query', readonly ['account_id', 'adgroup_ids', 'campaign_group_ids', 'objective_ids', 'skip_ad_account', 'skip_adgroups', 'skip_study_portfolio_optimizer', 'studyID', 'thumbnail_size']>
     readonly AdsExperimentsTestDetails: WaMexOperationSchema<'query', readonly ['id', 'skip']>
@@ -726,7 +781,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexOperationSchema<'query', readonly ['ids']>
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexOperationSchema<'query', readonly ['ids']>
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexOperationSchema<'query', readonly ['accountID', 'activeOnly', 'limit', 'searchText']>
-    readonly AdsPLRAlphaBetaCheckUtilLogEntryPointExposure: WaMexOperationSchema<'mutation', readonly ['ad_account_id', 'requires_full_report', 'surface']>
     readonly AdsPageInstagramAccountStoreSourceServer: WaMexOperationSchema<'query', readonly ['ids', 'skip_ibta', 'skip_pbta']>
     readonly AdsPageStoreSourceServer: WaMexOperationSchema<'query', readonly ['ad_account_id', 'ids']>
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexOperationSchema<'query', readonly ['adID']>
@@ -763,6 +817,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly Auto2CreativeIdentityUtilsDefaultIGForPage: WaMexOperationSchema<'query', readonly ['pageIds']>
     readonly Auto2CreativeIdentityUtilsIGAccounts: WaMexOperationSchema<'query', readonly ['pageIds']>
     readonly Auto2CreativeIdentityUtilsPages: WaMexOperationSchema<'query', readonly ['filter', 'limit', 'userId']>
+    readonly BIActorBasicSpoke: WaMexOperationSchema<'query', readonly ['action', 'entity_id']>
     readonly BPAccessTokenAndSessionCookies: WaMexOperationSchema<'mutation', readonly ['application_id', 'code', 'includeSessionCookies']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexOperationSchema<'query', readonly ['issueContextEnsureRecheck', 'shouldQueryDetectedSupportIssues']>
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -775,6 +830,24 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BizGetPriceTiers: WaMexOperationSchema<'query', readonly ['request']>
     readonly BizGetProfileShimlinks: WaMexOperationSchema<'query', readonly ['bizJid']>
     readonly BizGraphQLRefreshCart: WaMexOperationSchema<'query', readonly ['request']>
+    readonly BizKitSettingsClaimPage: WaMexOperationSchema<'mutation', readonly ['businessID', 'claimingEntryPoint', 'igAuthCode', 'igOIDCToken', 'isMMAPageTransfer', 'pageID', 'qplJoinID', 'selectedFBUserID', 'shouldRemoveDirectUsersBeforeClaiming']>
+    readonly BizKitSettingsClaimPageAdsManagerUpsellCard: WaMexOperationSchema<'query', readonly ['businessID', 'pageID']>
+    readonly BizKitSettingsClaimPageCompleteStep: WaMexOperationSchema<'query', readonly ['businessID', 'pageID']>
+    readonly BizKitSettingsClaimPageConfirmStep: WaMexOperationSchema<'query', readonly ['business_id', 'business_id_is_undefined']>
+    readonly BizKitSettingsClaimPageConfirmStepContent: WaMexOperationSchema<'query', readonly ['loggedInFBUserID', 'pageID', 'shouldUseFBUserPermissionCheck', 'shouldUseMMAPermissionCheck']>
+    readonly BizKitSettingsClaimPageInvitePeopleList: WaMexOperationSchema<'query', readonly ['businessID', 'pageID', 'shouldFetchClaimPermission']>
+    readonly BizKitSettingsClaimPagePortfolioMovementPanel: WaMexOperationSchema<'query', readonly ['businessID', 'loggedInFBUserID', 'pageID', 'shouldUseFBUserPermissionCheck', 'shouldUseMMAPermissionCheck']>
+    readonly BizKitSettingsClaimPageRemovePeopleStep: WaMexOperationSchema<'query', readonly ['businessID', 'pageID']>
+    readonly BizKitSettingsClaimPageSelectionTypeahead: WaMexOperationSchema<'query', readonly ['businessID', 'isMMAPageClaim', 'isMMAPageTransfer', 'pageID']>
+    readonly BizKitSettingsClaimPageStepperModal: WaMexOperationSchema<'mutation', readonly ['businessAccountTaskIds', 'businessID', 'directAdminIDs', 'inviteOrigin', 'pageID']>
+    readonly BizKitSettingsClaimPageStepperModalForwardFixV2: WaMexOperationSchema<'mutation', readonly ['businessID', 'isPeopleBannerFlow', 'pageID', 'userIDsToAdd', 'userIDsToRemove']>
+    readonly BizKitSettingsClaimPageStepperModalQuery: WaMexOperationSchema<'query', readonly ['business_id', 'isManagingExistingPage']>
+    readonly BizKitSettingsCreateAdditionalProfilePlus: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly BizKitSettingsCreateMMADirectAssetClaimRequest: WaMexOperationSchema<'mutation', readonly ['business_id', 'entry_point', 'page_id']>
+    readonly BizKitSettingsCreateMMAPageClaimRequest: WaMexOperationSchema<'mutation', readonly ['business_id', 'entry_point', 'page_id']>
+    readonly BizKitSettingsCreatePageCompleteStep: WaMexOperationSchema<'query', readonly ['businessID']>
+    readonly BizKitSettingsCreatePageModal: WaMexOperationSchema<'query', readonly ['businessID']>
+    readonly BizKitSettingsSetReviewStatusForIGBusinessUser: WaMexOperationSchema<'mutation', readonly ['business_id', 'business_user_id', 'review_status', 'surface_params']>
     readonly BizProfileAddressAutocomplete: WaMexOperationSchema<'query', readonly ['input']>
     readonly BizProfileFacebookConnectPageJobConnect: WaMexOperationSchema<'mutation', readonly ['code', 'pageId', 'request']>
     readonly BizProfileFacebookConnectPageJobProof: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -788,6 +861,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly BrResolvePaymentAccountLink: WaMexOperationSchema<'query', readonly ['request']>
     readonly BusinessWebPageCreate: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly BusinessWebPageDelete: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly CASDBusinessLinkBlockingDisclosuresAccept: WaMexOperationSchema<'mutation', readonly ['authParams', 'businessId', 'disclosureType', 'disclosureVersion', 'entryPoint', 'interpreterInfo']>
     readonly CTXChatBuilderDialogContainerUtils: WaMexOperationSchema<'query', readonly ['input']>
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CachedToken: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -812,6 +886,7 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly ContactManagerCustomerProfileUpsert: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly ContactManagerCustomerProfiles: WaMexOperationSchema<'query', readonly ['includeCustomFields', 'input']>
     readonly ContactsDeltaSync: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly ConversionsAPIMarketerOnboardingFlowContainer: WaMexOperationSchema<'query', readonly ['datasetID']>
     readonly CreateEnforcementAppeal: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CreateInviteCode: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly CreateLabyrinthBackup: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -868,7 +943,6 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexOperationSchema<'query', readonly ['invite_code']>
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexOperationSchema<'query', readonly ['group_jid', 'sub_group_jid_hint']>
     readonly FetchIntegritySignals: WaMexOperationSchema<'query', readonly ['input']>
-    readonly FetchIntelligentComponentsDataRelay: WaMexOperationSchema<'query', readonly ['context', 'enable_for_test_users', 'enable_stages', 'inject_tip', 'messages_ids', 'pathname', 'placement']>
     readonly FetchLabyrinthEpochChain: WaMexOperationSchema<'query', readonly ['includeViewerId']>
     readonly FetchLabyrinthEpochDevices: WaMexOperationSchema<'query', readonly []>
     readonly FetchLinkedGroupInfo: WaMexOperationSchema<'query', readonly ['group_jid', 'include_username', 'sub_group_jid_hint']>
@@ -908,6 +982,8 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly FetchTextStatusList: WaMexOperationSchema<'query', readonly ['input']>
     readonly FetchWassBotListProfilesGQL: WaMexOperationSchema<'query', readonly []>
     readonly FetchWassBotProfileGQL: WaMexOperationSchema<'query', readonly ['botFbid', 'groupJid']>
+    readonly GenericBusinessReviewEmailVerificationWizard: WaMexOperationSchema<'query', readonly ['authenticatable_entity_id', 'bap_product']>
+    readonly GeoCASDBusinessLinkBlockingDisclosuresContainer: WaMexOperationSchema<'query', readonly ['auth_params', 'business_id', 'entry_point', 'feature_link_flow_type', 'interpreter_info', 'link_flow_source', 'link_type', 'new_page_creation_data', 'product_type', 'scale']>
     readonly GetAccessTokenFromOIDCCode: WaMexOperationSchema<'mutation', readonly ['code', 'state']>
     readonly GetAccountNonce: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly GetDsbInfo: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1077,6 +1153,8 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexOperationSchema<'query', readonly ['count', 'cursor', 'id', 'searchTerm']>
     readonly MAIBAWorkspaceApplyBatch: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
     readonly MAIBAWorkspaceValidateFragments: WaMexOperationSchema<'mutation', readonly ['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']>
+    readonly MSHFlowTrackingUtilsGenerateFlowId: WaMexOperationSchema<'mutation', readonly []>
+    readonly MSHFlowTrackingUtilsLogFlowEvent: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly MarketingMessagesHighTrustDataStoreLoader: WaMexOperationSchema<'query', readonly ['adAccountID']>
     readonly MetaOnePinUpsellRegistration: WaMexOperationSchema<'query', readonly ['input']>
     readonly MetaPayVaultInitialize: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1138,12 +1216,15 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly QueryCatalog: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryCatalogHasCategories: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryCatalogProduct: WaMexOperationSchema<'query', readonly ['request']>
+    readonly QueryPendingSensitiveActionReviews: WaMexOperationSchema<'query', readonly ['reviewedEntId']>
     readonly QueryProductCollections: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryProductListCatalog: WaMexOperationSchema<'query', readonly ['request']>
     readonly QueryProductSingleCollection: WaMexOperationSchema<'query', readonly ['request']>
     readonly QuerySubgroupParticipantCount: WaMexOperationSchema<'query', readonly ['input']>
     readonly QuickPromotionAction: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly RecentCampaignsPagination: WaMexOperationSchema<'query', readonly ['count', 'cursor', 'id']>
+    readonly RefreshSensitiveActionReview: WaMexOperationSchema<'query', readonly ['reviewID']>
+    readonly RejectBusinessSensitiveActionReview: WaMexOperationSchema<'mutation', readonly ['reviewID']>
     readonly ReportProduct: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly RequestClientLogsForBug: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly RequestOTE: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1219,21 +1300,20 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly WaffleFXServiceDataQueryV2: WaMexOperationSchema<'mutation', readonly []>
     readonly WaffleFXWAMOUpdateUOOM: WaMexOperationSchema<'mutation', readonly []>
     readonly WaffleXE: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptcha: WaMexOperationSchema<'query', readonly ['businessID', 'surface']>
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexOperationSchema<'query', readonly ['wabaId']>
     readonly WorkDirectoryFetchMemberProfile: WaMexOperationSchema<'query', readonly ['lid']>
     readonly WorkDirectoryFetchMembers: WaMexOperationSchema<'query', readonly ['after', 'first']>
     readonly WorkHoursSave: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly WorkPublicIdentityFetchJobContacts: WaMexOperationSchema<'query', readonly ['includeCards', 'lids']>
     readonly WorkPublicIdentityFetchJobOrgs: WaMexOperationSchema<'query', readonly ['ids']>
-    readonly adsInformedCampaignCreationFetchPublishedPredictions: WaMexOperationSchema<'query', readonly ['input']>
     readonly createAndUsePBTA: WaMexOperationSchema<'mutation', readonly ['page_id']>
-    readonly fetchWebsiteMediaImageURLs: WaMexOperationSchema<'query', readonly ['adAccountId', 'caller', 'url']>
     readonly makeA2UIBusinessNameValidator: WaMexOperationSchema<'query', readonly ['business_name']>
     readonly makeA2UIPageNameValidator: WaMexOperationSchema<'query', readonly ['input_name']>
     readonly markMAIBAFabRecommendationToastsRead: WaMexOperationSchema<'mutation', readonly ['input']>
-    readonly navigateToProductInsightsWithDefaultTab: WaMexOperationSchema<'query', readonly ['ad_account_id']>
     readonly refetchMAIBAPendingMessages: WaMexOperationSchema<'query', readonly ['messageFetchId', 'shouldFetchMessageDebugInfo']>
     readonly refetchMAIBAPlatformPendingMessages: WaMexOperationSchema<'query', readonly ['id']>
+    readonly useAcceptTermsOfService: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexOperationSchema<'mutation', readonly ['adAccountId', 'imageBase64', 'imageName']>
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexOperationSchema<'query', readonly ['adAccountID', 'campaignGroupIDs', 'dateRange', 'funnelDefinition', 'reportType']>
     readonly useAuthenticityIXTA2UINext: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1241,13 +1321,29 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useBMSupportIsAIChatSession: WaMexOperationSchema<'query', readonly ['external_conversation_id', 'skip_query']>
     readonly useBillingAdsManagerAppUpsell: WaMexOperationSchema<'mutation', readonly ['ad_account_id', 'expose_nux', 'expose_qe']>
     readonly useBillingNextAvailableActions: WaMexOperationSchema<'query', readonly ['paymentAccountID', 'paymentUsabilityIntent', 'surface', 'uplLoggingData']>
+    readonly useBillingWriteCheck: WaMexOperationSchema<'query', readonly ['paymentAccountID']>
+    readonly useBizKitBusinessProfile: WaMexOperationSchema<'query', readonly ['businessID']>
+    readonly useBizKitSettingsPageCategorySearchSource: WaMexOperationSchema<'query', readonly ['params']>
+    readonly useCheckIfPhoneNumberNeedsVerification: WaMexOperationSchema<'query', readonly ['businessID', 'phoneNumber']>
+    readonly useCheckPhoneNumberEligibility: WaMexOperationSchema<'query', readonly ['input']>
+    readonly useCheckWhatsAppPhoneNumberCoexistenceEligibility: WaMexOperationSchema<'query', readonly ['input']>
+    readonly useCompleteExistingWhatsAppBusinessAccountSetup: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useCreateChildWabaForOnboarding: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccount: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumber: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useCreateWhatsAppBusinessPublicTestPhoneNumber: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useDeleteWhatsAppBusinessAccount: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useDisableComposerBeforeMAIBAResponds: WaMexOperationSchema<'query', readonly ['otid', 'threadKey']>
     readonly useFetchAdAccountsForL4Context: WaMexOperationSchema<'query', readonly ['customAnalyticsBusinessID', 'isCustomAnalyticsPage', 'skip', 'skipLwiDefaultAdAccount']>
     readonly useFetchAdAccountsNameById: WaMexOperationSchema<'query', readonly ['adAccountID', 'skip']>
     readonly useFlowJSONValidationLibrary: WaMexOperationSchema<'query', readonly ['skipRequest', 'version', 'wabaID']>
     readonly useGenerateAdsTableActions: WaMexOperationSchema<'mutation', readonly ['clientContext', 'prompt', 'searchSettingsContext']>
+    readonly useGetPhoneNumbersUnderWabaLazyLoad: WaMexOperationSchema<'query', readonly ['wabaID']>
+    readonly useGetWhatsAppAdsManagerBusinessAccountData: WaMexOperationSchema<'query', readonly ['business_id']>
+    readonly useInviteBusinessUsers: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useIsCreativeTestingCampaignGroupSelection: WaMexOperationSchema<'query', readonly ['campaignGroupID', 'shouldFetch']>
     readonly useIsMessengerPlatformBot: WaMexOperationSchema<'query', readonly ['page_id']>
+    readonly useLinkWhatsAppPhoneNumberToPage: WaMexOperationSchema<'mutation', readonly ['businessID', 'csID', 'pageID', 'wabaID']>
     readonly useMAIBAAcknowledgeActionNeededExecution: WaMexOperationSchema<'mutation', readonly ['executionID']>
     readonly useMAIBAAnomalyInsight: WaMexOperationSchema<'query', readonly ['adAccountId', 'input']>
     readonly useMAIBABudgetInsightV2: WaMexOperationSchema<'mutation', readonly ['input']>
@@ -1300,10 +1396,19 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useMAIBASummaryData: WaMexOperationSchema<'query', readonly ['adAccountId']>
     readonly useMAIBAViewAllRecsFromOSPill: WaMexOperationSchema<'query', readonly ['adAccountId']>
     readonly useMAIBAViewProactiveSummary: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useOnboardWABAOnFirstPartyProduct: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly usePasskeyUpsellEligibilityCheck: WaMexOperationSchema<'mutation', readonly ['encryptedContext']>
     readonly usePreloadMAIBAChatOnReady: WaMexOperationSchema<'query', readonly ['count', 'current_ad_account_id']>
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexOperationSchema<'query', readonly ['currentPageID']>
+    readonly useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCode: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessage: WaMexOperationSchema<'query', readonly ['entry_point', 'phone_number']>
     readonly useSummarizeAdsTableActions: WaMexOperationSchema<'mutation', readonly ['applied', 'clientContext', 'prompt']>
+    readonly useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccount: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useUpdateMetaBusinessAccountMutation_MetaBusinessAccount: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useUserNonce_nonce: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useValidateWhatsAppBusinessDisplayName: WaMexOperationSchema<'query', readonly ['data']>
+    readonly useVerifyWhatsAppBusinessInfo: WaMexOperationSchema<'query', readonly ['input']>
+    readonly useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCode: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useVersionControlChartData: WaMexOperationSchema<'query', readonly ['campaignID', 'from', 'to']>
     readonly useVersionControlChartDataDayBreakdown: WaMexOperationSchema<'query', readonly ['campaignID', 'from', 'to']>
     readonly useWAWebEstimatedDailyReach: WaMexOperationSchema<'query', readonly ['audienceOptionAudience', 'configuredPlacementSpec', 'currency', 'fetchOfsForecast', 'flow', 'flowID', 'forecastRequest', 'legacyAdAccountID', 'optimizationGoalInput', 'postID', 'targetingSpecAudience', 'useOfsForecast']>
@@ -1311,6 +1416,13 @@ export declare const WA_MEX_OPERATION_SCHEMAS: {
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useWAWebSmartComposerReportThreadEvent: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly useWAWebSmartComposerReportUsed: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useWhatsAppBizxPlatformGetBusinessInformation: WaMexOperationSchema<'query', readonly ['businessID', 'logSessionID', 'loggingContext', 'shouldIncludeCheckForBPS', 'shouldIncludeCheckForCoexPartnerPMACreation']>
+    readonly useWhatsAppBusinessCreationCaptchaChallengeValidation: WaMexOperationSchema<'mutation', readonly ['input']>
+    readonly useWhatsAppBusinessDisplayNamePreCheck: WaMexOperationSchema<'mutation', readonly ['data']>
+    readonly useWhatsAppBusinessGKCheckPromise: WaMexOperationSchema<'query', readonly ['input']>
+    readonly useWhatsAppBusinessPhoneNumberPreOnboardingCheck: WaMexOperationSchema<'query', readonly ['data']>
+    readonly useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatus: WaMexOperationSchema<'query', readonly ['input']>
+    readonly useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreation: WaMexOperationSchema<'mutation', readonly ['input']>
     readonly warmMAIBAR23ContextBundle: WaMexOperationSchema<'mutation', readonly ['input']>
 }
 
@@ -1458,10 +1570,6 @@ export type WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerVariables = 
     readonly selectedPageID?: string
 }
 
-export type WaMexAdsDraftRealtimeSubscriptionVariables = {
-    readonly input?: string
-}
-
 export type WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameVariables = {
     readonly first_adgroup_id?: string
     readonly skip_campaign_name?: boolean
@@ -1599,12 +1707,6 @@ export type WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceVariables = {
     readonly activeOnly?: boolean
     readonly limit?: number
     readonly searchText?: string
-}
-
-export type WaMexAdsPLRAlphaBetaCheckUtilLogEntryPointExposureVariables = {
-    readonly ad_account_id?: string
-    readonly requires_full_report?: unknown
-    readonly surface?: unknown
 }
 
 export type WaMexAdsPageInstagramAccountStoreSourceServerVariables = {
@@ -1811,6 +1913,11 @@ export type WaMexAuto2CreativeIdentityUtilsPagesVariables = {
     readonly userId?: string
 }
 
+export type WaMexBIActorBasicSpokeVariables = {
+    readonly action?: unknown
+    readonly entity_id?: string
+}
+
 export type WaMexBPAccessTokenAndSessionCookiesVariables = {
     readonly application_id?: number
     readonly code?: string
@@ -1884,6 +1991,118 @@ export type WaMexBizGetProfileShimlinksVariables = {
 
 export type WaMexBizGraphQLRefreshCartVariables = {
     readonly request?: Readonly<Record<string, unknown>>
+}
+
+export type WaMexBizKitSettingsClaimPageVariables = {
+    readonly businessID?: string
+    readonly claimingEntryPoint?: unknown
+    readonly igAuthCode?: unknown
+    readonly igOIDCToken?: string
+    readonly isMMAPageTransfer?: boolean
+    readonly pageID?: string
+    readonly qplJoinID?: string
+    readonly selectedFBUserID?: unknown
+    readonly shouldRemoveDirectUsersBeforeClaiming?: 'KEEP' | 'REMOVE'
+}
+
+export type WaMexBizKitSettingsClaimPageAdsManagerUpsellCardVariables = {
+    readonly businessID?: string
+    readonly pageID?: string
+}
+
+export type WaMexBizKitSettingsClaimPageCompleteStepVariables = {
+    readonly businessID?: string
+    readonly pageID?: string
+}
+
+export type WaMexBizKitSettingsClaimPageConfirmStepVariables = {
+    readonly business_id?: string
+    readonly business_id_is_undefined?: unknown
+}
+
+export type WaMexBizKitSettingsClaimPageConfirmStepContentVariables = {
+    readonly loggedInFBUserID?: string
+    readonly pageID?: string
+    readonly shouldUseFBUserPermissionCheck?: boolean
+    readonly shouldUseMMAPermissionCheck?: boolean
+}
+
+export type WaMexBizKitSettingsClaimPageInvitePeopleListVariables = {
+    readonly businessID?: string
+    readonly pageID?: string
+    readonly shouldFetchClaimPermission?: unknown
+}
+
+export type WaMexBizKitSettingsClaimPagePortfolioMovementPanelVariables = {
+    readonly businessID?: string
+    readonly loggedInFBUserID?: string
+    readonly pageID?: string
+    readonly shouldUseFBUserPermissionCheck?: boolean
+    readonly shouldUseMMAPermissionCheck?: boolean
+}
+
+export type WaMexBizKitSettingsClaimPageRemovePeopleStepVariables = {
+    readonly businessID?: string
+    readonly pageID?: string
+}
+
+export type WaMexBizKitSettingsClaimPageSelectionTypeaheadVariables = {
+    readonly businessID?: string
+    readonly isMMAPageClaim?: string
+    readonly isMMAPageTransfer?: boolean
+    readonly pageID?: string
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalVariables = {
+    readonly businessAccountTaskIds?: ReadonlyArray<string>
+    readonly businessID?: string
+    readonly directAdminIDs?: ReadonlyArray<string>
+    readonly inviteOrigin?: string
+    readonly pageID?: string
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalForwardFixV2Variables = {
+    readonly businessID?: string
+    readonly isPeopleBannerFlow?: unknown
+    readonly pageID?: string
+    readonly userIDsToAdd?: unknown
+    readonly userIDsToRemove?: unknown
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalQueryVariables = {
+    readonly business_id?: string
+    readonly isManagingExistingPage?: boolean
+}
+
+export type WaMexBizKitSettingsCreateAdditionalProfilePlusVariables = {
+    readonly input?: string
+}
+
+export type WaMexBizKitSettingsCreateMMADirectAssetClaimRequestVariables = {
+    readonly business_id?: string
+    readonly entry_point?: 'BIZWEB_SETTINGS_CLAIM_PAGE_MODAL'
+    readonly page_id?: string
+}
+
+export type WaMexBizKitSettingsCreateMMAPageClaimRequestVariables = {
+    readonly business_id?: string
+    readonly entry_point?: 'BIZWEB_SETTINGS_CLAIM_PAGE_MODAL'
+    readonly page_id?: string
+}
+
+export type WaMexBizKitSettingsCreatePageCompleteStepVariables = {
+    readonly businessID?: string
+}
+
+export type WaMexBizKitSettingsCreatePageModalVariables = {
+    readonly businessID?: string
+}
+
+export type WaMexBizKitSettingsSetReviewStatusForIGBusinessUserVariables = {
+    readonly business_id?: string
+    readonly business_user_id?: string
+    readonly review_status?: 'APPROVED'
+    readonly surface_params?: unknown
 }
 
 export type WaMexBizProfileAddressAutocompleteVariables = {
@@ -1965,6 +2184,15 @@ export type WaMexBusinessWebPageDeleteVariables = {
         }>
         readonly delete_all?: boolean
     }
+}
+
+export type WaMexCASDBusinessLinkBlockingDisclosuresAcceptVariables = {
+    readonly authParams?: unknown
+    readonly businessId?: string
+    readonly disclosureType?: string
+    readonly disclosureVersion?: number
+    readonly entryPoint?: string
+    readonly interpreterInfo?: unknown
 }
 
 export type WaMexCTXChatBuilderDialogContainerUtilsVariables = {
@@ -2112,6 +2340,10 @@ export type WaMexContactsDeltaSyncVariables = {
         readonly primary_contacts_add?: unknown
         readonly primary_contacts_remove?: ReadonlyArray<unknown>
     }
+}
+
+export type WaMexConversionsAPIMarketerOnboardingFlowContainerVariables = {
+    readonly datasetID?: string
 }
 
 export type WaMexCreateEnforcementAppealVariables = {
@@ -2461,16 +2693,6 @@ export type WaMexFetchIntegritySignalsVariables = {
     }
 }
 
-export type WaMexFetchIntelligentComponentsDataRelayVariables = {
-    readonly context?: string
-    readonly enable_for_test_users?: boolean
-    readonly enable_stages?: boolean
-    readonly inject_tip?: unknown
-    readonly messages_ids?: ReadonlyArray<string>
-    readonly pathname?: unknown
-    readonly placement?: unknown
-}
-
 export type WaMexFetchLabyrinthEpochChainVariables = {
     readonly includeViewerId?: boolean
 }
@@ -2716,6 +2938,24 @@ export type WaMexFetchWassBotListProfilesGQLVariables = Readonly<Record<string, 
 export type WaMexFetchWassBotProfileGQLVariables = {
     readonly botFbid?: string
     readonly groupJid?: string
+}
+
+export type WaMexGenericBusinessReviewEmailVerificationWizardVariables = {
+    readonly authenticatable_entity_id?: string
+    readonly bap_product?: 'AUTHENTICITY_COMPROMISE_SIGNALS_BASED_VERIFICATION' | 'COMPROMISE'
+}
+
+export type WaMexGeoCASDBusinessLinkBlockingDisclosuresContainerVariables = {
+    readonly auth_params?: unknown
+    readonly business_id?: string
+    readonly entry_point?: string
+    readonly feature_link_flow_type?: string
+    readonly interpreter_info?: unknown
+    readonly link_flow_source?: string
+    readonly link_type?: string
+    readonly new_page_creation_data?: unknown
+    readonly product_type?: 'CASD_BL_BLOCKING_DISCLOSURE'
+    readonly scale?: unknown
 }
 
 export type WaMexGetAccessTokenFromOIDCCodeVariables = {
@@ -3706,6 +3946,12 @@ export type WaMexMAIBAWorkspaceValidateFragmentsVariables = {
     readonly useOutcomeForecastV2?: boolean
 }
 
+export type WaMexMSHFlowTrackingUtilsGenerateFlowIdVariables = Readonly<Record<string, never>>
+
+export type WaMexMSHFlowTrackingUtilsLogFlowEventVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
 export type WaMexMarketingMessagesHighTrustDataStoreLoaderVariables = {
     readonly adAccountID?: string
 }
@@ -3911,7 +4157,7 @@ export type WaMexOrgAdminGraphQLUpdateOrgVariables = {
         readonly description?: string
         readonly icon_blob?: unknown
         readonly member_tag_name?: string
-        readonly member_tag_options?: string
+        readonly member_tag_options?: unknown
         readonly name?: string
         readonly org_id?: string
         readonly secondary_member_tag_name?: string
@@ -4052,6 +4298,10 @@ export type WaMexQueryCatalogProductVariables = {
     }
 }
 
+export type WaMexQueryPendingSensitiveActionReviewsVariables = {
+    readonly reviewedEntId?: string
+}
+
 export type WaMexQueryProductCollectionsVariables = {
     readonly request?: {
         readonly collections?: {
@@ -4114,6 +4364,14 @@ export type WaMexRecentCampaignsPaginationVariables = {
     readonly count?: string
     readonly cursor?: string
     readonly id?: string
+}
+
+export type WaMexRefreshSensitiveActionReviewVariables = {
+    readonly reviewID?: string
+}
+
+export type WaMexRejectBusinessSensitiveActionReviewVariables = {
+    readonly reviewID?: string
 }
 
 export type WaMexReportProductVariables = {
@@ -4508,6 +4766,11 @@ export type WaMexWaffleXEVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexWhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaVariables = {
+    readonly businessID?: string
+    readonly surface?: 'MBS_WABA_CREATION' | 'PHONE_PROFILE'
+}
+
 export type WaMexWhatsAppMarketingCampaignCustomerListPickerListsVariables = {
     readonly wabaId?: string
 }
@@ -4534,18 +4797,8 @@ export type WaMexWorkPublicIdentityFetchJobOrgsVariables = {
     readonly ids?: ReadonlyArray<string>
 }
 
-export type WaMexadsInformedCampaignCreationFetchPublishedPredictionsVariables = {
-    readonly input?: Readonly<Record<string, unknown>>
-}
-
 export type WaMexcreateAndUsePBTAVariables = {
     readonly page_id?: string
-}
-
-export type WaMexfetchWebsiteMediaImageURLsVariables = {
-    readonly adAccountId?: string
-    readonly caller?: unknown
-    readonly url?: string
 }
 
 export type WaMexmakeA2UIBusinessNameValidatorVariables = {
@@ -4560,10 +4813,6 @@ export type WaMexmarkMAIBAFabRecommendationToastsReadVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
-export type WaMexnavigateToProductInsightsWithDefaultTabVariables = {
-    readonly ad_account_id?: string
-}
-
 export type WaMexrefetchMAIBAPendingMessagesVariables = {
     readonly messageFetchId?: string
     readonly shouldFetchMessageDebugInfo?: boolean
@@ -4571,6 +4820,10 @@ export type WaMexrefetchMAIBAPendingMessagesVariables = {
 
 export type WaMexrefetchMAIBAPlatformPendingMessagesVariables = {
     readonly id?: string
+}
+
+export type WaMexuseAcceptTermsOfServiceVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
 }
 
 export type WaMexuseAdsAutoAddBrandLogoAddLogoVariables = {
@@ -4614,6 +4867,55 @@ export type WaMexuseBillingNextAvailableActionsVariables = {
     readonly uplLoggingData?: unknown
 }
 
+export type WaMexuseBillingWriteCheckVariables = {
+    readonly paymentAccountID?: string
+}
+
+export type WaMexuseBizKitBusinessProfileVariables = {
+    readonly businessID?: string
+}
+
+export type WaMexuseBizKitSettingsPageCategorySearchSourceVariables = {
+    readonly params?: unknown
+}
+
+export type WaMexuseCheckIfPhoneNumberNeedsVerificationVariables = {
+    readonly businessID?: string
+    readonly phoneNumber?: string
+}
+
+export type WaMexuseCheckPhoneNumberEligibilityVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCheckWhatsAppPhoneNumberCoexistenceEligibilityVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCompleteExistingWhatsAppBusinessAccountSetupVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCreateChildWabaForOnboardingVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseCreateWhatsAppBusinessPublicTestPhoneNumberVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseDeleteWhatsAppBusinessAccountVariables = {
+    readonly input?: Readonly<Record<string, unknown>>
+}
+
 export type WaMexuseDisableComposerBeforeMAIBARespondsVariables = {
     readonly otid?: unknown
     readonly threadKey?: string
@@ -4643,6 +4945,18 @@ export type WaMexuseGenerateAdsTableActionsVariables = {
     readonly searchSettingsContext?: unknown
 }
 
+export type WaMexuseGetPhoneNumbersUnderWabaLazyLoadVariables = {
+    readonly wabaID?: string
+}
+
+export type WaMexuseGetWhatsAppAdsManagerBusinessAccountDataVariables = {
+    readonly business_id?: string
+}
+
+export type WaMexuseInviteBusinessUsersVariables = {
+    readonly input?: string
+}
+
 export type WaMexuseIsCreativeTestingCampaignGroupSelectionVariables = {
     readonly campaignGroupID?: string
     readonly shouldFetch?: boolean
@@ -4650,6 +4964,13 @@ export type WaMexuseIsCreativeTestingCampaignGroupSelectionVariables = {
 
 export type WaMexuseIsMessengerPlatformBotVariables = {
     readonly page_id?: string
+}
+
+export type WaMexuseLinkWhatsAppPhoneNumberToPageVariables = {
+    readonly businessID?: string
+    readonly csID?: string
+    readonly pageID?: string
+    readonly wabaID?: string
 }
 
 export type WaMexuseMAIBAAcknowledgeActionNeededExecutionVariables = {
@@ -4903,6 +5224,10 @@ export type WaMexuseMAIBAViewProactiveSummaryVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexuseOnboardWABAOnFirstPartyProductVariables = {
+    readonly input?: string
+}
+
 export type WaMexusePasskeyUpsellEligibilityCheckVariables = {
     readonly encryptedContext?: unknown
 }
@@ -4916,10 +5241,43 @@ export type WaMexusePreloadMAIBAChatOnReadySeymourGreetingVariables = {
     readonly currentPageID?: string
 }
 
+export type WaMexuseRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessageVariables = {
+    readonly entry_point?: string
+    readonly phone_number?: string
+}
+
 export type WaMexuseSummarizeAdsTableActionsVariables = {
     readonly applied?: unknown
     readonly clientContext?: unknown
     readonly prompt?: unknown
+}
+
+export type WaMexuseUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccountVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseUpdateMetaBusinessAccountMutation_MetaBusinessAccountVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseUserNonce_nonceVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseValidateWhatsAppBusinessDisplayNameVariables = {
+    readonly data?: string
+}
+
+export type WaMexuseVerifyWhatsAppBusinessInfoVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeVariables = {
+    readonly input?: string
 }
 
 export type WaMexuseVersionControlChartDataVariables = {
@@ -4965,6 +5323,38 @@ export type WaMexuseWAWebSmartComposerReportUsedVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
 
+export type WaMexuseWhatsAppBizxPlatformGetBusinessInformationVariables = {
+    readonly businessID?: string
+    readonly logSessionID?: string
+    readonly loggingContext?: unknown
+    readonly shouldIncludeCheckForBPS?: unknown
+    readonly shouldIncludeCheckForCoexPartnerPMACreation?: unknown
+}
+
+export type WaMexuseWhatsAppBusinessCreationCaptchaChallengeValidationVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseWhatsAppBusinessDisplayNamePreCheckVariables = {
+    readonly data?: string
+}
+
+export type WaMexuseWhatsAppBusinessGKCheckPromiseVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseWhatsAppBusinessPhoneNumberPreOnboardingCheckVariables = {
+    readonly data?: string
+}
+
+export type WaMexuseWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusVariables = {
+    readonly input?: string
+}
+
+export type WaMexuseWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationVariables = {
+    readonly input?: string
+}
+
 export type WaMexwarmMAIBAR23ContextBundleVariables = {
     readonly input?: Readonly<Record<string, unknown>>
 }
@@ -5000,7 +5390,6 @@ export interface WaMexOperationVariables {
     readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPVariables
     readonly AdsCreativeInsightsVideoPlayer: WaMexAdsCreativeInsightsVideoPlayerVariables
     readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerVariables
-    readonly AdsDraftRealtimeSubscription: WaMexAdsDraftRealtimeSubscriptionVariables
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameVariables
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexAdsExperimentsPortfolioOptimizerReportContainerVariables
     readonly AdsExperimentsTestDetails: WaMexAdsExperimentsTestDetailsVariables
@@ -5031,7 +5420,6 @@ export interface WaMexOperationVariables {
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerVariables
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerVariables
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceVariables
-    readonly AdsPLRAlphaBetaCheckUtilLogEntryPointExposure: WaMexAdsPLRAlphaBetaCheckUtilLogEntryPointExposureVariables
     readonly AdsPageInstagramAccountStoreSourceServer: WaMexAdsPageInstagramAccountStoreSourceServerVariables
     readonly AdsPageStoreSourceServer: WaMexAdsPageStoreSourceServerVariables
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexAdsPlayableHeatmapPerfSumWidgetVariables
@@ -5068,6 +5456,7 @@ export interface WaMexOperationVariables {
     readonly Auto2CreativeIdentityUtilsDefaultIGForPage: WaMexAuto2CreativeIdentityUtilsDefaultIGForPageVariables
     readonly Auto2CreativeIdentityUtilsIGAccounts: WaMexAuto2CreativeIdentityUtilsIGAccountsVariables
     readonly Auto2CreativeIdentityUtilsPages: WaMexAuto2CreativeIdentityUtilsPagesVariables
+    readonly BIActorBasicSpoke: WaMexBIActorBasicSpokeVariables
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchVariables
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshVariables
@@ -5080,6 +5469,24 @@ export interface WaMexOperationVariables {
     readonly BizGetPriceTiers: WaMexBizGetPriceTiersVariables
     readonly BizGetProfileShimlinks: WaMexBizGetProfileShimlinksVariables
     readonly BizGraphQLRefreshCart: WaMexBizGraphQLRefreshCartVariables
+    readonly BizKitSettingsClaimPage: WaMexBizKitSettingsClaimPageVariables
+    readonly BizKitSettingsClaimPageAdsManagerUpsellCard: WaMexBizKitSettingsClaimPageAdsManagerUpsellCardVariables
+    readonly BizKitSettingsClaimPageCompleteStep: WaMexBizKitSettingsClaimPageCompleteStepVariables
+    readonly BizKitSettingsClaimPageConfirmStep: WaMexBizKitSettingsClaimPageConfirmStepVariables
+    readonly BizKitSettingsClaimPageConfirmStepContent: WaMexBizKitSettingsClaimPageConfirmStepContentVariables
+    readonly BizKitSettingsClaimPageInvitePeopleList: WaMexBizKitSettingsClaimPageInvitePeopleListVariables
+    readonly BizKitSettingsClaimPagePortfolioMovementPanel: WaMexBizKitSettingsClaimPagePortfolioMovementPanelVariables
+    readonly BizKitSettingsClaimPageRemovePeopleStep: WaMexBizKitSettingsClaimPageRemovePeopleStepVariables
+    readonly BizKitSettingsClaimPageSelectionTypeahead: WaMexBizKitSettingsClaimPageSelectionTypeaheadVariables
+    readonly BizKitSettingsClaimPageStepperModal: WaMexBizKitSettingsClaimPageStepperModalVariables
+    readonly BizKitSettingsClaimPageStepperModalForwardFixV2: WaMexBizKitSettingsClaimPageStepperModalForwardFixV2Variables
+    readonly BizKitSettingsClaimPageStepperModalQuery: WaMexBizKitSettingsClaimPageStepperModalQueryVariables
+    readonly BizKitSettingsCreateAdditionalProfilePlus: WaMexBizKitSettingsCreateAdditionalProfilePlusVariables
+    readonly BizKitSettingsCreateMMADirectAssetClaimRequest: WaMexBizKitSettingsCreateMMADirectAssetClaimRequestVariables
+    readonly BizKitSettingsCreateMMAPageClaimRequest: WaMexBizKitSettingsCreateMMAPageClaimRequestVariables
+    readonly BizKitSettingsCreatePageCompleteStep: WaMexBizKitSettingsCreatePageCompleteStepVariables
+    readonly BizKitSettingsCreatePageModal: WaMexBizKitSettingsCreatePageModalVariables
+    readonly BizKitSettingsSetReviewStatusForIGBusinessUser: WaMexBizKitSettingsSetReviewStatusForIGBusinessUserVariables
     readonly BizProfileAddressAutocomplete: WaMexBizProfileAddressAutocompleteVariables
     readonly BizProfileFacebookConnectPageJobConnect: WaMexBizProfileFacebookConnectPageJobConnectVariables
     readonly BizProfileFacebookConnectPageJobProof: WaMexBizProfileFacebookConnectPageJobProofVariables
@@ -5093,6 +5500,7 @@ export interface WaMexOperationVariables {
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkVariables
     readonly BusinessWebPageCreate: WaMexBusinessWebPageCreateVariables
     readonly BusinessWebPageDelete: WaMexBusinessWebPageDeleteVariables
+    readonly CASDBusinessLinkBlockingDisclosuresAccept: WaMexCASDBusinessLinkBlockingDisclosuresAcceptVariables
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsVariables
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalVariables
     readonly CachedToken: WaMexCachedTokenVariables
@@ -5117,6 +5525,7 @@ export interface WaMexOperationVariables {
     readonly ContactManagerCustomerProfileUpsert: WaMexContactManagerCustomerProfileUpsertVariables
     readonly ContactManagerCustomerProfiles: WaMexContactManagerCustomerProfilesVariables
     readonly ContactsDeltaSync: WaMexContactsDeltaSyncVariables
+    readonly ConversionsAPIMarketerOnboardingFlowContainer: WaMexConversionsAPIMarketerOnboardingFlowContainerVariables
     readonly CreateEnforcementAppeal: WaMexCreateEnforcementAppealVariables
     readonly CreateInviteCode: WaMexCreateInviteCodeVariables
     readonly CreateLabyrinthBackup: WaMexCreateLabyrinthBackupVariables
@@ -5173,7 +5582,6 @@ export interface WaMexOperationVariables {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexFetchGroupMembershipFormForJoinJobInviteVariables
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexFetchGroupMembershipFormForJoinJobLinkedVariables
     readonly FetchIntegritySignals: WaMexFetchIntegritySignalsVariables
-    readonly FetchIntelligentComponentsDataRelay: WaMexFetchIntelligentComponentsDataRelayVariables
     readonly FetchLabyrinthEpochChain: WaMexFetchLabyrinthEpochChainVariables
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesVariables
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoVariables
@@ -5213,6 +5621,8 @@ export interface WaMexOperationVariables {
     readonly FetchTextStatusList: WaMexFetchTextStatusListVariables
     readonly FetchWassBotListProfilesGQL: WaMexFetchWassBotListProfilesGQLVariables
     readonly FetchWassBotProfileGQL: WaMexFetchWassBotProfileGQLVariables
+    readonly GenericBusinessReviewEmailVerificationWizard: WaMexGenericBusinessReviewEmailVerificationWizardVariables
+    readonly GeoCASDBusinessLinkBlockingDisclosuresContainer: WaMexGeoCASDBusinessLinkBlockingDisclosuresContainerVariables
     readonly GetAccessTokenFromOIDCCode: WaMexGetAccessTokenFromOIDCCodeVariables
     readonly GetAccountNonce: WaMexGetAccountNonceVariables
     readonly GetDsbInfo: WaMexGetDsbInfoVariables
@@ -5382,6 +5792,8 @@ export interface WaMexOperationVariables {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexMAIBAWhatsAppAccountSelectorPaginationVariables
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchVariables
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsVariables
+    readonly MSHFlowTrackingUtilsGenerateFlowId: WaMexMSHFlowTrackingUtilsGenerateFlowIdVariables
+    readonly MSHFlowTrackingUtilsLogFlowEvent: WaMexMSHFlowTrackingUtilsLogFlowEventVariables
     readonly MarketingMessagesHighTrustDataStoreLoader: WaMexMarketingMessagesHighTrustDataStoreLoaderVariables
     readonly MetaOnePinUpsellRegistration: WaMexMetaOnePinUpsellRegistrationVariables
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeVariables
@@ -5443,12 +5855,15 @@ export interface WaMexOperationVariables {
     readonly QueryCatalog: WaMexQueryCatalogVariables
     readonly QueryCatalogHasCategories: WaMexQueryCatalogHasCategoriesVariables
     readonly QueryCatalogProduct: WaMexQueryCatalogProductVariables
+    readonly QueryPendingSensitiveActionReviews: WaMexQueryPendingSensitiveActionReviewsVariables
     readonly QueryProductCollections: WaMexQueryProductCollectionsVariables
     readonly QueryProductListCatalog: WaMexQueryProductListCatalogVariables
     readonly QueryProductSingleCollection: WaMexQueryProductSingleCollectionVariables
     readonly QuerySubgroupParticipantCount: WaMexQuerySubgroupParticipantCountVariables
     readonly QuickPromotionAction: WaMexQuickPromotionActionVariables
     readonly RecentCampaignsPagination: WaMexRecentCampaignsPaginationVariables
+    readonly RefreshSensitiveActionReview: WaMexRefreshSensitiveActionReviewVariables
+    readonly RejectBusinessSensitiveActionReview: WaMexRejectBusinessSensitiveActionReviewVariables
     readonly ReportProduct: WaMexReportProductVariables
     readonly RequestClientLogsForBug: WaMexRequestClientLogsForBugVariables
     readonly RequestOTE: WaMexRequestOTEVariables
@@ -5524,21 +5939,20 @@ export interface WaMexOperationVariables {
     readonly WaffleFXServiceDataQueryV2: WaMexWaffleFXServiceDataQueryV2Variables
     readonly WaffleFXWAMOUpdateUOOM: WaMexWaffleFXWAMOUpdateUOOMVariables
     readonly WaffleXE: WaMexWaffleXEVariables
+    readonly WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptcha: WaMexWhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaVariables
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsVariables
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileVariables
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersVariables
     readonly WorkHoursSave: WaMexWorkHoursSaveVariables
     readonly WorkPublicIdentityFetchJobContacts: WaMexWorkPublicIdentityFetchJobContactsVariables
     readonly WorkPublicIdentityFetchJobOrgs: WaMexWorkPublicIdentityFetchJobOrgsVariables
-    readonly adsInformedCampaignCreationFetchPublishedPredictions: WaMexadsInformedCampaignCreationFetchPublishedPredictionsVariables
     readonly createAndUsePBTA: WaMexcreateAndUsePBTAVariables
-    readonly fetchWebsiteMediaImageURLs: WaMexfetchWebsiteMediaImageURLsVariables
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorVariables
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorVariables
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadVariables
-    readonly navigateToProductInsightsWithDefaultTab: WaMexnavigateToProductInsightsWithDefaultTabVariables
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesVariables
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesVariables
+    readonly useAcceptTermsOfService: WaMexuseAcceptTermsOfServiceVariables
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoVariables
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexuseAdsRBCuratedReportCTMRateCalculationsVariables
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextVariables
@@ -5546,13 +5960,29 @@ export interface WaMexOperationVariables {
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionVariables
     readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellVariables
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsVariables
+    readonly useBillingWriteCheck: WaMexuseBillingWriteCheckVariables
+    readonly useBizKitBusinessProfile: WaMexuseBizKitBusinessProfileVariables
+    readonly useBizKitSettingsPageCategorySearchSource: WaMexuseBizKitSettingsPageCategorySearchSourceVariables
+    readonly useCheckIfPhoneNumberNeedsVerification: WaMexuseCheckIfPhoneNumberNeedsVerificationVariables
+    readonly useCheckPhoneNumberEligibility: WaMexuseCheckPhoneNumberEligibilityVariables
+    readonly useCheckWhatsAppPhoneNumberCoexistenceEligibility: WaMexuseCheckWhatsAppPhoneNumberCoexistenceEligibilityVariables
+    readonly useCompleteExistingWhatsAppBusinessAccountSetup: WaMexuseCompleteExistingWhatsAppBusinessAccountSetupVariables
+    readonly useCreateChildWabaForOnboarding: WaMexuseCreateChildWabaForOnboardingVariables
+    readonly useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccount: WaMexuseCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountVariables
+    readonly useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumber: WaMexuseCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberVariables
+    readonly useCreateWhatsAppBusinessPublicTestPhoneNumber: WaMexuseCreateWhatsAppBusinessPublicTestPhoneNumberVariables
+    readonly useDeleteWhatsAppBusinessAccount: WaMexuseDeleteWhatsAppBusinessAccountVariables
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsVariables
     readonly useFetchAdAccountsForL4Context: WaMexuseFetchAdAccountsForL4ContextVariables
     readonly useFetchAdAccountsNameById: WaMexuseFetchAdAccountsNameByIdVariables
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryVariables
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsVariables
+    readonly useGetPhoneNumbersUnderWabaLazyLoad: WaMexuseGetPhoneNumbersUnderWabaLazyLoadVariables
+    readonly useGetWhatsAppAdsManagerBusinessAccountData: WaMexuseGetWhatsAppAdsManagerBusinessAccountDataVariables
+    readonly useInviteBusinessUsers: WaMexuseInviteBusinessUsersVariables
     readonly useIsCreativeTestingCampaignGroupSelection: WaMexuseIsCreativeTestingCampaignGroupSelectionVariables
     readonly useIsMessengerPlatformBot: WaMexuseIsMessengerPlatformBotVariables
+    readonly useLinkWhatsAppPhoneNumberToPage: WaMexuseLinkWhatsAppPhoneNumberToPageVariables
     readonly useMAIBAAcknowledgeActionNeededExecution: WaMexuseMAIBAAcknowledgeActionNeededExecutionVariables
     readonly useMAIBAAnomalyInsight: WaMexuseMAIBAAnomalyInsightVariables
     readonly useMAIBABudgetInsightV2: WaMexuseMAIBABudgetInsightV2Variables
@@ -5605,10 +6035,19 @@ export interface WaMexOperationVariables {
     readonly useMAIBASummaryData: WaMexuseMAIBASummaryDataVariables
     readonly useMAIBAViewAllRecsFromOSPill: WaMexuseMAIBAViewAllRecsFromOSPillVariables
     readonly useMAIBAViewProactiveSummary: WaMexuseMAIBAViewProactiveSummaryVariables
+    readonly useOnboardWABAOnFirstPartyProduct: WaMexuseOnboardWABAOnFirstPartyProductVariables
     readonly usePasskeyUpsellEligibilityCheck: WaMexusePasskeyUpsellEligibilityCheckVariables
     readonly usePreloadMAIBAChatOnReady: WaMexusePreloadMAIBAChatOnReadyVariables
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingVariables
+    readonly useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCode: WaMexuseRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeVariables
+    readonly useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessage: WaMexuseShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessageVariables
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsVariables
+    readonly useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccount: WaMexuseUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccountVariables
+    readonly useUpdateMetaBusinessAccountMutation_MetaBusinessAccount: WaMexuseUpdateMetaBusinessAccountMutation_MetaBusinessAccountVariables
+    readonly useUserNonce_nonce: WaMexuseUserNonce_nonceVariables
+    readonly useValidateWhatsAppBusinessDisplayName: WaMexuseValidateWhatsAppBusinessDisplayNameVariables
+    readonly useVerifyWhatsAppBusinessInfo: WaMexuseVerifyWhatsAppBusinessInfoVariables
+    readonly useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCode: WaMexuseVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeVariables
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataVariables
     readonly useVersionControlChartDataDayBreakdown: WaMexuseVersionControlChartDataDayBreakdownVariables
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachVariables
@@ -5616,6 +6055,13 @@ export interface WaMexOperationVariables {
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyVariables
     readonly useWAWebSmartComposerReportThreadEvent: WaMexuseWAWebSmartComposerReportThreadEventVariables
     readonly useWAWebSmartComposerReportUsed: WaMexuseWAWebSmartComposerReportUsedVariables
+    readonly useWhatsAppBizxPlatformGetBusinessInformation: WaMexuseWhatsAppBizxPlatformGetBusinessInformationVariables
+    readonly useWhatsAppBusinessCreationCaptchaChallengeValidation: WaMexuseWhatsAppBusinessCreationCaptchaChallengeValidationVariables
+    readonly useWhatsAppBusinessDisplayNamePreCheck: WaMexuseWhatsAppBusinessDisplayNamePreCheckVariables
+    readonly useWhatsAppBusinessGKCheckPromise: WaMexuseWhatsAppBusinessGKCheckPromiseVariables
+    readonly useWhatsAppBusinessPhoneNumberPreOnboardingCheck: WaMexuseWhatsAppBusinessPhoneNumberPreOnboardingCheckVariables
+    readonly useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatus: WaMexuseWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusVariables
+    readonly useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreation: WaMexuseWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationVariables
     readonly warmMAIBAR23ContextBundle: WaMexwarmMAIBAR23ContextBundleVariables
 }
 
@@ -5649,7 +6095,7 @@ export type WaMexACSServerProviderIssuanceResponse = {
                 readonly data?: string
             }>
             readonly proof?: ReadonlyArray<{
-                readonly c?: string
+                readonly c?: 'DEDUPLICATION_RATE' | 'DEDUPLICATION_TAB' | 'MARKETER_ASSESSMENT_PARAMETERS_CONFIG'
                 readonly s?: string
             }>
         }
@@ -5969,20 +6415,6 @@ export type WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerResponse = {
             }
         }
         readonly id?: string
-    }
-}
-
-export type WaMexAdsDraftRealtimeSubscriptionResponse = {
-    readonly ad_draft_publish_subscribe?: {
-        readonly ad_draft_id?: string
-        readonly event_type?: string
-        readonly message?: string
-        readonly viewer?: {
-            readonly actor?: {
-                readonly __typename?: string
-                readonly id?: string
-            }
-        }
     }
 }
 
@@ -6539,12 +6971,6 @@ export type WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceResponse = {
             readonly name?: string
         }>
         readonly id?: string
-    }
-}
-
-export type WaMexAdsPLRAlphaBetaCheckUtilLogEntryPointExposureResponse = {
-    readonly log_plr_entry_point_exposure?: {
-        readonly success?: boolean
     }
 }
 
@@ -7756,6 +8182,14 @@ export type WaMexAuto2CreativeIdentityUtilsPagesResponse = {
     }
 }
 
+export type WaMexBIActorBasicSpokeResponse = {
+    readonly data?: {
+        readonly entityType?: unknown
+        readonly isRestricted?: unknown
+        readonly restrictionType?: unknown
+    }
+}
+
 export type WaMexBPAccessTokenAndSessionCookiesResponse = {
     readonly xwa_bp_access_token_and_session_cookies?: {
         readonly access_token?: string
@@ -8055,6 +8489,271 @@ export type WaMexBizGraphQLRefreshCartResponse = {
     }
 }
 
+export type WaMexBizKitSettingsClaimPageResponse = {
+    readonly business_settings_add_owned_page?: {
+        readonly bizlink_instagram_account_for_business_page?: {
+            readonly __typename?: string
+            readonly business_user_for_business?: {
+                readonly __typename?: string
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly business_object_relationship_to_business?: string
+        readonly id?: string
+        readonly name?: string
+        readonly owner_business?: {
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageAdsManagerUpsellCardResponse = {
+    readonly business?: {
+        readonly can_show_page_claim_ads_manager_upsell?: boolean
+        readonly id?: string
+        readonly page_claim_ads_manager_upsell_ad_account_id?: string
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageCompleteStepResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly page_claim_syd_handoff_url?: string
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageConfirmStepResponse = {
+    readonly business?: {
+        readonly __typename?: string
+        readonly id?: string
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageConfirmStepContentResponse = {
+    readonly page?: {
+        readonly __typename?: string
+        readonly id?: string
+        readonly name?: string
+        readonly owning_business?: {
+            readonly id?: string
+            readonly name?: string
+        }
+        readonly permission_to_claim_to_business?: string
+        readonly permission_to_claim_to_business_for_mma_user?: unknown
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageInvitePeopleListResponse = {
+    readonly page?: {
+        readonly id?: string
+        readonly page_asset_claiming_direct_users_not_in_target_business?: ReadonlyArray<{
+            readonly __typename?: string
+            readonly asset_assigned_permissions?: {
+                readonly __typename?: string
+                readonly assigned_permission_tasks_summary?: {
+                    readonly with_access_type_prefix?: unknown
+                }
+            }
+            readonly email?: string
+            readonly id?: string
+            readonly name?: string
+        }>
+        readonly page_asset_claiming_is_mixed_permission_in_target_business?: unknown
+        readonly page_asset_claiming_page_business_users_in_target_business?: ReadonlyArray<{
+            readonly email?: string
+            readonly id?: string
+            readonly name?: string
+        }>
+        readonly permission_to_claim_to_business?: 'REJECTED'
+    }
+}
+
+export type WaMexBizKitSettingsClaimPagePortfolioMovementPanelResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly name?: string
+        readonly profile_picture_url?: string
+    }
+    readonly page?: {
+        readonly __typename?: string
+        readonly id?: string
+        readonly name?: string
+        readonly owning_business?: {
+            readonly id?: string
+            readonly name?: string
+            readonly profile_picture_url?: string
+        }
+        readonly permission_to_claim_to_business?: string
+        readonly permission_to_claim_to_business_for_mma_user?: unknown
+        readonly profile_picture_uri?: string
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageRemovePeopleStepResponse = {
+    readonly page?: {
+        readonly id?: string
+        readonly page_asset_claiming_direct_users_not_in_target_business?: ReadonlyArray<{
+            readonly __typename?: string
+            readonly email?: string
+            readonly id?: string
+            readonly name?: string
+        }>
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageSelectionTypeaheadResponse = {
+    readonly page?: {
+        readonly business_object_asset_type_variant?: unknown
+        readonly id?: string
+        readonly if_viewer_can_see_pages_in_ac_transparency_disclosures_update?: {
+            readonly __typename?: string
+            readonly id?: string
+        }
+        readonly instagramAccount?: {
+            readonly __typename?: string
+            readonly id?: string
+            readonly ig_asset_id?: string
+            readonly owner_business?: {
+                readonly id?: string
+                readonly isHidden?: boolean
+                readonly name?: string
+                readonly profilePirctureURI?: string
+            }
+            readonly profilePirctureURI?: string
+            readonly username?: string
+        }
+        readonly is_owned_by_another_business_for_mma_claim?: boolean
+        readonly is_page_add_transparency_enabled?: boolean
+        readonly name?: string
+        readonly ownerBusiness?: {
+            readonly id?: string
+            readonly if_viewer_can_auto_approve_business_requests?: {
+                readonly __typename?: string
+                readonly id?: string
+            }
+            readonly isHidden?: boolean
+            readonly name?: string
+            readonly profilePirctureURI?: string
+        }
+        readonly page_asset_claiming_is_mixed_permission_in_target_business?: boolean
+        readonly permission_to_claim_to_business?: string
+        readonly permitted_to_transfer_and_claim_to_business?: unknown
+        readonly profilePirctureURI?: string
+        readonly url?: string
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalResponse = {
+    readonly bizkit_invite_page_direct_admins_with_asset?: ReadonlyArray<{
+        readonly id?: string
+    }>
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalForwardFixV2Response = {
+    readonly bizkit_forward_fix_v2_add_and_remove_page_direct_users?: {
+        readonly add_responses?: ReadonlyArray<{
+            readonly error_message?: string
+            readonly success?: boolean
+            readonly user_id?: string
+        }>
+        readonly remove_responses?: ReadonlyArray<{
+            readonly error_message?: string
+            readonly success?: boolean
+            readonly user_id?: string
+        }>
+    }
+    readonly bizkit_forward_fix_v2_add_and_remove_people_banner_direct_users?: {
+        readonly add_responses?: ReadonlyArray<{
+            readonly error_message?: string
+            readonly success?: boolean
+            readonly user_id?: string
+        }>
+        readonly remove_responses?: ReadonlyArray<{
+            readonly error_message?: string
+            readonly success?: boolean
+            readonly user_id?: string
+        }>
+    }
+}
+
+export type WaMexBizKitSettingsClaimPageStepperModalQueryResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly if_business_can_see_mixed_permissions_forward_fix_page_asset_claiming_for_mma?: {
+            readonly __typename?: string
+            readonly id?: string
+        }
+        readonly if_business_can_see_mixed_permissions_forward_fix_v2_page_asset_claiming_for_non_mma?: {
+            readonly __typename?: string
+            readonly id?: string
+        }
+    }
+    readonly viewer?: {
+        readonly ad_accounts?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly __typename?: string
+                readonly id?: string
+            }>
+        }
+    }
+}
+
+export type WaMexBizKitSettingsCreateAdditionalProfilePlusResponse = {
+    readonly additional_profile_plus_create?: {
+        readonly additional_profile?: {
+            readonly delegate_page?: {
+                readonly id?: string
+            }
+            readonly id?: string
+        }
+        readonly error_category?: string
+        readonly error_code?: number
+        readonly error_message?: string
+        readonly name_error?: 'EMPTY' | 'INVALID'
+    }
+}
+
+export type WaMexBizKitSettingsCreateMMADirectAssetClaimRequestResponse = {
+    readonly mma_direct_asset_create_page_claim_request?: {
+        readonly id?: string
+        readonly requestor_id?: string
+        readonly time_created?: unknown
+    }
+}
+
+export type WaMexBizKitSettingsCreateMMAPageClaimRequestResponse = {
+    readonly mma_create_page_claim_request?: {
+        readonly id?: string
+        readonly requestor_id?: string
+        readonly time_created?: unknown
+    }
+}
+
+export type WaMexBizKitSettingsCreatePageCompleteStepResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly new_page_ads_handoff_url?: string
+    }
+}
+
+export type WaMexBizKitSettingsCreatePageModalResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly showPageClaimBlockingDisclosures?: {
+            readonly passes_gk?: boolean
+        }
+    }
+}
+
+export type WaMexBizKitSettingsSetReviewStatusForIGBusinessUserResponse = {
+    readonly set_review_status_for_ig_business_user?: {
+        readonly id?: string
+        readonly is_target_user_hidden_ig_review_pending?: boolean
+    }
+}
+
 export type WaMexBizProfileAddressAutocompleteResponse = {
     readonly whatsapp_maps_typeahead?: {
         readonly items?: ReadonlyArray<{
@@ -8263,6 +8962,12 @@ export type WaMexBusinessWebPageDeleteResponse = {
             readonly status?: string
         }>
         readonly success?: boolean
+    }
+}
+
+export type WaMexCASDBusinessLinkBlockingDisclosuresAcceptResponse = {
+    readonly casd_bl_accept_linking_disclosure?: {
+        readonly id?: string
     }
 }
 
@@ -8765,6 +9470,24 @@ export type WaMexContactsDeltaSyncResponse = {
             readonly failed?: boolean
         }>
         readonly retry_after_seconds?: number
+    }
+}
+
+export type WaMexConversionsAPIMarketerOnboardingFlowContainerResponse = {
+    readonly fetch__XFBOffsiteSignalContainerCluster?: {
+        readonly id?: string
+        readonly pixel?: {
+            readonly id?: string
+            readonly name?: string
+        }
+        readonly primary_signal_container?: {
+            readonly __typename?: string
+            readonly commerce_product_catalogs?: ReadonlyArray<{
+                readonly id?: string
+                readonly name?: string
+            }>
+            readonly id?: string
+        }
     }
 }
 
@@ -9421,7 +10144,7 @@ export type WaMexFetchAllNewslettersMetadataResponse = {
                 readonly type?: 'MUTE_ADMIN_ACTIVITY' | 'MUTE_FOLLOWER_ACTIVITY'
                 readonly value?: 'OFF' | 'ON'
             }>
-            readonly wamo_sub_status?: 'ACTIVE' | 'INACTIVE'
+            readonly wamo_sub_status?: 'ACTIVE' | 'IGNORED' | 'INACTIVE'
         }
     }>
 }
@@ -10241,12 +10964,6 @@ export type WaMexFetchIntegritySignalsResponse = {
     }>
 }
 
-export type WaMexFetchIntelligentComponentsDataRelayResponse = {
-    readonly xfb_andromeda_XAdsInProductGuidanceAsyncController?: {
-        readonly json?: unknown
-    }
-}
-
 export type WaMexFetchLabyrinthEpochChainResponse = {
     readonly viewer?: {
         readonly int_viewer_id?: string
@@ -10478,7 +11195,7 @@ export type WaMexFetchNewsletterResponse = {
                 readonly type?: 'MUTE_ADMIN_ACTIVITY' | 'MUTE_FOLLOWER_ACTIVITY'
                 readonly value?: 'OFF' | 'ON'
             }>
-            readonly wamo_sub_status?: 'ACTIVE' | 'INACTIVE'
+            readonly wamo_sub_status?: 'ACTIVE' | 'IGNORED' | 'INACTIVE'
         }
     }
 }
@@ -10541,7 +11258,7 @@ export type WaMexFetchNewsletterDehydratedResponse = {
             }
         }
         readonly viewer_metadata?: {
-            readonly wamo_sub_status?: 'ACTIVE' | 'INACTIVE'
+            readonly wamo_sub_status?: 'ACTIVE' | 'IGNORED' | 'INACTIVE'
         }
     }
 }
@@ -11414,6 +12131,59 @@ export type WaMexFetchWassBotProfileGQLResponse = {
     }
 }
 
+export type WaMexGenericBusinessReviewEmailVerificationWizardResponse = {
+    readonly xfb_get_busines_verification_status?: string
+}
+
+export type WaMexGeoCASDBusinessLinkBlockingDisclosuresContainerResponse = {
+    readonly casd_bl_blocking_disclosure?: {
+        readonly disclosure_content?: {
+            readonly cta?: {
+                readonly content?: {
+                    readonly text?: string
+                }
+            }
+            readonly dismiss?: {
+                readonly content?: {
+                    readonly text?: string
+                }
+            }
+            readonly icon?: {
+                readonly content?: ReadonlyArray<{
+                    readonly asset_name?: string
+                    readonly class_name?: string
+                }>
+            }
+            readonly sections?: {
+                readonly sections?: ReadonlyArray<{
+                    readonly __typename?: string
+                    readonly content?: ReadonlyArray<{
+                        readonly bold?: unknown
+                        readonly text?: Readonly<Record<string, unknown>>
+                        readonly url?: string
+                    }>
+                    readonly section_type?: string
+                }>
+            }
+            readonly title?: {
+                readonly content?: Readonly<Record<string, unknown>>
+            }
+            readonly title_subtext?: {
+                readonly content?: Readonly<Record<string, unknown>>
+            }
+            readonly version_fbid?: string
+        }
+        readonly id?: string
+        readonly should_show_response?: {
+            readonly coded_exception?: {
+                readonly description?: string
+                readonly summary?: string
+            }
+            readonly should_show?: boolean
+        }
+    }
+}
+
 export type WaMexGetAccessTokenFromOIDCCodeResponse = {
     readonly xfb_wa_biz_get_token_from_oidc_code?: {
         readonly access_token?: string
@@ -12181,7 +12951,7 @@ export type WaMexMAIBAAdDraftEditorContextProviderResponse = {
             readonly targeting_age_min?: number
             readonly targeting_age_range?: unknown
             readonly targeting_as_signal?: unknown
-            readonly targeting_countries?: ReadonlyArray<string>
+            readonly targeting_countries?: unknown
             readonly targeting_custom_audience_ids?: ReadonlyArray<string>
             readonly targeting_custom_audience_names?: ReadonlyArray<string>
             readonly targeting_excluded_custom_audience_ids?: ReadonlyArray<string>
@@ -12576,7 +13346,7 @@ export type WaMexMAIBAAdDraftEditorContextProviderRefetchResponse = {
             readonly targeting_age_min?: number
             readonly targeting_age_range?: unknown
             readonly targeting_as_signal?: unknown
-            readonly targeting_countries?: ReadonlyArray<string>
+            readonly targeting_countries?: unknown
             readonly targeting_custom_audience_ids?: ReadonlyArray<string>
             readonly targeting_custom_audience_names?: ReadonlyArray<string>
             readonly targeting_excluded_custom_audience_ids?: ReadonlyArray<string>
@@ -19618,7 +20388,7 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                             readonly can_onboard_account_pixel?: boolean
                             readonly capi_adoption_recommendation?: {
                                 readonly product?: string
-                                readonly product_detail?: unknown
+                                readonly product_detail?: 'Birch' | 'Datahash' | 'Madgicx' | 'Stape' | 'aws_apprunner' | 'aws_ecs' | 'aws_eks' | 'capi_for_web' | 'existing_connection' | 'gcp_gke'
                             }
                             readonly integration_recommendation?: unknown
                             readonly is_account_owned_pixel?: boolean
@@ -19710,7 +20480,7 @@ export type WaMexMAIBAUgpRecommendationsGraphQLResponse = {
                     readonly can_enroll_free_capig?: boolean
                     readonly capi_adoption_recommendation?: {
                         readonly product?: string
-                        readonly product_detail?: unknown
+                        readonly product_detail?: 'Birch' | 'Datahash' | 'Madgicx' | 'Stape' | 'aws_apprunner' | 'aws_ecs' | 'aws_eks' | 'capi_for_web' | 'existing_connection' | 'gcp_gke'
                     }
                     readonly owning_business_id?: string
                     readonly pixel_id?: string
@@ -20152,7 +20922,7 @@ export type WaMexMAIBAWorkspaceApplyBatchResponse = {
             readonly targeting_age_min?: number
             readonly targeting_age_range?: unknown
             readonly targeting_as_signal?: unknown
-            readonly targeting_countries?: ReadonlyArray<string>
+            readonly targeting_countries?: unknown
             readonly targeting_custom_audience_ids?: ReadonlyArray<string>
             readonly targeting_custom_audience_names?: ReadonlyArray<string>
             readonly targeting_excluded_custom_audience_ids?: ReadonlyArray<string>
@@ -20507,7 +21277,7 @@ export type WaMexMAIBAWorkspaceValidateFragmentsResponse = {
             readonly targeting_age_min?: number
             readonly targeting_age_range?: unknown
             readonly targeting_as_signal?: unknown
-            readonly targeting_countries?: ReadonlyArray<string>
+            readonly targeting_countries?: unknown
             readonly targeting_custom_audience_ids?: ReadonlyArray<string>
             readonly targeting_custom_audience_names?: ReadonlyArray<string>
             readonly targeting_excluded_custom_audience_ids?: ReadonlyArray<string>
@@ -20532,6 +21302,18 @@ export type WaMexMAIBAWorkspaceValidateFragmentsResponse = {
             readonly error_code?: number
             readonly error_description?: string
         }>
+        readonly success?: boolean
+    }
+}
+
+export type WaMexMSHFlowTrackingUtilsGenerateFlowIdResponse = {
+    readonly xfb_msh_generate_flow_id?: {
+        readonly flow_id?: string
+    }
+}
+
+export type WaMexMSHFlowTrackingUtilsLogFlowEventResponse = {
+    readonly xfb_msh_log_flow_event?: {
         readonly success?: boolean
     }
 }
@@ -20978,7 +21760,7 @@ export type WaMexOrgAdminGraphQLOrgsResponse = {
             }
             readonly id?: string
             readonly is_member_directory_enabled?: boolean
-            readonly member_tag_options?: string
+            readonly member_tag_options?: unknown
             readonly members?: {
                 readonly count?: number
             }
@@ -21053,7 +21835,7 @@ export type WaMexOrgAdminGraphQLUpdateOrgResponse = {
             }
             readonly id?: string
             readonly is_member_directory_enabled?: boolean
-            readonly member_tag_options?: string
+            readonly member_tag_options?: unknown
             readonly members?: {
                 readonly count?: number
             }
@@ -21520,6 +22302,28 @@ export type WaMexQueryCatalogProductResponse = {
     }
 }
 
+export type WaMexQueryPendingSensitiveActionReviewsResponse = {
+    readonly xfb_pending_sensitive_action_reviews?: {
+        readonly edges?: ReadonlyArray<{
+            readonly node?: {
+                readonly __typename?: string
+                readonly action_type?: string
+                readonly approval_process?: unknown
+                readonly business?: {
+                    readonly id?: string
+                }
+                readonly id?: string
+                readonly if_viewer_can_approve?: {
+                    readonly __typename?: string
+                    readonly id?: string
+                }
+                readonly is_viewer_requestor?: boolean
+                readonly show_passkey_upsell_flow?: boolean
+            }
+        }>
+    }
+}
+
 export type WaMexQueryProductCollectionsResponse = {
     readonly xwa_product_catalog_get_collections?: {
         readonly __typename?: string
@@ -21859,6 +22663,141 @@ export type WaMexRecentCampaignsPaginationResponse = {
             }
         }
         readonly id?: string
+    }
+}
+
+export type WaMexRefreshSensitiveActionReviewResponse = {
+    readonly xfb_business_sensitive_action_review_by_id?: {
+        readonly __typename?: string
+        readonly business_role_request?: {
+            readonly can_viewer_manage_invite_result?: {
+                readonly did_pass_policy?: boolean
+                readonly reason_chain?: ReadonlyArray<{
+                    readonly name?: string
+                }>
+            }
+            readonly email?: string
+            readonly expirationTime?: unknown
+            readonly id?: string
+            readonly inviteTime?: unknown
+            readonly invite_origin?: unknown
+            readonly invitee?: {
+                readonly id?: string
+                readonly invitedUserId?: string
+            }
+            readonly inviterName?: unknown
+            readonly is_invitation_cancellable?: boolean
+            readonly is_invitation_resendable?: boolean
+            readonly link?: unknown
+            readonly ownerBusiness?: {
+                readonly id?: string
+                readonly name?: string
+            }
+            readonly pendingEmail?: unknown
+            readonly role_request_status?: string
+            readonly status?: string
+        }
+        readonly credit_allocation_config?: {
+            readonly extended_credit?: {
+                readonly __typename?: string
+                readonly display_text?: {
+                    readonly id_label?: string
+                    readonly name?: string
+                }
+                readonly id?: string
+                readonly owning_business?: {
+                    readonly id?: string
+                }
+                readonly pending_business_sars?: ReadonlyArray<{
+                    readonly action_type?: string
+                    readonly review_id?: string
+                    readonly review_type?: 'ENFORCEMENT' | 'REPORT' | 'RESPONSE_REPORT' | 'STATUS_REPORT'
+                }>
+            }
+            readonly id?: string
+        }
+        readonly id?: string
+        readonly reviewed_business_asset_group?: {
+            readonly id?: string
+        }
+        readonly status?: string
+        readonly target_business_user?: {
+            readonly has_admin_removal_under_integrity_review?: boolean
+            readonly has_permission_change_under_integrity_review?: boolean
+            readonly id?: string
+            readonly pending_business_sars?: ReadonlyArray<{
+                readonly action_type?: string
+                readonly review_id?: string
+                readonly review_type?: 'ENFORCEMENT' | 'REPORT' | 'RESPONSE_REPORT' | 'STATUS_REPORT'
+            }>
+        }
+    }
+}
+
+export type WaMexRejectBusinessSensitiveActionReviewResponse = {
+    readonly xfb_business_settings_reject_business_review_item?: {
+        readonly __typename?: string
+        readonly business_role_request?: {
+            readonly can_viewer_manage_invite_result?: {
+                readonly did_pass_policy?: boolean
+                readonly reason_chain?: ReadonlyArray<{
+                    readonly name?: string
+                }>
+            }
+            readonly email?: string
+            readonly expirationTime?: unknown
+            readonly id?: string
+            readonly inviteTime?: unknown
+            readonly invite_origin?: unknown
+            readonly invitee?: {
+                readonly id?: string
+                readonly invitedUserId?: string
+            }
+            readonly inviterName?: unknown
+            readonly is_invitation_cancellable?: boolean
+            readonly is_invitation_resendable?: boolean
+            readonly link?: unknown
+            readonly ownerBusiness?: {
+                readonly id?: string
+                readonly name?: string
+            }
+            readonly pendingEmail?: unknown
+            readonly role_request_status?: string
+            readonly status?: string
+        }
+        readonly credit_allocation_config?: {
+            readonly extended_credit?: {
+                readonly __typename?: string
+                readonly display_text?: {
+                    readonly id_label?: string
+                    readonly name?: string
+                }
+                readonly id?: string
+                readonly owning_business?: {
+                    readonly id?: string
+                }
+                readonly pending_business_sars?: ReadonlyArray<{
+                    readonly action_type?: string
+                    readonly review_id?: string
+                    readonly review_type?: 'ENFORCEMENT' | 'REPORT' | 'RESPONSE_REPORT' | 'STATUS_REPORT'
+                }>
+            }
+            readonly id?: string
+        }
+        readonly id?: string
+        readonly reviewed_business_asset_group?: {
+            readonly id?: string
+        }
+        readonly target_business_user?: {
+            readonly has_admin_removal_under_integrity_review?: boolean
+            readonly has_permission_change_under_integrity_review?: boolean
+            readonly id?: string
+            readonly pending_business_sars?: ReadonlyArray<{
+                readonly action_type?: string
+                readonly review_id?: string
+                readonly review_type?: 'ENFORCEMENT' | 'REPORT' | 'RESPONSE_REPORT' | 'STATUS_REPORT'
+            }>
+        }
     }
 }
 
@@ -23263,6 +24202,10 @@ export type WaMexWaffleXEResponse = {
     }
 }
 
+export type WaMexWhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaResponse = {
+    readonly xfb_evaluate_business_creation_captcha?: boolean
+}
+
 export type WaMexWhatsAppMarketingCampaignCustomerListPickerListsResponse = {
     readonly whatsAppBusinessAccount?: {
         readonly default_subscriber_pool_subscriber_lists?: {
@@ -23356,52 +24299,9 @@ export type WaMexWorkPublicIdentityFetchJobOrgsResponse = {
     }>
 }
 
-export type WaMexadsInformedCampaignCreationFetchPublishedPredictionsResponse = {
-    readonly xfb_informed_campaign_creation_prediction?: {
-        readonly __typename?: string
-    }
-}
-
 export type WaMexcreateAndUsePBTAResponse = {
     readonly xfb_create_page_backed_threads_accounts?: {
         readonly th_user_id?: string
-    }
-}
-
-export type WaMexfetchWebsiteMediaImageURLsResponse = {
-    readonly xfb_creative_metadata_website_media_fields?: {
-        readonly media?: ReadonlyArray<{
-            readonly background_clean?: unknown
-            readonly background_color?: string
-            readonly cluster_index?: number
-            readonly fanout_link?: unknown
-            readonly has_human_face?: boolean
-            readonly image_asset_fbid?: string
-            readonly image_blurry?: unknown
-            readonly image_description?: string
-            readonly image_hash?: string
-            readonly image_height?: number
-            readonly image_phash?: string
-            readonly image_sources?: unknown
-            readonly image_title?: string
-            readonly image_url?: string
-            readonly image_width?: number
-            readonly is_guardrail_pass?: boolean
-            readonly is_human_and_product?: boolean
-            readonly is_human_and_service?: boolean
-            readonly is_icon?: boolean
-            readonly is_illustration?: boolean
-            readonly is_immersive_product?: boolean
-            readonly is_landscape?: boolean
-            readonly is_logo?: boolean
-            readonly is_og_image?: boolean
-            readonly is_photo_collage?: boolean
-            readonly is_poster?: boolean
-            readonly is_product_focus?: boolean
-            readonly is_text_wall?: boolean
-            readonly text_heavy?: unknown
-            readonly user_sentiment?: unknown
-        }>
     }
 }
 
@@ -23426,10 +24326,6 @@ export type WaMexmarkMAIBAFabRecommendationToastsReadResponse = {
             readonly read_time?: string
         }>
     }
-}
-
-export type WaMexnavigateToProductInsightsWithDefaultTabResponse = {
-    readonly default_tab?: unknown
 }
 
 export type WaMexrefetchMAIBAPendingMessagesResponse = {
@@ -24288,6 +25184,12 @@ export type WaMexrefetchMAIBAPlatformPendingMessagesResponse = {
     }
 }
 
+export type WaMexuseAcceptTermsOfServiceResponse = {
+    readonly xfb_whatsapp_business_mm_in_am_terms_of_service?: {
+        readonly success?: boolean
+    }
+}
+
 export type WaMexuseAdsAutoAddBrandLogoAddLogoResponse = {
     readonly xfb_add_advertiser_brand_brain_logo_image?: {
         readonly all_brand_logos?: ReadonlyArray<{
@@ -24386,6 +25288,170 @@ export type WaMexuseBillingNextAvailableActionsResponse = {
     }
 }
 
+export type WaMexuseBillingWriteCheckResponse = {
+    readonly pay_payment_account?: {
+        readonly __typename?: string
+        readonly billable_account?: {
+            readonly __typename?: string
+            readonly billing_permissions?: string
+            readonly id?: string
+        }
+        readonly id?: string
+    }
+}
+
+export type WaMexuseBizKitBusinessProfileResponse = {
+    readonly business?: {
+        readonly id?: string
+        readonly is_bps_enabled_for_non_es_ui?: boolean
+        readonly is_delete_with_messaging_accounts_enabled?: boolean
+        readonly is_standalone_messaging_account_enabled?: boolean
+        readonly name?: string
+        readonly profile_picture?: {
+            readonly uri?: string
+        }
+    }
+}
+
+export type WaMexuseBizKitSettingsPageCategorySearchSourceResponse = {
+    readonly page_creation_category_typeahead_search?: {
+        readonly results?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly category_id?: string
+                readonly category_name?: string
+            }>
+        }
+    }
+}
+
+export type WaMexuseCheckIfPhoneNumberNeedsVerificationResponse = {
+    readonly xfb_business_messaging_check_if_phone_number_needs_verification_to_link_to_page?: {
+        readonly needs_verification?: boolean
+        readonly phone_number_id?: string
+        readonly phone_number_type?: string
+        readonly waba_id?: string
+    }
+}
+
+export type WaMexuseCheckPhoneNumberEligibilityResponse = {
+    readonly xfb_check_whatsapp_phone_number_onboarding_eligibility?: {
+        readonly bsp_name?: string
+        readonly can_coexist?: boolean
+        readonly can_migrate?: boolean
+        readonly can_onboard_automatic_event?: boolean
+        readonly can_register?: boolean
+        readonly eligibility_block_code?: string
+        readonly eligibility_block_description?: string
+        readonly has_two_fac_enabled?: boolean
+        readonly is_companion_paired?: boolean
+        readonly is_deregistered_owned_by_viewer?: boolean
+        readonly is_in_use_by_other_partner_app?: boolean
+        readonly is_migration_eligible_to_same_bm?: boolean
+        readonly is_same_partner_reonboard?: boolean
+        readonly is_smb_number?: boolean
+        readonly is_viewer_admin_of_source_bm?: boolean
+        readonly is_waba_shared_with_other_partner?: boolean
+        readonly normalized_phone_number?: string
+        readonly profile_category?: string
+        readonly profile_description?: string
+        readonly profile_name?: string
+        readonly profile_pic_uri?: string
+        readonly profile_waba_id?: string
+        readonly profile_waba_owner_business_id?: string
+        readonly profile_website?: unknown
+        readonly skip_otp_for_partner_migration?: boolean
+        readonly skip_otp_for_preverified_number?: boolean
+        readonly skip_waba_claiming?: boolean
+    }
+}
+
+export type WaMexuseCheckWhatsAppPhoneNumberCoexistenceEligibilityResponse = {
+    readonly xfb_check_whatsapp_phone_number_coexistence_eligibility?: {
+        readonly can_coexist?: boolean
+        readonly capi_companion_paired?: boolean
+        readonly has_payment_account?: boolean
+        readonly is_multi_product?: boolean
+        readonly is_partner_switching_alpha?: boolean
+        readonly is_profile_waba_owned_by_end_user_business?: boolean
+        readonly is_viewer_member_of_profile_waba_owner?: boolean
+        readonly normalized_phone_number?: string
+        readonly phone_profile_id?: string
+        readonly profile_category?: string
+        readonly profile_description?: string
+        readonly profile_name?: string
+        readonly profile_pic_uri?: string
+        readonly profile_waba_id?: string
+        readonly profile_waba_owner_business_id?: string
+        readonly profile_website?: unknown
+        readonly should_migrate_to_wame?: boolean
+        readonly simplified_coexistence_onboarding?: boolean
+        readonly skip_waba_claiming?: boolean
+        readonly timezone?: unknown
+    }
+}
+
+export type WaMexuseCompleteExistingWhatsAppBusinessAccountSetupResponse = {
+    readonly xfb_complete_existing_whatsapp_business_on_ads_manager_setup?: {
+        readonly success?: boolean
+    }
+}
+
+export type WaMexuseCreateChildWabaForOnboardingResponse = {
+    readonly xfb_create_child_whatsapp_business_account_for_onboarding?: {
+        readonly id?: string
+        readonly name?: string
+        readonly parent?: {
+            readonly id?: string
+        }
+    }
+}
+
+export type WaMexuseCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountResponse = {
+    readonly xfb_create_whatsapp_business_api_account?: {
+        readonly client_mutation_id?: string
+        readonly is_newly_created?: boolean
+        readonly whatsapp_business_account?: {
+            readonly billing_payment_account?: {
+                readonly __typename?: string
+                readonly id?: string
+            }
+            readonly id?: string
+            readonly name?: string
+        }
+    }
+}
+
+export type WaMexuseCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberResponse = {
+    readonly xfb_create_whatsapp_business_phone_number?: {
+        readonly allow_transfer?: boolean
+        readonly client_mutation_id?: string
+        readonly is_verified?: boolean
+        readonly phone_number?: {
+            readonly id?: string
+            readonly status?: string
+        }
+    }
+}
+
+export type WaMexuseCreateWhatsAppBusinessPublicTestPhoneNumberResponse = {
+    readonly xfb_create_whatsapp_business_public_test_phone_number?: {
+        readonly client_mutation_id?: string
+        readonly phone_number?: {
+            readonly country_code?: string
+            readonly display_phone_number?: string
+            readonly id?: string
+            readonly national_phone_number?: string
+        }
+    }
+}
+
+export type WaMexuseDeleteWhatsAppBusinessAccountResponse = {
+    readonly xfb_delete_whatsapp_business_account?: {
+        readonly success?: boolean
+        readonly waba_id?: string
+    }
+}
+
 export type WaMexuseDisableComposerBeforeMAIBARespondsResponse = {
     readonly is_maiba_bot_active?: boolean
 }
@@ -24469,6 +25535,54 @@ export type WaMexuseGenerateAdsTableActionsResponse = {
     }
 }
 
+export type WaMexuseGetPhoneNumbersUnderWabaLazyLoadResponse = {
+    readonly node?: {
+        readonly __typename?: string
+        readonly id?: string
+        readonly phone_numbers?: {
+            readonly nodes?: ReadonlyArray<{
+                readonly code_verification_status?: 'VERIFIED'
+                readonly country_code?: string
+                readonly display_name?: string
+                readonly display_phone_number?: string
+                readonly id?: string
+                readonly status?: string
+            }>
+        }
+    }
+}
+
+export type WaMexuseGetWhatsAppAdsManagerBusinessAccountDataResponse = {
+    readonly fetch__AdBusiness?: {
+        readonly business_profile?: {
+            readonly country?: string
+            readonly id?: string
+            readonly legal_name?: string
+            readonly website_url?: string
+        }
+        readonly id?: string
+        readonly name?: string
+        readonly primary_page?: {
+            readonly category_name?: string
+            readonly id?: string
+        }
+        readonly profile_picture?: {
+            readonly height?: number
+            readonly uri?: string
+            readonly width?: number
+        }
+    }
+}
+
+export type WaMexuseInviteBusinessUsersResponse = {
+    readonly business_settings_invite_business_users?: {
+        readonly business_role_requests?: ReadonlyArray<{
+            readonly id?: string
+            readonly invited_email?: string
+        }>
+    }
+}
+
 export type WaMexuseIsCreativeTestingCampaignGroupSelectionResponse = {
     readonly xfb_ad_creative_testing_config_for_campaign_group?: {
         readonly __typename?: string
@@ -24481,6 +25595,12 @@ export type WaMexuseIsMessengerPlatformBotResponse = {
         readonly __typename?: string
         readonly id?: string
         readonly is_messenger_platform_bot?: boolean
+    }
+}
+
+export type WaMexuseLinkWhatsAppPhoneNumberToPageResponse = {
+    readonly xfb_business_messaging_link_whatsapp_phone_number_to_page?: {
+        readonly success?: boolean
     }
 }
 
@@ -24570,7 +25690,7 @@ export type WaMexuseMAIBABusinessSetupPageClaimCheckResponse = {
     readonly page?: {
         readonly __typename?: string
         readonly id?: string
-        readonly permission_to_claim_to_business?: unknown
+        readonly permission_to_claim_to_business?: string
     }
 }
 
@@ -25163,6 +26283,12 @@ export type WaMexuseMAIBAViewProactiveSummaryResponse = {
     }
 }
 
+export type WaMexuseOnboardWABAOnFirstPartyProductResponse = {
+    readonly xfb_onboard_whatsapp_business_on_first_party_product?: {
+        readonly success?: boolean
+    }
+}
+
 export type WaMexusePasskeyUpsellEligibilityCheckResponse = {
     readonly xfb_upsell_passkey_post_reauth?: boolean
 }
@@ -25185,10 +26311,68 @@ export type WaMexusePreloadMAIBAChatOnReadySeymourGreetingResponse = {
     }
 }
 
+export type WaMexuseRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeResponse = {
+    readonly xfb_request_whatsapp_business_phone_number_verification_code?: {
+        readonly client_mutation_id?: string
+        readonly error_msg?: string
+        readonly retry_after?: unknown
+        readonly success?: boolean
+    }
+}
+
+export type WaMexuseShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessageResponse = {
+    readonly xfb_should_wa_linking_flow_show_mv_warning_msg?: {
+        readonly should_show?: boolean
+    }
+}
+
 export type WaMexuseSummarizeAdsTableActionsResponse = {
     readonly summarize_ads_table_actions?: {
         readonly summary?: string
         readonly summary_engine_run_id?: string
+    }
+}
+
+export type WaMexuseUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccountResponse = {
+    readonly xfb_unlink_whatsapp_smb_account?: {
+        readonly client_mutation_id?: string
+    }
+}
+
+export type WaMexuseUpdateMetaBusinessAccountMutation_MetaBusinessAccountResponse = {
+    readonly xfb_update_meta_business_account?: {
+        readonly page_linked_successfully?: unknown
+        readonly updated_business_profile?: unknown
+    }
+}
+
+export type WaMexuseUserNonce_nonceResponse = {
+    readonly gen_user_nonce?: {
+        readonly nonce?: string
+        readonly nonce_account_id?: string
+    }
+}
+
+export type WaMexuseValidateWhatsAppBusinessDisplayNameResponse = {
+    readonly result?: {
+        readonly error_message?: string
+        readonly is_valid?: boolean
+    }
+}
+
+export type WaMexuseVerifyWhatsAppBusinessInfoResponse = {
+    readonly xfb_verify_whatsapp_business_info?: {
+        readonly is_whatsapp_business_name_valid?: boolean
+    }
+}
+
+export type WaMexuseVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeResponse = {
+    readonly xfb_verify_whatsapp_business_phone_number_verification_code?: {
+        readonly client_mutation_id?: string
+        readonly error_msg?: string
+        readonly needs_status_check?: boolean
+        readonly retry_after?: number
+        readonly success?: boolean
     }
 }
 
@@ -25278,6 +26462,80 @@ export type WaMexuseWAWebSmartComposerReportUsedResponse = {
     }
 }
 
+export type WaMexuseWhatsAppBizxPlatformGetBusinessInformationResponse = {
+    readonly xfb_whatsapp_business_profile_info?: {
+        readonly address?: {
+            readonly city?: string
+            readonly country?: string
+            readonly postalCode?: unknown
+            readonly state?: string
+            readonly street1?: string
+            readonly street2?: string
+        }
+        readonly business?: {
+            readonly id?: string
+            readonly is_gk_enabled_bps?: boolean
+            readonly is_gk_enabled_coex_partner_pma_creation?: boolean
+            readonly is_gk_enabled_wame_migration?: boolean
+        }
+        readonly canEditScreeningFields?: unknown
+        readonly email?: string
+        readonly isOnlineGamblingLicenseVerificationCompleted?: unknown
+        readonly is_mbs_paid_messaging_split_save_enabled?: boolean
+        readonly legalName?: string
+        readonly verificationStatus?: string
+        readonly website?: string
+    }
+}
+
+export type WaMexuseWhatsAppBusinessCreationCaptchaChallengeValidationResponse = {
+    readonly xfb_evaluate_business_creation_captcha_challenge?: unknown
+}
+
+export type WaMexuseWhatsAppBusinessDisplayNamePreCheckResponse = {
+    readonly result?: {
+        readonly status?: string
+    }
+}
+
+export type WaMexuseWhatsAppBusinessGKCheckPromiseResponse = {
+    readonly xfb_whatsapp_business_gk_check?: boolean
+}
+
+export type WaMexuseWhatsAppBusinessPhoneNumberPreOnboardingCheckResponse = {
+    readonly result?: {
+        readonly can_reuse?: boolean
+        readonly error_message_fbt?: string
+        readonly is_valid?: boolean
+        readonly phone_profile_id?: string
+        readonly reuse_business_name?: string
+        readonly reuse_waba_id?: string
+    }
+}
+
+export type WaMexuseWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusResponse = {
+    readonly xfb_whatsapp_business_registration_status?: {
+        readonly error?: {
+            readonly code?: string
+            readonly cta?: unknown
+            readonly cta_link?: unknown
+            readonly message?: string
+        }
+        readonly error_msg?: string
+        readonly status?: string
+        readonly success?: boolean
+    }
+}
+
+export type WaMexuseWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationResponse = {
+    readonly xfb_create_whatsapp_business_virtual_phone_number?: {
+        readonly client_mutation_id?: string
+        readonly current_status_id?: string
+        readonly display_phone_number?: string
+        readonly success?: boolean
+    }
+}
+
 export type WaMexwarmMAIBAR23ContextBundleResponse = {
     readonly maiba_warm_up_r23_context_bundle?: unknown
 }
@@ -25313,7 +26571,6 @@ export interface WaMexOperationResponses {
     readonly AdsBusinessWhatsAppBusinessAccountProviderPluginBSP: WaMexAdsBusinessWhatsAppBusinessAccountProviderPluginBSPResponse
     readonly AdsCreativeInsightsVideoPlayer: WaMexAdsCreativeInsightsVideoPlayerResponse
     readonly AdsDaisyChainWhatsAppFromInstagramStoreSourceServer: WaMexAdsDaisyChainWhatsAppFromInstagramStoreSourceServerResponse
-    readonly AdsDraftRealtimeSubscription: WaMexAdsDraftRealtimeSubscriptionResponse
     readonly AdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignName: WaMexAdsExperimentsPortfolioOptimizerCompletedWithResultContainerCampaignNameResponse
     readonly AdsExperimentsPortfolioOptimizerReportContainer: WaMexAdsExperimentsPortfolioOptimizerReportContainerResponse
     readonly AdsExperimentsTestDetails: WaMexAdsExperimentsTestDetailsResponse
@@ -25344,7 +26601,6 @@ export interface WaMexOperationResponses {
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier1V2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier1V2ServerResponse
     readonly AdsMgmtCampaignGroupDynamicStoreSourceTier2Server: WaMexAdsMgmtCampaignGroupDynamicStoreSourceTier2ServerResponse
     readonly AdsPETypeAheadAutoSuggestedLabelFilterSearchSource: WaMexAdsPETypeAheadAutoSuggestedLabelFilterSearchSourceResponse
-    readonly AdsPLRAlphaBetaCheckUtilLogEntryPointExposure: WaMexAdsPLRAlphaBetaCheckUtilLogEntryPointExposureResponse
     readonly AdsPageInstagramAccountStoreSourceServer: WaMexAdsPageInstagramAccountStoreSourceServerResponse
     readonly AdsPageStoreSourceServer: WaMexAdsPageStoreSourceServerResponse
     readonly AdsPlayableHeatmapPerfSumWidget: WaMexAdsPlayableHeatmapPerfSumWidgetResponse
@@ -25381,6 +26637,7 @@ export interface WaMexOperationResponses {
     readonly Auto2CreativeIdentityUtilsDefaultIGForPage: WaMexAuto2CreativeIdentityUtilsDefaultIGForPageResponse
     readonly Auto2CreativeIdentityUtilsIGAccounts: WaMexAuto2CreativeIdentityUtilsIGAccountsResponse
     readonly Auto2CreativeIdentityUtilsPages: WaMexAuto2CreativeIdentityUtilsPagesResponse
+    readonly BIActorBasicSpoke: WaMexBIActorBasicSpokeResponse
     readonly BPAccessTokenAndSessionCookies: WaMexBPAccessTokenAndSessionCookiesResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetch: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefetchResponse
     readonly BSHAdsAIWidgetSuggestedPromptSectionIssueContextRefresh: WaMexBSHAdsAIWidgetSuggestedPromptSectionIssueContextRefreshResponse
@@ -25393,6 +26650,24 @@ export interface WaMexOperationResponses {
     readonly BizGetPriceTiers: WaMexBizGetPriceTiersResponse
     readonly BizGetProfileShimlinks: WaMexBizGetProfileShimlinksResponse
     readonly BizGraphQLRefreshCart: WaMexBizGraphQLRefreshCartResponse
+    readonly BizKitSettingsClaimPage: WaMexBizKitSettingsClaimPageResponse
+    readonly BizKitSettingsClaimPageAdsManagerUpsellCard: WaMexBizKitSettingsClaimPageAdsManagerUpsellCardResponse
+    readonly BizKitSettingsClaimPageCompleteStep: WaMexBizKitSettingsClaimPageCompleteStepResponse
+    readonly BizKitSettingsClaimPageConfirmStep: WaMexBizKitSettingsClaimPageConfirmStepResponse
+    readonly BizKitSettingsClaimPageConfirmStepContent: WaMexBizKitSettingsClaimPageConfirmStepContentResponse
+    readonly BizKitSettingsClaimPageInvitePeopleList: WaMexBizKitSettingsClaimPageInvitePeopleListResponse
+    readonly BizKitSettingsClaimPagePortfolioMovementPanel: WaMexBizKitSettingsClaimPagePortfolioMovementPanelResponse
+    readonly BizKitSettingsClaimPageRemovePeopleStep: WaMexBizKitSettingsClaimPageRemovePeopleStepResponse
+    readonly BizKitSettingsClaimPageSelectionTypeahead: WaMexBizKitSettingsClaimPageSelectionTypeaheadResponse
+    readonly BizKitSettingsClaimPageStepperModal: WaMexBizKitSettingsClaimPageStepperModalResponse
+    readonly BizKitSettingsClaimPageStepperModalForwardFixV2: WaMexBizKitSettingsClaimPageStepperModalForwardFixV2Response
+    readonly BizKitSettingsClaimPageStepperModalQuery: WaMexBizKitSettingsClaimPageStepperModalQueryResponse
+    readonly BizKitSettingsCreateAdditionalProfilePlus: WaMexBizKitSettingsCreateAdditionalProfilePlusResponse
+    readonly BizKitSettingsCreateMMADirectAssetClaimRequest: WaMexBizKitSettingsCreateMMADirectAssetClaimRequestResponse
+    readonly BizKitSettingsCreateMMAPageClaimRequest: WaMexBizKitSettingsCreateMMAPageClaimRequestResponse
+    readonly BizKitSettingsCreatePageCompleteStep: WaMexBizKitSettingsCreatePageCompleteStepResponse
+    readonly BizKitSettingsCreatePageModal: WaMexBizKitSettingsCreatePageModalResponse
+    readonly BizKitSettingsSetReviewStatusForIGBusinessUser: WaMexBizKitSettingsSetReviewStatusForIGBusinessUserResponse
     readonly BizProfileAddressAutocomplete: WaMexBizProfileAddressAutocompleteResponse
     readonly BizProfileFacebookConnectPageJobConnect: WaMexBizProfileFacebookConnectPageJobConnectResponse
     readonly BizProfileFacebookConnectPageJobProof: WaMexBizProfileFacebookConnectPageJobProofResponse
@@ -25406,6 +26681,7 @@ export interface WaMexOperationResponses {
     readonly BrResolvePaymentAccountLink: WaMexBrResolvePaymentAccountLinkResponse
     readonly BusinessWebPageCreate: WaMexBusinessWebPageCreateResponse
     readonly BusinessWebPageDelete: WaMexBusinessWebPageDeleteResponse
+    readonly CASDBusinessLinkBlockingDisclosuresAccept: WaMexCASDBusinessLinkBlockingDisclosuresAcceptResponse
     readonly CTXChatBuilderDialogContainerUtils: WaMexCTXChatBuilderDialogContainerUtilsResponse
     readonly CTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModal: WaMexCTXChatBuilderWAFlowsUtilsWAMFlowsCTWAEditorModalResponse
     readonly CachedToken: WaMexCachedTokenResponse
@@ -25430,6 +26706,7 @@ export interface WaMexOperationResponses {
     readonly ContactManagerCustomerProfileUpsert: WaMexContactManagerCustomerProfileUpsertResponse
     readonly ContactManagerCustomerProfiles: WaMexContactManagerCustomerProfilesResponse
     readonly ContactsDeltaSync: WaMexContactsDeltaSyncResponse
+    readonly ConversionsAPIMarketerOnboardingFlowContainer: WaMexConversionsAPIMarketerOnboardingFlowContainerResponse
     readonly CreateEnforcementAppeal: WaMexCreateEnforcementAppealResponse
     readonly CreateInviteCode: WaMexCreateInviteCodeResponse
     readonly CreateLabyrinthBackup: WaMexCreateLabyrinthBackupResponse
@@ -25486,7 +26763,6 @@ export interface WaMexOperationResponses {
     readonly FetchGroupMembershipFormForJoinJobInvite: WaMexFetchGroupMembershipFormForJoinJobInviteResponse
     readonly FetchGroupMembershipFormForJoinJobLinked: WaMexFetchGroupMembershipFormForJoinJobLinkedResponse
     readonly FetchIntegritySignals: WaMexFetchIntegritySignalsResponse
-    readonly FetchIntelligentComponentsDataRelay: WaMexFetchIntelligentComponentsDataRelayResponse
     readonly FetchLabyrinthEpochChain: WaMexFetchLabyrinthEpochChainResponse
     readonly FetchLabyrinthEpochDevices: WaMexFetchLabyrinthEpochDevicesResponse
     readonly FetchLinkedGroupInfo: WaMexFetchLinkedGroupInfoResponse
@@ -25526,6 +26802,8 @@ export interface WaMexOperationResponses {
     readonly FetchTextStatusList: WaMexFetchTextStatusListResponse
     readonly FetchWassBotListProfilesGQL: WaMexFetchWassBotListProfilesGQLResponse
     readonly FetchWassBotProfileGQL: WaMexFetchWassBotProfileGQLResponse
+    readonly GenericBusinessReviewEmailVerificationWizard: WaMexGenericBusinessReviewEmailVerificationWizardResponse
+    readonly GeoCASDBusinessLinkBlockingDisclosuresContainer: WaMexGeoCASDBusinessLinkBlockingDisclosuresContainerResponse
     readonly GetAccessTokenFromOIDCCode: WaMexGetAccessTokenFromOIDCCodeResponse
     readonly GetAccountNonce: WaMexGetAccountNonceResponse
     readonly GetDsbInfo: WaMexGetDsbInfoResponse
@@ -25695,6 +26973,8 @@ export interface WaMexOperationResponses {
     readonly MAIBAWhatsAppAccountSelectorPagination: WaMexMAIBAWhatsAppAccountSelectorPaginationResponse
     readonly MAIBAWorkspaceApplyBatch: WaMexMAIBAWorkspaceApplyBatchResponse
     readonly MAIBAWorkspaceValidateFragments: WaMexMAIBAWorkspaceValidateFragmentsResponse
+    readonly MSHFlowTrackingUtilsGenerateFlowId: WaMexMSHFlowTrackingUtilsGenerateFlowIdResponse
+    readonly MSHFlowTrackingUtilsLogFlowEvent: WaMexMSHFlowTrackingUtilsLogFlowEventResponse
     readonly MarketingMessagesHighTrustDataStoreLoader: WaMexMarketingMessagesHighTrustDataStoreLoaderResponse
     readonly MetaOnePinUpsellRegistration: WaMexMetaOnePinUpsellRegistrationResponse
     readonly MetaPayVaultInitialize: WaMexMetaPayVaultInitializeResponse
@@ -25756,12 +27036,15 @@ export interface WaMexOperationResponses {
     readonly QueryCatalog: WaMexQueryCatalogResponse
     readonly QueryCatalogHasCategories: WaMexQueryCatalogHasCategoriesResponse
     readonly QueryCatalogProduct: WaMexQueryCatalogProductResponse
+    readonly QueryPendingSensitiveActionReviews: WaMexQueryPendingSensitiveActionReviewsResponse
     readonly QueryProductCollections: WaMexQueryProductCollectionsResponse
     readonly QueryProductListCatalog: WaMexQueryProductListCatalogResponse
     readonly QueryProductSingleCollection: WaMexQueryProductSingleCollectionResponse
     readonly QuerySubgroupParticipantCount: WaMexQuerySubgroupParticipantCountResponse
     readonly QuickPromotionAction: WaMexQuickPromotionActionResponse
     readonly RecentCampaignsPagination: WaMexRecentCampaignsPaginationResponse
+    readonly RefreshSensitiveActionReview: WaMexRefreshSensitiveActionReviewResponse
+    readonly RejectBusinessSensitiveActionReview: WaMexRejectBusinessSensitiveActionReviewResponse
     readonly ReportProduct: WaMexReportProductResponse
     readonly RequestClientLogsForBug: WaMexRequestClientLogsForBugResponse
     readonly RequestOTE: WaMexRequestOTEResponse
@@ -25837,21 +27120,20 @@ export interface WaMexOperationResponses {
     readonly WaffleFXServiceDataQueryV2: WaMexWaffleFXServiceDataQueryV2Response
     readonly WaffleFXWAMOUpdateUOOM: WaMexWaffleFXWAMOUpdateUOOMResponse
     readonly WaffleXE: WaMexWaffleXEResponse
+    readonly WhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptcha: WaMexWhatsAppBizxPlatformPhoneProfileContainer_useEvaluateBusinessCreationCaptchaResponse
     readonly WhatsAppMarketingCampaignCustomerListPickerLists: WaMexWhatsAppMarketingCampaignCustomerListPickerListsResponse
     readonly WorkDirectoryFetchMemberProfile: WaMexWorkDirectoryFetchMemberProfileResponse
     readonly WorkDirectoryFetchMembers: WaMexWorkDirectoryFetchMembersResponse
     readonly WorkHoursSave: WaMexWorkHoursSaveResponse
     readonly WorkPublicIdentityFetchJobContacts: WaMexWorkPublicIdentityFetchJobContactsResponse
     readonly WorkPublicIdentityFetchJobOrgs: WaMexWorkPublicIdentityFetchJobOrgsResponse
-    readonly adsInformedCampaignCreationFetchPublishedPredictions: WaMexadsInformedCampaignCreationFetchPublishedPredictionsResponse
     readonly createAndUsePBTA: WaMexcreateAndUsePBTAResponse
-    readonly fetchWebsiteMediaImageURLs: WaMexfetchWebsiteMediaImageURLsResponse
     readonly makeA2UIBusinessNameValidator: WaMexmakeA2UIBusinessNameValidatorResponse
     readonly makeA2UIPageNameValidator: WaMexmakeA2UIPageNameValidatorResponse
     readonly markMAIBAFabRecommendationToastsRead: WaMexmarkMAIBAFabRecommendationToastsReadResponse
-    readonly navigateToProductInsightsWithDefaultTab: WaMexnavigateToProductInsightsWithDefaultTabResponse
     readonly refetchMAIBAPendingMessages: WaMexrefetchMAIBAPendingMessagesResponse
     readonly refetchMAIBAPlatformPendingMessages: WaMexrefetchMAIBAPlatformPendingMessagesResponse
+    readonly useAcceptTermsOfService: WaMexuseAcceptTermsOfServiceResponse
     readonly useAdsAutoAddBrandLogoAddLogo: WaMexuseAdsAutoAddBrandLogoAddLogoResponse
     readonly useAdsRBCuratedReportCTMRateCalculations: WaMexuseAdsRBCuratedReportCTMRateCalculationsResponse
     readonly useAuthenticityIXTA2UINext: WaMexuseAuthenticityIXTA2UINextResponse
@@ -25859,13 +27141,29 @@ export interface WaMexOperationResponses {
     readonly useBMSupportIsAIChatSession: WaMexuseBMSupportIsAIChatSessionResponse
     readonly useBillingAdsManagerAppUpsell: WaMexuseBillingAdsManagerAppUpsellResponse
     readonly useBillingNextAvailableActions: WaMexuseBillingNextAvailableActionsResponse
+    readonly useBillingWriteCheck: WaMexuseBillingWriteCheckResponse
+    readonly useBizKitBusinessProfile: WaMexuseBizKitBusinessProfileResponse
+    readonly useBizKitSettingsPageCategorySearchSource: WaMexuseBizKitSettingsPageCategorySearchSourceResponse
+    readonly useCheckIfPhoneNumberNeedsVerification: WaMexuseCheckIfPhoneNumberNeedsVerificationResponse
+    readonly useCheckPhoneNumberEligibility: WaMexuseCheckPhoneNumberEligibilityResponse
+    readonly useCheckWhatsAppPhoneNumberCoexistenceEligibility: WaMexuseCheckWhatsAppPhoneNumberCoexistenceEligibilityResponse
+    readonly useCompleteExistingWhatsAppBusinessAccountSetup: WaMexuseCompleteExistingWhatsAppBusinessAccountSetupResponse
+    readonly useCreateChildWabaForOnboarding: WaMexuseCreateChildWabaForOnboardingResponse
+    readonly useCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccount: WaMexuseCreateWhatsAppBusinessAPIAccountMutation_CreateWhatsAppBusinessAPIAccountResponse
+    readonly useCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumber: WaMexuseCreateWhatsAppBusinessAPIPhoneNumberMutation_CreateWhatsappBusinessPhoneNumberResponse
+    readonly useCreateWhatsAppBusinessPublicTestPhoneNumber: WaMexuseCreateWhatsAppBusinessPublicTestPhoneNumberResponse
+    readonly useDeleteWhatsAppBusinessAccount: WaMexuseDeleteWhatsAppBusinessAccountResponse
     readonly useDisableComposerBeforeMAIBAResponds: WaMexuseDisableComposerBeforeMAIBARespondsResponse
     readonly useFetchAdAccountsForL4Context: WaMexuseFetchAdAccountsForL4ContextResponse
     readonly useFetchAdAccountsNameById: WaMexuseFetchAdAccountsNameByIdResponse
     readonly useFlowJSONValidationLibrary: WaMexuseFlowJSONValidationLibraryResponse
     readonly useGenerateAdsTableActions: WaMexuseGenerateAdsTableActionsResponse
+    readonly useGetPhoneNumbersUnderWabaLazyLoad: WaMexuseGetPhoneNumbersUnderWabaLazyLoadResponse
+    readonly useGetWhatsAppAdsManagerBusinessAccountData: WaMexuseGetWhatsAppAdsManagerBusinessAccountDataResponse
+    readonly useInviteBusinessUsers: WaMexuseInviteBusinessUsersResponse
     readonly useIsCreativeTestingCampaignGroupSelection: WaMexuseIsCreativeTestingCampaignGroupSelectionResponse
     readonly useIsMessengerPlatformBot: WaMexuseIsMessengerPlatformBotResponse
+    readonly useLinkWhatsAppPhoneNumberToPage: WaMexuseLinkWhatsAppPhoneNumberToPageResponse
     readonly useMAIBAAcknowledgeActionNeededExecution: WaMexuseMAIBAAcknowledgeActionNeededExecutionResponse
     readonly useMAIBAAnomalyInsight: WaMexuseMAIBAAnomalyInsightResponse
     readonly useMAIBABudgetInsightV2: WaMexuseMAIBABudgetInsightV2Response
@@ -25918,10 +27216,19 @@ export interface WaMexOperationResponses {
     readonly useMAIBASummaryData: WaMexuseMAIBASummaryDataResponse
     readonly useMAIBAViewAllRecsFromOSPill: WaMexuseMAIBAViewAllRecsFromOSPillResponse
     readonly useMAIBAViewProactiveSummary: WaMexuseMAIBAViewProactiveSummaryResponse
+    readonly useOnboardWABAOnFirstPartyProduct: WaMexuseOnboardWABAOnFirstPartyProductResponse
     readonly usePasskeyUpsellEligibilityCheck: WaMexusePasskeyUpsellEligibilityCheckResponse
     readonly usePreloadMAIBAChatOnReady: WaMexusePreloadMAIBAChatOnReadyResponse
     readonly usePreloadMAIBAChatOnReadySeymourGreeting: WaMexusePreloadMAIBAChatOnReadySeymourGreetingResponse
+    readonly useRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCode: WaMexuseRequestWhatsAppBusinessPhoneVerificationCodeMutation_RequestWhatsAppBusinessPhoneVerificationCodeResponse
+    readonly useShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessage: WaMexuseShouldShowMetaVerifiedWarningMessageQuery_ShouldShowMetaVerifiedWarningMessageResponse
     readonly useSummarizeAdsTableActions: WaMexuseSummarizeAdsTableActionsResponse
+    readonly useUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccount: WaMexuseUnlinkWhatsAppSMBAccountMutation_UnlinkWhatsAppSMBAccountResponse
+    readonly useUpdateMetaBusinessAccountMutation_MetaBusinessAccount: WaMexuseUpdateMetaBusinessAccountMutation_MetaBusinessAccountResponse
+    readonly useUserNonce_nonce: WaMexuseUserNonce_nonceResponse
+    readonly useValidateWhatsAppBusinessDisplayName: WaMexuseValidateWhatsAppBusinessDisplayNameResponse
+    readonly useVerifyWhatsAppBusinessInfo: WaMexuseVerifyWhatsAppBusinessInfoResponse
+    readonly useVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCode: WaMexuseVerifyWhatsAppBusinessPhoneVerificationCodeMutation_VerifyWhatsAppBusinessPhoneVerificationCodeResponse
     readonly useVersionControlChartData: WaMexuseVersionControlChartDataResponse
     readonly useVersionControlChartDataDayBreakdown: WaMexuseVersionControlChartDataDayBreakdownResponse
     readonly useWAWebEstimatedDailyReach: WaMexuseWAWebEstimatedDailyReachResponse
@@ -25929,5 +27236,12 @@ export interface WaMexOperationResponses {
     readonly useWAWebSmartComposerCoachSuggestedReply: WaMexuseWAWebSmartComposerCoachSuggestedReplyResponse
     readonly useWAWebSmartComposerReportThreadEvent: WaMexuseWAWebSmartComposerReportThreadEventResponse
     readonly useWAWebSmartComposerReportUsed: WaMexuseWAWebSmartComposerReportUsedResponse
+    readonly useWhatsAppBizxPlatformGetBusinessInformation: WaMexuseWhatsAppBizxPlatformGetBusinessInformationResponse
+    readonly useWhatsAppBusinessCreationCaptchaChallengeValidation: WaMexuseWhatsAppBusinessCreationCaptchaChallengeValidationResponse
+    readonly useWhatsAppBusinessDisplayNamePreCheck: WaMexuseWhatsAppBusinessDisplayNamePreCheckResponse
+    readonly useWhatsAppBusinessGKCheckPromise: WaMexuseWhatsAppBusinessGKCheckPromiseResponse
+    readonly useWhatsAppBusinessPhoneNumberPreOnboardingCheck: WaMexuseWhatsAppBusinessPhoneNumberPreOnboardingCheckResponse
+    readonly useWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatus: WaMexuseWhatsAppBusinessRegistrationStatusQuery_WhatsAppBusinessRegistrationStatusResponse
+    readonly useWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreation: WaMexuseWhatsAppBusinessVirtualNumberCreationMutation_PhoneProfileCreationResponse
     readonly warmMAIBAR23ContextBundle: WaMexwarmMAIBAR23ContextBundleResponse
 }
