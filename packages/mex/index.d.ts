@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060933001
+// WhatsApp Version: 2.3000.1061035141
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -16518,6 +16518,7 @@ export type WaMexMAIBAMessageCreatorCardsRendererResponse = {
             }
         }
         readonly id?: string
+        readonly platform?: 'facebook' | 'instagram'
     }>
 }
 
@@ -21819,7 +21820,7 @@ export type WaMexOrgAdminGraphQLSubmitBulkGroupRequestResponse = {
 
 export type WaMexOrgAdminGraphQLUpdateOrgResponse = {
     readonly xwa_org_update?: {
-        readonly error_reason?: 'INVALID_EMAIL_BATCH' | 'INVALID_ROSTER_ENTRY' | 'STALE_ROSTER_VERSION'
+        readonly error_reason?: string
         readonly org?: {
             readonly cover_photo?: {
                 readonly handle?: string

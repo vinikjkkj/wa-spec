@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1060933001
+// WhatsApp Version: 2.3000.1061035141
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -379,7 +379,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     MAIBAMSHCTAButton: Object.freeze({ docId: '27784651741136438', clientDocId: '27784651741136438' }),
     MAIBAMemoryClearAllConfirmationModalDeleteMemory: Object.freeze({ docId: '27254989820866981', clientDocId: '27254989820866981' }),
     MAIBAMemoryDeleteConfirmationModalDeleteMemory: Object.freeze({ docId: '27659696877002112', clientDocId: '27659696877002112' }),
-    MAIBAMessageCreatorCardsRenderer: Object.freeze({ docId: '28486209884399157', clientDocId: '28486209884399157' }),
+    MAIBAMessageCreatorCardsRenderer: Object.freeze({ docId: '29870090272584396', clientDocId: '29870090272584396' }),
     MAIBAMessageList: Object.freeze({ docId: '30106276779062093', clientDocId: '30106276779062093' }),
     MAIBAMessageOSCTARecommendations: Object.freeze({ docId: '25413377148314281', clientDocId: '25413377148314281' }),
     MAIBAMessagePLEDisclaimerContentPFR: Object.freeze({ docId: '30455531394037056', clientDocId: '30455531394037056' }),

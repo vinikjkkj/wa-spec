@@ -16850,7 +16850,7 @@
       }
     },
     "MAIBAMessageCreatorCardsRenderer": {
-      "docId": "28486209884399157",
+      "docId": "29870090272584396",
       "operationKind": "query",
       "originalName": "MAIBAMessageCreatorCardsRendererQuery",
       "response": {
@@ -16879,7 +16879,8 @@
                 "id": "string"
               }
             },
-            "id": "string"
+            "id": "string",
+            "platform": "enum:facebook|instagram"
           }
         ]
       },
@@ -24145,7 +24146,7 @@
       "originalName": "WAWebOrgAdminGraphQLUpdateOrgMutation",
       "response": {
         "xwa_org_update": {
-          "error_reason": "enum:INVALID_EMAIL_BATCH|INVALID_ROSTER_ENTRY|STALE_ROSTER_VERSION",
+          "error_reason": "string",
           "org": {
             "cover_photo": {
               "handle": "string",
@@ -32100,5 +32101,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1060933001"
+  "waVersion": "2.3000.1061035141"
 }
