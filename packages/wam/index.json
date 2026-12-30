@@ -7631,6 +7631,7 @@
         "CONNECTION_PERMISSION_SHEET_IMPRESSION": 209,
         "CONNECTION_RECOMMENDATION_IMPRESSION": 186,
         "CONNECTION_REQUEST_CANCEL_TAP": 189,
+        "CONNECTION_REQUEST_CONNECTED": 237,
         "CONNECTION_REQUEST_RESULT": 188,
         "CONNECTION_REQUEST_TAP": 187,
         "CONNECTION_SHARE_LINK_TAP": 197,
@@ -76033,7 +76034,7 @@
       "label": "psIdValue"
     }
   ],
-  "waVersion": "2.3000.1061035141",
+  "waVersion": "2.3000.1061147668",
   "wireFormat": {
     "markers": {
       "event": 1,

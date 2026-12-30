@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1061035141
+// WhatsApp Version: 2.3000.1061147668
 
 export type WaWamChannel = 'private' | 'realtime' | 'regular'
 
@@ -7794,6 +7794,7 @@ export declare const WA_WAM_ENUMS: {
             readonly 'CONNECTION_PERMISSION_SHEET_IMPRESSION': 209;
             readonly 'CONNECTION_RECOMMENDATION_IMPRESSION': 186;
             readonly 'CONNECTION_REQUEST_CANCEL_TAP': 189;
+            readonly 'CONNECTION_REQUEST_CONNECTED': 237;
             readonly 'CONNECTION_REQUEST_RESULT': 188;
             readonly 'CONNECTION_REQUEST_TAP': 187;
             readonly 'CONNECTION_SHARE_LINK_TAP': 197;

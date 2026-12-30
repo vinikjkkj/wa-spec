@@ -343,156 +343,6 @@
         "includeCurrency": "boolean"
       }
     },
-    "AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus": {
-      "docId": "29084879577868473",
-      "operationKind": "mutation",
-      "originalName": "AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatusMutation",
-      "response": {
-        "set_aplus_cfeature_sticky_status_ads_ad_account_settings": {
-          "ads_ad_account_settings": {
-            "feature_sticky_entries": [
-              {
-                "feature_name": "string",
-                "status": "string",
-                "timestamp": "string"
-              }
-            ],
-            "id": "string"
-          }
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": "string"
-      }
-    },
-    "AdsAdAccountSettingsStoreSetL1AESourceStickyStatus": {
-      "docId": "28191055560552476",
-      "operationKind": "mutation",
-      "originalName": "AdsAdAccountSettingsStoreSetL1AESourceStickyStatusMutation",
-      "response": {
-        "set_l1_ae_source_sticky_status_ads_ad_account_settings": {
-          "ads_ad_account_settings": {
-            "id": "string",
-            "l1ae_source_sticky_entries": [
-              {
-                "container": "unknown",
-                "source": "string",
-                "status": "string",
-                "timestamp": "string"
-              }
-            ]
-          }
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": "string"
-      }
-    },
-    "AdsAdAccountSettingsStoreSetMultiMediaStickyStatus": {
-      "docId": "28849732088050420",
-      "operationKind": "mutation",
-      "originalName": "AdsAdAccountSettingsStoreSetMultiMediaStickyStatusMutation",
-      "response": {
-        "set_multi_media_sticky_status_ads_ad_account_settings": {
-          "ads_ad_account_settings": {
-            "id": "string",
-            "multi_media_sticky_entries": [
-              {
-                "feature": "unknown",
-                "status": "string",
-                "timestamp": "string"
-              }
-            ]
-          }
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": "string"
-      }
-    },
-    "AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus": {
-      "docId": "38096061813371664",
-      "operationKind": "mutation",
-      "originalName": "AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatusMutation",
-      "response": {
-        "set_video_optimization_sticky_status_ads_ad_account_settings": {
-          "ads_ad_account_settings": {
-            "id": "string",
-            "video_optimization_sticky_entries": [
-              {
-                "optimization": "unknown",
-                "status": "string",
-                "timestamp": "string"
-              }
-            ]
-          }
-        }
-      },
-      "variables": [
-        "input"
-      ],
-      "variablesShape": {
-        "input": "string"
-      }
-    },
-    "AdsAdAccountSettingsStoreSourceServer": {
-      "docId": "30063154049943292",
-      "operationKind": "query",
-      "originalName": "AdsAdAccountSettingsStoreSourceServerQuery",
-      "response": {
-        "ads_ad_account_settings_from_ad_account": {
-          "feature_sticky_entries": [
-            {
-              "feature_name": "string",
-              "status": "string",
-              "timestamp": "string"
-            }
-          ],
-          "id": "string",
-          "is_genai_adoption_survey_exhausted": "boolean",
-          "is_publish_step_suppressed": "boolean",
-          "is_video_gen_survey_exhausted": "boolean",
-          "l1ae_source_sticky_entries": [
-            {
-              "container": "unknown",
-              "source": "string",
-              "status": "string",
-              "timestamp": "string"
-            }
-          ],
-          "last_footer_click_action": "unknown",
-          "multi_media_sticky_entries": [
-            {
-              "feature": "unknown",
-              "status": "string",
-              "timestamp": "string"
-            }
-          ],
-          "video_optimization_sticky_entries": [
-            {
-              "optimization": "unknown",
-              "status": "string",
-              "timestamp": "string"
-            }
-          ]
-        }
-      },
-      "variables": [
-        "ad_account_id"
-      ],
-      "variablesShape": {
-        "ad_account_id": "string"
-      }
-    },
     "AdsAutoSuggestedAdgroupNameSearchSource": {
       "docId": "27057323580534101",
       "operationKind": "query",
@@ -14315,7 +14165,7 @@
                                 "tool_status": "string",
                                 "tooltip": "string",
                                 "tooltip_text": "string",
-                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                                 "total_budget": "string",
                                 "total_count": "number",
                                 "type": "string",
@@ -16252,7 +16102,7 @@
                       "tool_status": "string",
                       "tooltip": "unknown",
                       "tooltip_text": "string",
-                      "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                      "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                       "total_budget": "string",
                       "total_count": "number",
                       "type": "string",
@@ -17624,7 +17474,7 @@
                                 "tool_status": "string",
                                 "tooltip": "unknown",
                                 "tooltip_text": "string",
-                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                                "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                                 "total_budget": "string",
                                 "total_count": "number",
                                 "type": "string",
@@ -18822,7 +18672,7 @@
                           "tool_status": "string",
                           "tooltip": "unknown",
                           "tooltip_text": "string",
-                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
                           "total_count": "number",
                           "type": "string",
@@ -19698,7 +19548,7 @@
                           "tool_status": "string",
                           "tooltip": "unknown",
                           "tooltip_text": "string",
-                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                          "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                           "total_budget": "string",
                           "total_count": "number",
                           "type": "string",
@@ -23138,23 +22988,6 @@
         "input": {}
       }
     },
-    "MarketingMessagesHighTrustDataStoreLoader": {
-      "docId": "27569388486080053",
-      "operationKind": "query",
-      "originalName": "MarketingMessagesHighTrustDataStoreLoaderQuery",
-      "response": {
-        "ad_account": {
-          "id": "string",
-          "is_business_high_trust_for_marketing_messages": "boolean"
-        }
-      },
-      "variables": [
-        "adAccountID"
-      ],
-      "variablesShape": {
-        "adAccountID": "string"
-      }
-    },
     "MetaOnePinUpsellRegistration": {
       "docId": "29321233890818962",
       "operationKind": "query",
@@ -25948,6 +25781,38 @@
         "comparison_conversation_id": "string",
         "external_conversation_id": "string",
         "preference": "unknown"
+      }
+    },
+    "SecuredActionBlockDialogMeta": {
+      "docId": "27303668755972112",
+      "operationKind": "query",
+      "originalName": "SecuredActionBlockDialogMetaQuery",
+      "response": {
+        "fx_feta_settings": {
+          "is_user_upgraded_to_feta": "boolean"
+        },
+        "xfb_secured_action": {
+          "action_uri": "string",
+          "content": {
+            "block_link_to_accounts_center_message": "string",
+            "block_link_to_accounts_center_title": "string",
+            "block_message": "string",
+            "block_primary_button": "string",
+            "block_title": "string"
+          },
+          "should_link_to_accounts_center": "boolean",
+          "should_redirect": "boolean"
+        }
+      },
+      "variables": [
+        "accountType",
+        "context",
+        "sensitiveAction"
+      ],
+      "variablesShape": {
+        "accountType": "string",
+        "context": "string",
+        "sensitiveAction": "unknown"
       }
     },
     "SetPreferredAdAccount": {
@@ -29040,7 +28905,7 @@
                         "tool_status": "string",
                         "tooltip": "unknown",
                         "tooltip_text": "string",
-                        "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
+                        "tooltip_variant": "enum:ESTIMATED_COST_PER_RESULT|ESTIMATED_METRIC|ESTIMATED_RESULTS_RANGE|ESTIMATED_THIRD_PARTY_METRIC|PEER_BENCHMARK|SIMILAR_ADVERTISER_BUDGET_RECOMMENDATION",
                         "total_budget": "string",
                         "total_count": "number",
                         "type": "string",
@@ -32101,5 +31966,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1061035141"
+  "waVersion": "2.3000.1061147668"
 }

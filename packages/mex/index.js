@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1061035141
+// WhatsApp Version: 2.3000.1061147668
 'use strict'
 
 const WA_MEX_PERSIST_IDS = Object.freeze({
@@ -19,11 +19,6 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     AdPreferencesInterestCategoryOptOut: Object.freeze({ docId: '29670451465903019', clientDocId: '29670451465903019' }),
     AddLabyrinthPeerDevice: Object.freeze({ docId: '40735253742786259', clientDocId: '40735253742786259' }),
     AdsAccountCurrencyData: Object.freeze({ docId: '28942469845443372', clientDocId: '28942469845443372' }),
-    AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: Object.freeze({ docId: '29084879577868473', clientDocId: '29084879577868473' }),
-    AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: Object.freeze({ docId: '28191055560552476', clientDocId: '28191055560552476' }),
-    AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: Object.freeze({ docId: '28849732088050420', clientDocId: '28849732088050420' }),
-    AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: Object.freeze({ docId: '38096061813371664', clientDocId: '38096061813371664' }),
-    AdsAdAccountSettingsStoreSourceServer: Object.freeze({ docId: '30063154049943292', clientDocId: '30063154049943292' }),
     AdsAutoSuggestedAdgroupNameSearchSource: Object.freeze({ docId: '27057323580534101', clientDocId: '27057323580534101' }),
     AdsAutoSuggestedCampaignGroupNameSearchSource: Object.freeze({ docId: '9868681603211605', clientDocId: '9868681603211605' }),
     AdsAutoSuggestedCampaignNameSearchSource: Object.freeze({ docId: '26860057896911110', clientDocId: '26860057896911110' }),
@@ -437,7 +432,6 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     MAIBAWorkspaceValidateFragments: Object.freeze({ docId: '29716057877992085', clientDocId: '29716057877992085' }),
     MSHFlowTrackingUtilsGenerateFlowId: Object.freeze({ docId: '27729457373359976', clientDocId: '27729457373359976' }),
     MSHFlowTrackingUtilsLogFlowEvent: Object.freeze({ docId: '36908040345506481', clientDocId: '36908040345506481' }),
-    MarketingMessagesHighTrustDataStoreLoader: Object.freeze({ docId: '27569388486080053', clientDocId: '27569388486080053' }),
     MetaOnePinUpsellRegistration: Object.freeze({ docId: '29321233890818962', clientDocId: '29321233890818962' }),
     MetaPayVaultInitialize: Object.freeze({ docId: '27977299271866413', clientDocId: '27977299271866413' }),
     MetaPayVaultLabyrinthDelete: Object.freeze({ docId: '27984854301168611', clientDocId: '27984854301168611' }),
@@ -516,6 +510,7 @@ const WA_MEX_PERSIST_IDS = Object.freeze({
     RotateLabyrinthEpoch: Object.freeze({ docId: '27545094465170765', clientDocId: '27545094465170765' }),
     SYDMAIBAActionHubWidgetRefetch: Object.freeze({ docId: '30309320215319705', clientDocId: '30309320215319705' }),
     SaveResponseTonePreference: Object.freeze({ docId: '26990211817311085', clientDocId: '26990211817311085' }),
+    SecuredActionBlockDialogMeta: Object.freeze({ docId: '27303668755972112', clientDocId: '27303668755972112' }),
     SetPreferredAdAccount: Object.freeze({ docId: '27627785853540951', clientDocId: '27627785853540951' }),
     SetUsername: Object.freeze({ docId: '25757341163897635', clientDocId: '25757341163897635' }),
     SetUsernameKey: Object.freeze({ docId: '9749436995157074', clientDocId: '9749436995157074' }),
@@ -725,11 +720,6 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     AdPreferencesInterestCategoryOptOut: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['interestID', 'isUndo']) }),
     AddLabyrinthPeerDevice: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     AdsAccountCurrencyData: Object.freeze({ operationKind: 'query', variables: Object.freeze(['adAccountRefID', 'includeCurrency']) }),
-    AdsAdAccountSettingsStoreSetAPlusCFeatureStickyStatus: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
-    AdsAdAccountSettingsStoreSetL1AESourceStickyStatus: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
-    AdsAdAccountSettingsStoreSetMultiMediaStickyStatus: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
-    AdsAdAccountSettingsStoreSetVideoOptimizationStickyStatus: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
-    AdsAdAccountSettingsStoreSourceServer: Object.freeze({ operationKind: 'query', variables: Object.freeze(['ad_account_id']) }),
     AdsAutoSuggestedAdgroupNameSearchSource: Object.freeze({ operationKind: 'query', variables: Object.freeze(['accountID', 'first', 'searchTerm']) }),
     AdsAutoSuggestedCampaignGroupNameSearchSource: Object.freeze({ operationKind: 'query', variables: Object.freeze(['accountID', 'first', 'searchTerm']) }),
     AdsAutoSuggestedCampaignNameSearchSource: Object.freeze({ operationKind: 'query', variables: Object.freeze(['accountID', 'first', 'searchTerm']) }),
@@ -1143,7 +1133,6 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     MAIBAWorkspaceValidateFragments: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['draftID', 'flowID', 'input', 'isAdsManager', 'isIG', 'paymentSummaryEntryPoint', 'useOutcomeForecastV2']) }),
     MSHFlowTrackingUtilsGenerateFlowId: Object.freeze({ operationKind: 'mutation', variables: Object.freeze([]) }),
     MSHFlowTrackingUtilsLogFlowEvent: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
-    MarketingMessagesHighTrustDataStoreLoader: Object.freeze({ operationKind: 'query', variables: Object.freeze(['adAccountID']) }),
     MetaOnePinUpsellRegistration: Object.freeze({ operationKind: 'query', variables: Object.freeze(['input']) }),
     MetaPayVaultInitialize: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     MetaPayVaultLabyrinthDelete: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
@@ -1222,6 +1211,7 @@ const WA_MEX_OPERATION_SCHEMAS = Object.freeze({
     RotateLabyrinthEpoch: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     SYDMAIBAActionHubWidgetRefetch: Object.freeze({ operationKind: 'query', variables: Object.freeze(['debugSignalKinds', 'id']) }),
     SaveResponseTonePreference: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['comparison_conversation_id', 'external_conversation_id', 'preference']) }),
+    SecuredActionBlockDialogMeta: Object.freeze({ operationKind: 'query', variables: Object.freeze(['accountType', 'context', 'sensitiveAction']) }),
     SetPreferredAdAccount: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input']) }),
     SetUsername: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['input', 'reserved', 'session_id', 'source']) }),
     SetUsernameKey: Object.freeze({ operationKind: 'mutation', variables: Object.freeze(['pin']) }),
