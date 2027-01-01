@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit. Regenerated daily by wa-spec.
-// WhatsApp Version: 2.3000.1061242615
+// WhatsApp Version: 2.3000.1061316295
 
 export interface WaMexPersistId {
     readonly docId: string
@@ -21408,7 +21408,7 @@ export type WaMexOrgAdminGraphQLAdminRosterResponse = {
                     readonly name?: string
                     readonly phone_number?: string
                     readonly secondary_member_tag?: string
-                    readonly status?: string
+                    readonly status?: 'SENT' | 'SUCCESS'
                 }>
                 readonly is_truncated?: boolean
                 readonly version?: number

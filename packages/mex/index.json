@@ -23443,7 +23443,7 @@
                   "name": "string",
                   "phone_number": "string",
                   "secondary_member_tag": "string",
-                  "status": "string"
+                  "status": "enum:SENT|SUCCESS"
                 }
               ],
               "is_truncated": "boolean",
@@ -31966,5 +31966,5 @@
       }
     }
   },
-  "waVersion": "2.3000.1061242615"
+  "waVersion": "2.3000.1061316295"
 }
